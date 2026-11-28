@@ -1,879 +1,386 @@
 {
- "fetchedAt": "2026-11-27T14:28:00.572Z",
+ "fetchedAt": "2026-11-28T13:44:19.926Z",
  "clusters": [
   {
    "rank": 1,
-   "score": 85.7,
-   "tier": "significant",
+   "score": 215.94,
+   "tier": "major",
    "sources": [
-    "New York Times",
+    "BBC",
+    "RFI",
+    "Guardian",
+    "Financial Times",
+    "France 24",
     "The Hindu",
-    "Euronews",
-    "Africanews"
+    "Sky News",
+    "Japan Times"
    ],
    "countries": [
-    "US",
+    "UK",
+    "France",
     "India",
-    "EU",
-    "Africa"
+    "Japan"
    ],
-   "count": 5,
-   "recent12": 2,
-   "newestHoursAgo": 1.1,
+   "count": 10,
+   "recent12": 8,
+   "newestHoursAgo": 0.2,
    "keywords": [
-    "kuwait",
-    "italian",
-    "drone",
+    "israeli",
+    "gaza",
+    "strike",
     "kill",
-    "iranian",
-    "iran"
+    "staff",
+    "doctor"
    ],
    "entities": [
-    "kuwait",
-    "iran",
-    "italians iran",
-    "iranian"
+    "israeli",
+    "hamas",
+    "gaza",
+    "msf",
+    "doctors without borders",
+    "médecins sans frontières",
+    "gaza city",
+    "israel"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Two Italians Killed in Iranian Drone Attack on Kuwait, Officials Say",
-     "summary": "The deaths follow a series of strikes on Gulf Arab states that host U.S. military facilities in recent weeks as talks to end the war continue to stall.",
-     "url": "https://www.nytimes.com/2026/11/26/world/middleeast/italians-killed-iran-drone-attack-kuwait.html",
-     "source": "New York Times",
-     "published": "2026-11-26T19:33:06.000Z"
+     "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+     "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-11-28T10:34:58.000Z"
     },
     {
-     "title": "Two Italians killed in drone attack in Kuwait",
-     "summary": "‘Around 2:00 p.m. today, several Iranian-made drones targeted Kuwaiti military installations, including an air-defence detection station where two Italian technicians from Rheinmetall were working,’ Italian FM Antonio Tajani said",
-     "url": "https://www.thehindu.com/news/international/drone-attack-kuwait-us-iran-war-death-november-27-2026/article71748337.ece",
+     "title": "Israeli strike kills two Médecins Sans Frontières workers in Gaza",
+     "summary": "Medical charity calls for accountability as Israeli military claims men were involved in Hamas",
+     "url": "https://www.ft.com/content/b50e55af-58a3-452b-a282-4d4be735229c?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-11-28T10:14:12.000Z"
+    },
+    {
+     "title": "Medical charity condemns Israeli strike that killed 2 of its staff in Gaza",
+     "summary": "International medical charity Médecins Sans Frontières (MSF) has voiced outrage after an Israeli strike late Friday killed two of its staff outside a medical clinic in Gaza City. Israel claims the two men were terrorists.",
+     "url": "https://www.rfi.fr/en/international/20261128-israeli-strike-killed-two-staff-outside-gaza-clinic-medical-charity-msf-says",
+     "source": "RFI",
+     "published": "2026-11-28T10:44:24.000Z"
+    },
+    {
+     "title": "Israeli strike on Gaza kills two medics from Doctors Without Borders",
+     "summary": "An Israeli strike killed two doctors who were working members of Doctors Without Borders in Gaza City on Friday night, drawing widespread condemnation, including from the UN's World Health Organization. Israeli military claims the pair were Hamas \"terrorists\".",
+     "url": "https://www.france24.com/en/middle-east/20261128-israeli-strike-on-gaza-kills-two-medics-from-doctors-without-borders",
+     "source": "France 24",
+     "published": "2026-11-28T13:32:17.000Z"
+    },
+    {
+     "title": "Israeli strike kills two Doctors Without Borders staff in Gaza",
+     "summary": "Doctors Without Borders (MSF) said Saturday an Israeli strike killed two staff members at a clinic in Gaza, with the Israeli army labelling the pair as Hamas \"terrorists\". Noga Tarnopolsky is live from Jerusalem.",
+     "url": "https://www.france24.com/en/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza",
+     "source": "France 24",
+     "published": "2026-11-28T11:23:55.000Z"
+    },
+    {
+     "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+     "summary": "MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of Hamas Israeli forces have bombed a clinic run by Médecins Sans Frontières in Gaza City, killing two of its staff members, the organisation has said. MSF said Israel directly struck the clinic, despite the fact that its location was known to the Israeli military and that it was well marked with MSF logos. The organisation denounced the attack and said that with the deaths of the two security guards on Saturday, Israel had killed 17 of its staff members during the war in Gaza. Continue readin",
+     "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
+     "source": "Guardian",
+     "published": "2026-11-28T12:14:49.000Z"
+    },
+    {
+     "title": "Israeli strike kills two Doctors Without Borders staff in Gaza",
+     "summary": "MSF said the two men, who worked as security guards at a clinic, were killed in “a direct hit”, while the Israeli army called them Hamas “terrorists”",
+     "url": "https://www.thehindu.com/news/international/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza/article71754241.ece",
      "source": "The Hindu",
-     "published": "2026-11-26T23:39:13.000Z"
+     "published": "2026-11-28T11:41:39.000Z"
     },
     {
-     "title": "Iran denies responsibility for Kuwait drone strike that killed two Italians",
-     "summary": "Iran's Foreign Minister Abbas Araghchi called the accusations baseless and the incident \"suspicious\" and offered to cooperate on a joint investigation. Kuwait called it \"a heinous Iranian aggression\". Saudi Arabia, Bahrain, Qatar and the UAE condemned the attack.",
-     "url": "https://www.euronews.com/2026/11/27/iran-denies-responsibility-for-kuwait-drone-strike-that-killed-two-italians",
-     "source": "Euronews",
-     "published": "2026-11-27T10:20:33.000Z"
+     "title": "Doctors Without Borders 'outraged' after staff killed in Gaza",
+     "summary": "A humanitarian medical charity says it is \"devastated and outraged\" after two civil guards at one of its offices in Gaza were killed in an Israeli strike.",
+     "url": "https://news.sky.com/story/son-of-hamas-chief-and-his-family-survive-israeli-airstrike-group-says-13617394",
+     "source": "Sky News",
+     "published": "2026-11-28T00:33:00.000Z"
     },
     {
-     "title": "Passenger flights diverted as Kuwait army intercepts Iranian drone attack",
-     "summary": "Kuwait's military said four people were injured after \"a number of hostile\" Iranian drones were detected and intercepted in its airspace. Flights crossing Iraq toward the Gulf were given new headings ahead of Kuwait, shifting the international corridor.",
-     "url": "https://www.euronews.com/2026/11/26/civilian-flights-diverted-as-kuwait-army-intercepts-iranian-drone-attack",
-     "source": "Euronews",
-     "published": "2026-11-26T13:19:28.000Z"
+     "title": "Hamas says Israel tried to kill chief’s son in Gaza",
+     "summary": "‘Izz al-Din al-Hayya, the youngest surviving son of Hamas political bureau chief Khalil al-Hayya, along with his family and the family of his late brother Azzam, survived an Israeli assassination attempt,’ a security source in Gaza told AFP",
+     "url": "https://www.thehindu.com/news/international/hamas-says-israel-tried-to-kill-chiefs-son-in-gaza/article71752540.ece",
+     "source": "The Hindu",
+     "published": "2026-11-28T05:25:04.000Z"
     },
     {
-     "title": "Iran denies involvement in Kuwait strike that killed two Italians",
-     "summary": "Iran’s foreign minister has denied his country was responsible for the deaths of two Italians nationals killed in a strike on Kuwait.",
-     "url": "http://www.africanews.com/2026/11/27/iran-denies-involvement-in-kuwait-strike-that-killed-two-italians/",
-     "source": "Africanews",
-     "published": "2026-11-27T13:21:05.000Z"
+     "title": "Son of Hamas chief survives Israeli strike, militant group says",
+     "summary": "Izzeldeen al-Hayya and his family had survived a dawn airstrike that wounded several, including al-Hayya's daughter-in-law.",
+     "url": "https://www.japantimes.co.jp/news/2026/11/28/world/son-hamas-chief-survives-israeli-strike/",
+     "source": "Japan Times",
+     "published": "2026-11-28T01:08:00.000Z"
     }
    ]
   },
   {
    "rank": 2,
-   "score": 79.61,
+   "score": 112.57,
    "tier": "significant",
    "sources": [
-    "NPR",
+    "BBC",
     "Euronews",
-    "The Hindu",
-    "Guardian"
+    "Financial Times",
+    "Guardian",
+    "Japan Times"
    ],
    "countries": [
-    "US",
+    "UK",
     "EU",
-    "India",
-    "UK"
+    "Japan"
    ],
-   "count": 4,
+   "count": 5,
    "recent12": 2,
-   "newestHoursAgo": 3.6,
+   "newestHoursAgo": 0.6,
    "keywords": [
-    "storm",
-    "thanksgiv",
-    "holiday",
-    "coast",
-    "flood",
-    "batter"
+    "openai",
+    "apple",
+    "secret",
+    "trade",
+    "countersu",
+    "supplier"
    ],
    "entities": [
-    "thanksgiving",
-    "macy"
+    "openai",
+    "apple"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Storms disrupt Thanksgiving travel. And, FCC violated ABC's free speech, judge says",
-     "summary": "The East Coast's weather is a major concern this holiday, as it could lead to coastal flooding. And, the judge says the FCC can't punish ABC for satire Trump doesn't like.",
-     "url": "https://www.npr.org/2026/11/26/g-s1-155950/up-first-newsletter-thanksgiving-weather-travel-trump-tariffs-iowa-detonation-fcc-free-speech",
-     "source": "NPR",
-     "published": "2026-11-26T12:24:29.000Z"
+     "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+     "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+     "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-11-28T11:35:34.000Z"
     },
     {
-     "title": "Thanksgiving storms flood US coasts and disrupt holiday travel",
-     "summary": "Macy's has postponed its 100th parade in Manhattan as more than 600,000 homes and businesses lost power.",
-     "url": "https://www.euronews.com/2026/11/26/thanksgiving-storms-flood-us-coasts-and-disrupt-holiday-travel",
+     "title": "OpenAI countersues Apple for stealing trade secrets",
+     "summary": "The ChatGPT maker also accuses the tech giant of ‘coercing and threatening’ suppliers who work with both companies, as legal battle escalates",
+     "url": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-11-27T23:00:08.000Z"
+    },
+    {
+     "title": "OpenAI and Apple accuse each other of committing trade secret theft, OpenAI countersues",
+     "summary": "OpenAI accuses Apple of stealing trade secrets through a former employee, months after Apple has launched a similar lawsuit against the ChatGPT provider.",
+     "url": "https://www.euronews.com/2026/11/28/openai-and-apple-accuse-each-other-of-committing-trade-secret-theft-openai-countersues",
      "source": "Euronews",
-     "published": "2026-11-26T21:57:53.000Z"
+     "published": "2026-11-28T13:05:25.000Z"
     },
     {
-     "title": "Major storm batters U.S. on Thanksgiving holiday; 400 flights cancelled",
-     "summary": "New York’s famed Macy’s parade was postponed for the first time in its 100-year history",
-     "url": "https://www.thehindu.com/news/international/major-storm-batters-us-on-thanksgiving-holiday-400-flights-cancelled/article71749233.ece",
-     "source": "The Hindu",
-     "published": "2026-11-27T07:22:02.000Z"
-    },
-    {
-     "title": "King tides batter US coasts as storms threaten Thanksgiving celebrations",
-     "summary": "Heavy rain, strong winds and coastal flooding creating hazardous conditions for millions travelling for holiday King tides and huge waves have been battering both coasts of the US during a turbulent Thanksgiving period, with severe weather threatening millions across the country. Along the California coast, king tides caused considerable damage. In Pacifica, south of San Francisco, large waves battered the coastline on Wednesday, destroying part of a pier and sending debris into the ocean. The National Weather Service issued coastal flood warnings covering parts of the Pacific coastline and sh",
-     "url": "https://www.theguardian.com/us-news/2026/nov/27/king-tides-us-coasts-storms-threaten-thanksgiving-celebrations",
+     "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+     "summary": "Lawsuit also alleging pressure on hardware suppliers comes after Apple sued OpenAI for allegedly poaching employees OpenAI sued Apple on Friday, accusing the company of ⁠stealing its trade secrets ​and discouraging hardware suppliers from working on future OpenAI devices. The suit, filed in northern California federal court, comes after Apple sued OpenAI for allegedly poaching its employees to gain access to its technology. Continue reading...",
+     "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets",
      "source": "Guardian",
-     "published": "2026-11-27T10:50:48.000Z"
+     "published": "2026-11-27T23:28:50.000Z"
+    },
+    {
+     "title": "OpenAI says Apple pressured suppliers to shun its devices",
+     "summary": "The case has overshadowed OpenAI's bid to sell its own devices, a move that would put it in competition with the iPhone maker.",
+     "url": "https://www.japantimes.co.jp/business/2026/11/28/tech/openai-apple-pressured-suppliers/",
+     "source": "Japan Times",
+     "published": "2026-11-28T01:09:00.000Z"
     }
    ]
   },
   {
    "rank": 3,
-   "score": 64.24,
-   "tier": "significant",
+   "score": 110.54,
+   "tier": "major",
    "sources": [
+    "BBC",
+    "PBS NewsHour",
+    "DW",
+    "New York Times",
+    "Financial Times",
     "Guardian",
-    "Japan Times",
-    "Euronews",
     "The Hindu"
    ],
    "countries": [
     "UK",
-    "Japan",
-    "EU",
+    "US",
+    "Germany",
     "India"
    ],
-   "count": 4,
-   "recent12": 4,
-   "newestHoursAgo": 8.7,
+   "count": 7,
+   "recent12": 0,
+   "newestHoursAgo": 16.5,
    "keywords": [
-    "zealand",
-    "majority",
-    "centrist",
-    "luxon",
-    "newcomer",
-    "party"
+    "quebec",
+    "canada",
+    "religiou",
+    "symbol",
+    "court",
+    "uphold"
    ],
    "entities": [
-    "new zealand",
-    "christopher luxon",
-    "opportunity",
-    "luxon"
+    "canada",
+    "quebec",
+    "supreme court",
+    "bill",
+    "muslim",
+    "sikh"
    ],
    "soft": false,
    "items": [
     {
-     "title": "New Zealand election: final results show ruling coalition needs minor party to govern",
-     "summary": "Incumbent prime minister Christopher Luxon loses majority and needs support of Opportunity party to remain in power, or country faces another election The final results of New Zealand’s general election show the incumbent rightwing coalition will need the support of a centrist newcomer party to form a government, and to avoid sending the country back to the polls. Preliminary results on 7 November handed the National party and its two coalition partners, the populist New Zealand First and libertarian Act parties, a slim two-seat majority, making the election too close to call until final votes",
-     "url": "https://www.theguardian.com/world/2026/nov/27/new-zealand-nz-election-2026-final-results",
+     "title": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
+     "summary": "The law faced legal challenges from a range of groups, including female Muslim, Sikh and Catholic teachers, who argued it violated their fundamental rights.",
+     "url": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-11-27T16:53:46.000Z"
+    },
+    {
+     "title": "Canada's Supreme Court largely upholds a Quebec ban on religious symbols for public servants",
+     "summary": "The 2019 law, known as Bill 21, bans religious symbols — including Muslim headscarves, Sikh turbans, Jewish skullcaps and Christian crosses — for workers covered by it.",
+     "url": "https://www.pbs.org/newshour/world/canadas-supreme-court-largely-upholds-a-quebec-ban-on-religious-symbols-for-public-servants",
+     "source": "PBS NewsHour",
+     "published": "2026-11-27T20:48:47.000Z"
+    },
+    {
+     "title": "Canada: Supreme Court largely upholds Quebec secularism bill",
+     "summary": "Quebec's government passed Bill 21 to ban religious symbols for public servants, arguing it was necessary to protect its secularist society. Critics argue the bill weakens legal protections for fundamental rights.",
+     "url": "https://www.dw.com/en/canada-supreme-court-largely-upholds-quebec-secularism-bill/a-80082571?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "published": "2026-11-27T20:43:00.000Z"
+    },
+    {
+     "title": "Quebec Can Keep Its Ban on Religious Symbols, Canada’s Top Court Rules",
+     "summary": "In a landmark decision, the Supreme Court backed the province’s use of a constitutional override while leaving the door open to future legal scrutiny.",
+     "url": "https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html",
+     "source": "New York Times",
+     "published": "2026-11-27T21:17:12.000Z"
+    },
+    {
+     "title": "Canada upholds law barring public sector workers from wearing religious symbols",
+     "summary": "National Council of Canadian Muslims says ruling is a ‘significant setback’ for rights",
+     "url": "https://www.ft.com/content/240e1fe6-6c82-4d18-b73d-b0b52e7edae4?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-11-27T19:33:28.000Z"
+    },
+    {
+     "title": "Canada’s top court upholds Quebec law barring public sector workers from wearing religious symbols",
+     "summary": "Closely watched decision exposes tensions between minority rights and the power of government to override those rights Canada’s top court has largely upheld a controversial secularism law in the province of Quebec barring public sector workers from wearing conspicuous religious symbols, in a closely watched decision that exposes the tensions between minority rights and the power of government to override those rights. In a 6-1 ruling released on Friday morning , the supreme court found Quebec was permitted to shield the law, Bill 21, from most court challenges on the grounds that it violated c",
+     "url": "https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols",
      "source": "Guardian",
-     "published": "2026-11-27T02:38:15.000Z"
+     "published": "2026-11-27T16:13:07.000Z"
     },
     {
-     "title": "New Zealand election: newcomer centrist party to decide as Luxon scrambles for a majority",
-     "summary": "The final count showed more support for minor parties on the ideological flanks than before. A total of 2.8 million votes were cast.",
-     "url": "https://www.euronews.com/2026/11/27/new-zealand-election-newcomer-centrist-party-holds-the-key-as-luxon-scrambles-for-a-majori",
-     "source": "Euronews",
-     "published": "2026-11-27T05:47:52.000Z"
-    },
-    {
-     "title": "New Zealand PM Luxon loses majority, centrists now kingmakers",
-     "summary": "If Christopher Luxon doesn’t strike a deal with centrist newcomers Opportunity, the country could be headed for another election",
-     "url": "https://www.thehindu.com/news/international/new-zealand-pm-luxon-loses-majority-centrists-now-kingmakers/article71749215.ece",
+     "title": "Canada’s top court rules on Quebec secularism law in landmark case",
+     "summary": "The law has been the subject of intense legal debate since it was first passed by Quebec's government in 2019",
+     "url": "https://www.thehindu.com/news/international/canadas-top-court-rules-on-quebec-secularism-law-in-landmark-case/article71749545.ece",
      "source": "The Hindu",
-     "published": "2026-11-27T04:47:30.000Z"
-    },
-    {
-     "title": "New Zealand’s ruling coalition falls just short of majority, needs centrist party’s support to govern",
-     "summary": "Official results on Friday showed Prime Minister Christopher Luxon fell just short of a parliamentary majority in this month's election.",
-     "url": "https://www.japantimes.co.jp/news/2026/11/27/asia-pacific/politics/new-zealand-ruling-bloc/",
-     "source": "Japan Times",
-     "published": "2026-11-27T04:50:00.000Z"
+     "published": "2026-11-27T08:52:12.000Z"
     }
    ]
   },
   {
    "rank": 4,
-   "score": 57.88,
+   "score": 84.22,
    "tier": "significant",
    "sources": [
-    "NPR",
-    "PBS NewsHour",
+    "France 24",
+    "The Hindu",
+    "Japan Times",
     "New York Times"
    ],
    "countries": [
+    "France",
+    "India",
+    "Japan",
     "US"
    ],
-   "count": 3,
-   "recent12": 1,
-   "newestHoursAgo": 2.6,
+   "count": 5,
+   "recent12": 3,
+   "newestHoursAgo": 2.9,
    "keywords": [
-    "depardieu",
-    "stand",
-    "rape",
-    "gerard",
-    "order",
-    "star"
+    "china",
+    "taiwan",
+    "shen",
+    "local",
+    "taipei",
+    "puma"
    ],
    "entities": [
-    "french",
-    "gérard depardieu",
-    "france"
+    "taiwan",
+    "china",
+    "shen",
+    "saturday",
+    "puma shen"
    ],
    "soft": false,
    "items": [
     {
-     "title": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
-     "summary": "The case has become one of the most prominent in France's reckoning with sexual violence, as the #MeToo movement has faced resistance in the country, particularly in the arts.",
-     "url": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france",
-     "source": "NPR",
-     "published": "2026-11-27T11:49:50.000Z"
-    },
-    {
-     "title": "French cinema star G&eacute;rard Depardieu ordered to stand trial for rape and sexual assault",
-     "summary": "Gérard Depardieu, for decades one of France's most celebrated actors, has been ordered to stand trial on charges of raping and sexually assaulting a young actress, authorities said Thursday, less than two weeks after the cinema star abandoned his appeal of a sexual assault conviction in a separate case.",
-     "url": "https://www.pbs.org/newshour/world/french-cinema-star-gerard-depardieu-ordered-to-stand-trial-for-rape-and-sexual-assault",
-     "source": "PBS NewsHour",
-     "published": "2026-11-26T18:16:37.000Z"
-    },
-    {
-     "title": "Gérard Depardieu Is Ordered to Stand Trial Over Rape Accusation",
-     "summary": "The actress Charlotte Arnould has accused the French movie star of raping her in 2018. He has denied any wrongdoing in the case.",
-     "url": "https://www.nytimes.com/2026/11/26/world/europe/france-depardieu-rape-trial.html",
+     "title": "Puma Shen, Critic of China, Could be the Next Mayor of Taipei",
+     "summary": "Puma Shen, who has been sanctioned by China for his efforts to prepare civilians for an invasion, could become Taiwan’s next political star if he wins.",
+     "url": "https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html",
      "source": "New York Times",
-     "published": "2026-11-26T14:17:40.000Z"
+     "published": "2026-11-27T13:33:49.000Z"
+    },
+    {
+     "title": "Taiwan awaits local election results as China watches",
+     "summary": "Taipei Mayor ​Chiang Wan-an ​is leading in the vote count in ​an ‌election ⁠against his opponent Puma ‌Shen, Taiwan media outlets ⁠reported on Saturday.",
+     "url": "https://www.france24.com/en/taiwan-awaits-local-election-results-as-china-watches",
+     "source": "France 24",
+     "published": "2026-11-28T10:49:21.000Z"
+    },
+    {
+     "title": "Taiwan mayoral candidate criticised by Beijing concedes defeat",
+     "summary": "Taiwanese citizens voted to elect local leaders across 22 cities and counties on Saturday amid accusations by Taiwanese authorities of attempts by China to interfere and sow distrust in the island-nation’s electoral system – allegations China rejects. With votes tallied the same day, Puma Shen mounted a strong challenge to incumbent Mayor Chiang Wan-an, but fell short of returning the city to Democratic Progressive Party control for the first time since 1994.",
+     "url": "https://www.france24.com/en/asia-pacific/20261128-taiwan-holds-local-elections-under-beijing-s-watchful-gaze",
+     "source": "France 24",
+     "published": "2026-11-28T06:25:33.000Z"
+    },
+    {
+     "title": "Taiwan votes in local elections as China sends warplanes, lambastes Taipei candidate",
+     "summary": "The main race to watch is for the Taipei mayorship, where Chiang ‌has faced a stiff challenge from Shen, an academic-turned-lawmaker and an expert on China’s information warfare",
+     "url": "https://www.thehindu.com/news/international/taiwan-votes-in-key-local-elections-as-china-looks-on/article71753506.ece",
+     "source": "The Hindu",
+     "published": "2026-11-28T04:31:57.000Z"
+    },
+    {
+     "title": "Taiwan goes to polls in tight local elections as China watches",
+     "summary": "For the opposition Kuomintang, which advocates friendlier ties with China, the results could reorder the field for the 2028 presidential election.",
+     "url": "https://www.japantimes.co.jp/news/2026/11/28/asia-pacific/politics/taiwan-local-elections-china/",
+     "source": "Japan Times",
+     "published": "2026-11-28T01:08:00.000Z"
     }
    ]
   },
   {
    "rank": 5,
-   "score": 56.64,
+   "score": 82.77,
    "tier": "significant",
    "sources": [
-    "Sky News",
-    "Africanews",
-    "Euronews"
+    "France 24",
+    "RFI",
+    "Guardian",
+    "New York Times"
    ],
    "countries": [
+    "France",
     "UK",
-    "Africa",
-    "EU"
-   ],
-   "count": 5,
-   "recent12": 1,
-   "newestHoursAgo": 1.3,
-   "keywords": [
-    "fuel",
-    "tanker",
-    "cairo",
-    "egypt",
-    "crash",
-    "caus"
-   ],
-   "entities": [
-    "egypt",
-    "cairo",
-    "wednesday",
-    "giza"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Driver suspected of causing tanker crash in Egypt that killed 31 detained",
-     "summary": "The driver of a car suspected to have caused a fuel tanker to overturn in Egypt, causing the deaths of 31 people, has been detained.",
-     "url": "https://news.sky.com/story/driver-of-car-suspected-of-causing-fuel-tanker-to-overturn-in-egypt-detained-13616933",
-     "source": "Sky News",
-     "published": "2026-11-26T17:49:00.000Z"
-    },
-    {
-     "title": "Wreckage and burnt vehicles as fuel tanker fire kills 31 on Cairo highway",
-     "summary": "A massive fire from a fuel tanker crash on Giza’s Ring Road in Waraq killed at least 31 and injured 21, highlighting Egypt’s deadly road risks.",
-     "url": "https://www.euronews.com/video/2026/11/26/wreckage-and-burnt-vehicles-as-fuel-tanker-fire-kills-31-on-cairo-highway",
-     "source": "Euronews",
-     "published": "2026-11-26T09:30:05.000Z"
-    },
-    {
-     "title": "Motorist accused of causing deadly Cairo fuel tanker crash arrested",
-     "summary": "Egyptian authorities have arrested a driver accused of causing a fuel tanker to overturn.The accident on Wednesday on a busy ring road surrounding Cairo caused the death of 31 people and injured 26 others.",
-     "url": "http://www.africanews.com/2026/11/27/motorist-accused-of-causing-deadly-cairo-fuel-tanker-crash-arrested/",
-     "source": "Africanews",
-     "published": "2026-11-27T13:11:14.000Z"
-    },
-    {
-     "title": "Relatives of Egypt highway fire victims wait for news outside Giza hospital",
-     "summary": "Dozens of people gathered outside Giza’s Imbaba General Hospital on Wednesday night, waiting for news of their relatives injured in a massive fire on a highway outside Cairo after a crash involving a fuel tanker.",
-     "url": "http://www.africanews.com/2026/11/26/egypt-relatives-of-highway-fire-victims-wait-for-news-outside-giza-hospital/",
-     "source": "Africanews",
-     "published": "2026-11-26T10:16:36.000Z"
-    },
-    {
-     "title": "Egypt says 31 dead in Cairo fuel truck inferno, one man arrested",
-     "summary": "A fuel truck overturned on Wednesday, triggering a massive blaze that engulfed nearby vehicles. At least 31 people have been killed in the deadly fire. A man has been arrested in connection with the incident.",
-     "url": "http://www.africanews.com/2026/11/26/egypt-says-31-dead-in-cairo-fuel-truck-inferno-one-man-arrested/",
-     "source": "Africanews",
-     "published": "2026-11-26T15:03:44.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 6,
-   "score": 55.23,
-   "tier": "significant",
-   "sources": [
-    "New York Times",
-    "Euronews",
-    "Guardian"
-   ],
-   "countries": [
-    "US",
-    "EU",
-    "UK"
-   ],
-   "count": 3,
-   "recent12": 1,
-   "newestHoursAgo": 3.7,
-   "keywords": [
-    "netanyahu",
-    "judg",
-    "dropp",
-    "corruptio",
-    "trial",
-    "charg"
-   ],
-   "entities": [
-    "judges",
-    "netanyahu"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Judges in Israel Suggest Dropping Key Corruption Case Against Netanyahu",
-     "summary": "Prime Minister Benjamin Netanyahu is accused of bribery, fraud and breach of trust in a long-running trial that has divided the country. He denies all wrongdoing.",
-     "url": "https://www.nytimes.com/2026/11/25/world/middleeast/judges-israel-corruption-case-netanyahu.html",
-     "source": "New York Times",
-     "published": "2026-11-26T21:23:06.000Z"
-    },
-    {
-     "title": "Judges in Netanyahu corruption trial urges dropping key charges",
-     "summary": "Israel continues to struggle to form a government after the 27 October election. Netanyahu has denied wrongdoing in all three cases since his trial began in May 2020.",
-     "url": "https://www.euronews.com/2026/11/26/judges-in-netanyahu-corruption-trial-urges-dropping-key-charges",
-     "source": "Euronews",
-     "published": "2026-11-26T12:29:21.000Z"
-    },
-    {
-     "title": "Momentous decision looms after judges call for Netanyahu charges to be dropped",
-     "summary": "Dropping of corruption charges against Israeli PM after unusual intervention could set damaging precedent The Israeli judges presiding over Benjamin Netanyahu’s corruption trial have called on prosecutors to end proceedings, a highly unusual intervention that leaves the attorney general facing a momentous political decision. The prime minister has been charged with bribery, fraud and breach of trust in three complex and overlapping criminal cases that hinge on his relationship with telecoms magnates and other wealthy businessmen. Ending the trial without a ruling could set damaging precedents ",
-     "url": "https://www.theguardian.com/world/2026/nov/27/israeli-justice-system-judges-call-drop-netanyahu-charges",
-     "source": "Guardian",
-     "published": "2026-11-27T10:48:29.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 7,
-   "score": 53.22,
-   "tier": "significant",
-   "sources": [
-    "NPR",
-    "PBS NewsHour",
-    "Euronews"
-   ],
-   "countries": [
-    "US",
-    "EU"
+    "US"
    ],
    "count": 4,
-   "recent12": 1,
-   "newestHoursAgo": 5.6,
-   "keywords": [
-    "kim",
-    "nuclear",
-    "jong",
-    "north",
-    "weapon",
-    "build"
-   ],
-   "entities": [
-    "kim jong",
-    "north korea",
-    "kim",
-    "trump",
-    "north korean"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture",
-     "summary": "Leader Kim Jong Un reportedly visited facilities that produce nuclear ingredients and called for building more nuclear weapons to cope with threats from the U.S. and South Korea.",
-     "url": "https://www.npr.org/2026/11/26/g-s1-155955/north-korea-kim-nuclear-weapons-trump",
-     "source": "NPR",
-     "published": "2026-11-26T13:31:28.000Z"
-    },
-    {
-     "title": "North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture",
-     "summary": "North Korean leader Kim Jong Un visited facilities that produce nuclear ingredients and called for building more nuclear weapons, days after ignoring U.S. President Donald Trump's offer to meet during his recent visit to Asia.",
-     "url": "https://www.pbs.org/newshour/world/north-koreas-kim-vows-to-build-more-nuclear-weapons-after-ignoring-trumps-overture",
-     "source": "PBS NewsHour",
-     "published": "2026-11-26T21:48:41.000Z"
-    },
-    {
-     "title": "Images show Kim Jong Un inspecting North Korean nuclear facilities",
-     "summary": "North Korean leader Kim Jong Un has called for expanding the country's nuclear arsenal after visiting nuclear material production facilities and a weapons research institute.",
-     "url": "https://www.euronews.com/2026/11/26/images-show-kim-jong-un-inspecting-north-korean-nuclear-facilities",
-     "source": "Euronews",
-     "published": "2026-11-26T11:10:26.000Z"
-    },
-    {
-     "title": "Kim Jong Un watches Russian performers in Pyongyang",
-     "summary": "North Korean leader Kim Jong Un has attended a performance by a Russian artistic troupe in Pyongyang, alongside his wife Ri Sol Ju and Russian Natural Resources Minister Alexander Kozlov.",
-     "url": "https://www.euronews.com/2026/11/27/kim-jong-un-watches-russian-performers-in-pyongyang",
-     "source": "Euronews",
-     "published": "2026-11-27T08:49:16.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 8,
-   "score": 40.37,
-   "tier": "minor",
-   "sources": [
-    "DW",
-    "RFI"
-   ],
-   "countries": [
-    "Germany",
-    "France"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 1.4,
-   "keywords": [
-    "marriage",
-    "child",
-    "risk",
-    "iran",
-    "complicat",
-    "mark"
-   ],
-   "entities": [],
-   "soft": false,
-   "items": [
-    {
-     "title": "Risks of child marriage in Iran complicated by war",
-     "summary": "War, poverty and disrupted schooling could put more girls in Iran at risk of child marriage, rights advocates warn.",
-     "url": "https://www.dw.com/en/risks-of-child-marriage-in-iran-complicated-by-war/a-80075473?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-11-27T13:06:00.000Z"
-    },
-    {
-     "title": "UN marks first global day against child marriage as millions remain at risk",
-     "summary": "Friday marks the first International Day for the Elimination of Child, Early and Forced Marriage, created by the United Nations to spotlight a practice that affects hundreds of millions of women and girls across the globe.",
-     "url": "https://www.rfi.fr/en/international/20261127-un-marks-first-global-day-against-child-marriage-as-millions-remain-at-risk",
-     "source": "RFI",
-     "published": "2026-11-27T12:44:11.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 9,
-   "score": 38.82,
-   "tier": "minor",
-   "sources": [
-    "Financial Times",
-    "Guardian"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 3,
-   "recent12": 3,
-   "newestHoursAgo": 0.4,
-   "keywords": [
-    "cyber",
-    "pension",
-    "incident",
-    "departmen",
-    "dwp",
-    "work"
-   ],
-   "entities": [
-    "department",
-    "work",
-    "pensions",
-    "tell",
-    "dwp"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "UK Department for Work and Pensions hit by cyber incident",
-     "summary": "Agency says it has taken most of its online services down as it investigates",
-     "url": "https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-11-27T12:37:38.000Z"
-    },
-    {
-     "title": "Department for Work and Pensions takes services offline after ‘cyber incident’ – UK politics live",
-     "summary": "The department is working with cyber security experts to restore services and limit disruption Tell us: have you been affected by the DWP ‘cyber incident’ According to Downdetector , which tracks online service outages, reports of problems with the government website appeared to begin last night and peaked at about 8am this morning. Tory MP Neil Shastri-Hurst has also commented on the disruption at the DWP, saying the incident highlights the importance of protecting essential public services and ensuring they can recover quickly when systems fail. Today’s cyber incident at DWP is a stark remin",
-     "url": "https://www.theguardian.com/politics/live/2026/nov/27/department-work-pensions-offline-cyber-incident-rosebank-slapps-latest-news-updates",
-     "source": "Guardian",
-     "published": "2026-11-27T14:01:55.000Z"
-    },
-    {
-     "title": "DWP ‘cyber incident’ knocks almost all pensions and benefits systems offline",
-     "summary": "Department for Work and Pensions officials say welfare payments will continue to be made despite huge outage Tell us: have you been affected by the DWP ‘cyber incident’ Almost all pensions and benefits systems in the UK are unavailable after a “cyber incident”. Anyone trying to check their state pension, make an application for disability benefits or claim universal credit was not able to do so on Friday morning. Continue reading...",
-     "url": "https://www.theguardian.com/politics/2026/nov/27/dwp-cyber-incident-pensions-benefits-systems-offline",
-     "source": "Guardian",
-     "published": "2026-11-27T13:13:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 10,
-   "score": 38.33,
-   "tier": "minor",
-   "sources": [
-    "New York Times",
-    "Euronews"
-   ],
-   "countries": [
-    "US",
-    "EU"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 1.6,
-   "keywords": [
-    "seoul",
-    "north",
-    "korea",
-    "sanctuary",
-    "defector",
-    "halt"
-   ],
-   "entities": [
-    "seoul",
-    "north korea"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "The Threat to a Sanctuary for Children of North Korean Defectors",
-     "summary": "A school in Seoul caters to students whose parents fled North Korea. Neighbors want it gone, and students say it is just one example of the prejudice they face in the South.",
-     "url": "https://www.nytimes.com/2026/11/27/world/asia/north-korea-defectors-children-school-seoul.html",
-     "source": "New York Times",
-     "published": "2026-11-27T05:00:39.000Z"
-    },
-    {
-     "title": "North Korea halts Russia military aid over Seoul row, Kyiv says",
-     "summary": "Ukraine's military intelligence said Kim Jong-un personally ordered the suspension after Russia's deputy foreign minister said it would help ease tensions between Seoul and Pyongyang.",
-     "url": "https://www.euronews.com/2026/11/27/north-korea-halts-russia-military-aid-over-seoul-row-kyiv-says",
-     "source": "Euronews",
-     "published": "2026-11-27T12:53:58.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 11,
-   "score": 36.98,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "The Hindu"
-   ],
-   "countries": [
-    "UK",
-    "India"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 2.9,
-   "keywords": [
-    "hasina",
-    "banglades",
-    "humaiun",
-    "kobir",
-    "india",
-    "bind"
-   ],
-   "entities": [
-    "india"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Sheikh Hasina's planned return puts Bangladesh on edge - and India in a bind",
-     "summary": "The ousted prime minister's December homecoming plan deepens Dhaka-Delhi tensions and risks fresh unrest.",
-     "url": "https://www.bbc.co.uk/news/articles/cx30g71rev23o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-11-27T00:47:43.000Z"
-    },
-    {
-     "title": "Hasina has become a ‘thorn’ in Bangladesh-India ties: Minister Humaiun Kobir",
-     "summary": "State Minister for Foreign Affairs Humaiun Kobir says New Delhi is beginning to realise the strain the former Prime Minister’s presence in India is causing to bilateral relations",
-     "url": "https://www.thehindu.com/news/international/hasina-has-become-a-thorn-in-bangladesh-india-ties-minister-humaiun-kobir/article71750164.ece",
-     "source": "The Hindu",
-     "published": "2026-11-27T11:32:49.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 12,
-   "score": 36.85,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "The Hindu"
-   ],
-   "countries": [
-    "UK",
-    "India"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 4.1,
-   "keywords": [
-    "saudi",
-    "arabia",
-    "houthi",
-    "image",
-    "security",
-    "pakistan"
-   ],
-   "entities": [
-    "houthi"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
-     "summary": "Despite the strikes, markets and restaurants in Riyadh remain busy as residents express trust in the government to protect them.",
-     "url": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-11-27T06:04:51.000Z"
-    },
-    {
-     "title": "Pakistan set to host talks with Saudi Arabia, Turkey under trilateral defence pact",
-     "summary": "The talks in Islamabad will focus on West Asia and the Houthi attacks on Saudi Arabia, two security officials said, with Pakistan’s Defence and Foreign Ministers and army chief attending",
-     "url": "https://www.thehindu.com/news/international/pakistan-set-to-host-talks-with-saudi-arabia-turkey-under-trilateral-defence-pact/article71750047.ece",
-     "source": "The Hindu",
-     "published": "2026-11-27T10:21:47.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 13,
-   "score": 35.88,
-   "tier": "minor",
-   "sources": [
-    "Financial Times",
-    "Guardian"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 0.4,
-   "keywords": [
-    "pedro",
-    "sanchez",
-    "hostility",
-    "threaten",
-    "europe",
-    "immigrati"
-   ],
-   "entities": [
-    "europe",
-    "pedro sánchez",
-    "spain"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Hostility to immigration threatens Europe’s future",
-     "summary": "A defeat for Pedro Sánchez in Spain’s election will remove the EU’s last loud voice in favour of liberal policy",
-     "url": "https://www.ft.com/content/cbfea4ac-ea67-46d2-b5a2-a36a0794b3fe?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-11-27T11:16:10.000Z"
-    },
-    {
-     "title": "Spanish prime minister Pedro Sánchez confident of election victory despite polls – Europe live",
-     "summary": "‘I can’t conceive of us losing,’ the leader said Freelance journalist based in Madrid and host of the Sobremesa podcast Vox has often been portrayed in international coverage as a party of Franco nostalgists whose ultraconservative Catholicism and civil-war rhetoric towards the separatist Catalan “enemy within” threatened a return to the worst of Spain’s recent past. Continue reading...",
-     "url": "https://www.theguardian.com/world/live/2026/nov/27/zelenskyy-putin-trump-comments-russia-ukraine-latest-news-updates",
-     "source": "Guardian",
-     "published": "2026-11-27T14:02:29.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 14,
-   "score": 35.75,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "RFI"
-   ],
-   "countries": [
-    "UK",
-    "France"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 6.3,
-   "keywords": [
-    "bridge",
-    "fail",
-    "budget",
-    "split",
-    "stall",
-    "leader"
-   ],
-   "entities": [],
-   "soft": false,
-   "items": [
-    {
-     "title": "EU leaders fail to bridge budget splits as talks stall",
-     "summary": "Aid for Ukraine was among the disputes as EU members hope to conclude talks by the end of the year.",
-     "url": "https://www.bbc.co.uk/news/articles/cw4gnm3m9deno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-11-27T06:11:55.000Z"
-    },
-    {
-     "title": "EU budget decision pushed back as leaders fail to bridge divides",
-     "summary": "A European Union summit failed to bridge deep divides over the bloc's 2028-2034 budget, ending without an agreement after some members walked out. With negotiations due to resume in December, the pressure is on to reach a solution before France and other countries head into a key election year.",
-     "url": "https://www.rfi.fr/en/international/20261127-eu-leaders-fail-to-agree-over-budget-final-decision-postponed-till-december",
-     "source": "RFI",
-     "published": "2026-11-27T08:07:44.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 15,
-   "score": 35.75,
-   "tier": "minor",
-   "sources": [
-    "DW",
-    "Japan Times"
-   ],
-   "countries": [
-    "Germany",
-    "Japan"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 1.1,
-   "keywords": [
-    "duterte",
-    "icc",
-    "trial",
-    "philippin",
-    "slain",
-    "filipino"
-   ],
-   "entities": [
-    "duterte",
-    "icc"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Duterte's ICC trial: What is at stake for the Philippines?",
-     "summary": "Former Philippine President Rodrigo Duterte faces trial in The Hague over his deadly war on drugs. The proceedings could also determine the political fortunes of one of the Philippines' most powerful dynasties.",
-     "url": "https://www.dw.com/en/duterte-s-icc-trial-what-is-at-stake-for-the-philippines/a-80075657?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-11-27T13:23:00.000Z"
-    },
-    {
-     "title": "Families of slain Filipinos seek justice as Duterte’s ICC trial set to start",
-     "summary": "It is one of the highest-profile cases to come before the court in its more than two decades of existence.",
-     "url": "https://www.japantimes.co.jp/news/2026/11/27/asia-pacific/duterte-icc-trial-families/",
-     "source": "Japan Times",
-     "published": "2026-11-27T02:22:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 16,
-   "score": 34.94,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "Guardian"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 2,
    "recent12": 2,
    "newestHoursAgo": 2.7,
    "keywords": [
-    "executive",
-    "look",
-    "again",
-    "survivor",
-    "rap",
-    "tame"
-   ],
-   "entities": [
-    "australian",
-    "murdoch",
-    "grace tame"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Ex-media executive admits saying Australian child sex abuse survivor 'looking to be raped again'",
-     "summary": "The former Murdoch media executive was overheard at an event referring to the way Grace Tame was dressed.",
-     "url": "https://www.bbc.co.uk/news/articles/ckr5grlq78n9o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-11-27T11:44:40.000Z"
-    },
-    {
-     "title": "Grace Tame calls out ex-Murdoch media executive who said she ‘must be looking to be raped again’",
-     "summary": "Matt Handbury, nephew of Rupert Murdoch, admits making offensive remark and says he was referencing assault survivor’s ‘strikingly attractive get-up’ Get our breaking news email , free app or daily news podcast A former Murdoch media executive has admitted he said Grace Tame “must be looking to be raped again” at an event, after the former Australian of the year overheard the comment and confronted him. Tame, a child sexual assault victim survivor who was Australian of the year in 2021 for her advocacy work, revealed in an opinion piece for Crikey that she heard Matt Handbury make the comment ",
-     "url": "https://www.theguardian.com/australia-news/2026/nov/27/grace-tame-responds-former-murdoch-executive-nephew-rape-comment-ntwnfb",
-     "source": "Guardian",
-     "published": "2026-11-27T06:54:59.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 17,
-   "score": 34.85,
-   "tier": "minor",
-   "sources": [
-    "New York Times",
-    "Guardian"
-   ],
-   "countries": [
-    "US",
-    "UK"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 4.4,
-   "keywords": [
     "far-right",
-    "change",
-    "spanish",
     "spain",
-    "era",
-    "vox"
+    "spanish",
+    "vox",
+    "franco",
+    "snap"
    ],
    "entities": [
     "spain",
-    "vox",
-    "spanish"
+    "sunday",
+    "spanish",
+    "vox"
    ],
    "soft": false,
    "items": [
@@ -882,141 +389,877 @@
      "summary": "If the polls are right, Santiago Abascal’s Vox party could become the first far-right group to join a Spanish government since the days of Franco.",
      "url": "https://www.nytimes.com/2026/11/27/world/europe/santiago-abascal-vox-spain-far-right.html",
      "source": "New York Times",
-     "published": "2026-11-27T10:02:12.000Z"
+     "published": "2026-11-27T14:45:21.000Z"
     },
     {
-     "title": "Race hate exploded in this Spanish town last year. Now its residents are bracing for more",
-     "summary": "Torre-Pacheco’s diverse communities are fearful that the far-right Vox party will enter government after Sunday’s election Sitting on a park bench, taking in the sunny day, Naima reflected on all that had seemingly changed since she moved to Spain three decades earlier. Back then, the Moroccan national had felt warmly welcomed by Spaniards. “I had never, at any point in my life, felt like there was racism,” she said. “But now things are changing. And the blame lies with rightwing politics.” Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/nov/27/spain-migrants-election-vox-far-right-europe",
+     "title": "Immigration, a key issue in Sunday's Spanish snap election",
+     "summary": "Vox has focused its campaign on immigration, which dominated politics after tens of thousands of migrants streamed into Spain's north African city of Ceuta from Morocco in July.",
+     "url": "https://www.france24.com/en/immigration-a-key-issue-in-sunday-s-spanish-snap-election",
+     "source": "France 24",
+     "published": "2026-11-28T10:30:47.000Z"
+    },
+    {
+     "title": "Housing and migration shape Spanish election as far right eyes power",
+     "summary": "Spain votes on Sunday in a snap general election that could end Prime Minister Pedro Sanchez's eight years in power and bring down one of the European Union's last remaining centre-left governments. Opinion polls favour the conservative People's Party (PP), which would likely need the support of the far-right Vox party to govern. A coalition between the two would bring the far right into national government for the first time since the death of dictator Francisco Franco in 1975.",
+     "url": "https://www.rfi.fr/en/international/20261127-housing-and-migration-shape-spanish-election-as-far-right-eyes-power-vox-sanchez",
+     "source": "RFI",
+     "published": "2026-11-27T17:00:23.000Z"
+    },
+    {
+     "title": "Spain to vote in election that could put far right in power for first time since Franco",
+     "summary": "Socialist PM Pedro Sánchez’s high-stakes gamble could end in defeat to a coalition including the far-right Vox Spaniards head to the polls on Sunday to vote in a high-stakes snap general election that could put a far-right party in government for the first time since the country’s return to democracy after the death of Gen Francisco Franco in 1975. Although the next election was not due until summer next year, Spain’s socialist prime minister, Pedro Sánchez, called the vote in October after three rightwing and far-right parties voted down the emergency legislation that his government had propo",
+     "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
      "source": "Guardian",
-     "published": "2026-11-27T05:00:55.000Z"
+     "published": "2026-11-28T11:00:39.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "score": 77.96,
+   "tier": "significant",
+   "sources": [
+    "France 24",
+    "The Hindu",
+    "Japan Times",
+    "Euronews"
+   ],
+   "countries": [
+    "France",
+    "India",
+    "Japan",
+    "EU"
+   ],
+   "count": 4,
+   "recent12": 2,
+   "newestHoursAgo": 2.6,
+   "keywords": [
+    "platform",
+    "cloud",
+    "comput",
+    "force",
+    "hacker",
+    "air"
+   ],
+   "entities": [
+    "air force",
+    "cloud one",
+    "hackers"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Hackers reportedly breach US Air Force cloud platform as Pentagon insists systems are secure",
+     "summary": "Hackers reportedly breached the US Air Force's Cloud One platform late Friday, potentially exposing sensitive military data. The Pentagon did not specifically deny that the system had been accessed, but insists its networks remain secure amid an ongoing spate of cyber-related data incidents.",
+     "url": "https://www.france24.com/en/americas/20261128-us-military-cloud-platform-reportedly-hacked-as-pentagon-insists-systems-are-secure",
+     "source": "France 24",
+     "published": "2026-11-28T06:04:56.000Z"
+    },
+    {
+     "title": "Hackers breach U.S. Air Force flagship Cloud One computing platform",
+     "summary": "The intrusion at Cloud One was discovered within the past month or so ⁠during work to upgrade the system, two people familiar with the matter said",
+     "url": "https://www.thehindu.com/news/international/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/article71750783.ece",
+     "source": "The Hindu",
+     "published": "2026-11-27T15:45:59.000Z"
+    },
+    {
+     "title": "US military denied any issues with computing platform after hack reported",
+     "summary": "Without denying having been hacked, the US military said its Cloud One computer platform was secured following media reports of US Air Force platform hack.",
+     "url": "https://www.euronews.com/2026/11/28/us-military-denied-any-issues-with-computing-platform-after-hack-reported",
+     "source": "Euronews",
+     "published": "2026-11-28T11:06:45.000Z"
+    },
+    {
+     "title": "Hackers breach U.S. Air Force flagship Cloud One computing platform",
+     "summary": "The development could jeopardize a vast swathe of sensitive tactical, personnel and logistics data.",
+     "url": "https://www.japantimes.co.jp/news/2026/11/28/world/hackers-us-air-force-computing-platform/",
+     "source": "Japan Times",
+     "published": "2026-11-28T01:11:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "score": 77.5,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "RFI",
+    "Africanews",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "France",
+    "Africa",
+    "India"
+   ],
+   "count": 4,
+   "recent12": 2,
+   "newestHoursAgo": 5.2,
+   "keywords": [
+    "cult",
+    "kenyan",
+    "convict",
+    "follower",
+    "starvatio",
+    "leader"
+   ],
+   "entities": [
+    "paul mackenzie",
+    "kenyan"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Kenyan doomsday cult leader convicted over further 123 deaths",
+     "summary": "Paul Mackenzie is found guilty of killing his followers, weeks after being jailed for the mass murder of children.",
+     "url": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-11-27T17:19:31.000Z"
+    },
+    {
+     "title": "Kenyan starvation cult leader convicted over further 123 deaths",
+     "summary": "A Kenyan court has found doomsday Christian cult leader Paul Mackenzie guilty of manslaughter for the deaths of 123 of his followers, the latest conviction over one of the deadliest cult-related massacres in modern times.",
+     "url": "https://www.rfi.fr/en/africa/20261128-kenyan-starvation-cult-leader-convicted-over-further-123-deaths",
+     "source": "RFI",
+     "published": "2026-11-28T08:31:24.000Z"
+    },
+    {
+     "title": "Kenya cult leader found guilty of manslaughter of 123 followers asked to starve to meet Jesus",
+     "summary": "Kenyan cult leader Paul Mackenzie, already sentenced to 200 years in prison this month for the murder of 191 people, was convicted along with 29 followers, including his wife",
+     "url": "https://www.thehindu.com/news/international/kenya-cult-leader-found-guilty-of-manslaughter-of-123-followers-asked-to-starve-to-meet-jesus/article71753625.ece",
+     "source": "The Hindu",
+     "published": "2026-11-28T05:25:36.000Z"
+    },
+    {
+     "title": "Kenyan starvation cult leader convicted of radicalisation",
+     "summary": "Kenyan preacher Paul Mackenzie has been convicted of radicalisation and organised criminal activity, barely a month after he was sentenced to 200 years in prison for the murders of children in the Shakahola starvation cult.",
+     "url": "http://www.africanews.com/2026/11/27/kenyan-starvation-cult-leader-convicted-of-radicalisation/",
+     "source": "Africanews",
+     "published": "2026-11-27T13:06:41.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "score": 69.81,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "NPR",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "US",
+    "India"
+   ],
+   "count": 3,
+   "recent12": 3,
+   "newestHoursAgo": 0.9,
+   "keywords": [
+    "afghanist",
+    "explosion",
+    "school",
+    "injur",
+    "kill",
+    "eastern"
+   ],
+   "entities": [
+    "afghanistan"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+     "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+     "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-11-28T12:49:44.000Z"
+    },
+    {
+     "title": "Explosion at a school in eastern Afghanistan kills 7, wounds more than 90",
+     "summary": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives.",
+     "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+     "source": "NPR",
+     "published": "2026-11-28T11:32:37.000Z"
+    },
+    {
+     "title": "At least seven killed, 97 injured in explosion at a middle school in eastern Afghanistan",
+     "summary": "The explosion occurred at 10 a.m. at a school in the Andar Ser area on the outskirts of Asadabad",
+     "url": "https://www.thehindu.com/news/international/several-students-reportedly-killed-wounded-in-explosion-at-a-middle-school-in-eastern-afghanistan/article71753929.ece",
+     "source": "The Hindu",
+     "published": "2026-11-28T11:06:29.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "score": 66.56,
+   "tier": "significant",
+   "sources": [
+    "DW",
+    "France 24",
+    "New York Times"
+   ],
+   "countries": [
+    "Germany",
+    "France",
+    "US"
+   ],
+   "count": 3,
+   "recent12": 3,
+   "newestHoursAgo": 2.3,
+   "keywords": [
+    "spain",
+    "pedro",
+    "sanchez",
+    "sunday",
+    "change",
+    "affect"
+   ],
+   "entities": [
+    "spain",
+    "sunday",
+    "prime minister pedro sánchez"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "As Spain votes, what could change for Europe?",
+     "summary": "Spain votes on Sunday. A loss for Pedro Sanchez and a shift to the right in Madrid could affect how one of the EU's largest countries approaches migration, defense and the war in Gaza.",
+     "url": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "published": "2026-11-28T11:24:00.000Z"
+    },
+    {
+     "title": "Abroad, Spain’s Leader Is a Left-Wing Hero. Will He Lose Power at Home?",
+     "summary": "Prime Minister Pedro Sánchez, a staunch critic of President Trump, faces an uphill task to overcome a right-wing challenge in the national election on Sunday.",
+     "url": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
+     "source": "New York Times",
+     "published": "2026-11-28T05:01:10.000Z"
+    },
+    {
+     "title": "What are the main issues driving Spain's national election ?",
+     "summary": "Spain will elect a new government on Sunday in a snap election that could unseat Prime Minister Pedro Sánchez. The progressive leader has governed Spain for 8 years, presiding over several crises, years of economic expansion and immigration-led population growth. No issue, however, has affected Spaniards during this time as much as unaffordable housing.",
+     "url": "https://www.france24.com/en/what-are-the-main-issues-driving-spain-s-national-election",
+     "source": "France 24",
+     "published": "2026-11-28T10:41:30.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "score": 58.04,
+   "tier": "significant",
+   "sources": [
+    "Financial Times",
+    "Africanews",
+    "New York Times"
+   ],
+   "countries": [
+    "UK",
+    "Africa",
+    "US"
+   ],
+   "count": 3,
+   "recent12": 1,
+   "newestHoursAgo": 3.2,
+   "keywords": [
+    "johannesb",
+    "herman",
+    "mashaba",
+    "mayor",
+    "anc",
+    "helen"
+   ],
+   "entities": [
+    "herman mashaba",
+    "actionsa",
+    "south africa"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Haircare tycoon Herman Mashaba named Johannesburg mayor",
+     "summary": "Combative leader of ActionSA squeezes out pro-business Democratic Alliance after deal with ANC and two populist parties",
+     "url": "https://www.ft.com/content/9cdc5817-0c7f-42d0-a6ae-bfd7006e4c9b?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-11-27T18:15:16.000Z"
+    },
+    {
+     "title": "Johannesburg Lawmakers Snub Helen Zille in Mayoral Election",
+     "summary": "The selection of Herman Mashaba to lead South Africa’s wealthiest city was a blow to Helen Zille, the candidate whose party won the most votes in the election.",
+     "url": "https://www.nytimes.com/2026/11/27/world/africa/johannesburg-mayor-zille-mashaba-anc.html",
+     "source": "New York Times",
+     "published": "2026-11-27T20:51:21.000Z"
+    },
+    {
+     "title": "South Africa: New Johannesburg mayor elected in power-sharing deal with ANC",
+     "summary": "The coalition, with ActionSA's Herman Mashaba as mayor, will allow the African National Congress to retain influence in the city.",
+     "url": "http://www.africanews.com/2026/11/28/south-africa-new-johannesburg-mayor-elected-in-power-sharing-deal-with-anc/",
+     "source": "Africanews",
+     "published": "2026-11-28T10:32:54.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "score": 57.81,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "Sky News",
+    "Guardian"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "count": 3,
+   "recent12": 2,
+   "newestHoursAgo": 0.1,
+   "keywords": [
+    "argentina",
+    "falkland",
+    "oil",
+    "drill",
+    "reject",
+    "block"
+   ],
+   "entities": [
+    "argentina",
+    "falklands"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Argentina's bid to stop Falklands oil drilling rejected",
+     "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+     "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-11-28T13:36:36.000Z"
+    },
+    {
+     "title": "Milei reacts after court rejects Argentina's bid to block Falklands oil drilling project",
+     "summary": "Argentina's president has claimed the Falklands \"are Argentine\" after an international court rejected his bid to block oil drilling off the disputed islands.",
+     "url": "https://news.sky.com/story/court-rejects-argentinas-bid-to-block-falklands-oil-drilling-project-13615287",
+     "source": "Sky News",
+     "published": "2026-11-28T00:01:00.000Z"
+    },
+    {
+     "title": "Argentina fails to block oil drilling off Falkland Islands",
+     "summary": "UK government calls on Buenos Aires to end ‘economic pressure’ on islands after international tribunal’s ruling The UK has called on Argentina to stop its economic warfare on the Falkland islands after Buenos Aires failed in a legal attempt to terminate an offshore oil project vital to the future of the British overseas territory. An application by the South American country for suspension of the Sea Lion project was rejected on Saturday by the international tribunal for the law of the seas (Itlos) on the grounds that the issue lay outside its jurisdiction. Continue reading...",
+     "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+     "source": "Guardian",
+     "published": "2026-11-28T13:22:10.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "score": 55.71,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "PBS NewsHour",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "US",
+    "India"
+   ],
+   "count": 3,
+   "recent12": 1,
+   "newestHoursAgo": 6.4,
+   "keywords": [
+    "friend",
+    "zelenskyy",
+    "strange",
+    "bbc",
+    "pressure",
+    "urg"
+   ],
+   "entities": [
+    "bbc",
+    "ukraine",
+    "russia",
+    "zelenskyy",
+    "putin",
+    "trump"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
+     "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
+     "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-11-27T18:00:40.000Z"
+    },
+    {
+     "title": "Zelenskyy urges the U.S. to pressure Putin, calling Trump's 'my friend' remark strange",
+     "summary": "\"He can't be a friend,\" Zelenskyy told the BBC in Kyiv, likening it to someone calling Adolf Hitler a friend during World War II.",
+     "url": "https://www.pbs.org/newshour/world/zelenskyy-urges-the-u-s-to-pressure-putin-calling-trumps-my-friend-remark-strange",
+     "source": "PBS NewsHour",
+     "published": "2026-11-27T15:31:42.000Z"
+    },
+    {
+     "title": "Zelenskyy urges U.S. to pressure Russia and questions Trump referring Putin as ‘friend’",
+     "summary": "In an interview to BBC broadcast, the Ukrainian President wants the U.S. to apply more pressure on Russia to stop invation of Ukraine",
+     "url": "https://www.thehindu.com/news/international/zelenskyy-urges-us-to-pressure-russia-and-questions-trump-referring-putin-as-friend/article71753434.ece",
+     "source": "The Hindu",
+     "published": "2026-11-28T07:20:26.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "score": 54.74,
+   "tier": "significant",
+   "sources": [
+    "Sky News",
+    "Africanews",
+    "Japan Times"
+   ],
+   "countries": [
+    "UK",
+    "Africa",
+    "Japan"
+   ],
+   "count": 5,
+   "recent12": 2,
+   "newestHoursAgo": 2,
+   "keywords": [
+    "libya",
+    "russian",
+    "warship",
+    "flotilla",
+    "ship",
+    "italy"
+   ],
+   "entities": [
+    "russian",
+    "libya",
+    "ukrainian",
+    "ukraine",
+    "italy",
+    "russia",
+    "kyiv",
+    "libyan"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Italy issues warning to Zelenskyy after Ukrainian attack on Russian ships in Libya",
+     "summary": "The Italian prime minister has warned Ukraine not to allow its conflict with Russia to spill over into the Mediterranean after Kyiv attacked two Russian ships in Libya.",
+     "url": "https://news.sky.com/story/keep-russia-ukraine-war-out-of-the-mediterranean-italys-giorgia-meloni-tells-volodymyr-zelenskyy-13617434",
+     "source": "Sky News",
+     "published": "2026-11-28T10:01:00.000Z"
+    },
+    {
+     "title": "Italy says not informed about Ukraine drone strike on Russian ships in Libya",
+     "summary": "Italy has joined the voices expressing concern about Ukraine’s attack on Russia ships in Libyan waters. Rome was not informed of Sunday’s drone strike, the country’s foreign minister told parliament on Thursday, warning that further military action could jeopardise efforts to reunify Libya.",
+     "url": "http://www.africanews.com/2026/11/27/italy-not-informed-about-ukraine-drone-strike-on-russian-ships-in-libya/",
+     "source": "Africanews",
+     "published": "2026-11-27T08:37:49.000Z"
+    },
+    {
+     "title": "Algeria condemns 'spillover' of Ukraine war into Libya",
+     "summary": "Algeria on Thursday condemned what it called the ‘spillover’ of the war in Ukraine into Libya, after Kyiv’s attack on two Russian vessels off eastern Libya. Two Libyan soldiers were killed in Sunday’s drone strikes which sank a Russian warship and targeted a cargo ship in Libyan waters.",
+     "url": "http://www.africanews.com/2026/11/27/algeria-condemns-spillover-of-ukraine-war-into-libya/",
+     "source": "Africanews",
+     "published": "2026-11-27T08:55:08.000Z"
+    },
+    {
+     "title": "Russian military flotilla bound for Libya turns around after sinking of warship",
+     "summary": "A Ukrainian military intelligence official and a Middle East security official confirmed that the flotilla had turned from heading to Libya.",
+     "url": "https://www.japantimes.co.jp/news/2026/11/28/world/russian-military-flotilla-libya-turns-around/",
+     "source": "Japan Times",
+     "published": "2026-11-28T01:11:00.000Z"
+    },
+    {
+     "title": "Russian flotilla heading to Libya turns around after warship sunk in Benghazi",
+     "summary": "The diversion comes after Ukrainian maritime drones targeted a Russian naval corvette in Libya's Benghazi port.",
+     "url": "http://www.africanews.com/2026/11/28/russian-flotilla-heading-to-libya-turns-around-after-warship-sunk-in-benghazi/",
+     "source": "Africanews",
+     "published": "2026-11-28T11:42:31.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "score": 48.03,
+   "tier": "significant",
+   "sources": [
+    "PBS NewsHour",
+    "Euronews",
+    "Japan Times"
+   ],
+   "countries": [
+    "US",
+    "EU",
+    "Japan"
+   ],
+   "count": 3,
+   "recent12": 1,
+   "newestHoursAgo": 6.8,
+   "keywords": [
+    "blockade",
+    "fir",
+    "ship",
+    "violat",
+    "port",
+    "military"
+   ],
+   "entities": [
+    "iranian",
+    "pacific archer",
+    "thursday"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "U.S. military says it disabled another ship that tried to breach naval blockade on Iranian ports",
+     "summary": "A military aircraft fired \"precision munitions\" at the stern of the Palau-flagged M/V Pacific Archer on Thursday, and the \"ship's propulsion was ultimately disabled and the civilian crew was unharmed,\" U.S. Central Command said in a statement.",
+     "url": "https://www.pbs.org/newshour/world/u-s-military-says-it-disabled-another-ship-that-tried-to-breach-naval-blockade-on-iranian-ports",
+     "source": "PBS NewsHour",
+     "published": "2026-11-27T19:39:21.000Z"
+    },
+    {
+     "title": "US military fires at a ship that violated blockade of Iranian ports",
+     "summary": "US military maintained a \"strict\" blockade of Iranian ports by firing at a ship that violated the naval containment on Thursday.",
+     "url": "https://www.euronews.com/2026/11/28/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports",
+     "source": "Euronews",
+     "published": "2026-11-28T06:55:55.000Z"
+    },
+    {
+     "title": "U.S. military fires on ship violating Iran blockade",
+     "summary": "U.S. aircraft fired \"precision munitions\" into the Pacific Archer's stern after it attempted to run the blockade.",
+     "url": "https://www.japantimes.co.jp/news/2026/11/28/world/us-military-fires-ship-iran-blockade/",
+     "source": "Japan Times",
+     "published": "2026-11-28T01:09:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "score": 40.68,
+   "tier": "minor",
+   "sources": [
+    "France 24",
+    "Financial Times"
+   ],
+   "countries": [
+    "France",
+    "UK"
+   ],
+   "count": 3,
+   "recent12": 1,
+   "newestHoursAgo": 1.1,
+   "keywords": [
+    "outlook",
+    "negative",
+    "rat",
+    "france",
+    "agency",
+    "deficit"
+   ],
+   "entities": [
+    "france",
+    "friday",
+    "rating"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "S&P cuts France outlook to negative",
+     "summary": "Rating agency says political instability will make it harder for the country to tackle its public deficit",
+     "url": "https://www.ft.com/content/4e16110a-9604-4455-8557-4edece5df01a?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-11-27T22:45:36.000Z"
+    },
+    {
+     "title": "Credit rating agency S&P may downgrade France's credit rating",
+     "summary": "Credit rating agency S&P on Friday maintained France's A+ credit rating but lowered its outlook for the country to negative from stable, warning of a possible downgrade as the country struggles to bring down its budget deficit.",
+     "url": "https://www.france24.com/en/credit-rating-agency-s-p-may-downgrade-france-s-credit-rating",
+     "source": "France 24",
+     "published": "2026-11-28T12:35:48.000Z"
+    },
+    {
+     "title": "S&P revises France's outlook from 'stable' to 'negative'",
+     "summary": "Rating agency S&P revised France’s outlook to \"negative\" from \"stable\" on Friday, citing growing budget pressures as weak economic growth and higher interest costs make it harder to reduce the deficit.",
+     "url": "https://www.france24.com/en/france/20261127-s-p-revises-france-s-outlook-from-stable-to-negative",
+     "source": "France 24",
+     "published": "2026-11-27T22:00:20.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 16,
+   "score": 37.34,
+   "tier": "minor",
+   "sources": [
+    "France 24",
+    "Financial Times"
+   ],
+   "countries": [
+    "France",
+    "UK"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 2.6,
+   "keywords": [
+    "taiwan",
+    "taipei",
+    "choose",
+    "local",
+    "diehard",
+    "separatis"
+   ],
+   "entities": [
+    "taiwan",
+    "taipei"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "The ‘diehard separatist’ shaking up Taipei’s election",
+     "summary": "Local polls across Taiwan are a test of support for the governing DPP ahead of crucial presidential vote in 2028",
+     "url": "https://www.ft.com/content/1953fdc7-b061-4a0c-86c5-5ffd00ebcec4?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-11-27T23:50:03.000Z"
+    },
+    {
+     "title": "Taiwan holds elections to choose mayors and other local leaders",
+     "summary": "Jan Camenzind Broomby is live from Taipei, Taiwan.",
+     "url": "https://www.france24.com/en/taiwan-holds-elections-to-choose-mayors-and-other-local-leaders",
+     "source": "France 24",
+     "published": "2026-11-28T11:06:49.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "score": 36.54,
+   "tier": "minor",
+   "sources": [
+    "RFI",
+    "The Hindu"
+   ],
+   "countries": [
+    "France",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 0.4,
+   "keywords": [
+    "vladimir",
+    "donald",
+    "putin",
+    "europe",
+    "trump",
+    "aggressio"
+   ],
+   "entities": [
+    "china",
+    "vladimir putin",
+    "donald trump"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Europe must unite or face ‘disappearing', warns former Bank of France chief",
+     "summary": "Europe risks \"disappearing\" as a world power unless its leaders can overcome their differences and join forces to catch up with the United States and China, France's former central bank chief François Villeroy de Galhau has told RFI. He warned that Vladimir Putin, Xi Jinping and Donald Trump were \"circling the European village with flamethrowers\", while its residents indulged in neighbourhood squabbles.",
+     "url": "https://www.rfi.fr/en/international/20261128-europe-must-unite-or-face-disappearance-warns-former-bank-of-france-fran%C3%A7ois-villeroy-de-galhau",
+     "source": "RFI",
+     "published": "2026-11-28T13:19:04.000Z"
+    },
+    {
+     "title": "Donald Trump urges Vladimir Putin to end ‘military aggression’ in Europe",
+     "summary": "Donald Trump said he had requested Vladimir Putin when they met in China last week, adding that he thought it would help lead to a deal to end Moscow's grinding war in Ukraine",
+     "url": "https://www.thehindu.com/news/international/donald-trump-urges-vladimir-putin-to-end-military-aggression-in-europe/article71749343.ece",
+     "source": "The Hindu",
+     "published": "2026-11-27T07:51:27.000Z"
     }
    ]
   },
   {
    "rank": 18,
-   "score": 34.76,
+   "score": 34.23,
    "tier": "minor",
    "sources": [
-    "DW",
-    "The Hindu"
+    "Financial Times",
+    "Guardian"
    ],
    "countries": [
-    "Germany",
-    "India"
+    "UK"
    ],
    "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 3.4,
+   "recent12": 2,
+   "newestHoursAgo": 1.8,
    "keywords": [
-    "indian",
-    "fall",
-    "leav",
-    "fill",
-    "hurdl",
-    "visa"
+    "raf",
+    "base",
+    "repell",
+    "dron",
+    "lakenheat",
+    "suffolk"
    ],
    "entities": [
-    "indians",
-    "some"
+    "raf lakenheath",
+    "suffolk"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Indian workers fill Germany's labor gaps but face hurdles and risks",
-     "summary": "The number of Indians working in Germany has grown rapidly in recent years. But many continue to face challenges in the labor market. Some also fall victim to recruitment scams, leaving them vulnerable to exploitation.",
-     "url": "https://www.dw.com/en/indian-workers-fill-germany-s-labor-gaps-but-face-hurdles-and-risks/a-80072882?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-11-27T11:06:00.000Z"
+     "title": "US military repelled drones at RAF base",
+     "summary": "New details emerge about incident at RAF Lakenheath in Suffolk earlier this month",
+     "url": "https://www.ft.com/content/57795d58-2b9e-45cb-81e3-6c63aee434a4?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-11-28T05:00:41.000Z"
     },
     {
-     "title": "U.K. net migration falls to lowest since 1997; Indians largest foreign group entering and leaving the country",
-     "summary": "Some 44,000 Indians arrived in the U.K. for work-related reasons, 77,000 to study, and 5,000 for other reasons. Some 28,000 Indians on work visas left the U.K. and 55,000 on study visas departed",
-     "url": "https://www.thehindu.com/news/international/uk-net-migration-falls-to-lowest-since-1997-indians-largest-foreign-group-entering-and-leaving-the-country/article71746576.ece",
-     "source": "The Hindu",
-     "published": "2026-11-26T16:18:30.000Z"
+     "title": "Drones ‘swarmed’ US army base at RAF Lakenheath in Suffolk in November",
+     "summary": "Personnel told to take cover after ‘suspected unauthorised activity’ of six drones that were repelled but not recovered Drones reportedly swarmed a US army base in Suffolk earlier this month and were not recovered after being repelled. Personnel at RAF Lakenheath were told to take cover on 13 November after “suspected unauthorised drone activity”. The US air force confirmed the so-called Charlie alert at the time, the second-highest threat level, but released few details. Sirens could be heard at the base . Iran is suspected of being involved. Continue reading...",
+     "url": "https://www.theguardian.com/uk-news/2026/nov/28/drones-us-army-base-raf-lakenheath-suffolk-november",
+     "source": "Guardian",
+     "published": "2026-11-28T11:53:57.000Z"
     }
    ]
   },
   {
    "rank": 19,
-   "score": 34.25,
+   "score": 32.83,
    "tier": "minor",
    "sources": [
     "BBC",
-    "Africanews"
+    "Japan Times"
    ],
    "countries": [
     "UK",
-    "Africa"
+    "Japan"
    ],
    "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 3.8,
+   "recent12": 2,
+   "newestHoursAgo": 6.2,
    "keywords": [
-    "uganda",
-    "ugandan",
-    "congo",
-    "diplomati",
-    "withdraw",
-    "town"
+    "re",
+    "wwe",
+    "bronson",
+    "di",
+    "australia",
+    "wrestler"
    ],
    "entities": [
-    "uganda",
-    "congo"
+    "bronson reed",
+    "wwe"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Uganda to withdraw troops from DR Congo town amid diplomatic row",
-     "summary": "The Ugandan army is helping the Congolese military fight an Islamist militant group in the east of the country.",
-     "url": "https://www.bbc.co.uk/news/articles/cq4gnj2ldkyzo?at_medium=RSS&at_campaign=rss",
+     "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+     "summary": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
+     "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "published": "2026-11-27T10:39:31.000Z"
+     "published": "2026-11-28T07:31:14.000Z"
     },
     {
-     "title": "DRC–Uganda tensions escalate as Kinshasa summons Ugandan diplomat",
-     "summary": "Tensions are rising between the Democratic Republic of Congo and Uganda following controversial statements by Uganda’s army chief, General Muhoozi Kainerugaba.",
-     "url": "http://www.africanews.com/2026/11/26/drcuganda-tensions-escalate-as-kinshasa-summons-ugandan-diplomat/",
-     "source": "Africanews",
-     "published": "2026-11-26T13:34:27.000Z"
+     "title": "WWE star Bronson Reed dies at 38",
+     "summary": "The company paid tribute to Reed, calling him a \"larger-than-life figure in WWE.\"",
+     "url": "https://www.japantimes.co.jp/sports/2026/11/28/more-sports/bronson-reed-wwe-wrestling/",
+     "source": "Japan Times",
+     "published": "2026-11-28T06:21:00.000Z"
     }
    ]
   },
   {
    "rank": 20,
-   "score": 33.91,
+   "score": 32.83,
    "tier": "minor",
    "sources": [
-    "BBC",
+    "PBS NewsHour",
+    "Euronews"
+   ],
+   "countries": [
+    "US",
+    "EU"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 5.1,
+   "keywords": [
+    "interfere",
+    "mexico",
+    "slamm",
+    "cartel",
+    "foreign",
+    "hotline"
+   ],
+   "entities": [],
+   "soft": false,
+   "items": [
+    {
+     "title": "Mexico's government is slamming a DEA crime tip line as foreign interference. Others are thrilled.",
+     "summary": "The announcement opened the latest chapter in an ongoing struggle between the U.S. and Mexican governments over who has the right to take action against cartels in Mexico.",
+     "url": "https://www.pbs.org/newshour/world/mexicos-government-is-slamming-a-dea-crime-tip-line-as-foreign-interference-others-are-thrilled",
+     "source": "PBS NewsHour",
+     "published": "2026-11-27T21:36:37.000Z"
+    },
+    {
+     "title": "US hotline to report cartel activities slammed as foreign interference by Mexico",
+     "summary": "Mexican President Claudia Sheinbaum denounced on Friday the US hotline for reporting drug cartel activities as foreign interference.",
+     "url": "https://www.euronews.com/2026/11/28/us-hotline-to-report-cartel-activities-slammed-as-foreign-interference-by-mexico",
+     "source": "Euronews",
+     "published": "2026-11-28T08:39:14.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "score": 30.17,
+   "tier": "minor",
+   "sources": [
+    "RFI",
     "Africanews"
    ],
    "countries": [
-    "UK",
+    "France",
     "Africa"
    ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 5.2,
+   "count": 3,
+   "recent12": 1,
+   "newestHoursAgo": 5.9,
    "keywords": [
     "guinea-bi",
     "delay",
     "rule",
-    "civilian",
-    "return",
-    "military"
+    "election",
+    "promis",
+    "civilian"
    ],
    "entities": [
-    "guinea-bissau"
+    "guinea-bissau",
+    "november"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Guinea-Bissau's military leaders delay return to civilian rule until 2028",
-     "summary": "The announcement comes a year after a military coup with its leaders promising a return to civilian rule within 12 months.",
-     "url": "https://www.bbc.co.uk/news/articles/cm879e5yxjq5o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-11-27T08:58:08.000Z"
+     "title": "Guinea-Bissau junta pushes elections to 2028, extending rule by two years",
+     "summary": "The military government in Guinea-Bissau on Thursday postponed the country's presidential and legislative elections until November 2028, extending its promised year-long transition to civilian rule by two years.",
+     "url": "https://www.rfi.fr/en/africa/20261127-guinea-bissau-military-junta-pushes-elections-to-2028-extending-rule-by-two-years",
+     "source": "RFI",
+     "published": "2026-11-27T15:15:06.000Z"
+    },
+    {
+     "title": "Mixed reaction in Guinea-Bissau to news of two-year delay in elections",
+     "summary": "The country's military leaders had promised a transition to civilian rule exactly one year after they seized power in November 2025.",
+     "url": "http://www.africanews.com/2026/11/28/mixed-reaction-in-guinea-bissau-to-news-of-two-year-delay-in-elections/",
+     "source": "Africanews",
+     "published": "2026-11-28T07:48:22.000Z"
     },
     {
      "title": "Guinea-Bissau delays elections for two years to 2028",
@@ -1028,487 +1271,386 @@
    ]
   },
   {
-   "rank": 21,
-   "score": 32.54,
-   "tier": "minor",
-   "sources": [
-    "NPR",
-    "Africanews"
-   ],
-   "countries": [
-    "US",
-    "Africa"
-   ],
-   "count": 3,
-   "recent12": 1,
-   "newestHoursAgo": 5.1,
-   "keywords": [
-    "congo",
-    "ebola",
-    "outbreak",
-    "eastern",
-    "gender-ba",
-    "fight"
-   ],
-   "entities": [
-    "congo",
-    "ebola",
-    "democratic republic"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Congo Ebola outbreak reaches 12,000 cases as some responders evacuate",
-     "summary": "As the fast-moving outbreak continues to spread in eastern Congo, fighting between rebels and the army is disrupting efforts to contain the spread of the disease.",
-     "url": "https://www.npr.org/2026/11/26/g-s1-155957/congo-ebola-responders",
-     "source": "NPR",
-     "published": "2026-11-26T13:47:09.000Z"
-    },
-    {
-     "title": "UN says Ebola outbreak driving spike in gender-based violence in DR Congo",
-     "summary": "In the eastern Democratic Republic of the Congo, the Ebola outbreak is increasing the vulnerability of women and girls, exposing them to a rise in gender-based violence, according to UNICEF",
-     "url": "http://www.africanews.com/2026/11/26/ebola-un-says-outbreak-driving-spike-in-gender-based-violence-in-congo/",
-     "source": "Africanews",
-     "published": "2026-11-27T09:22:24.000Z"
-    },
-    {
-     "title": "Ebola fight runs up against customs, rites in remote DR Congo",
-     "summary": "For health workers in the volatile eastern Democratic Republic of the Congo (DRC), tackling local suspicions is as big a problem as combating the Ebola virus that has plagued it for six months.",
-     "url": "http://www.africanews.com/2026/11/26/ebola-fight-runs-up-against-customs-rites-in-remote-dr-congo/",
-     "source": "Africanews",
-     "published": "2026-11-26T11:21:18.000Z"
-    }
-   ]
-  },
-  {
    "rank": 22,
-   "score": 32.07,
+   "score": 30.12,
    "tier": "minor",
    "sources": [
-    "RFI",
-    "The Hindu"
+    "France 24",
+    "RFI"
    ],
    "countries": [
-    "France",
-    "India"
+    "France"
    ],
    "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 5.5,
+   "recent12": 1,
+   "newestHoursAgo": 4.4,
    "keywords": [
-    "costa",
-    "rica",
-    "entry",
-    "rapporteu",
-    "terrorist",
-    "act"
+    "black",
+    "sea",
+    "food",
+    "ceasefire",
+    "response",
+    "shipp"
    ],
    "entities": [
-    "costa rica",
-    "francesca albanese"
+    "ukraine",
+    "black sea",
+    "russia"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Costa Rica bars entry to UN rapporteur over 'links to terrorist acts'",
-     "summary": "Costa Rica's government said Thursday it had denied entry to UN rapporteur Francesca Albanese, who has accused Israel of genocide, because she was the subject of an \"international alert over links to terrorist acts\".",
-     "url": "https://www.rfi.fr/en/international/20261127-costa-rica-bars-entry-to-un-rapporteur-over-links-to-terrorist-acts",
-     "source": "RFI",
-     "published": "2026-11-27T05:57:32.000Z"
+     "title": "Ukraine submits Black Sea ceasefire offer, awaits Russian response",
+     "summary": "⁠Ukraine ​made a Black Sea ceasefire offer ​to enable food exports and passed the details on to international allies, a senior Ukrainian official said Friday, adding that Kyiv was waiting for a response from Moscow. The announcement came a day after Russia attacked ​two foreign grain carriers near Ukraine's Black Sea port of Odesa, according to Ukrainian authorities.",
+     "url": "https://www.france24.com/en/europe/20261127-ukraine-submits-black-sea-ceasefire-offer-awaits-russian-response",
+     "source": "France 24",
+     "published": "2026-11-27T21:09:12.000Z"
     },
     {
-     "title": "Costa Rica bars entry to UN rapporteur over ‘links to terrorist acts’",
-     "summary": "Francesca Albanese arrived at the airport serving the capital, San Jose, to receive an honorary degree from the University of Costa Rica, a public university",
-     "url": "https://www.thehindu.com/news/international/costa-rica-bars-entry-to-un-rapporteur-over-links-to-terrorist-acts/article71749582.ece",
-     "source": "The Hindu",
-     "published": "2026-11-27T08:56:15.000Z"
+     "title": "Turkey pushes for Black Sea shipping deal as UN warns global food crisis looms",
+     "summary": "Turkey is intensifying its diplomatic push to halt attacks on commercial shipping in the Black Sea, where Russia’s war in Ukraine has all but frozen exports from a region that is a vital global breadbasket, prompting the United Nations to warn of a looming global food crisis.",
+     "url": "https://www.rfi.fr/en/podcasts/international-report/20261128-turkey-pushes-for-black-sea-shipping-deal-as-un-warns-global-food-crisis-looms",
+     "source": "RFI",
+     "published": "2026-11-28T09:19:50.000Z"
     }
    ]
   },
   {
    "rank": 23,
-   "score": 31.56,
+   "score": 29.07,
    "tier": "minor",
    "sources": [
-    "Sky News",
-    "Africanews"
+    "Financial Times",
+    "The Hindu"
    ],
    "countries": [
     "UK",
-    "Africa"
+    "India"
    ],
-   "count": 3,
-   "recent12": 2,
-   "newestHoursAgo": 4.4,
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 8.7,
    "keywords": [
-    "cup",
-    "u-17",
-    "knockout",
-    "fifa",
-    "group",
-    "sell-off"
+    "strait",
+    "hormuz",
+    "iran",
+    "ship",
+    "twice",
+    "deter"
    ],
    "entities": [
-    "world cup",
-    "fifa",
-    "group",
-    "thursday"
+    "iran",
+    "strait",
+    "hormuz"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Witnesses contacted as US probe into World Cup sell-off plan intensifies",
-     "summary": "A planned US congressional investigation into FIFA and Gianni Infantino's World Cup sell-off plans is intensifying with requests to speak to current and former FIFA staff, Sky News understands.",
-     "url": "https://news.sky.com/story/witnesses-contacted-as-us-probe-into-world-cup-sell-off-plan-intensifies-13616919",
-     "source": "Sky News",
-     "published": "2026-11-26T17:16:00.000Z"
+     "title": "Iran hitting same ships twice to deter traffic from Strait of Hormuz",
+     "summary": "At least six vessels have been victims of ‘double tapping’ in the past two months",
+     "url": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-11-28T05:00:41.000Z"
     },
     {
-     "title": "Mali top Group G as Côte d’Ivoire join them in U-17 World Cup knockouts",
-     "summary": "Mali finished top of Group G with a perfect record after beating Vietnam 2-0 on Thursday, completing a three-match winning run to reach the knockout rounds of the FIFA U-17 World Cup.",
-     "url": "http://www.africanews.com/2026/11/26/mali-top-group-g-as-cote-divoire-join-them-in-u-17-world-cup-knockouts/",
-     "source": "Africanews",
-     "published": "2026-11-27T10:05:13.000Z"
-    },
-    {
-     "title": "Morocco and Senegal advance to U-17 World Cup knockout stage",
-     "summary": "Morocco’s Under-17 team secured a place in the round of 32 at the FIFA U-17 World Cup despite losing 2-1 to Spain in their final Group H match on Thursday. The Atlas Cubs finished second in the group with three points.",
-     "url": "http://www.africanews.com/2026/11/26/morocco-and-senegal-advance-to-u-17-world-cup-knockout-stage/",
-     "source": "Africanews",
-     "published": "2026-11-27T07:41:46.000Z"
+     "title": "U.S. disables ship trying to leave Iran, as Tehran vows to confront blockade",
+     "summary": "Mohammad Mokhber, an adviser to ⁠Iran’s Supreme Leader Ayatollah Mojtaba Khamenei, said: “Neither will the Strait of Hormuz be ‌reopened, nor will we allow the blockade to remain in place,” Iranian state media reported",
+     "url": "https://www.thehindu.com/news/international/us-military-says-it-disabled-commercial-ship-trying-to-run-iran-blockade/article71752214.ece",
+     "source": "The Hindu",
+     "published": "2026-11-27T19:35:02.000Z"
     }
    ]
   },
   {
    "rank": 24,
-   "score": 30.89,
-   "tier": "significant",
+   "score": 25.91,
+   "tier": "minor",
    "sources": [
-    "BBC",
-    "The Hindu",
-    "Euronews"
+    "Guardian",
+    "Africanews"
    ],
    "countries": [
     "UK",
-    "India",
-    "EU"
+    "Africa"
    ],
-   "count": 4,
-   "recent12": 0,
-   "newestHoursAgo": 22.1,
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 7.7,
    "keywords": [
-    "bangkok",
-    "oil",
-    "explosion",
-    "smoke",
-    "black",
-    "refinery"
+    "palestini",
+    "egypt",
+    "sheikh",
+    "tamim",
+    "stability",
+    "redundant"
    ],
    "entities": [
-    "bangkok",
-    "flames",
-    "thai"
+    "palestinian",
+    "gaza",
+    "egypt"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Nine injured, three critically, after Bangkok oil refinery explosion",
-     "summary": "Black smoke could be seen across Bangkok's skyline after the blast, as officials urged residents to leave the area.",
-     "url": "https://www.bbc.co.uk/news/articles/crx209kwk4kzo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-11-26T16:21:19.000Z"
+     "title": "Palestinian tells of ‘devastating’ struggle after being made redundant by EU in Gaza",
+     "summary": "Mohammad Baraka unable to access redundancy pay for almost 20 years’ service as family’s situation becomes ‘increasingly desperate’ A Palestinian man who worked for the EU in Gaza has told of a “devastating” struggle to survive after he was made redundant by bosses in Brussels. He was let go last year after being evacuated to Egypt but his redundancy payment was made to an account to which he has no access. “My family’s situation has become increasingly desperate,” said Mohammad Baraka, a former staffer at the EU border assistance mission (EUBam). Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/nov/28/mohammad-baraka-palestinian-eu-gaza-redundancy-pay-access",
+     "source": "Guardian",
+     "published": "2026-11-28T06:00:34.000Z"
     },
     {
-     "title": "Massive fire at Bangkok oil refinery leaves several injured, Bangchak Corp shuts all units",
-     "summary": "Flames rose high above the site, followed by black smoke that swept across the Thai capital’s skyline",
-     "url": "https://www.thehindu.com/news/international/bangkok-oil-refinery-fire-blast-bangchak-injured-casualties-nov-26-2026/article71745999.ece",
-     "source": "The Hindu",
-     "published": "2026-11-26T10:19:37.000Z"
-    },
-    {
-     "title": "Flames and thick smoke billow from Bangkok oil facility after massive explosion",
-     "summary": "A powerful explosion rocks an oil depot in Bangkok, Thailand, sending thick black smoke into the sky and prompting evacuation warnings.",
-     "url": "https://www.euronews.com/video/2026/11/26/flames-and-thick-smoke-billow-from-bangkok-oil-facility-after-massive-explosion",
-     "source": "Euronews",
-     "published": "2026-11-26T11:40:52.000Z"
-    },
-    {
-     "title": "Huge explosion at Bangkok oil depot sends black smoke over Thai capital",
-     "summary": "A major explosion at a Bangchak oil facility in eastern Bangkok sent flames and thick black smoke into the sky on Thursday. Authorities urged people living nearby to evacuate as emergency services responded to the incident.",
-     "url": "https://www.euronews.com/2026/11/26/huge-explosion-at-bangkok-oil-depot-sends-black-smoke-over-thai-capital",
-     "source": "Euronews",
-     "published": "2026-11-26T09:25:01.000Z"
+     "title": "Egypt's Sisi and Qatar's Sheikh Tamim discuss Palestine, regional stability",
+     "summary": "Qatar’s Emir Sheikh Tamim bin Hamad al Thani arrived in Cairo on Thursday for talks with Egypt's President Abdel Fattah el-Sisi. The meeting underscored the two nations’ alignment on Gaza, Palestinian statehood and regional stability.",
+     "url": "http://www.africanews.com/2026/11/27/egypts-president-sisi-welcomes-qatars-sheikh-tamim-to-cairo-for-talks/",
+     "source": "Africanews",
+     "published": "2026-11-27T08:32:38.000Z"
     }
    ]
   },
   {
    "rank": 25,
-   "score": 30.67,
+   "score": 23.72,
    "tier": "minor",
    "sources": [
-    "NPR",
-    "The Hindu"
+    "Euronews",
+    "Japan Times"
    ],
    "countries": [
-    "US",
-    "India"
+    "EU",
+    "Japan"
    ],
    "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 8.3,
+   "recent12": 1,
+   "newestHoursAgo": 10.4,
    "keywords": [
-    "talbott",
-    "magazine",
-    "strobe",
-    "reporter",
-    "deputy",
-    "secretary"
+    "seoul",
+    "korea",
+    "north",
+    "kim",
+    "visit",
+    "monitor"
    ],
    "entities": [
-    "strobe talbott",
-    "time"
+    "north korea",
+    "seoul"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Strobe Talbott, former Time magazine reporter and deputy secretary of state, has died",
-     "summary": "Strobe Talbott, a former Time magazine reporter who later served as deputy secretary of state under President Bill Clinton and then headed the Brookings Institution, died Thursday. He was 80.",
-     "url": "https://www.npr.org/2026/11/27/g-s1-155990/strobe-talbott-obit",
-     "source": "NPR",
-     "published": "2026-11-27T06:12:45.000Z"
+     "title": "North Korea halts Russia military aid over Seoul row, Kyiv says",
+     "summary": "Ukraine's military intelligence said Kim Jong-un personally ordered the suspension after Russia's deputy foreign minister said it would help ease tensions between Seoul and Pyongyang.",
+     "url": "https://www.euronews.com/2026/11/27/north-korea-halts-russia-military-aid-over-seoul-row-kyiv-says",
+     "source": "Euronews",
+     "published": "2026-11-27T12:53:58.000Z"
     },
     {
-     "title": "Strobe Talbott, former Time magazine reporter and Deputy Secretary of State, has died",
-     "summary": "While at the British university, after interning for Time in Moscow, the magazine asked Talbott to help translate the leaked memoirs of Nikita Khrushchev",
-     "url": "https://www.thehindu.com/news/international/strobe-talbott-former-time-magazine-reporter-and-deputy-secretary-of-state-has-died/article71748303.ece",
-     "source": "The Hindu",
-     "published": "2026-11-27T04:58:12.000Z"
+     "title": "Seoul monitoring signs of possible visit to China by North Korea’s Kim",
+     "summary": "Chinese leader Xi Jinping reportedly told South Korean President Lee Jae Myung during their summit earlier this month that Kim could visit China.",
+     "url": "https://www.japantimes.co.jp/news/2026/11/28/asia-pacific/politics/seoul-north-korea-kim-visit-china/",
+     "source": "Japan Times",
+     "published": "2026-11-28T03:22:00.000Z"
     }
    ]
   },
   {
    "rank": 26,
-   "score": 28.36,
+   "score": 23.19,
    "tier": "minor",
    "sources": [
-    "Euronews",
-    "Africanews"
+    "New York Times",
+    "Guardian"
    ],
    "countries": [
-    "EU",
-    "Africa"
+    "US",
+    "UK"
    ],
    "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 6.3,
+   "recent12": 0,
+   "newestHoursAgo": 14.3,
    "keywords": [
-    "ice",
-    "soviet-er",
-    "outdoor",
-    "rink",
-    "park",
-    "expo"
+    "substance",
+    "concert",
+    "police",
+    "don",
+    "toliver",
+    "mancheste"
    ],
    "entities": [
-    "russia",
-    "moscow",
-    "soviet-era",
-    "vdnkh",
-    "thursday",
-    "november"
+    "manchester",
+    "sunday"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Russia: Moscow's iconic Soviet-era expo park opens its 20,000-square-metre outdoor ice rink",
-     "summary": "Moscow's iconic VDNKh exhibition park has opened its vast outdoor ice rink for the winter season on Thursday 26 November 2026, welcoming skaters to 20,000 square metres of ice winding around the complex's landmark Soviet-era fountains.",
-     "url": "https://www.euronews.com/video/2026/11/27/russia-moscows-iconic-soviet-era-expo-park-opens-its-20000-square-metre-outdoor-ice-rink",
-     "source": "Euronews",
-     "published": "2026-11-27T08:08:29.000Z"
+     "title": "Police Link Release of Substance at Don Toliver Concert to Robbery Attempts",
+     "summary": "The police in Manchester, England, said they believed “organized criminals targeted people in the crowd to commit a series of robberies” during the concert on Sunday night.",
+     "url": "https://www.nytimes.com/2026/11/27/world/europe/don-toliver-manchester-substance-robberies.html",
+     "source": "New York Times",
+     "published": "2026-11-27T23:24:27.000Z"
     },
     {
-     "title": "Russia: Moscow's iconic Soviet-era expo park opens its 20,000-square-metre outdoor ice rink",
-     "summary": "Moscow's iconic VDNKh exhibition park has opened its vast outdoor ice rink for the winter season on Thursday 26 November 2026, welcoming skaters to 20,000 square metres of ice winding around the complex's landmark Soviet-era fountains.",
-     "url": "http://www.africanews.com/2026/11/27/russia-moscows-iconic-soviet-era-expo-park-opens-its-20000-square-metre-outdoor-ice-rink/",
-     "source": "Africanews",
-     "published": "2026-11-27T08:08:36.000Z"
+     "title": "Police suspect criminals robbed fans at Manchester gig disrupted by ‘unknown substance’",
+     "summary": "Police are working with agencies across Europe after similar incidents occurred at two other Don Toliver concerts A group of organised criminals are believed to have carried out robberies during Don Toliver’s Manchester concert, where an “unknown substance” was released , police have said, with similar incidents having occurred at another two of the US rapper’s gigs in Europe. Greater Manchester police said they were working to identify the suspects and the substance involved during the incident at the Co-op Live Arena on Sunday evening. Continue reading...",
+     "url": "https://www.theguardian.com/uk-news/2026/nov/27/police-believe-criminals-carried-out-robberies-during-don-toliver-manchester-gig-unknown-substance",
+     "source": "Guardian",
+     "published": "2026-11-27T18:35:45.000Z"
     }
    ]
   },
   {
    "rank": 27,
-   "score": 26.75,
-   "tier": "soft",
+   "score": 22.96,
+   "tier": "minor",
    "sources": [
-    "PBS NewsHour",
-    "Euronews",
-    "Africanews",
-    "The Hindu"
+    "Guardian"
    ],
    "countries": [
-    "US",
-    "EU",
-    "Africa",
-    "India"
+    "UK"
    ],
-   "count": 7,
-   "recent12": 2,
-   "newestHoursAgo": 5.5,
+   "count": 4,
+   "recent12": 3,
+   "newestHoursAgo": 0.2,
    "keywords": [
-    "ukraine",
-    "russian",
-    "libya",
-    "ship",
-    "drone",
-    "italy"
+    "victorian",
+    "labor",
+    "wilson",
+    "jes",
+    "majority",
+    "historic"
    ],
    "entities": [
-    "russian",
-    "ukraine",
-    "russia",
-    "thursday",
-    "libyan",
-    "sunday",
-    "kremlin",
-    "italy"
+    "jess wilson",
+    "victorian labor",
+    "labor",
+    "worse",
+    "victoria",
+    "victorian",
+    "get",
+    "coalition"
    ],
-   "soft": true,
+   "soft": false,
    "items": [
     {
-     "title": "Zelenskyy warns of imminent major Russian attack on Ukraine's power grid",
-     "summary": "Russia is preparing another major attack on Ukraine's energy infrastructure, logistics and critical services, Ukrainian President Volodymyr Zelenskyy said Thursday, as U.S. envoy Jared Kushner said Russian President Vladimir Putin has \"shown restraint\" in the war by agreeing not to use nuclear weapons.",
-     "url": "https://www.pbs.org/newshour/world/zelenskyy-warns-of-imminent-major-russian-attack-on-ukraines-power-grid",
-     "source": "PBS NewsHour",
-     "published": "2026-11-26T17:24:27.000Z"
+     "title": "Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making",
+     "summary": "Labor faces possibility of relegation to crossbench as Coalition claims majority government and Greens celebrate ‘wild’ success Full report: Victorian Coalition wins majority government as Labor suffers historic defeat ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Victoria election live results: votes tracker, map and seat counts It is difficult to overstate how far the Victorian Coalition has come. In the days after Christmas 2024, Brad Battin toppled John Pesutto as Liberal leader after a court found the Hawthorn MP defamed his colleague. A million-d",
+     "url": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb",
+     "source": "Guardian",
+     "published": "2026-11-28T13:31:11.000Z"
     },
     {
-     "title": "Russia launches ballistic missile and drone barrage on Ukraine, killing at least three",
-     "summary": "Ukraine's air defences downed 87 Russian missiles and drones overnight on Thursday. Meanwhile, Ukrainian drones struck a chemical plant making components for military explosives and a power station in the Stavropol region.",
-     "url": "https://www.euronews.com/2026/11/26/russia-launches-ballistic-missile-and-drone-barrage-on-ukraine-killing-at-least-three",
-     "source": "Euronews",
-     "published": "2026-11-26T14:02:41.000Z"
+     "title": "Victorian election 2026: Coalition wins majority government as Labor suffers historic defeat",
+     "summary": "Jess Wilson to become state’s first popularly elected female premier as Ben Carroll loses seat in 2026 state election, and Greens and One Nation surge Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government See all of our Victorian state election coverage Get our daily political email , free app or daily news podcast Victorian Labor has suffered a historic defeat, ending 12 years of government, with the Coalition winning a majority and the Greens securing a record number of seats. One Nation was ",
+     "url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
+     "source": "Guardian",
+     "published": "2026-11-28T13:06:42.000Z"
     },
     {
-     "title": "Kremlin accuses Ukraine of trying to widen conflict zone to Mediterranean and Baltic seas",
-     "summary": "Ukraine sank a Russian naval corvette in a Libyan port using maritime drones on Sunday, a day after ​it carried out a ‌drone strike on a Russian military-linked cargo ship in the Gulf of Finland",
-     "url": "https://www.thehindu.com/news/international/kremlin-accuses-ukraine-of-trying-to-widen-conflict-zone-to-mediterranean-and-baltic-seas/article71747857.ece",
-     "source": "The Hindu",
-     "published": "2026-11-26T17:24:45.000Z"
+     "title": "Wilson vows to ‘bring back hope’ after historic victory in Vic election – as it happened",
+     "summary": "This blog is now closed. Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making Election winners and losers – in pictures See all of our Victorian state election coverage Get our daily political email , free app or daily news podcast Federal politicians largely absent from state election Just following",
+     "url": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb",
+     "source": "Guardian",
+     "published": "2026-11-28T12:38:46.000Z"
     },
     {
-     "title": "War in Ukraine: Russia ignores claims on troop casualty figures",
-     "summary": "Kremlin spokesman Dmitry Peskov on Wednesday declined to comment on claims that around 700,000 Russian soldiers have been killed in the Ukraine war so far.",
-     "url": "http://www.africanews.com/2026/11/26/war-in-ukraine-russia-ignores-claims-on-troop-casualty-figures/",
-     "source": "Africanews",
-     "published": "2026-11-26T11:45:45.000Z"
-    },
-    {
-     "title": "Italy says not informed about Ukraine drone strike on Russian ships in Libya",
-     "summary": "Italy has joined the voices expressing concern about Ukraine’s attack on Russia ships in Libyan waters. Rome was not informed of Sunday’s drone strike, the country’s foreign minister told parliament on Thursday, warning that further military action could jeopardise efforts to reunify Libya.",
-     "url": "http://www.africanews.com/2026/11/27/italy-not-informed-about-ukraine-drone-strike-on-russian-ships-in-libya/",
-     "source": "Africanews",
-     "published": "2026-11-27T08:37:49.000Z"
-    },
-    {
-     "title": "Italy's Meloni concerned after Ukraine attack on Russian ship in Libya",
-     "summary": "Italian Prime Minister Giorgia Meloni spoke in Brussels ahead of a European Union leaders’ meeting convened to discuss the bloc’s next long-term budget and a new loan to help Ukraine meet its economic and military needs",
-     "url": "http://www.africanews.com/2026/11/26/italys-meloni-concerned-after-ukraine-attack-on-russian-ship-in-libya/",
-     "source": "Africanews",
-     "published": "2026-11-26T15:42:06.000Z"
-    },
-    {
-     "title": "Algeria condemns 'spillover' of Ukraine war into Libya",
-     "summary": "Algeria on Thursday condemned what it called the ‘spillover’ of the war in Ukraine into Libya, after Kyiv’s attack on two Russian vessels off eastern Libya. Two Libyan soldiers were killed in Sunday’s drone strikes which sank a Russian warship and targeted a cargo ship in Libyan waters.",
-     "url": "http://www.africanews.com/2026/11/27/algeria-condemns-spillover-of-ukraine-war-into-libya/",
-     "source": "Africanews",
-     "published": "2026-11-27T08:55:08.000Z"
+     "title": "Jess Wilson’s plan for Melbourne sewage plants risks water and wetlands without bringing debt down, experts say",
+     "summary": "Academic says Victorian Liberal proposal to privatise treatment plants and generate profit with no compromise of services ‘a total furphy’ Live: Victorian election 2026 – latest news Victorian election 2026 guide: what you need to know Confused about who to vote for? Check the parties’ key promises and policies Get our daily political email , free app or daily news podcast Experts have warned the Victorian Liberals’ plan to lease Melbourne’s sewage treatment plants is a “smoke and mirrors” way to pay off debt that risks compromising the state’s water resources and crucial wetlands for nearly a",
+     "url": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-melbourne-sewage-plants-privatisation-risks-water-and-wetlands",
+     "source": "Guardian",
+     "published": "2026-11-27T14:00:14.000Z"
     }
    ]
   },
   {
    "rank": 28,
-   "score": 26.12,
+   "score": 21.04,
    "tier": "minor",
    "sources": [
-    "The Hindu",
-    "Japan Times"
+    "BBC",
+    "Guardian"
    ],
    "countries": [
-    "India",
-    "Japan"
+    "UK"
    ],
    "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 8.8,
+   "recent12": 0,
+   "newestHoursAgo": 15.5,
    "keywords": [
-    "repatriat",
-    "drift",
-    "boat",
-    "korean",
-    "north",
-    "korea"
+    "thanksgiv",
+    "storm",
+    "tre",
+    "severe",
+    "fallen",
+    "thousand"
    ],
    "entities": [
-    "south korea",
-    "north koreans"
+    "thanksgiving"
    ],
    "soft": false,
    "items": [
     {
-     "title": "South Korea repatriates six North Koreans rescued from drifting boat",
-     "summary": "South ‌Korea decided to repatriate six ​of them after confirming their wish through a joint investigation with ⁠the United Nations Command, the Ministry said.",
-     "url": "https://www.thehindu.com/news/international/south-korea-repatriates-six-north-koreans-rescued-from-drifting-boat/article71749495.ece",
-     "source": "The Hindu",
-     "published": "2026-11-27T05:40:01.000Z"
+     "title": "Severe Thanksgiving storms leave roads flooded and trees fallen",
+     "summary": "Hundreds of thousands of people were without power after severe weather hit both coasts of the United States during the Thanksgiving holiday.",
+     "url": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-11-27T16:46:47.000Z"
     },
     {
-     "title": "Seoul repatriates six North Koreans found on drifting fishing boat",
-     "summary": "The boat, initially carrying seven North Koreans, was found drifting in international waters off South Korea's Ulleungdo island on Nov. 3.",
-     "url": "https://www.japantimes.co.jp/news/2026/11/27/asia-pacific/south-korea-north-fishing-boat/",
-     "source": "Japan Times",
-     "published": "2026-11-27T05:21:00.000Z"
+     "title": "Thousands still without power after storms that snarled Thanksgiving travel",
+     "summary": "Heavy rains and high winds downed trees and power lines and led to water rescues from New York to Virginia Skies cleared along the US eastern seaboard on Friday, and power was being restored to hundreds of thousands of customers whose Thanksgiving plans were disrupted by heavy rains and high winds that swept over the region a day earlier. The storms snarled travel, downed trees and power lines and led to water rescues from New York to Virginia. At its peak, nearly a million customers were without power . Continue reading...",
+     "url": "https://www.theguardian.com/us-news/2026/nov/27/heavy-rain-wind-flooding-us-thanksgiving",
+     "source": "Guardian",
+     "published": "2026-11-27T22:14:56.000Z"
     }
    ]
   },
   {
    "rank": 29,
-   "score": 19.36,
+   "score": 19.81,
    "tier": "minor",
    "sources": [
-    "BBC"
+    "France 24",
+    "Africanews"
    ],
    "countries": [
-    "UK"
+    "France",
+    "Africa"
    ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 0.8,
+   "count": 2,
+   "recent12": 0,
+   "newestHoursAgo": 16,
    "keywords": [
-    "turtl",
-    "baggage",
-    "amsterdam",
-    "rare",
-    "airport",
-    "inside"
+    "uganda",
+    "congo",
+    "withdraw",
+    "troop",
+    "town",
+    "eastern"
    ],
    "entities": [
-    "rare",
-    "amsterdam"
+    "uganda",
+    "congo"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Rare turtles found inside baggage at Amsterdam airport",
-     "summary": "The endangered reptiles were bound with duct tape to prevent them moving, officials say.",
-     "url": "https://www.bbc.co.uk/news/articles/cm5y1380q3vgo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-11-27T13:38:07.000Z"
+     "title": "Uganda to withdraw troops from DR Congo",
+     "summary": "First, Uganda is heading for the exit in eastern DR Congo. Kampala has announced the withdrawal of its troops from a key town in North Kivu, as relations with Kinshasa deteriorate following provocative comments from Uganda's army chief. Then, pregnant women are struggling to cope with extreme heat, while health experts warn of growing risks for unborn babies, from dehydration to premature births. And, after seeking safety, opportunity and a better life, many migrants in South Africa now face hostility, violence and growing exclusion. As anti-immigration sentiment gains ground, the country's pr",
+     "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261127-uganda-to-withdraw-troops-from-dr-congo",
+     "source": "France 24",
+     "published": "2026-11-27T21:44:29.000Z"
+    },
+    {
+     "title": "Uganda to withdraw troops from eastern DR Congo town amid diplomatic spat",
+     "summary": "Uganda's army said on Friday it planned to withdraw from a key DR Congo town and accused militias apparently allied to the Congolese government of stepping up attacks in the strife-torn eastern region.",
+     "url": "http://www.africanews.com/2026/11/27/uganda-to-withdraw-troops-from-eastern-dr-congo-town-amid-diplomatic-spat/",
+     "source": "Africanews",
+     "published": "2026-11-27T14:57:33.000Z"
     }
    ]
   },
   {
    "rank": 30,
-   "score": 19.27,
+   "score": 19.74,
    "tier": "minor",
    "sources": [
     "Euronews"
@@ -1518,13 +1660,13 @@
    ],
    "count": 4,
    "recent12": 2,
-   "newestHoursAgo": 3.5,
+   "newestHoursAgo": 2.7,
    "keywords": [
     "bulletin",
     "november",
     "important",
-    "stori",
-    "beyond",
+    "busines",
+    "culture",
     "midday"
    ],
    "entities": [
@@ -1540,6 +1682,13 @@
    "soft": false,
    "items": [
     {
+     "title": "Latest news bulletin | November 28th, 2026 – Midday",
+     "summary": "Catch up with the most important stories from around Europe and beyond this November 28th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+     "url": "https://www.euronews.com/video/2026/11/28/latest-news-bulletin-november-28th-2026-midday",
+     "source": "Euronews",
+     "published": "2026-11-28T11:00:15.000Z"
+    },
+    {
      "title": "Latest news bulletin | November 27th, 2026 – Midday",
      "summary": "Catch up with the most important stories from around Europe and beyond this November 27th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
      "url": "https://www.euronews.com/video/2026/11/27/latest-news-bulletin-november-27th-2026-midday",
@@ -1547,418 +1696,107 @@
      "published": "2026-11-27T11:00:15.000Z"
     },
     {
-     "title": "Latest news bulletin | November 26th, 2026 – Midday",
-     "summary": "Catch up with the most important stories from around Europe and beyond this November 26th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/11/26/latest-news-bulletin-november-26th-2026-midday",
-     "source": "Euronews",
-     "published": "2026-11-26T11:00:15.000Z"
-    },
-    {
-     "title": "Latest news bulletin | November 27th, 2026 – Morning",
+     "title": "Latest news bulletin | November 27th, 2026 – Evening",
      "summary": "Catch up with the most important stories from around Europe and beyond this November 27th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/11/27/latest-news-bulletin-november-27th-2026-morning",
+     "url": "https://www.euronews.com/video/2026/11/27/latest-news-bulletin-november-27th-2026-evening",
      "source": "Euronews",
-     "published": "2026-11-27T06:00:33.000Z"
+     "published": "2026-11-27T17:00:26.000Z"
     },
     {
-     "title": "Latest news bulletin | November 26th, 2026 – Evening",
-     "summary": "Catch up with the most important stories from around Europe and beyond this November 26th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/11/26/latest-news-bulletin-november-26th-2026-evening",
+     "title": "Latest news bulletin | November 28th, 2026 – Morning",
+     "summary": "Catch up with the most important stories from around Europe and beyond this November 28th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+     "url": "https://www.euronews.com/video/2026/11/28/latest-news-bulletin-november-28th-2026-morning",
      "source": "Euronews",
-     "published": "2026-11-26T17:00:26.000Z"
+     "published": "2026-11-28T06:00:33.000Z"
     }
    ]
   },
   {
    "rank": 31,
-   "score": 18.59,
+   "score": 18.52,
    "tier": "minor",
    "sources": [
-    "Guardian",
-    "The Hindu"
+    "France 24"
    ],
    "countries": [
-    "UK",
-    "India"
+    "France"
    ],
    "count": 2,
-   "recent12": 0,
-   "newestHoursAgo": 17.9,
+   "recent12": 2,
+   "newestHoursAgo": 2.3,
    "keywords": [
-    "gaza",
-    "education",
-    "israeli",
-    "kill",
-    "schoolchi",
-    "hamas-app"
+    "protest",
+    "nationwid",
+    "violence",
+    "women",
+    "toward",
+    "hold"
    ],
    "entities": [
-    "israeli",
-    "gaza",
-    "gaza strip"
+    "france"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Israeli strikes kill 16 schoolchildren so far this month, Gaza ministry says",
-     "summary": "Statement follows death of sisters, aged 15 and 13, in airstrike on residential apartment in Gaza City Israeli strikes have killed at least 16 schoolchildren in Gaza since the start of November, as young people across the territory face intensifying bombardment and a struggle to find food, clean water and shelter. On Wednesday, Gaza’s ministry of education said: “Palestinian students had been targeted for the third time in less than 24 hours, in an escalation reflecting the continued Israeli violations against children in the Gaza Strip. The number of schoolchildren killed since the beginning ",
-     "url": "https://www.theguardian.com/world/2026/nov/26/gaza-ministry-schoolchildren-killed-this-month-israel-strikes",
-     "source": "Guardian",
-     "published": "2026-11-26T20:33:07.000Z"
+     "title": "France holds nationwide protests against violence towards women",
+     "summary": "Estimated 840 million women globally are subjected to violence.",
+     "url": "https://www.france24.com/en/france-holds-nationwide-protests-against-violence-towards-women",
+     "source": "France 24",
+     "published": "2026-11-28T11:25:52.000Z"
     },
     {
-     "title": "Israel kills nine in Gaza, including Hamas-appointed deputy Education Minister, officials say",
-     "summary": "Medics said an Israeli airstrike hit an apartment in Deir Al-Balah in central Gaza Strip, killing ‌Khaled Abu Nada, the Deputy Gaza Education Minister, and his wife.",
-     "url": "https://www.thehindu.com/news/international/israel-kills-nine-in-gaza-including-hamas-appointed-deputy-education-minister-officials-say/article71747983.ece",
-     "source": "The Hindu",
-     "published": "2026-11-26T17:35:25.000Z"
+     "title": "France holds nationwide protests against violence towards women",
+     "summary": "Demonstrations condemning violence against women are set to draw thousands across France on Saturday, with feminist organisations, labour unions, students and Yellow Vest activists expected to take part. The marches come amid a broader wave of social unrest, with cost-of-living protests entering their seventh consecutive week.",
+     "url": "https://www.france24.com/en/france/20261128-france-holds-nationwide-protests-against-violence-towards-women",
+     "source": "France 24",
+     "published": "2026-11-28T10:59:52.000Z"
     }
    ]
   },
   {
    "rank": 32,
-   "score": 18.55,
+   "score": 18.23,
    "tier": "minor",
    "sources": [
-    "Euronews",
-    "Africanews"
+    "New York Times"
    ],
    "countries": [
-    "EU",
-    "Africa"
+    "US"
    ],
-   "count": 2,
-   "recent12": 0,
-   "newestHoursAgo": 16.4,
+   "count": 1,
+   "recent12": 1,
+   "newestHoursAgo": 0.3,
    "keywords": [
-    "christma",
-    "germany",
-    "tight",
-    "security",
-    "market",
-    "acros"
+    "scale",
+    "scope",
+    "deep",
+    "strik",
+    "grow",
+    "beyond"
    ],
    "entities": [
-    "germany",
-    "christmas",
-    "security"
+    "ukraine",
+    "deep strikes grow",
+    "scale",
+    "scope across russia",
+    "beyond",
+    "moscow",
+    "trump"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Germany: Christmas markets open across the country amid tight security",
-     "summary": "Christmas markets across Germany are welcoming visitors with dazzling lights, traditional treats and festive attractions. Security remains a priority following deadly attacks in recent years.",
-     "url": "https://www.euronews.com/video/2026/11/26/germany-christmas-markets-open-across-the-country-amid-tight-security",
-     "source": "Euronews",
-     "published": "2026-11-26T22:05:21.000Z"
-    },
-    {
-     "title": "Germany: Christmas markets open across the country amid tight security",
-     "summary": "Christmas markets across Germany are welcoming visitors with dazzling lights, traditional treats and festive attractions. Security remains a priority following deadly attacks in recent years.",
-     "url": "http://www.africanews.com/2026/11/26/germany-christmas-markets-open-across-the-country-amid-tight-security/",
-     "source": "Africanews",
-     "published": "2026-11-26T22:05:28.000Z"
+     "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+     "summary": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
+     "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
+     "source": "New York Times",
+     "published": "2026-11-28T13:25:26.000Z"
     }
    ]
   },
   {
    "rank": 33,
-   "score": 18.46,
-   "tier": "minor",
-   "sources": [
-    "New York Times"
-   ],
-   "countries": [
-    "US"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 4.5,
-   "keywords": [
-    "eras",
-    "stalin",
-    "plaque",
-    "russia",
-    "gulag",
-    "memory"
-   ],
-   "entities": [
-    "ukraine"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Plaque by Plaque, Russia Erases the Memory of the Gulag’s Horrors",
-     "summary": "The Kremlin’s rehabilitation of Stalin, who presided over the brutal labor camps of the Gulag, has accelerated during Russia’s war in Ukraine.",
-     "url": "https://www.nytimes.com/2026/11/27/world/europe/russia-gulag-memory.html",
-     "source": "New York Times",
-     "published": "2026-11-27T10:00:10.000Z"
-    },
-    {
-     "title": "Why Russia Is Erasing Stalin’s Crimes",
-     "summary": "Across Russia, memorials to victims of Joseph Stalin’s repressive regime are being quietly dismantled as more and more critics of the war in Ukraine are jailed. Our Moscow correspondent Valerie Hopkins takes us to one example of this erasure.",
-     "url": "https://www.nytimes.com/video/world/europe/100000010915175/why-russia-is-erasing-stalins-crimes.html",
-     "source": "New York Times",
-     "published": "2026-11-27T10:00:01.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 34,
-   "score": 18.34,
-   "tier": "minor",
-   "sources": [
-    "Guardian"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 0.5,
-   "keywords": [
-    "victorian",
-    "liberal",
-    "daily",
-    "electoral",
-    "wipeout",
-    "melbourne"
-   ],
-   "entities": [
-    "victorian",
-    "confused",
-    "check",
-    "get",
-    "thursday"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Jess Wilson’s plan for Melbourne sewage plants risks water and wetlands without bringing debt down, experts say",
-     "summary": "Academic says Victorian Liberal proposal to lease treatment plants and generate profit with no compromise of services ‘a total furphy’ Victorian election 2026 guide: what you need to know Confused about who to vote for? Check the parties’ key promises and policies Get our daily political email , free app or daily news podcast Experts have warned the Victorian Liberals’ plan to lease Melbourne’s sewage treatment plants is a “smoke and mirrors” way to pay off debt that risks compromising the state’s water resources and crucial wetlands for nearly a century. On Thursday – two days out from the el",
-     "url": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-melbourne-sewage-plants-privatisation-risks-water-and-wetlands",
-     "source": "Guardian",
-     "published": "2026-11-27T14:00:14.000Z"
-    },
-    {
-     "title": "Labor faces prospect of electoral wipeout in Victoria as voters turn to Liberals and One Nation",
-     "summary": "Former ALP strategist says Ben Carroll government at risk of losing more than 30 seats in Saturday’s election, to fall behind Pauline Hanson’s party Victorian election 2026 guide: what you need to know Confused about who to vote for? Check the parties’ key promises and policies Get our daily political email , free app or daily news podcast The Victorian Labor government is facing an electoral wipeout after 12 years in office as the state heads to the polls on Saturday. Polling during the campaign has consistently pointed to a Coalition victory. The final Newspoll, released on Thursday, showed ",
-     "url": "https://www.theguardian.com/australia-news/2026/nov/28/vic-election-labor-faces-electoral-wipeout-as-voters-turn-to-liberals-and-one-nation-ntwnfb",
-     "source": "Guardian",
-     "published": "2026-11-27T14:00:13.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 35,
-   "score": 18.24,
-   "tier": "minor",
-   "sources": [
-    "New York Times",
-    "The Hindu"
-   ],
-   "countries": [
-    "US",
-    "India"
-   ],
-   "count": 2,
-   "recent12": 0,
-   "newestHoursAgo": 21.5,
-   "keywords": [
-    "japan",
-    "china",
-    "takaichi",
-    "snubb",
-    "stirr",
-    "big"
-   ],
-   "entities": [
-    "china",
-    "japan"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Was Japan Prime Minister Takaichi Snubbed at China’s Big Summit?",
-     "summary": "Images show the differences between the welcomes afforded to Sanae Takaichi and other world leaders in Shenzhen, as some officials in Japan cry foul.",
-     "url": "https://www.nytimes.com/2026/11/26/world/asia/japan-china-takaichi-snubbed.html",
-     "source": "New York Times",
-     "published": "2026-11-26T09:14:30.000Z"
-    },
-    {
-     "title": "China's Defence Ministry urges Japan to stop 'stirring up' South China Sea disputes",
-     "summary": "The comments were in response to an ⁠announcement earlier this month that Japan will provide the Philippines with radars and drones to boost its coastal surveillance capabilities",
-     "url": "https://www.thehindu.com/news/international/chinas-defence-ministry-urges-japan-to-stop-stirring-up-south-china-sea-disputes/article71747672.ece",
-     "source": "The Hindu",
-     "published": "2026-11-26T16:56:27.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 36,
-   "score": 18.17,
-   "tier": "minor",
-   "sources": [
-    "New York Times",
-    "Euronews"
-   ],
-   "countries": [
-    "US",
-    "EU"
-   ],
-   "count": 2,
-   "recent12": 0,
-   "newestHoursAgo": 21.7,
-   "keywords": [
-    "hong",
-    "kong",
-    "victim",
-    "fire",
-    "mourn",
-    "wang"
-   ],
-   "entities": [],
-   "soft": false,
-   "items": [
-    {
-     "title": "Hong Kong Grieves Fire Victims Under Watchful Eye of Authorities",
-     "summary": "The city’s residents quietly mourned the 168 lives lost in a high-rise complex blaze a year ago, as officials warned against using the disaster to sow division.",
-     "url": "https://www.nytimes.com/2026/11/26/world/asia/hong-kong-fire-wang-fuk-court-anniversary.html",
-     "source": "New York Times",
-     "published": "2026-11-26T09:06:04.000Z"
-    },
-    {
-     "title": "Hong Kong mourns victims of deadly Wang Fuk Court fire one year on",
-     "summary": "Hong Kong residents lay flowers and pay tribute to the 168 victims of the Wang Fuk Court fire in China, one year after the deadly disaster.",
-     "url": "https://www.euronews.com/video/2026/11/26/hong-kong-mourns-victims-of-deadly-wang-fuk-court-fire-one-year-on",
-     "source": "Euronews",
-     "published": "2026-11-26T16:48:35.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 37,
-   "score": 17.95,
-   "tier": "minor",
-   "sources": [
-    "BBC"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 3.1,
-   "keywords": [
-    "governor",
-    "pregnant",
-    "murder",
-    "ex-kenyan",
-    "girlfrien",
-    "jail"
-   ],
-   "entities": [
-    "ex-kenyan"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Ex-Kenyan governor jailed for 25 years over pregnant girlfriend's murder",
-     "summary": "The pregnant student was murdered after leaving a hotel with a journalist she had contacted to discuss her affair with the governor.",
-     "url": "https://www.bbc.co.uk/news/articles/crx209ekq5xdo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-11-27T11:22:02.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 38,
-   "score": 17.92,
-   "tier": "minor",
-   "sources": [
-    "BBC"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 5.3,
-   "keywords": [
-    "zelensky",
-    "strange",
-    "trump-put",
-    "friendshi",
-    "interview",
-    "bbc"
-   ],
-   "entities": [
-    "zelensky",
-    "trump-putin",
-    "bbc",
-    "russia"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-     "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-     "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-11-27T09:07:48.000Z"
-    },
-    {
-     "title": "Zelensky questions 'strange' Trump-Putin friendship in BBC interview",
-     "summary": "The Ukrainian president tells the BBC that Russia's Vladimir Putin should not be treated as a friend.",
-     "url": "https://www.bbc.co.uk/news/videos/cm9309nwk7x9o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-11-26T22:06:20.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 39,
-   "score": 17.88,
-   "tier": "minor",
-   "sources": [
-    "New York Times"
-   ],
-   "countries": [
-    "US"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 0.9,
-   "keywords": [
-    "puma",
-    "shen",
-    "taipei",
-    "next",
-    "mayor",
-    "critic"
-   ],
-   "entities": [
-    "puma shen",
-    "critic",
-    "china",
-    "next mayor",
-    "taipei puma shen",
-    "taiwan"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Puma Shen, Critic of China, Could be the Next Mayor of Taipei",
-     "summary": "Puma Shen, who has been sanctioned by China for his efforts to prepare civilians for an invasion, could become Taiwan’s next political star if he wins.",
-     "url": "https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html",
-     "source": "New York Times",
-     "published": "2026-11-27T13:33:49.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 40,
-   "score": 17.85,
+   "score": 17.9,
    "tier": "minor",
    "sources": [
     "DW"
@@ -1968,30 +1806,305 @@
    ],
    "count": 1,
    "recent12": 1,
-   "newestHoursAgo": 1,
+   "newestHoursAgo": 0.9,
    "keywords": [
-    "barrow",
-    "term",
-    "secure",
-    "third",
-    "gambia",
-    "election"
+    "karimli",
+    "ali",
+    "azerbaija",
+    "oppositio",
+    "bar",
+    "behind"
    ],
    "entities": [
-    "the gambia",
-    "can barrow",
-    "president adama barrow",
-    "gambians",
-    "december"
+    "azerbaijan",
+    "ali karimli",
+    "azerbaijani",
+    "november",
+    "authorities"
    ],
    "soft": false,
    "items": [
     {
-     "title": "The Gambia election: Can Barrow secure a third term?",
-     "summary": "President Adama Barrow is seeking a third term as Gambians vote on December 5. The election will test the opposition's appeal and the country's progress on democratic reform.",
-     "url": "https://www.dw.com/en/the-gambia-election-can-barrow-secure-a-third-term/a-80076340?maca=en-rss-en-world-4025-rdf",
+     "title": "Azerbaijan's opposition leader Ali Karimli: A year behind bars",
+     "summary": "Azerbaijani opposition leader Ali Karimli has been in prison since November 2025. Authorities accuse him of attempting to seize power by force, but human rights groups say his prosecution is politically motivated.",
+     "url": "https://www.dw.com/en/azerbaijan-s-opposition-leader-ali-karimli-a-year-behind-bars/a-80036095?maca=en-rss-en-world-4025-rdf",
      "source": "DW",
-     "published": "2026-11-27T13:31:00.000Z"
+     "published": "2026-11-28T12:52:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 34,
+   "score": 17.9,
+   "tier": "minor",
+   "sources": [
+    "DW"
+   ],
+   "countries": [
+    "Germany"
+   ],
+   "count": 1,
+   "recent12": 1,
+   "newestHoursAgo": 0.9,
+   "keywords": [
+    "expertise",
+    "handy",
+    "allianc",
+    "drone",
+    "com",
+    "ukraine"
+   ],
+   "entities": [
+    "ukraine",
+    "ukrainian",
+    "europe",
+    "germany"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Ukraine's expertise comes in handy for international drone alliances",
+     "summary": "Ukrainian expertise merged with Europe's financial and industrial clout: Germany and other countries are expanding drone partnerships with Ukraine and reshaping Europe's defense industry in the process.",
+     "url": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "published": "2026-11-28T12:52:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 35,
+   "score": 17.48,
+   "tier": "minor",
+   "sources": [
+    "DW"
+   ],
+   "countries": [
+    "Germany"
+   ],
+   "count": 1,
+   "recent12": 1,
+   "newestHoursAgo": 1.6,
+   "keywords": [
+    "satellit",
+    "center",
+    "space",
+    "many",
+    "unknown",
+    "data"
+   ],
+   "entities": [
+    "millions",
+    "spacex",
+    "experts"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "AI data centers in space: Millions of satellites and so many unknowns",
+     "summary": "SpaceX is seeking approval to launch a million satellites into orbit to build AI data centers in space. Experts are skeptical, citing many unanswered questions. At the top of the list: Who owns the sky?",
+     "url": "https://www.dw.com/en/ai-data-centers-in-space-millions-of-satellites-and-so-many-unknowns/a-80080166?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "published": "2026-11-28T12:09:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 36,
+   "score": 17.39,
+   "tier": "minor",
+   "sources": [
+    "Financial Times"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "count": 1,
+   "recent12": 1,
+   "newestHoursAgo": 1.7,
+   "keywords": [
+    "outsider",
+    "cann",
+    "shak",
+    "race",
+    "lisnard",
+    "surg"
+   ],
+   "entities": [
+    "cannes",
+    "france",
+    "rightwing",
+    "david lisnard"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "The outsider from Cannes shaking up France’s presidential race",
+     "summary": "Rightwing mayor David Lisnard has surged in polls with punchy attacks on the bloated state and promises of radical spending cuts",
+     "url": "https://www.ft.com/content/7f3900c2-bce6-495e-a6c4-e1133a3c46e9?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-11-28T12:00:03.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 37,
+   "score": 17.34,
+   "tier": "minor",
+   "sources": [
+    "Euronews",
+    "The Hindu"
+   ],
+   "countries": [
+    "EU",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 0,
+   "newestHoursAgo": 20,
+   "keywords": [
+    "nato",
+    "jet",
+    "scrambl",
+    "latvian",
+    "airspace",
+    "enter"
+   ],
+   "entities": [
+    "nato",
+    "latvian",
+    "latvia"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "NATO jets scrambled after drone briefly enters Latvian airspace",
+     "summary": "Latvia's army hasn't said where the drone came from, and it warns more incursions are likely.",
+     "url": "https://www.euronews.com/2026/11/27/nato-jets-scrambled-after-drone-briefly-enters-latvian-airspace",
+     "source": "Euronews",
+     "published": "2026-11-27T10:41:24.000Z"
+    },
+    {
+     "title": "NATO jets scrambled after drone enters Latvian airspace",
+     "summary": "This year, two drones were shot down over Latvia by NATO fighter jets, which protect the skies of Baltic states",
+     "url": "https://www.thehindu.com/news/international/nato-jets-scrambled-after-drone-enters-latvian-airspace/article71752112.ece",
+     "source": "The Hindu",
+     "published": "2026-11-27T17:44:44.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 38,
+   "score": 17.27,
+   "tier": "minor",
+   "sources": [
+    "DW",
+    "RFI"
+   ],
+   "countries": [
+    "Germany",
+    "France"
+   ],
+   "count": 2,
+   "recent12": 0,
+   "newestHoursAgo": 24.6,
+   "keywords": [
+    "marriage",
+    "child",
+    "risk",
+    "complicat",
+    "girl",
+    "mark"
+   ],
+   "entities": [],
+   "soft": false,
+   "items": [
+    {
+     "title": "In Iran, child marriage risks complicated by war",
+     "summary": "War, poverty and disrupted schooling could put more girls in Iran at risk of child marriage, rights advocates have warned.",
+     "url": "https://www.dw.com/en/in-iran-child-marriage-risks-complicated-by-war/a-80075473?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "published": "2026-11-27T13:06:00.000Z"
+    },
+    {
+     "title": "UN marks first global day against child marriage as millions remain at risk",
+     "summary": "Friday marks the first International Day for the Elimination of Child, Early and Forced Marriage, created by the United Nations to spotlight a practice that affects hundreds of millions of women and girls across the globe.",
+     "url": "https://www.rfi.fr/en/international/20261127-un-marks-first-global-day-against-child-marriage-as-millions-remain-at-risk",
+     "source": "RFI",
+     "published": "2026-11-27T12:44:11.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 39,
+   "score": 17.07,
+   "tier": "minor",
+   "sources": [
+    "New York Times"
+   ],
+   "countries": [
+    "US"
+   ],
+   "count": 1,
+   "recent12": 1,
+   "newestHoursAgo": 2.3,
+   "keywords": [
+    "catherine",
+    "cancer",
+    "heal",
+    "documenta",
+    "princes",
+    "takeaway"
+   ],
+   "entities": [
+    "princess catherine",
+    "cancer documentary",
+    "heal",
+    "takeaways",
+    "catherine"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Princess Catherine’s Cancer Documentary ‘Heal’: 3 Takeaways",
+     "summary": "‘Heal,’ a 30-minute authorized documentary released this week, offers glimpses into Catherine’s recovery since her 2024 cancer diagnosis and treatment.",
+     "url": "https://www.nytimes.com/2026/11/27/world/europe/princess-catherine-kate-heal-cancer-documentary.html",
+     "source": "New York Times",
+     "published": "2026-11-28T11:26:45.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 40,
+   "score": 17.01,
+   "tier": "minor",
+   "sources": [
+    "New York Times"
+   ],
+   "countries": [
+    "US"
+   ],
+   "count": 1,
+   "recent12": 1,
+   "newestHoursAgo": 2.4,
+   "keywords": [
+    "retail",
+    "therapy",
+    "shopp",
+    "panic",
+    "holiday",
+    "season"
+   ],
+   "entities": [
+    "retail therapy"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Retail Therapy",
+     "summary": "It’s holiday shopping season. Do not panic.",
+     "url": "https://www.nytimes.com/2026/11/28/briefing/retail-therapy.html",
+     "source": "New York Times",
+     "published": "2026-11-28T11:19:47.000Z"
     }
    ]
   }
