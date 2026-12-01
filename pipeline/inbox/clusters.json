@@ -1,1283 +1,1320 @@
 {
- "fetchedAt": "2026-11-30T16:18:07.234Z",
+ "fetchedAt": "2026-12-01T23:16:54.489Z",
  "clusters": [
   {
    "rank": 1,
-   "score": 276.06,
+   "score": 289.96,
    "tier": "major",
    "sources": [
     "BBC",
-    "Guardian",
-    "Euronews",
-    "New York Times",
-    "PBS NewsHour",
     "France 24",
     "Sky News",
-    "The Hindu",
-    "NPR",
-    "Japan Times"
-   ],
-   "countries": [
-    "UK",
-    "EU",
-    "US",
-    "France",
-    "India",
-    "Japan"
-   ],
-   "count": 11,
-   "recent12": 9,
-   "newestHoursAgo": 2.2,
-   "keywords": [
-    "duterte",
-    "trial",
-    "icc",
-    "humanity",
-    "rodrigo",
-    "crim"
-   ],
-   "entities": [
-    "icc",
-    "international criminal court",
-    "rodrigo duterte",
-    "monday",
-    "duterte",
-    "philippines",
-    "ex-philippines",
-    "philippine"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
-     "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
-     "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-11-30T02:00:50.000Z"
-    },
-    {
-     "title": "Rodrigo Duterte, Former President of Philippines, Pleaded Not Guilty at His I.C.C. Trial. Here’s What to Know.",
-     "summary": "Rodrigo Duterte, the former president of the Philippines, is on trial at an international court for his brutal crackdown on drugs. But he remains popular at home.",
-     "url": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
-     "source": "New York Times",
-     "published": "2026-11-30T13:26:40.000Z"
-    },
-    {
-     "title": "Ex-Philippines President Duterte pleads not guilty to crimes against humanity at ICC",
-     "summary": "Former Philippines President Rodrigo Duterte was the architect and leader of a deliberate plan to murder suspected criminals in anti-drug crackdowns that left thousands dead, prosecutors alleged Monday, as his trial on three counts of crimes against humanity opened at the International Criminal Court.",
-     "url": "https://www.pbs.org/newshour/world/ex-philippines-president-duterte-pleads-not-guilty-to-crimes-against-humanity-at-icc",
-     "source": "PBS NewsHour",
-     "published": "2026-11-30T12:30:01.000Z"
-    },
-    {
-     "title": "Can Duterte's 'drug war' trial restore faith in international justice?",
-     "summary": "Former Philippine President Rodrigo Duterte's trial at the International Criminal Court begins Monday. He is accused of crimes against humanity in connection with his years-long war on drugs.",
-     "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
-     "source": "NPR",
-     "published": "2026-11-30T10:00:00.000Z"
-    },
-    {
-     "title": "Ex-Philippines leader Duterte pleads not guilty at start of ICC trial",
-     "summary": "Former Philippines president Rodrigo Duterte pleaded not guilty to all charges of crimes against humanity as his landmark International Criminal Court trial opened Monday over murders allegedly committed during his \"war on drugs\". France 24's Fernande Van Tets has the latest from The Hague.",
-     "url": "https://www.france24.com/en/video/20261130-ex-philippines-leader-duterte-pleads-not-guilty-at-start-of-icc-trial",
-     "source": "France 24",
-     "published": "2026-11-30T14:05:25.000Z"
-    },
-    {
-     "title": "A look back at Duterte’s ‘war on drugs’ as ICC trial begins",
-     "summary": "The trial of the former President of the Philippines Rodrigo Duterte at the ICC in the Hague opens this Monday. He's accused of orchestrating mass killings of alleged drug users and dealers, which prosecutors will argue amount to crimes against humanity. His lawyers argue that his poor health prevents him from participating fully. France 24 takes a look back at the allegations facing Duterte stemming from his brutal “war on drugs”.",
-     "url": "https://www.france24.com/en/video/20261130-a-look-back-at-duterte-s-war-on-drugs-as-icc-trial-begins",
-     "source": "France 24",
-     "published": "2026-11-30T11:40:41.000Z"
-    },
-    {
-     "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
-     "summary": "Former president, 81, faces charges of crimes against humanity at international criminal court in The Hague Rodrigo Duterte has become the first Asian leader to go on trial at the international criminal court, where the former president of the Philippines has pleaded not guilty to charges of crimes against humanity for his deadly “war on drugs”. The 81-year-old, who oversaw a campaign of police and vigilante violence that killed thousands, had been awaiting trial in a detention cell in the Netherlands after being arrested by the government that replaced him in Manila last year and flown to The",
-     "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
-     "source": "Guardian",
-     "published": "2026-11-30T12:03:53.000Z"
-    },
-    {
-     "title": "Duterte on ICC trial over Philippines drug war killings",
-     "summary": "Rodrigo Duterte goes on trial at the International Criminal Court on Monday, accused of overseeing a campaign of extrajudicial executions in his anti-drug crackdown, which prosecutors say amount to crimes against humanity.",
-     "url": "https://www.euronews.com/2026/11/29/duterte-on-icc-trial-over-philippines-drug-war-killings",
-     "source": "Euronews",
-     "published": "2026-11-29T19:40:26.000Z"
-    },
-    {
-     "title": "Ex-Philippines president pleads not guilty to crimes against humanity",
-     "summary": "Former Philippines President Rodrigo Duterte is facing a trial at the International Criminal Court (ICC) over his deadly anti-drug crackdowns during his time as leader.",
-     "url": "https://news.sky.com/story/former-philippines-president-pleads-not-guilty-to-crimes-against-humanity-13618300",
-     "source": "Sky News",
-     "published": "2026-11-30T10:02:00.000Z"
-    },
-    {
-     "title": "Ex-Philippines President Duterte pleads not guilty to crimes against humanity at ICC",
-     "summary": "Prosecutors at the International Criminal Court will argue that killings in his deadly crackdown on drugs amounted to crimes against humanity. If convicted, he would face a maximum sentence of life imprisonment",
-     "url": "https://www.thehindu.com/news/international/ex-philippines-president-duterte-pleads-not-guilty-to-crimes-against-humanity-at-icc/article71760576.ece",
-     "source": "The Hindu",
-     "published": "2026-11-30T11:26:32.000Z"
-    },
-    {
-     "title": "Ex-Philippines leader Duterte faces blockbuster ICC trial",
-     "summary": "Rodrigo Duterte faces three counts of co-conspiring to commit murders as part of his brutal crackdown on drug users and pushers.",
-     "url": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/crime-legal/philippines-duterte-icc-trial/",
-     "source": "Japan Times",
-     "published": "2026-11-30T04:35:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 2,
-   "score": 230.18,
-   "tier": "major",
-   "sources": [
-    "BBC",
+    "Africanews",
+    "New York Times",
     "Guardian",
     "Euronews",
-    "NPR",
+    "Japan Times",
     "The Hindu",
-    "DW",
-    "New York Times",
-    "Japan Times"
+    "NPR"
    ],
    "countries": [
     "UK",
-    "EU",
+    "France",
+    "Africa",
     "US",
-    "India",
-    "Germany",
-    "Japan"
+    "EU",
+    "Japan",
+    "India"
    ],
-   "count": 10,
-   "recent12": 10,
+   "count": 14,
+   "recent12": 8,
    "newestHoursAgo": 0.2,
    "keywords": [
     "kim",
-    "china",
-    "visit",
-    "jong",
     "north",
+    "visit",
+    "china",
+    "korea",
     "state"
    ],
    "entities": [
     "china",
     "kim",
+    "beijing",
     "jinping",
-    "kim jong",
     "north korea",
     "north korean",
     "pyongyang",
-    "trump"
+    "kim jong-un"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Kim Jong Un to visit China, says state media",
-     "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+     "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+     "summary": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "published": "2026-11-30T09:53:36.000Z"
-    },
-    {
-     "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
-     "summary": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations.",
-     "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-11-30T09:12:54.000Z"
-    },
-    {
-     "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
-     "summary": "North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation.",
-     "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
-     "source": "NPR",
-     "published": "2026-11-30T08:40:34.000Z"
-    },
-    {
-     "title": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
-     "summary": "It is the second time North Korea's Kim Jong Un will have visited China in recent months, but this would mark his first ever state visit.",
-     "url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-11-30T09:54:00.000Z"
+     "published": "2026-12-01T12:57:05.000Z"
     },
     {
      "title": "North Korean Leader Kim Jong Un to Visit China",
      "summary": "The North Korean leader, who has rejected offers to meet with President Trump, has accepted the Chinese leader Xi Jinping’s invitation for a state visit “soon.”",
      "url": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
      "source": "New York Times",
-     "published": "2026-11-30T06:50:48.000Z"
+     "published": "2026-11-30T22:42:27.000Z"
     },
     {
-     "title": "Why Is Kim Jong-un Going to China, and What’s in It for Xi?",
-     "summary": "The North Korean leader remains heavily dependent on Beijing. His Chinese counterpart, Xi Jinping, can build leverage from being a conduit between Mr. Kim and President Trump.",
+     "title": "Xi gives North Korea's Kim lavish welcome in Beijing, pledges closer ties",
+     "summary": "China has long been North Korea's main diplomatic backer and economic pipeline. But there have been questions about the countries' ties in recent years as Kim has shifted his foreign policy focus to Russia.",
+     "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+     "source": "NPR",
+     "published": "2026-12-01T01:47:24.000Z"
+    },
+    {
+     "title": "Xi Signals Closer Ties With Kim Amid North Korea’s Tilt Toward Russia",
+     "summary": "The leaders of North Korea and China held a meeting in Beijing on Tuesday, with Xi Jinping calling for the friendship between the long-term partners to reach new heights.",
      "url": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
      "source": "New York Times",
-     "published": "2026-11-30T16:05:33.000Z"
+     "published": "2026-12-01T17:05:33.000Z"
     },
     {
-     "title": "Xi Jinping invites Kim Jong-un to China for state visit",
-     "summary": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meeting The North Korean leader, Kim Jong-un, will travel to China at Xi Jinping’s invitation, state media in both countries reported, possibly leaving as soon as Monday, amid renewed speculation about a Trump-Kim meeting. Pyongyang’s official Korean Central News Agency said Kim’s trip to China would come “soon”, while China’s state news agency, Xinhua, confirmed a state visit would take place, without giving a date or location within China. Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+     "title": "What Did North Korea’s Kim Jong-un Get in Beijing?",
+     "summary": "The North Korean leader’s strategic value for both China and Russia has increased as Mr. Kim’s goal has remained unchanged: to be accepted as a nuclear power.",
+     "url": "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html",
+     "source": "New York Times",
+     "published": "2026-12-01T15:06:26.000Z"
+    },
+    {
+     "title": "North Korean Leaders Usually Travel Abroad by Train — and in Style",
+     "summary": "​Kim Jong-un is taking a slow-moving, bulletproof train dubbed “The Sun” to China. Luxurious rail trips are something of a family tradition for the Kim dynasty.",
+     "url": "https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html",
+     "source": "New York Times",
+     "published": "2026-12-01T06:04:05.000Z"
+    },
+    {
+     "title": "North Korea's Kim meets Xi on China state visit",
+     "summary": "Chinese President Xi Jinping held talks with visiting North Korean leader Kim Jong Un on Tuesday, state media said. The visit follows US President Donald Trump's unsuccessful pursuit of talks with Kim during a November summit in China, and comes weeks before Xi is expected to meet the American leader at a G20 gathering in the United States.",
+     "url": "https://www.france24.com/en/video/20261201-north-korea-s-kim-meets-xi-on-china-state-visit",
+     "source": "France 24",
+     "published": "2026-12-01T16:00:43.000Z"
+    },
+    {
+     "title": "Kim Jong Un meets Xi Jinping in Beijing on first state visit to China",
+     "summary": "North Korean leader Kim Jong Un has met President Xi Jinping in China on his first state visit to the country.",
+     "url": "https://news.sky.com/story/kim-jong-un-arrives-in-china-for-first-state-visit-13618596",
+     "source": "Sky News",
+     "published": "2026-12-01T00:05:00.000Z"
+    },
+    {
+     "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
+     "summary": "Trip underscores importance of Beijing-Pyongyang relationship, with two leaders discussing ‘issues of common concern’ Xi Jinping and Kim Jong-un have held talks in Beijing, hours after the North Korean leader arrived in China’s capital on a surprise state visit that reflects his deepening relationship with China. Kim arrived on his bulletproof train at about 2pm local time (0600 GMT), having departed Pyongyang on Monday evening. An image released by North Korea’s official news agency, KCNA, showed Kim, accompanied by his wife, Ri Sol-ju, apparently chatting to his foreign minister, Choe Son-hu",
+     "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
      "source": "Guardian",
-     "published": "2026-11-30T15:10:33.000Z"
+     "published": "2026-12-01T14:50:35.000Z"
     },
     {
-     "title": "North Korean leader Kim Jong-un to head to China on state visit",
-     "summary": "China’s official Xinhua News Agency described Kim’s trip as “a state visit,” the first such level of visit since Kim took power in late 2011. His previous six trips to China have mostly been official visits.",
-     "url": "https://www.euronews.com/2026/11/30/north-korean-leader-kim-jong-un-to-visit-china-on-state-visit",
+     "title": "North Korea's leader Kim Jong-un arrives in Beijing for historic state visit",
+     "summary": "The visit marks the first state visit to China by a North Korean leader in 44 years as Pyongyang seeks to boost ties with its biggest trading partner. Seoul and other Asian capitals are closely monitoring developments.",
+     "url": "https://www.euronews.com/2026/12/01/north-koreas-leader-kim-jong-un-arrives-in-beijing-for-historic-state-visit",
      "source": "Euronews",
-     "published": "2026-11-30T05:20:22.000Z"
+     "published": "2026-12-01T11:31:54.000Z"
     },
     {
-     "title": "China’s Xi Jinping to host North Korea’s Kim Jong Un on state visit",
-     "summary": "Experts said the opening of the New Yalu River Bridge was a key symbol of strengthening ties between North Korea and China and reflected their intent to expand trade",
-     "url": "https://www.thehindu.com/news/international/north-koreas-kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/article71759599.ece",
+     "title": "North Korea's Kim Jong-un arrives in Beijing for his first state visit to China",
+     "summary": "Mr. Kim will meet with Chinese President Xi Jinping for an exchange of views on bilateral ties and unspecified issues of mutual concern, China’s Foreign Ministry said",
+     "url": "https://www.thehindu.com/news/international/north-korea-leader-kim-jong-un-china-visit-xi-jinping/article71763634.ece",
      "source": "The Hindu",
-     "published": "2026-11-30T07:15:33.000Z"
+     "published": "2026-12-01T11:00:41.000Z"
     },
     {
-     "title": "After shunning Trump, North Korea’s Kim heads to China for Xi meeting",
-     "summary": "Kim could deliver a message to Xi outlining North Korea's conditions for any return to talks with Trump.",
-     "url": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/kim-china-trip-xi-meeting/",
+     "title": "North Korea's primary strategic task is boosting ties with China: Kim tells Xi",
+     "summary": "The Chinese President said the two countries should use the stability of their bilateral ties to counter the uncertainties of a ‌changing external environment",
+     "url": "https://www.thehindu.com/news/international/north-koreas-primary-strategic-task-is-boosting-ties-with-china-kim-tells-xi/article71766959.ece",
+     "source": "The Hindu",
+     "published": "2026-12-01T23:02:50.000Z"
+    },
+    {
+     "title": "Kim Jong Un arrives in Beijing for first state visit to China",
+     "summary": "North Korean leader Kim Jong Un received a lavish welcome in Beijing on Tuesday and met with President Xi Jinping, as Kim began his first state visit to China that will likely center on cementing ties with his biggest economic benefactor and flaunting his growing regional clout.",
+     "url": "http://www.africanews.com/2026/12/01/kim-jong-un-arrives-in-beijing-for-first-state-visit-to-china/",
+     "source": "Africanews",
+     "published": "2026-12-01T16:05:35.000Z"
+    },
+    {
+     "title": "North Korea’s Kim arrives in Beijing by armored train for state visit",
+     "summary": "The first state visit to China by a North Korean leader in over four decades comes as Pyongyang seeks to boost ties with its biggest trading partner.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/kim-jong-un-china-xi-visit/",
      "source": "Japan Times",
-     "published": "2026-11-30T05:14:00.000Z"
+     "published": "2026-12-01T08:14:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "score": 155.11,
+   "tier": "major",
+   "sources": [
+    "BBC",
+    "Africanews",
+    "Financial Times",
+    "Euronews",
+    "The Hindu",
+    "France 24"
+   ],
+   "countries": [
+    "UK",
+    "Africa",
+    "EU",
+    "India",
+    "France"
+   ],
+   "count": 9,
+   "recent12": 7,
+   "newestHoursAgo": 1.4,
+   "keywords": [
+    "huang",
+    "spy",
+    "jensen",
+    "nvidia",
+    "congres",
+    "fac"
+   ],
+   "entities": [
+    "jensen huang",
+    "congress",
+    "nvidia",
+    "chinese",
+    "huang",
+    "china",
+    "capitol hill"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+     "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+     "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-01T21:10:26.000Z"
+    },
+    {
+     "title": "The three crucial questions facing Jensen Huang on Capitol Hill",
+     "summary": "Nvidia chief to be grilled on his extramarital relationship with alleged Chinese spy",
+     "url": "https://www.ft.com/content/2c0f5414-4a08-4a33-90c2-49c694931f2a?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-01T15:39:27.000Z"
+    },
+    {
+     "title": "FirstFT: Jensen Huang says he did not give sensitive information to alleged Chinese spy",
+     "summary": "Also in today’s newsletter: Kim Jong Un visits China and Narendra Modi wins vote to expand India’s parliament",
+     "url": "https://www.ft.com/content/53126a42-5e35-48bd-915b-4b54f6b67bd6?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-01T21:53:04.000Z"
+    },
+    {
+     "title": "Huang says he did not give sensitive information to suspected Chinese spy",
+     "summary": "Nvidia chief to tell US Congress he did not believe the woman he had an affair with was an intelligence asset",
+     "url": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-01T17:20:27.000Z"
+    },
+    {
+     "title": "Too big to regulate? Jensen Huang, Nvidia and AI oversight",
+     "summary": "Do fallen masters of the universe do redemption? Jensen Huang trading in his signature black leather jacket for a suit and tie as the recently reinstated Nvidia co-founder does the rounds in Congress. Huang to answer on everything from why a publicly-traded 3-trillion-dollar company that's world leader in AI computing broke its own compliance rules to bring back the boss to whether Huang’s extramarital affair opened a backdoor for China to profit from the world’s most powerful chips.",
+     "url": "https://www.france24.com/en/tv-shows/the-debate/20261201-too-big-to-regulate-jensen-huang-nvidia-and-ai-oversight",
+     "source": "France 24",
+     "published": "2026-12-01T20:21:35.000Z"
+    },
+    {
+     "title": "Nvidia's Jensen Huang faces US Congress for questioning over spy scandal",
+     "summary": "Ahead of Huang's grilling, Nvidia on Monday announced an overhaul of its export control policy, including a requirement that some overseas cloud customers track the location of its powerful AI chips.",
+     "url": "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-faces-us-congress-for-questioning-over-spy-scandal",
+     "source": "Euronews",
+     "published": "2026-12-01T04:44:09.000Z"
+    },
+    {
+     "title": "Nvidia’s Huang faces U.S. Congress grilling over spy scandal",
+     "summary": "The House Intelligence Committee will no longer be part of the group of lawmakers questioning Mr. Huang at the closed-door session, drawing criticism from Democrats that Republicans were trying to spare the tech tycoon, a close ally of U.S. President Donald Trump",
+     "url": "https://www.thehindu.com/news/international/nvidias-huang-faces-us-congress-grilling-over-spy-scandal/article71763575.ece",
+     "source": "The Hindu",
+     "published": "2026-12-01T01:37:18.000Z"
+    },
+    {
+     "title": "Nvidia’s Jensen Huang tells House panels he did not believe woman with whom he had affair was spy",
+     "summary": "Jensen Huang, who arrived for the first of back-to-back hearings, also planned to use his testimony to wade into a debate central to the AI race, arguing his views against strict U.S. export controls",
+     "url": "https://www.thehindu.com/news/international/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill-plans-to-apologise-for-affairs/article71766144.ece",
+     "source": "The Hindu",
+     "published": "2026-12-01T18:23:21.000Z"
+    },
+    {
+     "title": "Nvidia CEO faces US Congress grilling over national security risks of affair",
+     "summary": "The head of chipmaking giant Nvidia arrived at the US Congress in Washington on Tuesday to for back-to-back appearances before two House Committees. Jensen Huang's visit to Capitol Hill comes as lawmakers probe the potential national security risks of his affair with a suspected Chinese spy.",
+     "url": "http://www.africanews.com/2026/12/01/nvidia-ceo-faces-grilling-by-us-congress-over-national-security-risks-of-affair/",
+     "source": "Africanews",
+     "published": "2026-12-01T15:21:29.000Z"
     }
    ]
   },
   {
    "rank": 3,
-   "score": 203.11,
+   "score": 138.83,
    "tier": "major",
    "sources": [
-    "NPR",
-    "PBS NewsHour",
-    "Africanews",
-    "France 24",
+    "BBC",
     "New York Times",
+    "Euronews",
+    "PBS NewsHour",
     "Guardian",
-    "The Hindu",
-    "Euronews"
+    "The Hindu"
    ],
    "countries": [
-    "US",
-    "Africa",
-    "France",
     "UK",
-    "India",
-    "EU"
+    "US",
+    "EU",
+    "India"
    ],
-   "count": 10,
-   "recent12": 2,
-   "newestHoursAgo": 2.3,
+   "count": 7,
+   "recent12": 5,
+   "newestHoursAgo": 4.2,
    "keywords": [
-    "netanyahu",
-    "unity",
-    "eisenkot",
-    "israel",
-    "talk",
-    "governmen"
+    "church",
+    "israeli",
+    "west",
+    "bank",
+    "settler",
+    "attack"
    ],
    "entities": [
-    "israel",
-    "gadi eisenkot",
-    "netanyahu",
-    "eisenkot",
-    "sunday",
-    "israeli prime minister benjamin netanyahu",
-    "netanyahu-eisenkot",
-    "benjamin netanyahu"
+    "israeli",
+    "west bank",
+    "west bank the",
+    "christian"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Israel's Netanyahu and Eisenkot end unity government talks without agreement",
-     "summary": "Israeli Prime Minister Benjamin Netanyahu had said he was willing to share power with opposition leader Gadi Eisenkot. But a two-hour meeting on Sunday ended without an agreement.",
-     "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government",
-     "source": "NPR",
-     "published": "2026-11-29T11:46:08.000Z"
+     "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+     "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
+     "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-01T13:46:27.000Z"
     },
     {
-     "title": "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement",
-     "summary": "There are no additional meetings planned between Eisenkot and Netanyahu, and the lack of progress does not bode well for Israel's longest-serving prime minister to stay in power.",
-     "url": "https://www.pbs.org/newshour/world/israels-netanyahu-and-eisenkot-met-to-discuss-forming-national-unity-government",
+     "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+     "summary": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
+     "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-01T06:12:20.000Z"
+    },
+    {
+     "title": "Israeli Extremists Attack 2 Churches in West Bank",
+     "summary": "The buildings were vandalized and set on fire, local officials said. The U.S. ambassador said “Israeli terrorists” were behind the attacks, and called on Israel to arrest the perpetrators.",
+     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+     "source": "New York Times",
+     "published": "2026-12-01T19:04:24.000Z"
+    },
+    {
+     "title": "2 churches and a monastery attacked in the West Bank as Israeli settler violence surges",
+     "summary": "In Taybeh, the last entirely Christian village in the territory, the small St. George Melkite Greek Catholic church was set on fire.",
+     "url": "https://www.pbs.org/newshour/world/2-churches-and-a-monastery-attacked-in-the-west-bank-as-israeli-settler-violence-surges",
      "source": "PBS NewsHour",
-     "published": "2026-11-29T17:12:09.000Z"
+     "published": "2026-12-01T19:04:14.000Z"
     },
     {
-     "title": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
-     "summary": "Prime Minister Benjamin Netanyahu had said he would be open to sharing power with Gadi Eisenkot, his main rival. But no further talks between them have been announced.",
-     "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
-     "source": "New York Times",
-     "published": "2026-11-29T18:03:32.000Z"
-    },
-    {
-     "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
-     "summary": "Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.",
-     "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
-     "source": "New York Times",
-     "published": "2026-11-29T13:33:07.000Z"
-    },
-    {
-     "title": "Israel's Eisenkot, Netanyahu find no agreement at coalition talks",
-     "summary": "Gadi Eisenkot, leader of Israel's centre-right Yashar party, appeared to play down the prospects of forming a unity government with Israeli Prime Minister Benjamin Netanyahu after the two men held two-hour talks on Sunday in Tel Aviv. Rather than an alliance with Netanyahu, Eisenkot, a former military chief, seems more likely to form a ​governing coalition with parties ‌seeking to oust the veteran premier following an inconclusive October 27 election, political analysts have said.",
-     "url": "https://www.france24.com/en/video/20261130-israel-s-eisenkot-netanyahu-find-no-agreement-at-coalition-talks",
-     "source": "France 24",
-     "published": "2026-11-30T13:59:17.000Z"
-    },
-    {
-     "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
-     "summary": "Likud leader Netanyahu, who is fighting for political survival, had offered to rotate top job with main rival Gadi Eisenkot, the former general who hopes to become Israel’s next prime minister, appears to have distanced himself from forming a unity government with Benjamin Netanyahu following talks between the two rivals. Eisenkot met Netanyahu, who is fighting for his political survival, to discuss a potential Israeli unity government with a rotation deal for the job of prime minister. Talks took place on Sunday morning, nearly three weeks after the president, Isaac Herzog, tasked Eisenkot wi",
-     "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-     "source": "Guardian",
-     "published": "2026-11-29T14:58:55.000Z"
-    },
-    {
-     "title": "Israel's Eisenkot downplays unity government option after meeting Netanyahu",
-     "summary": "Mr. Eisenkot and his potential partners won a total of 48 ​seats in the election, well short of a majority in the 120-seat parliament.",
-     "url": "https://www.thehindu.com/news/international/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu/article71758398.ece",
-     "source": "The Hindu",
-     "published": "2026-11-29T16:50:11.000Z"
-    },
-    {
-     "title": "Netanyahu-Eisenkot meeting ends without deal on formation of new government",
-     "summary": "Gadi Eisenkot, who was tasked with forming a government, met with caretaker PM Benjamin Netanyahu to try and find an agreement on a possible coalition, without apparent success, according to media reports.",
-     "url": "https://www.euronews.com/2026/11/29/netanyahu-eisenkot-meeting-ends-without-deal-on-formation-of-new-government",
+     "title": "Israeli settlers set fire to churches and priest's vehicle in occupied West Bank",
+     "summary": "The attacks came just days after the UK and Australia announced sanctions against eight Israeli companies involved in West Bank settlements.",
+     "url": "https://www.euronews.com/2026/12/01/israeli-settlers-set-fire-to-churches-and-priests-vehicle-in-occupied-west-bank",
      "source": "Euronews",
-     "published": "2026-11-29T15:36:40.000Z"
+     "published": "2026-12-01T09:26:03.000Z"
     },
     {
-     "title": "Prospect of Israel unity governments fades as Eisenkot-Netanyahu talks end without progress",
-     "summary": "Israeli Prime Minister Benjamin Netanyahu ’s tenuous hold on the premiership suffered a setback on Sunday, after discussions over a unity government with opposition leader Gadi Eisenkot ended without progress.",
-     "url": "http://www.africanews.com/2026/11/30/prospect-of-israel-unity-governments-fades-as-eisenkot-netanyahu-talks-end-without-progres/",
-     "source": "Africanews",
-     "published": "2026-11-30T11:29:18.000Z"
+     "title": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches",
+     "summary": "Italy considering joining boycott on settler goods, as attacks draw rare condemnation from across Israeli political spectrum Israeli militants have attacked two Palestinian churches and a monastery in the occupied West Bank, burning a nativity scene and altar, setting fire to a priest’s car, and leaving graffiti calling for “religious war”. The scale and apparent coordination of the attacks, on the first day of the festive advent season for many denominations, marked an escalation in violence against Christian places of worship and drew strong international condemnation. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism",
+     "source": "Guardian",
+     "published": "2026-12-01T14:14:49.000Z"
     },
     {
-     "title": "Netanyahu offers rotation deal as Israeli unity talks intensify",
-     "summary": "Israel's Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met to discuss forming a unity government on Sunday morning — three weeks to the day after Israel's president tasked Eisenkot with trying to form a government for the deeply divided country after inconclusive polls.",
-     "url": "http://www.africanews.com/2026/11/29/netanyahu-offers-rotation-deal-as-israeli-unity-talks-intensify/",
-     "source": "Africanews",
-     "published": "2026-11-29T11:37:10.000Z"
+     "title": "Israeli settler attacks on West Bank churches spark outcry",
+     "summary": "Tuesday's violence drew a relatively rare rebuke from Israeli caretaker Prime Minister Benjamin Netanyahu, who called on law enforcement to track down those responsible for the grave crimes",
+     "url": "https://www.thehindu.com/news/international/israeli-settler-attacks-on-west-bank-churches-spark-outcry/article71766451.ece",
+     "source": "The Hindu",
+     "published": "2026-12-01T17:33:14.000Z"
     }
    ]
   },
   {
    "rank": 4,
-   "score": 175.11,
+   "score": 129.3,
    "tier": "major",
    "sources": [
-    "BBC",
-    "DW",
-    "France 24",
-    "RFI",
+    "PBS NewsHour",
     "The Hindu",
-    "New York Times"
+    "Guardian",
+    "Financial Times",
+    "Euronews"
    ],
    "countries": [
-    "UK",
-    "Germany",
-    "France",
+    "US",
     "India",
-    "US"
+    "UK",
+    "EU"
    ],
-   "count": 10,
-   "recent12": 10,
-   "newestHoursAgo": 0.1,
+   "count": 9,
+   "recent12": 7,
+   "newestHoursAgo": 0.4,
    "keywords": [
-    "sarkozy",
-    "appeal",
-    "libya",
-    "court",
-    "pari",
-    "uphold"
+    "eisenkot",
+    "deal",
+    "coalition",
+    "form",
+    "gadi",
+    "same"
    ],
    "entities": [
-    "libya",
-    "sarkozy",
-    "paris",
-    "monday",
-    "nicolas sarkozy",
-    "french",
-    "france",
-    "libyan"
+    "eisenkot",
+    "trump",
+    "israeli",
+    "israel",
+    "gadi eisenkot",
+    "iran",
+    "yashar",
+    "benjamin netanyahu"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
-     "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
-     "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-11-30T15:42:06.000Z"
+     "title": "Trump says he and Israeli opposition leader Eisenkot are on 'same wavelength' on Iran",
+     "summary": "Trump said they had a constructive talk and Eisenkot agrees Iran cannot be allowed to have a nuclear weapon.",
+     "url": "https://www.pbs.org/newshour/world/trump-says-he-and-israeli-opposition-leader-eisenkot-are-on-same-wavelength-on-iran",
+     "source": "PBS NewsHour",
+     "published": "2026-12-01T19:17:34.000Z"
     },
     {
-     "title": "France: Appeals court upholds Sarkozy's 5-year conspiracy jail term",
-     "summary": "Former President Nicolas Sarkozy has lost an appeal against a 2025 conviction. The case relates to the funding for his 2007 election campaign, some of which was illegally sought from Libya under Moammar Gadhafi.",
-     "url": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-11-30T15:07:00.000Z"
+     "title": "After key deal, Gadi Eisenkot says he's close to forming new Israeli government",
+     "summary": "President Donald Trump had his first conversation with Eisenkot and the two discussed Iran, Hamas and other issues, Eisenkot's party said.",
+     "url": "https://www.pbs.org/newshour/world/after-key-deal-gadi-eisenkot-says-hes-close-to-forming-new-israeli-government",
+     "source": "PBS NewsHour",
+     "published": "2026-12-01T17:37:54.000Z"
     },
     {
-     "title": "Former President of France Loses Appeal in Graft Case",
-     "summary": "Nicolas Sarkozy was found guilty of conspiring to seek funding for his 2007 presidential campaign from the government of Col. Muammar el-Qaddafi in Libya.",
-     "url": "https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html",
-     "source": "New York Times",
-     "published": "2026-11-30T15:08:31.000Z"
+     "title": "Eisenkot moves closer to forming government after coalition deals",
+     "summary": "Yashar party leader aims to ‘move quickly to present a government to Knesset for its approval’",
+     "url": "https://www.ft.com/content/56bce659-c810-49de-ad06-dd5ea245cd5c?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-01T20:26:52.000Z"
     },
     {
-     "title": "Paris appeals court upholds Sarkozy's conspiracy conviction",
-     "summary": "A Paris appeals court on Monday upheld former French President Nicolas ​Sarkozy's conviction for criminal conspiracy over attempts to raise campaign funds from Libya, but found him not guilty of corruption due to presidential immunity at the time. While presiding ​judge Olivier ‌Géron ruled out sending Sarkozy and his co-conspirators to ⁠prison immediately, he still faces the possibility of being jailed at a further date. France 24's Claire Paccalin reports from the Paris appeals court.",
-     "url": "https://www.france24.com/en/video/20261130-paris-appeals-court-upholds-sarkozy-s-conspiracy-conviction",
-     "source": "France 24",
-     "published": "2026-11-30T14:03:56.000Z"
-    },
-    {
-     "title": "Sarkozy vows to fight on after appeal court upholds criminal conspiracy verdict",
-     "summary": "Former French president Nicolas Sarkozy was on Monday preparing a new legal fight after a Paris appeals court upheld his five-year jail term for criminal conspiracy over efforts to raise funds from Libya for his 2007 presidential campaign.",
-     "url": "https://www.rfi.fr/en/france/20261130-sarkozy-vows-to-fight-on-after-appeal-court-upholds-criminal-conspiracy-verdict",
-     "source": "RFI",
-     "published": "2026-11-30T16:13:39.000Z"
-    },
-    {
-     "title": "Paris court upholds Sarkozy’s 5-year prison sentence in Libya funding case",
-     "summary": "A French appeals court on Monday upheld former president Nicolas Sarkozy's conviction and five-year prison sentence for criminal conspiracy over seeking illegal Libyan financing for his 2007 election campaign. However, Sarkozy's lawyer said he would appeal the decision, meaning his sentence will not be implemented before that process is complete.",
-     "url": "https://www.france24.com/en/video/20261130-paris-court-upholds-sarkozy-s-5-year-prison-sentence-in-libya-funding-case",
-     "source": "France 24",
-     "published": "2026-11-30T15:46:18.000Z"
-    },
-    {
-     "title": "🔴 Paris appeals court upholds former president Sarkozy's five-year sentence over seeking Libya financing",
-     "summary": "",
-     "url": "https://www.france24.com/en/france/20261130-live-french-ex-president-sarkozy-awaits-verdict-possible-return-prison-libyan-funding-case",
-     "source": "France 24",
-     "published": "2026-11-30T14:14:21.000Z"
-    },
-    {
-     "title": "France's Sarkozy awaits verdict in trial over alleged Libyan campaign funding",
-     "summary": "The Paris Court of Appeal will rule on Monday on Nicolas Sarkozy's conviction for allegedly taking Libyan money to help fund his 2007 presidential campaign. If upheld, the former president could return to prison.",
-     "url": "https://www.rfi.fr/en/france/20261130-mon-8am-france-s-former-president-nicolas-sarkozy-awaits-verdict-in-trial-over-alleged-libyan-campaign-funding",
-     "source": "RFI",
-     "published": "2026-11-30T06:59:41.000Z"
-    },
-    {
-     "title": "Sarkozy Libya trial: Foreign election financing ‘undermines’ voter sovereignty, democratic integrity",
-     "summary": "“No one is above the law. And the rule of law should be respected whoever you are,” says international lawyer Sandra Cossart, executive director of Sherpa. For Cossart, the Libya financing case against former French president Nicolas Sarkozy is also about the Libyan people, whose resources, she argues, should have been used to finance healthcare, education and infrastructure. “Corruption is not a victimless crime,” she says. “For Sherpa, justice must go beyond punishing those responsible.”",
-     "url": "https://www.france24.com/en/sarkozy-libya-trial-foreign-election-financing-undermines-voter-sovereignty-democratic-integrity",
-     "source": "France 24",
-     "published": "2026-11-30T15:26:25.000Z"
-    },
-    {
-     "title": "Paris appeals court sentences former French President Sarkozy to five years in jail",
-     "summary": "",
-     "url": "https://www.thehindu.com/news/international/paris-appeals-court-sentences-sarkozy-to-five-years-in-jail/article71761813.ece",
+     "title": "Trump says he and Israel’s Eisenkot are on 'same wavelength' on Iran",
+     "summary": "Benjamin Netanyahu sought permission from the U.S. to strike Iran this week but was discouraged from doing so by the Trump administration, officials from two West Asian countries were quoted as saying",
+     "url": "https://www.thehindu.com/news/international/trump-says-he-and-israels-eisenkot-are-on-same-wavelength-on-iran/article71766746.ece",
      "source": "The Hindu",
-     "published": "2026-11-30T14:38:55.000Z"
+     "published": "2026-12-01T20:14:02.000Z"
+    },
+    {
+     "title": "Trump hails talks with Eisenkot as Israeli opposition leader closes in on coalition deal",
+     "summary": "US president says he’s on ‘same wavelength’ as Gadi Eisenkot, who moves closer to replacing Netanyahu as PM Donald Trump said he and Gadi Eisenkot were “on the same wavelength” during their first direct talks as the Israeli opposition leader grew close to sealing a coalition and replacing Benjamin Netanyahu as prime minister. Trump said Tuesday’s conversation was “very constructive” as Eisenkot announced a coalition deal with the final holdouts in his bloc of Jewish opposition parties. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks",
+     "source": "Guardian",
+     "published": "2026-12-01T19:30:34.000Z"
+    },
+    {
+     "title": "Israel's Eisenkot speaks with Trump as coalition talks gain steam",
+     "summary": "In ⁠a statement, Mr. Eisenkot’s office ⁠said the two men “discussed confronting the Iranian threat, disarming Hamas, expanding ​the Abraham Accords, ‌and other strategic issues”",
+     "url": "https://www.thehindu.com/news/international/israels-eisenkot-speaks-with-trump-as-coalition-talks-gain-steam/article71764328.ece",
+     "source": "The Hindu",
+     "published": "2026-12-01T09:30:19.000Z"
+    },
+    {
+     "title": "After key deal, Gadi Eisenkot says he's close to forming new Israeli government",
+     "summary": "He signed a coalition agreement with Bennett's Beyachad party, further dimming Benjamin Netanyahu's prospects of retaining the premiership",
+     "url": "https://www.thehindu.com/news/international/after-key-deal-gadi-eisenkot-says-hes-close-to-forming-new-israeli-government/article71766953.ece",
+     "source": "The Hindu",
+     "published": "2026-12-01T22:53:04.000Z"
+    },
+    {
+     "title": "Israel's Gadi Eisenkot agrees coalition deal with key partners, his Yashar party says",
+     "summary": "President Isaac Herzog gave Eisenkot until Sunday to form a government, although he can then offer a 14-day extension. Eisenkot vowed to meet the deadline.",
+     "url": "https://www.euronews.com/2026/12/01/israels-gadi-eisenkot-agrees-coalition-deal-with-key-partners-his-yashar-party-says",
+     "source": "Euronews",
+     "published": "2026-12-01T12:47:02.000Z"
+    },
+    {
+     "title": "Israel’s Eisenkot clinches first coalition agreement in bid to form government",
+     "summary": "Yashar ​said that Mr. Eisenkot had met with Avigdor ⁠Lieberman, head of the Israel Our Home party, and they agreed on a deal afterward",
+     "url": "https://www.thehindu.com/news/international/israels-eisenkot-clinches-first-coalition-agreement-in-bid-to-form-government/article71740200.ece",
+     "source": "The Hindu",
+     "published": "2026-12-01T01:27:31.000Z"
     }
    ]
   },
   {
    "rank": 5,
-   "score": 144.4,
+   "score": 124.26,
    "tier": "major",
    "sources": [
-    "NPR",
     "PBS NewsHour",
     "Euronews",
-    "Financial Times",
-    "New York Times",
-    "The Hindu"
+    "Africanews",
+    "The Hindu",
+    "France 24"
    ],
    "countries": [
     "US",
     "EU",
-    "UK",
-    "India"
+    "Africa",
+    "India",
+    "France"
    ],
-   "count": 6,
-   "recent12": 2,
-   "newestHoursAgo": 2.4,
+   "count": 7,
+   "recent12": 5,
+   "newestHoursAgo": 0.2,
    "keywords": [
-    "arabia",
-    "pakistan",
-    "saudi",
-    "troop",
-    "send",
-    "houthi"
+    "ebola",
+    "congo",
+    "vaccine",
+    "test",
+    "strain",
+    "toll"
    ],
    "entities": [
-    "pakistan",
-    "saudi arabia",
-    "houthi"
+    "congo",
+    "ebola",
+    "bundibugyo",
+    "monday",
+    "democratic republic"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-     "summary": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
-     "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
-     "source": "NPR",
-     "published": "2026-11-29T11:29:44.000Z"
-    },
-    {
-     "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
-     "summary": "It will be Pakistan's first known troop deployment under a joint defense agreement that Saudi Arabia signed with Islamabad and Turkey in August.",
-     "url": "https://www.pbs.org/newshour/world/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks",
+     "title": "A new vaccine being tested in Congo aims to halt the spread of Ebola, which has killed more than 6,000 people",
+     "summary": "The first participants in the testing were vaccinated Monday in Bunia in Ituri Province, the epicenter of the outbreak.",
+     "url": "https://www.pbs.org/newshour/science/a-new-vaccine-being-tested-in-congo-aims-to-halt-the-spread-of-ebola-which-has-killed-more-than-6000-people",
      "source": "PBS NewsHour",
-     "published": "2026-11-29T17:40:16.000Z"
+     "published": "2026-12-01T23:02:07.000Z"
     },
     {
-     "title": "Pakistan sends first troops to Saudi Arabia under defence pact",
-     "summary": "Deployment comes as Yemen-based Houthi militants step up missile and drone attacks",
-     "url": "https://www.ft.com/content/71c53886-fd98-4818-9fea-ca4e912d42ba?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-11-30T09:30:31.000Z"
+     "title": "Ebola death toll in Congo exceeds 6,000 as attacks disrupt health response",
+     "summary": "The latest toll comes as rebel violence and attacks on health teams disrupt the response in some areas.",
+     "url": "https://www.pbs.org/newshour/world/ebola-death-toll-in-congo-exceeds-6000-as-attacks-disrupt-health-response",
+     "source": "PBS NewsHour",
+     "published": "2026-11-30T20:47:25.000Z"
     },
     {
-     "title": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
-     "summary": "The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs.",
-     "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
-     "source": "New York Times",
-     "published": "2026-11-29T12:02:04.000Z"
+     "title": "Ghana banks hit by cyber attacks",
+     "summary": "In tonight's edition, Ghana says it has identified hackers behind cyberattacks that disrupted banking services and restricted withdrawals. Also, testing has started for the first vaccine developed specifically for the Bundibugyo strain of Ebola behind DR Congo. And in the eastern Democratic Republic of Congo, an FRN rebel group, formerly known as the M23, has launched a new offensive in the province of South Kivu.",
+     "url": "https://www.france24.com/en/ghana-banks-hit-by-cyber-attacks",
+     "source": "France 24",
+     "published": "2026-12-01T21:28:49.000Z"
     },
     {
-     "title": "Pakistan sends its troops to help defend Saudi Arabia as Houthis ramp up attacks",
-     "summary": "Pakistan decides to send its troops to defend Saudi Arabia in a major evolution of the regional security architecture, as Houthis increase pressure on Riyadh with multiple attacks on its key sites.",
-     "url": "https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks",
+     "title": "Vaccine trials begin against Ebola strain behind DR Congo's worst outbreak",
+     "summary": "No vaccine or treatment is currently approved for the Bundibugyo strain of the virus that’s behind the current Ebola outbreak, which was declared just over six months ago and is the 17th recorded in the country.",
+     "url": "https://www.euronews.com/2026/12/01/vaccine-trials-begin-against-ebola-strain-behind-dr-congos-worst-outbreak",
      "source": "Euronews",
-     "published": "2026-11-29T11:34:50.000Z"
+     "published": "2026-12-01T12:53:01.000Z"
     },
     {
-     "title": "The implications of Pakistan’s strategic support for Saudi Arabia",
-     "summary": "Islamabad’s involvement in the security architecture of West Asia dates back to its joining the Baghdad Pact in 1955 to protect Western interests during the Cold War",
-     "url": "https://www.thehindu.com/news/international/the-implications-of-pakistans-strategic-support-for-saudi-arabia/article71760848.ece",
+     "title": "Testing of Ebola vaccine begins in Congo, where more than 6,000 people have died",
+     "summary": "The ChAdOx1 BDBV vaccine candidate, developed by the University of Oxford and the Serum Institute of India, is one of several experiments from health authorities to slow the virus, which has no approved vaccine or treatment",
+     "url": "https://www.thehindu.com/news/international/testing-of-ebola-vaccine-begins-in-congo-where-more-than-6000-people-have-died/article71766613.ece",
      "source": "The Hindu",
-     "published": "2026-11-30T13:51:45.000Z"
+     "published": "2026-12-01T17:27:36.000Z"
+    },
+    {
+     "title": "Volunteers in DRC receive candidate vaccine against Bundibugyo strain of Ebola",
+     "summary": "Volunteers in DR Congo's Ituri province lined up on Monday to receive a trial vaccine that health authorities hope will be a breakthrough in the country's spiralling Ebola epidemic.",
+     "url": "http://www.africanews.com/2026/12/01/volunteers-in-drc-receive-candidate-vaccine-against-bundibugyo-strain-of-ebola/",
+     "source": "Africanews",
+     "published": "2026-12-01T09:28:46.000Z"
+    },
+    {
+     "title": "Pix of the Day, 1st December 2026: Ebola fight ongoing as death toll tops 6,000",
+     "summary": "The fight against the Ebola epidemic in the Democratic Republic of Congo is ongoing. The number of deaths is now exceeding 6,000, according to new government data released on Sunday.",
+     "url": "http://www.africanews.com/2026/12/01/pix-of-the-day-1st-december-2026-ebola-fight-ongoing-as-death-toll-tops-6000/",
+     "source": "Africanews",
+     "published": "2026-12-01T13:24:53.000Z"
     }
    ]
   },
   {
    "rank": 6,
-   "score": 129.77,
+   "score": 121.06,
    "tier": "significant",
    "sources": [
     "BBC",
-    "New York Times",
-    "Financial Times",
     "The Hindu",
-    "Guardian"
-   ],
-   "countries": [
-    "UK",
-    "US",
-    "India"
-   ],
-   "count": 7,
-   "recent12": 7,
-   "newestHoursAgo": 0.5,
-   "keywords": [
-    "spain",
-    "party",
-    "vox",
-    "sanchez",
-    "coalition",
-    "quit"
-   ],
-   "entities": [
-    "spain",
-    "party",
-    "vox",
-    "sánchez",
-    "socialist party",
-    "europe"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
-     "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
-     "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-11-30T15:46:43.000Z"
-    },
-    {
-     "title": "Spain's far right eyeing role in power for first time in 51 years",
-     "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
-     "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-11-30T06:03:19.000Z"
-    },
-    {
-     "title": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
-     "summary": "Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.",
-     "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
-     "source": "New York Times",
-     "published": "2026-11-30T14:29:09.000Z"
-    },
-    {
-     "title": "Spain’s far right wins chance to govern as Sánchez is defeated",
-     "summary": "Outgoing premier quits as Socialist leader after populist Vox and conservative People’s Party secure parliamentary majority in election",
-     "url": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-11-30T10:58:03.000Z"
-    },
-    {
-     "title": "Spain’s coalition talks to hinge on far-right immigration demands",
-     "summary": "Conservative People’s Party has taken more cautious approach to the mass deportations its populist partner Vox has campaigned on",
-     "url": "https://www.ft.com/content/516b5a4f-018b-42d7-b8b7-300a1541d3fb?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-11-30T14:10:57.000Z"
-    },
-    {
-     "title": "Spain election results: Europe loses its loudest left-wing leader as Pedro Sanchez defeated",
-     "summary": "The Socialists lost to the People’s Party (PP), which is expected to form ​a coalition with Vox; there are only three centre-left EU heads of government remaining: Denmark’s Frederiksen, Lithuania’s Mindaugas Sinkevicius and Malta’s Robert ⁠Abela",
-     "url": "https://www.thehindu.com/news/international/spain-election-results-pedro-sanchez-defeated-europe-loses-its-loudest-left-wing-leader-as/article71758886.ece",
-     "source": "The Hindu",
-     "published": "2026-11-30T04:38:23.000Z"
-    },
-    {
-     "title": "Far-right Vox vows to be ‘decisive force’ in Spain’s future as Sánchez stands down",
-     "summary": "Party leader cites national priority and ‘remigration’ policies as it prepares for key role in formation of next government Sánchez’s defeat is latest stage of centre left’s vertiginous fall across EU Spanish general election: full results Europe live – latest updates Spain’s anti-immigration Vox party has doubled down on its policies of national priority and remigration, vowing to become “a decisive force” in the country’s future as it attempts to become the first far-right grouping to enter government since the end of the Franco dictatorship. Although Vox finished third in Sunday’s snap elec",
-     "url": "https://www.theguardian.com/world/2026/nov/30/vox-party-spain-future-sanchez-stands-down",
-     "source": "Guardian",
-     "published": "2026-11-30T14:44:46.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 7,
-   "score": 96.6,
-   "tier": "significant",
-   "sources": [
     "PBS NewsHour",
-    "France 24",
-    "The Hindu",
-    "Guardian"
-   ],
-   "countries": [
-    "US",
-    "France",
-    "India",
-    "UK"
-   ],
-   "count": 5,
-   "recent12": 5,
-   "newestHoursAgo": 0.5,
-   "keywords": [
-    "socialist",
-    "sanchez",
-    "resign",
-    "spain",
-    "party",
-    "pedro"
-   ],
-   "entities": [
-    "spain",
-    "sanchez",
-    "socialist",
-    "monday",
-    "socialist party",
-    "prime minister pedro sanchez"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "After election loss, Spanish Prime Minister Pedro S&aacute;nchez resigns as leader of the Socialist Party",
-     "summary": "Sánchez's loss and resignation mark the end of a nearly decade-long era of Spain championing a series of progressive causes.",
-     "url": "https://www.pbs.org/newshour/world/after-election-loss-spanish-prime-minister-pedro-sanchez-resigns-as-leader-of-the-socialist-party",
-     "source": "PBS NewsHour",
-     "published": "2026-11-30T15:24:05.000Z"
-    },
-    {
-     "title": "Spain's political survivor Sanchez runs out of road",
-     "summary": "A shrewd operator who built his career on uncertain wagers, Spain's Socialist leader Pedro Sanchez ran out of political lives after the electorate grew tired of his polarising eight-year premiership. On Monday he announced he was resigning as head of the Socialist Party following election defeat to a combination of right and far-right parties.",
-     "url": "https://www.france24.com/en/video/20261130-spain-s-political-survivor-sanchez-runs-out-of-road",
-     "source": "France 24",
-     "published": "2026-11-30T15:48:14.000Z"
-    },
-    {
-     "title": "Spain's Sanchez resigns as Socialist Party leader after election loss",
-     "summary": "⁠Spain's caretaker ​Prime Minister Pedro Sanchez stepped down on Monday as ​secretary-general of his Socialist Party and as a lawmaker after losing parliamentary elections the day before, he said in a ​televised address. \"Today, ‌I am taking the first ⁠step so that this great party, this century-old party that has survived ‌dictatorships, exile and defeats far harsher than this one, ⁠can rise to its feet once again, as it always has, and embark on a new ​beginning,\" he said.",
-     "url": "https://www.france24.com/en/video/20261130-spain-s-sanchez-resigns-as-socialist-party-leader-after-election-loss",
-     "source": "France 24",
-     "published": "2026-11-30T14:53:54.000Z"
-    },
-    {
-     "title": "Spain's conservative leader Feijoo mum on coalition plans after election win",
-     "summary": "The Socialist Party ​of Prime Minister Pedro Sanchez ⁠came second and Mr. Sanchez has conceded defeat.",
-     "url": "https://www.thehindu.com/news/international/spains-conservative-leader-feijoo-mum-on-coalition-plans-after-election-win/article71759638.ece",
-     "source": "The Hindu",
-     "published": "2026-11-30T05:45:39.000Z"
-    },
-    {
-     "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – as it happened",
-     "summary": "Sánchez lost majority to rightwing parties in snap election after eight years in office Spain’s rightwing parties win majority, ending Sánchez era Sánchez also repeated his upbeat message of hope at the end of his address there: “ I know that Spain will once again find the path toward progress. I will no longer be at the helm, but I will be present for every just cause, for every struggle for equality. Because this ending is also a beginning – and today is the first day of that new start. That is all.” Continue reading...",
-     "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
-     "source": "Guardian",
-     "published": "2026-11-30T15:19:59.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 8,
-   "score": 90.39,
-   "tier": "significant",
-   "sources": [
-    "NPR",
-    "New York Times",
-    "PBS NewsHour",
-    "France 24"
-   ],
-   "countries": [
-    "US",
-    "France"
-   ],
-   "count": 4,
-   "recent12": 3,
-   "newestHoursAgo": 1.7,
-   "keywords": [
-    "feijoo",
-    "alberto",
-    "nunez",
-    "spain",
-    "conservat",
-    "next"
-   ],
-   "entities": [
-    "spain",
-    "alberto núñez feijóo",
-    "vox"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
-     "summary": "Spain's current prime minister conceded shortly after polls closed and called Alberto Núñez Feijóo to congratulate him. And, Congress returns with less than two weeks to avoid a government shutdown.",
-     "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
-     "source": "NPR",
-     "published": "2026-11-30T12:20:11.000Z"
-    },
-    {
-     "title": "Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?",
-     "summary": "With Spain’s right-wing opposition triumphing at the polls, Mr. Feijóo, a mainstream conservative, is the favorite to head the next government.",
-     "url": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
-     "source": "New York Times",
-     "published": "2026-11-30T14:37:58.000Z"
-    },
-    {
-     "title": "Conservative and far-right parties win Spain's national election, defeating Pedro S&aacute;nchez",
-     "summary": "Alberto Núñez Feijóo will become Spain's next prime minister as long as PP and Vox can agree, as is widely expected, to form a coalition when the new parliament meets next month. The result must be upheld by the new Parliament.",
-     "url": "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains",
-     "source": "PBS NewsHour",
-     "published": "2026-11-29T18:00:48.000Z"
-    },
-    {
-     "title": "Spain’s election winner: Feijoo, moderate conservative or far-right ally?",
-     "summary": "Spain's conservative People's Party (PP) is expected to begin forming a coalition with the far-right Vox party after a victory in Sunday's ​election that is reverberating across Europe. PP leader Alberto Nuñez Feijoo said in a post on X that he would soon form \"a government for all\" Spaniards. So who exactly is Feijoo, who may become Spain’s next prime minister?",
-     "url": "https://www.france24.com/en/video/20261130-spain-s-election-winner-feijoo-moderate-conservative-or-far-right-ally",
-     "source": "France 24",
-     "published": "2026-11-30T12:45:41.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 9,
-   "score": 89.91,
-   "tier": "significant",
-   "sources": [
-    "BBC",
-    "Financial Times",
     "Guardian",
-    "The Hindu"
-   ],
-   "countries": [
-    "UK",
-    "India"
-   ],
-   "count": 5,
-   "recent12": 3,
-   "newestHoursAgo": 0.7,
-   "keywords": [
-    "huang",
-    "nvidia",
-    "jensen",
-    "question",
-    "congres",
-    "house"
-   ],
-   "entities": [
-    "jensen huang",
-    "nvidia",
-    "washington",
-    "congress",
-    "china",
-    "democrats",
-    "house",
-    "continue"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-     "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-     "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-11-30T10:17:10.000Z"
-    },
-    {
-     "title": "Nvidia’s Huang heads to Washington facing tough questions",
-     "summary": "Chief executive will be grilled by Congress about alleged affair with Chinese spy and China obtaining company’s advanced AI chips",
-     "url": "https://www.ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-11-30T11:00:04.000Z"
-    },
-    {
-     "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
-     "summary": "Nvidia CEO to appear before House intelligence committee amid concerns China gained access to best US chips US lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained access to the best US chips. Speaking to CNN host Jake Tapper on Sunday, incoming Democratic House intelligence committee chair Jim Himes said: “What we can ask Jensen Huang next week is what information did you give her. That will help us develop a sense for how much of a risk he really was.” Continue reading...",
-     "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
-     "source": "Guardian",
-     "published": "2026-11-29T17:48:30.000Z"
-    },
-    {
-     "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
-     "summary": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and Senate Sign up for the Breaking News US email Ahead of Melania Trump’s event welcoming children adopted from foster care and military children later today, the press pool today got a preview of the first lady’s Christmas decorations. This includes the customary gingerbread house, modelled as the White House. This time, however, it is also a tribute to the bee hive the first lady unveiled earlier this year. Continue reading...",
-     "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
-     "source": "Guardian",
-     "published": "2026-11-30T15:34:54.000Z"
-    },
-    {
-     "title": "White House downplays security risk of Jensen Huang's affair as Nvidia CEO heads to Capitol Hill",
-     "summary": "Nvidia's board fired and then later reinstated Jensen Huang after an unusual intervention by Mr. Trump, whose economic policy is staked on growth in the artificial intelligence sector",
-     "url": "https://www.thehindu.com/news/international/white-house-downplays-security-risk-of-jensen-huangs-affair-as-nvidia-ceo-heads-to-capitol-hill/article71759597.ece",
-     "source": "The Hindu",
-     "published": "2026-11-30T03:09:45.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 10,
-   "score": 59.75,
-   "tier": "significant",
-   "sources": [
-    "BBC",
-    "RFI",
-    "Euronews"
-   ],
-   "countries": [
-    "UK",
-    "France",
-    "EU"
-   ],
-   "count": 3,
-   "recent12": 3,
-   "newestHoursAgo": 4.6,
-   "keywords": [
-    "chile",
-    "giant",
-    "athlet",
-    "archaeolo",
-    "site",
-    "atacama"
-   ],
-   "entities": [
-    "chile",
-    "french",
-    "fourteen french",
-    "giant"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
-     "summary": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
-     "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-11-30T06:29:34.000Z"
-    },
-    {
-     "title": "French runners await fate after giant faux pas at Chilean archaeological site",
-     "summary": "Fourteen French athletes were in custody on Monday after they were arrested for illegally entering a protected area around the Giant of Tarapaca hill drawing in northern Chile.",
-     "url": "https://www.rfi.fr/en/international/20261130-french-runners-await-fate-after-giant-faux-pas-at-chilean-archaeological-site",
-     "source": "RFI",
-     "published": "2026-11-30T11:39:45.000Z"
-    },
-    {
-     "title": "Chile arrests 14 French athletes over alleged damage to Atacama Giant geoglyph",
-     "summary": "Fourteen French runners have been arrested in northern Chile on suspicion of damaging a protected archaeological site featuring the ancient Giant of Tarapacá geoglyph.",
-     "url": "https://www.euronews.com/2026/11/30/chile-arrests-14-french-athletes-over-alleged-damage-to-atacama-giant-geoglyph",
-     "source": "Euronews",
-     "published": "2026-11-30T09:00:10.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 11,
-   "score": 57.34,
-   "tier": "significant",
-   "sources": [
-    "BBC",
-    "The Hindu",
-    "New York Times"
+    "Financial Times"
    ],
    "countries": [
     "UK",
     "India",
     "US"
    ],
-   "count": 3,
-   "recent12": 2,
-   "newestHoursAgo": 6.2,
+   "count": 6,
+   "recent12": 6,
+   "newestHoursAgo": 2.3,
    "keywords": [
-    "india",
-    "modi",
-    "redraw",
-    "map",
-    "parliamen",
-    "bill"
+    "kyiv",
+    "residence",
+    "ambassado",
+    "russian",
+    "damag",
+    "strik"
    ],
    "entities": [
-    "modi",
-    "india"
+    "kyiv",
+    "russia",
+    "ukrainian",
+    "ukraine",
+    "russian",
+    "moscow"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Modi revives bill to dramatically redraw India's political map",
-     "summary": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
-     "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+     "title": "Russia strikes key Ukrainian bridge in major daytime attack",
+     "summary": "Five people were killed in Kyiv and more than 50 injured as Moscow fired ballistic and cruise missiles at Ukraine.",
+     "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "published": "2026-11-30T10:07:27.000Z"
+     "published": "2026-12-01T15:58:01.000Z"
+    },
+    {
+     "title": "UK ambassador's residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
+     "summary": "Russia's drone and missile attacks on Kyiv and other Ukrainian cities on Tuesday killed six people and wounded dozens of others, and damaged the residence of the U.K. ambassador, officials said.",
+     "url": "https://www.pbs.org/newshour/world/uk-ambassadors-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-and-missiles",
+     "source": "PBS NewsHour",
+     "published": "2026-12-01T21:00:57.000Z"
+    },
+    {
+     "title": "Russian attack hits UK ambassador’s residence in Kyiv",
+     "summary": "Andy Burnham condemns ‘reckless’ attack and says it shows ‘complete disregard for peace’",
+     "url": "https://www.ft.com/content/80f063e7-311d-4253-8e23-77999f8a8084?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-01T17:46:33.000Z"
+    },
+    {
+     "title": "Russian day-time missile strikes on Kyiv kill at least five",
+     "summary": "Russia is seeking a local truce with Ukraine to repair the sole external power line supplying Zaporizhzhia nuclear plant, held by Moscow since 2022, Russian nuclear energy provider Rosatom confirmed to AFP",
+     "url": "https://www.thehindu.com/news/international/russian-day-time-missile-strikes-on-kyiv-kill-at-least-five/article71766601.ece",
+     "source": "The Hindu",
+     "published": "2026-12-01T17:46:24.000Z"
+    },
+    {
+     "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened",
+     "summary": "Russia has launched a wave of deadly missile attacks on Ukrainian cities UK ambassador’s Kyiv residence damaged amid Russian strikes Rutte claims that Russia is “not doing well” in its war against Ukraine, saying the Russian president, Vladimir Putin, is “sacrificing” about 50,000 soldiers a month who are killed or seriously injured in the conflict. He said Ukraine is “holding the frontline” and even pushing back in some areas. The Nato secretary general, Mark Rutte , has begun his address to journalists ahead of a meeting with foreign ministers. He said Nato is constantly responding to the es",
+     "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+     "source": "Guardian",
+     "published": "2026-12-01T17:43:22.000Z"
+    },
+    {
+     "title": "UK ambassador’s Kyiv residence damaged amid Russian missile and drone strikes",
+     "summary": "Andy Burnham condemns Moscow’s ‘complete disregard for peace’ after residence hit by shrapnel The UK ambassador’s residence in Kyiv has been damaged in the midst of a large scale Russian drone and missile attack, Andy Burnham has confirmed while condemning Moscow’s “complete disregard for peace”. The prime minister said all staff were safe and accounted for after Kyiv woke to explosions from drone strikes before 7am in an attack that killed at least five in the Ukrainian capital. After a night of air raid alarms, warnings were given for three waves of missiles, and loud detonations could be he",
+     "url": "https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine",
+     "source": "Guardian",
+     "published": "2026-12-01T12:51:01.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "score": 103.52,
+   "tier": "soft",
+   "sources": [
+    "BBC",
+    "NPR",
+    "PBS NewsHour",
+    "DW",
+    "Sky News",
+    "France 24",
+    "RFI",
+    "The Hindu",
+    "Guardian",
+    "Euronews",
+    "New York Times"
+   ],
+   "countries": [
+    "UK",
+    "US",
+    "Germany",
+    "France",
+    "India",
+    "EU"
+   ],
+   "count": 11,
+   "recent12": 8,
+   "newestHoursAgo": 4.5,
+   "keywords": [
+    "crim",
+    "lebanon",
+    "israel",
+    "committ",
+    "war",
+    "humanity"
+   ],
+   "entities": [
+    "israel",
+    "lebanon",
+    "hezbollah",
+    "march",
+    "lebanon the",
+    "tuesday"
+   ],
+   "soft": true,
+   "items": [
+    {
+     "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+     "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
+     "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-01T17:47:29.000Z"
+    },
+    {
+     "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+     "summary": "The U.N. human rights office says it has turned up \"reasonable grounds to believe\" that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon since March.",
+     "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+     "source": "NPR",
+     "published": "2026-12-01T10:38:36.000Z"
+    },
+    {
+     "title": "UN says it has 'reasonable grounds to believe' Israel committed war crimes in Lebanon",
+     "summary": "The U.N. human rights office says there are \"reasonable grounds to believe\" that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon since March.",
+     "url": "https://www.pbs.org/newshour/world/un-says-it-has-reasonable-grounds-to-believe-israel-committed-war-crimes-in-lebanon",
+     "source": "PBS NewsHour",
+     "published": "2026-12-01T18:45:38.000Z"
+    },
+    {
+     "title": "Israel might have committed war crimes in Lebanon — UN",
+     "summary": "The UN human rights office says it has \"reasonable grounds to believe\" Israel is guilty of war crimes in Lebanon. Israel's Foreign Ministry has called the report false and \"biased.\"",
+     "url": "https://www.dw.com/en/israel-might-have-committed-war-crimes-in-lebanon-un/a-80104722?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "published": "2026-12-01T11:58:00.000Z"
+    },
+    {
+     "title": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
+     "summary": "A United Nations report suggests that in Israel’s conflict with the militant group Hezbollah, both sides may have acted unlawfully. Israel denounced the claims against it.",
+     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
+     "source": "New York Times",
+     "published": "2026-12-01T14:33:04.000Z"
+    },
+    {
+     "title": "UN says Israel likely committed war crimes in Lebanon",
+     "summary": "The UN human rights office says it has turned up “reasonable grounds to believe” that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon since March. The findings in a new report also cite “indiscriminate and targeted attacks” by the militant group Hezbollah in northern Israel that could amount to war crimes. Israel said it rejected what it called the \"biased\" UN report.",
+     "url": "https://www.france24.com/en/video/20261201-un-says-israel-likely-committed-war-crimes-in-lebanon",
+     "source": "France 24",
+     "published": "2026-12-01T16:02:10.000Z"
+    },
+    {
+     "title": "UN accuses Israel of war crimes and possible crimes against humanity in Lebanon",
+     "summary": "The UN human rights office said on Tuesday it had \"reasonable grounds to believe\" that Israel committed war crimes in Lebanon, and that its conduct may also have amounted to crimes against humanity. Its new report covers the conflict since March, and also finds that Hezbollah carried out \"indiscriminate and targeted attacks\" on northern Israel.",
+     "url": "https://www.rfi.fr/en/international/20261201-un-accuses-israel-of-war-crimes-and-possible-crimes-against-humanity-in-lebanon",
+     "source": "RFI",
+     "published": "2026-12-01T17:23:47.000Z"
+    },
+    {
+     "title": "Israel 'committed war crimes' in Lebanon, UN report suggests",
+     "summary": "A UN investigation has found there are \"reasonable grounds to believe\" that Israel committed war crimes and crimes against humanity in Lebanon earlier this year.",
+     "url": "https://news.sky.com/story/israel-committed-war-crimes-in-lebanon-un-report-suggests-13618662",
+     "source": "Sky News",
+     "published": "2026-12-01T10:11:00.000Z"
+    },
+    {
+     "title": "UN says it believes Israel may have committed crimes against humanity in Lebanon",
+     "summary": "The findings in a new report also cite “indiscriminate and targeted attacks” by the militant group Hezbollah in northern Israel that could amount to war crimes",
+     "url": "https://www.thehindu.com/news/international/un-says-it-believes-israel-may-have-committed-crimes-against-humanity-in-lebanon/article71764813.ece",
+     "source": "The Hindu",
+     "published": "2026-12-01T13:54:24.000Z"
+    },
+    {
+     "title": "UN group accuses Israel of crimes against humanity in Lebanon",
+     "summary": "Human rights body cites forcible transfer and intentional killing of civilians, as it also accuses Hezbollah of war crimes The UN human rights body has said that it has “reasonable grounds” to believe Israel has committed crimes against humanity and war crimes in Lebanon since the beginning of the latest war in March 2026. In a report released on Tuesday, the UN Office of the High Commissioner for Human Rights (OHCHR) detailed the findings of its three-month assessment mission in Lebanon, covering the period between 2 March and 15 June – the latest full-blown conflict between Israel and Hezbol",
+     "url": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights",
+     "source": "Guardian",
+     "published": "2026-12-01T11:33:37.000Z"
+    },
+    {
+     "title": "UN accuses Israel of likely 'crimes against humanity' in Lebanon",
+     "summary": "Hezbollah drew Lebanon into the Middle East war in March with rocket fire at Israel, which responded with massive airstrikes and a ground invasion.",
+     "url": "https://www.euronews.com/2026/12/01/un-accuses-israel-of-likely-crimes-against-humanity-in-lebanon",
+     "source": "Euronews",
+     "published": "2026-12-01T10:27:37.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "score": 95.45,
+   "tier": "significant",
+   "sources": [
+    "NPR",
+    "France 24",
+    "Guardian",
+    "Financial Times"
+   ],
+   "countries": [
+    "US",
+    "France",
+    "UK"
+   ],
+   "count": 4,
+   "recent12": 4,
+   "newestHoursAgo": 0.2,
+   "keywords": [
+    "senate",
+    "schumer",
+    "leader",
+    "chuck",
+    "progressi",
+    "chri"
+   ],
+   "entities": [
+    "chris van hollen",
+    "schumer",
+    "chuck schumer",
+    "trump",
+    "democrats",
+    "senate",
+    "new york"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
+     "summary": "Sen. Chuck Schumer has more public support than Sen. Chris Van Hollen ahead of today's secret ballot vote. And, SCOTUS weighs a case on states' rights regarding decisions on semi-automatic weapons.",
+     "url": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
+     "source": "NPR",
+     "published": "2026-12-01T12:12:59.000Z"
+    },
+    {
+     "title": "Schumer promises ‘economic populism’ agenda as next US Senate leader",
+     "summary": "New York senator wins re-election after seeing off challenge from party’s progressive wing",
+     "url": "https://www.ft.com/content/d39bc5b5-da8e-4fad-9876-1d940b36f434?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-01T19:11:32.000Z"
+    },
+    {
+     "title": "Schumer re-elected Senate Democratic leader, vows to stand up to Trump",
+     "summary": "US Senator Chuck Schumer has secured another term as Senate Democratic leader, defeating progressive challenger Chris Van Hollen by 38 votes to 12. Following the Democrats’ sweeping midterm victories, Schumer pledged to confront Donald Trump while striking a pragmatic tone on working with the Republican president.",
+     "url": "https://www.france24.com/en/americas/20261201-schumer-re-elected-senate-democratic-leader-vows-to-stand-up-to-trump",
+     "source": "France 24",
+     "published": "2026-12-01T16:09:21.000Z"
+    },
+    {
+     "title": "‘A heavy responsibility’: Chuck Schumer vows to fight ‘dark cloud of Trump’ after winning Senate majority leader — live",
+     "summary": "Democratic senator from New York fends off challenge from progressive Chris Van Hollen to serve as majority leader for second time Democrats pick Schumer for Senate leader despite progressive challenge Sign up for the Breaking News US email As Chuck Schumer and Chris Van Hollen vie for the top position in the Senate, ahead of Democrats taking the majority in the new year, here’s a reminder of how the process unfolds today. A secret, closed-door election: Unlike the public Speaker of the House vote, where lawmakers cast ballots on the chamber floor, the Senate leadership contest takes place beh",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+     "source": "Guardian",
+     "published": "2026-12-01T23:04:43.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "score": 94,
+   "tier": "significant",
+   "sources": [
+    "PBS NewsHour",
+    "France 24",
+    "Euronews",
+    "The Hindu"
+   ],
+   "countries": [
+    "US",
+    "France",
+    "EU",
+    "India"
+   ],
+   "count": 7,
+   "recent12": 5,
+   "newestHoursAgo": 2.2,
+   "keywords": [
+    "estonia",
+    "border",
+    "sabotage",
+    "russia",
+    "clos",
+    "shut"
+   ],
+   "entities": [
+    "estonia",
+    "russia",
+    "december",
+    "moscow",
+    "europe",
+    "monday"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Estonia closes border with Russia after officials blame Moscow for acts of sabotage",
+     "summary": "Estonia has indefinitely closed its border with Russia following acts of sabotage targeting its defense industry.",
+     "url": "https://www.pbs.org/newshour/world/estonia-closes-border-with-russia-after-officials-blame-moscow-for-acts-of-sabotage",
+     "source": "PBS NewsHour",
+     "published": "2026-12-01T18:19:47.000Z"
+    },
+    {
+     "title": "'Like the Berlin Wall': Estonia closes its border with Russia amid sabotage fears",
+     "summary": "Estonia's border with Russia was closed Tuesday following acts of sabotage targeting the defence sector that the country's domestic intelligence service blamed on Russia, part of a wider campaign by Moscow across Europe.",
+     "url": "https://www.france24.com/en/video/20261201-like-the-berlin-wall-estonia-closes-its-border-with-russia-amid-sabotage-fears",
+     "source": "France 24",
+     "published": "2026-12-01T16:55:34.000Z"
+    },
+    {
+     "title": "Estonia shuts Russia border over Ukraine war, alleged sabotage",
+     "summary": "Estonia on Monday shut its border crossings with Russia for at least six months, citing national security reasons, closing one of the few land links between the EU and Russia during the Ukraine war. NATO and EU member Estonia is a staunch critic of Russia's Ukraine offensive, frequently accusing the Kremlin of waging a hybrid war against Europe. FRANCE 24's Eliza Herbert reports.",
+     "url": "https://www.france24.com/en/estonia-shuts-russia-border-over-ukraine-war-alleged-sabotage",
+     "source": "France 24",
+     "published": "2026-12-01T21:03:42.000Z"
+    },
+    {
+     "title": "Scenes from Estonia's border with Russia as all crossings shut down",
+     "summary": "Estonia has closed all five of its border crossing points with Russia indefinitely, citing suspected sabotage attacks targeting its defence industry. Travellers made their final crossings on Monday before the closures came into force on 1 December.",
+     "url": "https://www.euronews.com/2026/12/01/scenes-from-estonias-border-with-russia-as-all-crossings-shut-down",
+     "source": "Euronews",
+     "published": "2026-12-01T13:48:39.000Z"
+    },
+    {
+     "title": "Moment \"closed\" sign goes up as Estonia shuts border with Russia",
+     "summary": "Estonia closes all five border crossings with Russia over alleged sabotage attacks, leaving travellers concerned about losing access to relatives.",
+     "url": "https://www.euronews.com/video/2026/12/01/moment-closed-sign-goes-up-as-estonia-shuts-border-with-russia",
+     "source": "Euronews",
+     "published": "2026-12-01T08:01:47.000Z"
+    },
+    {
+     "title": "Hundreds of trucks stuck at Russian-Latvian border after Estonia closes crossing",
+     "summary": "Estonia has been among the few remaining overland links between Russia and the European Union after Finland shut its 1,340-kilometre border in December 2023.",
+     "url": "https://www.euronews.com/2026/12/01/hundreds-of-trucks-stuck-at-russian-latvian-border-after-estonia-closes-crossing",
+     "source": "Euronews",
+     "published": "2026-12-01T15:17:27.000Z"
+    },
+    {
+     "title": "Estonia to close border with Russia amid sabotage claims",
+     "summary": "A foiled arson attempt on a drone factory near the capital Tallinn in November prompted the country of 1.3 million people to order its border points with Russia shut from December 1",
+     "url": "https://www.thehindu.com/news/international/estonia-to-close-border-with-russia-amid-sabotage-claims/article71762504.ece",
+     "source": "The Hindu",
+     "published": "2026-11-30T18:17:03.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "score": 69.19,
+   "tier": "significant",
+   "sources": [
+    "Financial Times",
+    "Guardian",
+    "New York Times",
+    "Japan Times"
+   ],
+   "countries": [
+    "UK",
+    "US",
+    "Japan"
+   ],
+   "count": 4,
+   "recent12": 2,
+   "newestHoursAgo": 7.3,
+   "keywords": [
+    "modi",
+    "parliamen",
+    "india",
+    "vote",
+    "expand",
+    "redraw"
+   ],
+   "entities": [
+    "modi",
+    "india",
+    "parliament"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Modi wins vote to expand India’s parliament as opposition cries foul",
+     "summary": "Contentious plan to redraw constituency boundaries sparks fears of gerrymandering",
+     "url": "https://www.ft.com/content/53e8a407-447d-48aa-9bee-55e70f3f940f?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-01T15:59:31.000Z"
     },
     {
      "title": "Modi’s Plan to Supersize India’s Parliament Heads to a Vote",
      "summary": "India’s Parliament will consider expanding the lower house from 543 to 850 seats and guarantee one-third of them to women. Old rivalries and resentments are flaring.",
      "url": "https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html",
      "source": "New York Times",
-     "published": "2026-11-30T05:07:24.000Z"
+     "published": "2026-11-30T22:30:14.000Z"
     },
     {
-     "title": "India’s economy is good; I'm a big Modi fan: Trump",
-     "summary": "His remarks come weeks ahead of PM Modi's likely visit to the U.S. for the G20 Summit, on the sidelines of which he and Mr. Trump may meet to review the broader trajectory of bilateral ties and progress on the trade pact",
-     "url": "https://www.thehindu.com/news/national/indias-economy-is-good-im-a-big-modi-fan-trump/article71758897.ece",
+     "title": "India’s lower house passes divisive bill to increase number of MPs and redraw political map",
+     "summary": "Narendra Modi’s government narrowly wins vote at second attempt as several opposition parties switch sides India’s parliament has voted to pass a divisive bill that will expand the number of MPs by 50% and redraw electoral boundaries, after Narendra Modi’s government failed in a previous attempt to get delimitation approved over fears of gerrymandering. In a highly consequential victory for the Modi government, it narrowly won the vote to pass a package of three bills that will allow for a redrawing of India’s electoral map, after several opposition parties switched loyalties and gave their su",
+     "url": "https://www.theguardian.com/world/2026/dec/01/india-passes-bill-increase-number-mps-redraw-political-map-modi",
+     "source": "Guardian",
+     "published": "2026-12-01T13:26:17.000Z"
+    },
+    {
+     "title": "Modi pushes ahead with historic expansion of India’s parliament",
+     "summary": "Prime Minister Narendra Modi's government wants to overhaul Parliament to reflect the changes in the population, which is now about 1.4 billion.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/modi-expand-india-parliament/",
+     "source": "Japan Times",
+     "published": "2026-12-01T06:24:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "score": 65.39,
+   "tier": "significant",
+   "sources": [
+    "DW",
+    "New York Times",
+    "The Hindu"
+   ],
+   "countries": [
+    "Germany",
+    "US",
+    "India"
+   ],
+   "count": 3,
+   "recent12": 2,
+   "newestHoursAgo": 1.3,
+   "keywords": [
+    "pakistan",
+    "netflix",
+    "content",
+    "rivalry",
+    "india",
+    "pakistani"
+   ],
+   "entities": [
+    "india",
+    "pakistan",
+    "netflix",
+    "indian"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "How India-Pakistan rivalry now extends to streaming services",
+     "summary": "As India and Pakistan try and restrict access to each other's streaming content, audiences continue to seek out cross-border stories, exposing the limits of a cultural crackdown.",
+     "url": "https://www.dw.com/en/how-india-pakistan-rivalry-now-extends-to-streaming-services/a-80107562?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "published": "2026-12-01T14:12:00.000Z"
+    },
+    {
+     "title": "A Netflix Romance Is Caught in the Rivalry Between India and Pakistan",
+     "summary": "The Pakistani drama about love and intergenerational trauma is coming out on Dec. 4, but not in India. Pakistan asked Netflix for a retaliatory ban on Indian content.",
+     "url": "https://www.nytimes.com/2026/12/01/world/asia/netflix-pakistan-india.html",
+     "source": "New York Times",
+     "published": "2026-12-01T22:00:05.000Z"
+    },
+    {
+     "title": "Pakistan asks Netflix to block Indian content, citing curbs on Pakistani shows in India",
+     "summary": "​The Pakistan Telecommunication Authority also asked Netflix to explain its decisions ⁠on Pakistani content in India within three working days",
+     "url": "https://www.thehindu.com/entertainment/movies/pakistan-asks-netflix-to-block-indian-content-citing-curbs-on-pakistani-shows-in-india/article71764042.ece",
      "source": "The Hindu",
-     "published": "2026-11-29T23:30:30.000Z"
+     "published": "2026-12-01T06:09:47.000Z"
     }
    ]
   },
   {
    "rank": 12,
-   "score": 42.75,
-   "tier": "minor",
+   "score": 62.89,
+   "tier": "significant",
    "sources": [
-    "France 24",
-    "Africanews"
+    "BBC",
+    "New York Times",
+    "France 24"
    ],
    "countries": [
-    "France",
-    "Africa"
+    "UK",
+    "US",
+    "France"
    ],
-   "count": 5,
-   "recent12": 4,
-   "newestHoursAgo": 1,
+   "count": 3,
+   "recent12": 2,
+   "newestHoursAgo": 4.4,
    "keywords": [
-    "ebola",
-    "eastern",
-    "health",
-    "congo",
-    "death",
-    "top"
+    "duterte",
+    "icc",
+    "trial",
+    "philippin",
+    "rodrigo",
+    "plead"
    ],
    "entities": [
-    "ebola",
-    "congo",
-    "congolese",
-    "sunday",
-    "health",
-    "drc"
+    "philippines",
+    "icc",
+    "the hague",
+    "international criminal court"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Deaths in Congo’s Ebola outbreak reach 6,000",
-     "summary": "At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation, according to the latest government data posted Sunday. The data from Congo’s Ministry of Health showed that 12,254 people have contracted Ebola since the outbreak was declared in mid-May. At least 6,025 of those have died.",
-     "url": "https://www.france24.com/en/video/20261130-deaths-in-congo-s-ebola-outbreak-reach-6-000",
+     "title": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
+     "summary": "Former Philippines president Rodrigo Duterte pleaded not guilty at The Hague, in what is the most high-profile trial the International Criminal Court has seen.",
+     "url": "https://www.bbc.co.uk/news/videos/c6wy45jpp0gxo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-11-30T20:30:14.000Z"
+    },
+    {
+     "title": "Former President Duterte of Philippines Pleads Not Guilty at ICC Trial: What to Know",
+     "summary": "Rodrigo Duterte, the former president of the Philippines, is on trial at an international court for his brutal crackdown on drugs. But he remains popular at home.",
+     "url": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
+     "source": "New York Times",
+     "published": "2026-12-01T14:46:34.000Z"
+    },
+    {
+     "title": "'Court of last resort': ICC prosecution 'presents pretty compelling case' against Duterte",
+     "summary": "“What happened to our empathy?” For Lian Buan, Senior Investigative Reporter at Rappler and Southeast Asia researcher at Human Rights Watch, the proceedings against former Philippine president at the International Criminal Court are an opportunity for Filipinos to reflect on the values they hold. Joining France 24's François Picard from The Hague, Buan describes the prosecution's account of Duterte's war on drugs, from his years as mayor of Davao City to his presidency, as a “compelling narrative”.",
+     "url": "https://www.france24.com/en/tv-shows/spotlight/20261201-court-of-last-resort-icc-prosecution-presents-pretty-compelling-case-against-duterte",
      "source": "France 24",
-     "published": "2026-11-30T11:42:03.000Z"
-    },
-    {
-     "title": "Ebola deaths in DR Congo top 6,000: health authorities",
-     "summary": "There have been 12,254 cases recorded to date, including 6,025 deaths and 3,387 recoveries, according to the latest data from Congolese authorities",
-     "url": "http://www.africanews.com/2026/11/30/ebola-deaths-in-dr-congo-top-6000-health-authorities/",
-     "source": "Africanews",
-     "published": "2026-11-30T15:15:11.000Z"
-    },
-    {
-     "title": "Health centre in eastern DRC attacked as Ebola deaths top 6,000",
-     "summary": "A health clinic in the eastern Congolese city of Beni found itself on the frontline of the battle against Ebola on Sunday when an unidentified group attacked the building, throwing stones and attempting to set it on fire.",
-     "url": "http://www.africanews.com/2026/11/30/health-centre-in-eastern-drc-attacked-as-ebola-deaths-top-6000/",
-     "source": "Africanews",
-     "published": "2026-11-30T09:21:13.000Z"
-    },
-    {
-     "title": "UN peacekeepers patrol in eastern DRC amid increasing violence and Ebola",
-     "summary": "UN peacekeepers patrolled this weekend in the eastern Congolese city of Bunia amid escalating violence in the region and an increasingly complicated Ebola response effort.",
-     "url": "http://www.africanews.com/2026/11/30/un-peacekeepers-patrol-in-eastern-drc-amid-increasing-violence-and-ebola/",
-     "source": "Africanews",
-     "published": "2026-11-30T08:00:59.000Z"
-    },
-    {
-     "title": "“Baby Hema” survives Ebola after being born in treatment center",
-     "summary": "A two-week-old baby has survived Ebola in eastern Democratic Republic of Congo, after being born inside a treatment centre where his mother was receiving care.",
-     "url": "http://www.africanews.com/2026/11/29/baby-hema-survives-ebola-after-being-born-in-treatment-center/",
-     "source": "Africanews",
-     "published": "2026-11-29T16:45:27.000Z"
+     "published": "2026-12-01T18:55:54.000Z"
     }
    ]
   },
   {
    "rank": 13,
-   "score": 41.96,
-   "tier": "minor",
+   "score": 62.57,
+   "tier": "significant",
    "sources": [
     "BBC",
+    "RFI",
     "New York Times"
    ],
    "countries": [
     "UK",
+    "France",
     "US"
    ],
-   "count": 2,
+   "count": 3,
    "recent12": 1,
-   "newestHoursAgo": 1.8,
+   "newestHoursAgo": 3.9,
    "keywords": [
-    "freedom",
-    "pres",
-    "ukraine",
-    "russian",
-    "strik",
-    "critical"
+    "propagand",
+    "sentenc",
+    "french",
+    "role",
+    "mother",
+    "islamic"
    ],
    "entities": [
-    "russian"
+    "french",
+    "könig",
+    "syria",
+    "paris",
+    "islamic state"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
-     "summary": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
-     "url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
+     "title": "French mother sentenced to 16 years for role as IS propagandist",
+     "summary": "Émilie König admitted joining the armed group in Syria and her role in radicalising others at a trial in Paris.",
+     "url": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "published": "2026-11-30T14:28:39.000Z"
+     "published": "2026-12-01T11:16:35.000Z"
     },
     {
-     "title": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
-     "summary": "Kyiv will bar journalists from reporting details of Russian strikes against critical infrastructure.",
-     "url": "https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html",
+     "title": "French ISIS Propagandist Sentenced to 16 Years in Prison",
+     "summary": "Émilie König, who left France to join the Islamic State more than a decade ago, was found guilty of conspiring to prepare acts of terrorism.",
+     "url": "https://www.nytimes.com/2026/12/01/world/europe/france-emilie-konig-isis.html",
      "source": "New York Times",
-     "published": "2026-11-29T13:00:55.000Z"
+     "published": "2026-12-01T19:24:18.000Z"
+    },
+    {
+     "title": "French mother of five sentenced to 16 years for role in Islamic State propaganda",
+     "summary": "A French mother of five who became a propagandist for the Islamic State group in Syria was on Monday sentenced by a Paris court to 16 years in prison.",
+     "url": "https://www.rfi.fr/en/france/20261201-french-mother-of-five-sentenced-to-16-years-for-role-as-is-propagandist",
+     "source": "RFI",
+     "published": "2026-12-01T08:11:33.000Z"
     }
    ]
   },
   {
    "rank": 14,
-   "score": 38.02,
-   "tier": "minor",
+   "score": 54.28,
+   "tier": "significant",
    "sources": [
-    "NPR",
-    "Japan Times"
+    "PBS NewsHour",
+    "The Hindu",
+    "New York Times"
    ],
    "countries": [
     "US",
-    "Japan"
+    "India"
    ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 0.4,
+   "count": 3,
+   "recent12": 3,
+   "newestHoursAgo": 5.7,
    "keywords": [
-    "prabowo",
-    "indonesia",
-    "him",
-    "chief",
-    "office",
-    "police"
+    "iran",
+    "netanyahu",
+    "strik",
+    "get",
+    "official",
+    "fail"
    ],
    "entities": [
-    "prabowo",
-    "indonesia"
+    "netanyahu",
+    "iran"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
-     "summary": "In a televised speech, Prabowo claims police Gen. Listyo Sigit Prabowo and others sought to protect corrupt interests and prevent his administration from taking office.",
-     "url": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
-     "source": "NPR",
-     "published": "2026-11-30T15:52:50.000Z"
+     "title": "AP report: Netanyahu backed off from striking Iran after failing to get U.S. support, officials say",
+     "summary": "Israeli Prime Minister Benjamin Netanyahu sought permission from the U.S. to strike Iran this week but was discouraged from doing so by the Trump administration, officials from two Middle Eastern countries said Monday.",
+     "url": "https://www.pbs.org/newshour/world/ap-report-netanyahu-backed-off-from-striking-iran-after-failing-to-get-u-s-support-officials-say",
+     "source": "PBS NewsHour",
+     "published": "2026-12-01T17:32:12.000Z"
     },
     {
-     "title": "Indonesia’s Prabowo alleges former police chief tried to remove him from office and ‘kill’ him",
-     "summary": "Six have been arrested on treason charges related to demonstrations against the government and sought to remove him from office in 2024.",
-     "url": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/indonesia-prabowo-police-chief-assassination/",
-     "source": "Japan Times",
-     "published": "2026-11-30T06:04:00.000Z"
+     "title": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
+     "summary": "Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran. Gadi Eisenkot is trying to oust Mr. Netanyahu before he can.",
+     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
+     "source": "New York Times",
+     "published": "2026-12-01T16:59:22.000Z"
+    },
+    {
+     "title": "Netanyahu backed off from striking Iran after failing to get U.S. support, officials say",
+     "summary": "The security official said that Netanyahu has spent weeks seeking a green light from Donald Trump to attack Iran, while U.S. allies in the region have engaged in round-the-clock diplomacy to prevent it",
+     "url": "https://www.thehindu.com/news/international/netanyahu-backed-off-from-striking-iran-after-failing-to-get-us-support-officials-say/article71766397.ece",
+     "source": "The Hindu",
+     "published": "2026-12-01T16:22:54.000Z"
     }
    ]
   },
   {
    "rank": 15,
-   "score": 37.75,
+   "score": 42.19,
    "tier": "minor",
    "sources": [
-    "BBC",
-    "Guardian"
+    "PBS NewsHour",
+    "France 24"
    ],
    "countries": [
-    "UK"
+    "US",
+    "France"
    ],
-   "count": 2,
+   "count": 3,
    "recent12": 2,
-   "newestHoursAgo": 0.4,
+   "newestHoursAgo": 1.1,
    "keywords": [
-    "mexico",
-    "pregnant",
-    "vehicle",
-    "rebecca",
-    "taylor",
-    "prenatal"
+    "nvidia",
+    "whether",
+    "chip",
+    "aware",
+    "accountab",
+    "espionage"
    ],
-   "entities": [],
+   "entities": [
+    "nvidia",
+    "china",
+    "whether",
+    "speaking",
+    "france",
+    "sharon gaffney",
+    "sunny cheung",
+    "fellow"
+   ],
    "soft": false,
    "items": [
     {
-     "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
-     "summary": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
-     "url": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-11-30T12:15:33.000Z"
+     "title": "How the Nvidia scandal heightens scrutiny of Chinese access to American chip technology",
+     "summary": "The scandal surrounding Nvidia CEO Jensen Huang is stirring debate over whether the U.S. is doing enough to keep advanced American-made microchips from going to China, its rival in the race to dominate artificial intelligence.",
+     "url": "https://www.pbs.org/newshour/world/how-the-nvidia-scandal-heightens-scrutiny-of-chinese-access-to-american-chip-technology",
+     "source": "PBS NewsHour",
+     "published": "2026-11-30T22:15:28.000Z"
     },
     {
-     "title": "Pregnant New Mexico prisoner escaped custody and spent four days on the run before capture",
-     "summary": "Authorities say Rebecca Taylor, 26, was incarcerated and stole prison transport vehicle after a prenatal appointment A New Mexico woman who is pregnant and incarcerated stole a prison transport vehicle during a stop at a fast-food eatery after a prenatal appointment and spent four days on the run before being captured on Sunday evening, according to authorities. Rebecca Taylor, 26, was at the center of the unusual jailbreak reported by New Mexico’s corrections department. The agency said she was in a Dodge Journey transport vehicle on her way back to the Western New Mexico correctional facilit",
-     "url": "https://www.theguardian.com/us-news/2026/nov/30/new-mexico-prison-escape",
-     "source": "Guardian",
-     "published": "2026-11-30T15:54:15.000Z"
+     "title": "China espionage: \"Whether or not Nvidia was aware, it should be held accountable\", expert says",
+     "summary": "Speaking with FRANCE 24's Sharon Gaffney, Sunny Cheung, Fellow at the Wilson Centre, says that \"Nvidia chips eventually, through Megaspeed, have been shipped to China\", stressing that \"whether or not Nvidia is informed, is aware, it should be held accountable\". Following reports that Nvidia chips have been used on Russian drones to target Ukrainian civilians, he says that tech companies must ensure that \"along the supply chain from upstream to downstream to the end user and customer there will be proper use and no malicious application of their own technology\".",
+     "url": "https://www.france24.com/en/tv-shows/a-propos/20261201-china-espionage-whether-not-nvidia-was-aware-it-must-be-held-accountable-expert-says",
+     "source": "France 24",
+     "published": "2026-12-01T22:11:15.000Z"
+    },
+    {
+     "title": "China espionage: \"Whether or not Nvidia was aware, it should be held accountable\", expert says",
+     "summary": "Speaking with FRANCE 24's Sharon Gaffney, Sunny Cheung, Fellow at the Wilson Centre, says that \"Nvidia chips eventually, through Megaspeed, have been shipped to China\", stressing that \"whether or not Nvidia is informed, is aware, it should be held accountable\". Following reports that Nvidia chips have been used on Russian drones to target Ukrainian civilians, he says that tech companies must ensure that \"along the supply chain from upstream to downstream to the end user and customer there will be proper use and no malicious application of their own technology\".",
+     "url": "https://www.france24.com/en/china-espionage-whether-not-nvidia-was-aware-it-must-be-held-accountable-expert-says",
+     "source": "France 24",
+     "published": "2026-12-01T22:09:56.000Z"
     }
    ]
   },
   {
    "rank": 16,
-   "score": 37.59,
+   "score": 38.3,
    "tier": "minor",
    "sources": [
-    "DW",
-    "The Hindu"
+    "France 24",
+    "Guardian"
    ],
    "countries": [
-    "Germany",
-    "India"
+    "France",
+    "UK"
    ],
    "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 1,
+   "recent12": 2,
+   "newestHoursAgo": 0.2,
    "keywords": [
-    "hasina",
-    "banglades",
-    "sheikh",
-    "exil",
-    "kick",
-    "boot"
+    "californi",
+    "flood",
+    "storm",
+    "rescu",
+    "prompt",
+    "southern"
    ],
    "entities": [
-    "bangladesh"
+    "california"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Will exiled Sheikh Hasina return to Bangladesh in December?",
-     "summary": "Hasina has said she plans to return to Bangladesh, despite being sentenced to death and Dhaka insisting that the ousted prime minister be extradited to face justice. Political violence has spiked amid the standoff.",
-     "url": "https://www.dw.com/en/will-exiled-sheikh-hasina-return-to-bangladesh-in-december/a-80098599?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-11-30T15:17:00.000Z"
+     "title": "California storm prompts emergency rescues as flooding intensifies",
+     "summary": "A powerful storm battered Southern California on Tuesday, triggering flash floods and landslides, stranding motorists and leaving one person missing and presumed dead. Millions were under flood warnings as torrential rain inundated roads across the Los Angeles region. Emergency crews used helicopters, boats and ladders to rescue people trapped by floodwaters.",
+     "url": "https://www.france24.com/en/americas/20261201-california-storm-prompts-emergency-rescues-flooding-intensifies",
+     "source": "France 24",
+     "published": "2026-12-01T23:01:31.000Z"
     },
     {
-     "title": "Bangladeshis would have suffered ‘kicks from Pakistani military boots’ without independence: Hasina",
-     "summary": "Sheikh Hasina’s comments coincided with fresh violence in Bangladesh that led to two deaths",
-     "url": "https://www.thehindu.com/news/international/bangladeshis-would-have-suffered-kicks-from-pakistani-military-boots-without-independence-hasina/article71758464.ece",
-     "source": "The Hindu",
-     "published": "2026-11-29T17:10:29.000Z"
+     "title": "One person presumed dead in Ventura county as storm causes flooding and prompts rescues throughout southern California – live",
+     "summary": "Parts of southern California already seeing at least one inch of rain an hour as US weather agencies continue to warn of dangerous flash flooding Powerful storm threatens ‘significant flooding’ across southern California The Los Angeles Unified Schools district said in a statement on Monday that that its schools would remain open today, but that “out of an abundance of caution, the District will temporarily relocate” four schools. “These proactive measures are intended to ensure safety while minimizing disruptions to instruction and essential services” they said. Universal Studios Hollywood an",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
+     "source": "Guardian",
+     "published": "2026-12-01T23:04:45.000Z"
     }
    ]
   },
   {
    "rank": 17,
-   "score": 36.47,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "France 24"
-   ],
-   "countries": [
-    "UK",
-    "France"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 4.7,
-   "keywords": [
-    "migrant",
-    "crete",
-    "arrive",
-    "boat",
-    "greek",
-    "rescu"
-   ],
-   "entities": [
-    "crete",
-    "greek"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-     "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
-     "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-11-29T17:36:28.000Z"
-    },
-    {
-     "title": "More ⁠than 1,700 migrants rescued or arrive ⁠on Crete",
-     "summary": "Greece said on Sunday that the past 48 hours have been \"the most difficult\" of the year for migrant ​arrivals after ‌more than 1,000 people were rescued from boats off Crete and hundreds more reached the ⁠island over the weekend. Authorities rescued about 245 people aboard four boats on Sunday, the Greek coast guard said.",
-     "url": "https://www.france24.com/en/video/20261130-more-than-1-700-migrants-rescued-or-arrive-on-crete",
-     "source": "France 24",
-     "published": "2026-11-30T11:35:51.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 18,
-   "score": 36.37,
-   "tier": "minor",
+   "score": 37.56,
+   "tier": "significant",
    "sources": [
     "New York Times",
+    "Euronews",
     "The Hindu"
    ],
    "countries": [
     "US",
+    "EU",
     "India"
    ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 2,
+   "count": 4,
+   "recent12": 0,
+   "newestHoursAgo": 15.2,
    "keywords": [
-    "gaza",
-    "peace",
     "board",
-    "approv",
-    "pilot",
-    "stabilisa"
+    "peace",
+    "gaza",
+    "trump",
+    "plan",
+    "conven"
    ],
    "entities": [
     "gaza",
-    "israel"
+    "trump",
+    "board",
+    "peace"
    ],
    "soft": false,
    "items": [
@@ -1286,20 +1323,737 @@
      "summary": "President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce.",
      "url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
      "source": "New York Times",
-     "published": "2026-11-30T14:17:37.000Z"
+     "published": "2026-11-30T23:28:16.000Z"
     },
     {
-     "title": "Israel approves ‘pilot’ deployment of international stabilisation force in Gaza",
-     "summary": "Israel, ‌it said, ​would continue to work with ⁠the U.S. and President Donald ‌Trump’s Board of Peace on all matters related to Gaza",
-     "url": "https://www.thehindu.com/news/international/israel-approves-pilot-deployment-of-international-stabilisation-force-in-gaza/article71758721.ece",
+     "title": "Trump 'committed' to Gaza peace plan after Board of Peace talks",
+     "summary": "Moroccan and Ugandan troops will lead the first deployment of a multinational force tasked with disarming Hamas.",
+     "url": "https://www.euronews.com/2026/12/01/trump-committed-to-gaza-peace-plan-after-board-of-peace-talks",
+     "source": "Euronews",
+     "published": "2026-12-01T08:03:23.000Z"
+    },
+    {
+     "title": "U.S. President Donald Trump meets ‘Board of Peace’ on Gaza plan",
+     "summary": "Trump met son-in-law Jared Kushner, roving envoy Steve Witkoff, former British premier Tony Blair and Bulgarian diplomat Nickolay Mladenov, who serves as the board’s high representative for Gaza",
+     "url": "https://www.thehindu.com/news/international/us-president-donald-trump-meets-board-of-peace-on-gaza-plan/article71763616.ece",
      "source": "The Hindu",
-     "published": "2026-11-29T21:10:13.000Z"
+     "published": "2026-12-01T02:48:36.000Z"
+    },
+    {
+     "title": "Trump's Board of Peace proposes $2.45 billion blueprint to begin Gaza reconstruction",
+     "summary": "At a meeting of the group’s board in New York on the sidelines of the UN General Assembly, the governors unveiled a 66-project blueprint to get things started while acknowledging enormous hurdles that must still be overcome",
+     "url": "https://www.thehindu.com/news/international/trumps-board-of-peace-proposes-245-billion-blueprint-to-begin-gaza-reconstruction/article71501269.ece",
+     "source": "The Hindu",
+     "published": "2026-12-01T02:48:54.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "score": 37.14,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 3.9,
+   "keywords": [
+    "capsiz",
+    "mauritani",
+    "migrant",
+    "boat",
+    "die",
+    "migration"
+   ],
+   "entities": [
+    "mauritania"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+     "summary": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands.",
+     "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-01T17:24:49.000Z"
+    },
+    {
+     "title": "Boat carrying migrants capsizes off Mauritania, with at least 50 dead and dozens missing",
+     "summary": "Irregular migration from Senegal has surged in recent months as the country faces an economic crisis, high youth unemployment and dwindling fishing stocks.",
+     "url": "https://www.thehindu.com/news/international/boat-carrying-migrants-capsizes-off-mauritania-many-dead-and-dozens-missing/article71766731.ece",
+     "source": "The Hindu",
+     "published": "2026-12-01T19:24:47.000Z"
     }
    ]
   },
   {
    "rank": 19,
-   "score": 36.34,
+   "score": 34.84,
+   "tier": "minor",
+   "sources": [
+    "Guardian",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 0.4,
+   "keywords": [
+    "storm",
+    "angel",
+    "lo",
+    "flood",
+    "life-thre",
+    "potent"
+   ],
+   "entities": [
+    "los angeles"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Storm battering Los Angeles threatens tens of thousands of unhoused people",
+     "summary": "Advocates urge county to do more to protect the 49,000 people live in tents and encampments amid storm hazards The powerful winter storm battering Los Angeles has threatened tens of thousands of unhoused people living outdoors, with advocates urging officials to do more to get people off the streets and into shelters. Karen Bass, the city’s mayor, advised residents to stay at home due to the heavy rains, strong winds and risks of dangerous flooding. But across Los Angeles county, an estimated 49,000 homeless people live outdoors in tents, encampments, makeshift structures and vehicles, and adv",
+     "url": "https://www.theguardian.com/us-news/2026/dec/01/los-angeles-storm-california-unhoused",
+     "source": "Guardian",
+     "published": "2026-12-01T22:54:36.000Z"
+    },
+    {
+     "title": "Los Angeles faces ‘life-threatening’ flooding as potent storm brews",
+     "summary": "The intense storms are building against the backdrop of an exceptionally strong El Nino climate pattern, along with a marine heatwave and human-caused climate change",
+     "url": "https://www.thehindu.com/news/international/los-angeles-faces-life-threatening-flooding-as-potent-storm-brews/article71763583.ece",
+     "source": "The Hindu",
+     "published": "2026-12-01T01:50:07.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "score": 34.45,
+   "tier": "minor",
+   "sources": [
+    "New York Times",
+    "The Hindu"
+   ],
+   "countries": [
+    "US",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 3.6,
+   "keywords": [
+    "netanyahu",
+    "vote",
+    "pois",
+    "israel",
+    "certifi",
+    "fraud"
+   ],
+   "entities": [
+    "israel",
+    "prime minister benjamin netanyahu"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+     "summary": "Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.",
+     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+     "source": "New York Times",
+     "published": "2026-12-01T19:38:42.000Z"
+    },
+    {
+     "title": "Israel’s President accepts certified election results in a blow to Netanyahu’s claim of vote fraud",
+     "summary": "Herzog's acceptance of the results as valid dealt a blow to Prime Minister Benjamin Netanyahu's effort to discredit the vote in which his religious-nationalist bloc lost its majority in the Israeli parliament, or Knesset",
+     "url": "https://www.thehindu.com/news/international/israels-president-accepts-certified-election-results-in-a-blow-to-netanyahus-claim-of-vote-fraud/article71666124.ece",
+     "source": "The Hindu",
+     "published": "2026-12-01T01:28:26.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "score": 33.09,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 6.3,
+   "keywords": [
+    "anthropic",
+    "online",
+    "encryptio",
+    "system",
+    "security",
+    "flaw"
+   ],
+   "entities": [
+    "anthropic"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Anthropic says it has found potential flaws in encryption technology",
+     "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-01T08:40:34.000Z"
+    },
+    {
+     "title": "Anthropic says no immediate threat to online security",
+     "summary": "The findings come as global unease mounts over how well leading labs can control increasingly autonomous systems and how quantum computers may be able to crack cryptography systems that have long protected sensitive user data",
+     "url": "https://www.thehindu.com/sci-tech/technology/anthropic-says-no-immediate-threat-to-online-security/article71766539.ece",
+     "source": "The Hindu",
+     "published": "2026-12-01T17:01:44.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 22,
+   "score": 33,
+   "tier": "minor",
+   "sources": [
+    "Financial Times",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 6.1,
+   "keywords": [
+    "carrier",
+    "air",
+    "india",
+    "inject",
+    "ail",
+    "owner"
+   ],
+   "entities": [
+    "air india"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Air India’s owners to inject $3.5bn into ailing carrier",
+     "summary": "Tata Sons and Singapore Airlines to support turnaround effort under new chief executive",
+     "url": "https://www.ft.com/content/5f4fcf2c-36b6-48ac-9caf-b67271cc15f2?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-01T17:13:10.000Z"
+    },
+    {
+     "title": "Taiwanese carrier launches direct flights to New Delhi",
+     "summary": "Air link was suspended since 2020 following the pandemic; passengers arriving in India can connect to other services through Air India, a fellow Star Alliance member",
+     "url": "https://www.thehindu.com/news/international/india-taiwan-resume-direct-flights-after-six-years/article71765235.ece",
+     "source": "The Hindu",
+     "published": "2026-12-01T16:28:09.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 23,
+   "score": 30.29,
+   "tier": "minor",
+   "sources": [
+    "France 24",
+    "Guardian"
+   ],
+   "countries": [
+    "France",
+    "UK"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 7.2,
+   "keywords": [
+    "yemeni",
+    "houthi",
+    "soldier",
+    "saudi",
+    "border",
+    "missile"
+   ],
+   "entities": [
+    "houthi",
+    "yemeni",
+    "saudi",
+    "saudi arabia"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Houthi rebels kill 60 Yemeni soldiers in missile attack near Saudi border",
+     "summary": "At least 60 Yemeni soldiers were killed and more than 150 wounded in a Houthi missile attack near Saudi Arabia’s southern border, according to Yemeni military sources. The strike marks a major escalation in the renewed conflict between the Iran-backed Houthis and Aden's Saudi-supported government, following the collapse of a fragile truce.",
+     "url": "https://www.france24.com/en/middle-east/20261201-houthi-rebels-kill-60-yemeni-soldiers-in-missile-attack-near-saudi-border",
+     "source": "France 24",
+     "published": "2026-12-01T16:02:10.000Z"
+    },
+    {
+     "title": "Houthi strike on Saudi Arabia reportedly kills 60 Yemeni soldiers",
+     "summary": "Another 150 soldiers reported to be injured in attack across border on soil of Yemen’s main sponsor An overnight Houthi missile attack across the Saudi border has reportedly killed 60 Yemeni soldiers and injured another 150 in what, if confirmed, would be a grievous blow to the Yemeni government on the soil of its main sponsor and security partner. The death toll was given by three Yemeni military sources to the news agency Agence France-Presse and was not immediately confirmed by either Saudi Arabia or the Yemeni government. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers",
+     "source": "Guardian",
+     "published": "2026-12-01T12:40:28.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 24,
+   "score": 29.63,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "Guardian"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 7.7,
+   "keywords": [
+    "govern",
+    "all",
+    "vow",
+    "vote-winn",
+    "cl",
+    "vox"
+   ],
+   "entities": [
+    "spain",
+    "sunday",
+    "vox"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
+     "summary": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.",
+     "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-01T15:36:57.000Z"
+    },
+    {
+     "title": "Feijóo omits mention of Vox as he vows to govern for all Spaniards",
+     "summary": "People’s party leader makes no reference to potential coalition partners in speech while promising to end ‘lies and incompetence’ Alberto Núñez Feijóo, whose conservative People’s party (PP) finished first in Sunday’s snap general election but fell short of an absolute majority, has vowed to govern for all Spaniards and to eradicate “corruption, lies and incompetence”, as he seeks to become Spain’s next prime minister. Although Feijóo will need the support of the far-right, anti-immigrant Vox party to govern, he pointedly made no mention of his potential coalition partners in a speech to senio",
+     "url": "https://www.theguardian.com/world/2026/dec/01/feijoo-speech-spain-election-peoples-party-vox",
+     "source": "Guardian",
+     "published": "2026-12-01T14:26:36.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 25,
+   "score": 28.16,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "Japan Times"
+   ],
+   "countries": [
+    "UK",
+    "Japan"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 9.7,
+   "keywords": [
+    "bill",
+    "parliamen",
+    "house",
+    "pass",
+    "lower",
+    "hurdle"
+   ],
+   "entities": [],
+   "soft": false,
+   "items": [
+    {
+     "title": "Modi government's bills to expand parliament clear first hurdle",
+     "summary": "The bills have been passed in the parliament's lower House and will go to the upper House for approval.",
+     "url": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-01T13:35:54.000Z"
+    },
+    {
+     "title": "Japan’s key parliamentary seat reduction bill passes Lower House",
+     "summary": "The bill now heads to the upper chamber for deliberations, where it faces a tight schedule and competing legislative priorities.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/01/japan/politics/seat-cut-bill-passes-lower-house/",
+     "source": "Japan Times",
+     "published": "2026-12-01T07:45:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 26,
+   "score": 27.98,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "Guardian"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 9.4,
+   "keywords": [
+    "ford",
+    "productio",
+    "car",
+    "germany",
+    "cologne",
+    "end"
+   ],
+   "entities": [
+    "ford",
+    "germany",
+    "cologne"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Ford to end car production in Germany after more than 100 years",
+     "summary": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
+     "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-01T13:54:09.000Z"
+    },
+    {
+     "title": "Ford to end car production in Germany after nearly a century",
+     "summary": "US carmaker to shut Cologne plant with loss of 2,300 jobs amid Chinese competition and slowing EV transition Ford is to end a 100-year history of producing cars in Germany with the closure of its Cologne plan that used to produce the Ford Fiesta. The US carmaker had cut back production last year, citing weak demand for the electric Capri and the Ford Explorer SUV, but announced on Tuesday that it was closing the Cologne Niehl plant altogether in mid-2028, with the loss of 2,300 jobs. Continue reading...",
+     "url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
+     "source": "Guardian",
+     "published": "2026-12-01T12:52:57.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 27,
+   "score": 26.96,
+   "tier": "minor",
+   "sources": [
+    "Euronews",
+    "The Hindu"
+   ],
+   "countries": [
+    "EU",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 8.1,
+   "keywords": [
+    "gaza",
+    "qatar",
+    "us-iran",
+    "negotiati",
+    "peacekeep",
+    "enter"
+   ],
+   "entities": [
+    "gaza",
+    "israel",
+    "hamas"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Qatar working on reviving the US-Iran peace negotiations",
+     "summary": "While trying to revive the US-Iran negotiations,Qatar is calling for more humanitarian aid and reconstruction in Gaza, where more than a million people face winter in tents. Israel accuses Hamas of obstructing relief and says rebuilding cannot begin until the group disarms and Gaza is demilitarised.",
+     "url": "https://www.euronews.com/2026/12/01/qatar-working-on-reviving-the-us-iran-peace-negotiations",
+     "source": "Euronews",
+     "published": "2026-12-01T15:13:02.000Z"
+    },
+    {
+     "title": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say",
+     "summary": "After Israel’s announcement on November 29, Hamas spokesperson Hazem Qassem said the ISF decision should not distract from Israel’s other obligations under the 2025 deal, including holding to a genuine ceasefire",
+     "url": "https://www.thehindu.com/news/international/foreign-peacekeepers-expected-to-enter-gaza-as-soon-as-january-sources-say/article71762525.ece",
+     "source": "The Hindu",
+     "published": "2026-11-30T18:22:18.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 28,
+   "score": 26.94,
+   "tier": "minor",
+   "sources": [
+    "Euronews",
+    "Africanews"
+   ],
+   "countries": [
+    "EU",
+    "Africa"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 7.9,
+   "keywords": [
+    "tourist",
+    "hippo",
+    "south",
+    "russian",
+    "kill",
+    "hippopota"
+   ],
+   "entities": [
+    "russian",
+    "lucia"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Hippo kills Russian tourist in South Africa's wildlife reserve",
+     "summary": "A 42-year-old Russian tourist has been killed in a hippopotamus attack while walking back to her accommodation in South Africa's KwaZulu-Natal province. The woman, a doctor, was with her husband when the animal attacked late on Saturday near the coastal town of St Lucia.",
+     "url": "https://www.euronews.com/2026/12/01/hippo-kills-russian-tourist-in-south-africas-wildlife-reserve",
+     "source": "Euronews",
+     "published": "2026-12-01T15:25:04.000Z"
+    },
+    {
+     "title": "South African police open probe after hippo kills Russian tourist",
+     "summary": "South African authorities are investigating the death of a Russian tourist who was reportedly killed by a hippopotamus in the seaside town of St Lucia, police said on Tuesday.",
+     "url": "http://www.africanews.com/2026/12/01/south-african-police-open-probe-after-hippo-kills-russian-tourist/",
+     "source": "Africanews",
+     "published": "2026-12-01T15:02:15.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 29,
+   "score": 25.7,
+   "tier": "significant",
+   "sources": [
+    "PBS NewsHour",
+    "Guardian",
+    "The Hindu"
+   ],
+   "countries": [
+    "US",
+    "UK",
+    "India"
+   ],
+   "count": 3,
+   "recent12": 0,
+   "newestHoursAgo": 25.9,
+   "keywords": [
+    "compani",
+    "risk",
+    "issu",
+    "administr",
+    "warn",
+    "china"
+   ],
+   "entities": [
+    "trump",
+    "china the",
+    "beijing",
+    "american",
+    "china",
+    "nvidia"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Trump administration issues new warning to U.S. companies about risks in China",
+     "summary": "The U.S. says recent moves by Beijing have led to a deteriorating business environment that makes it increasingly risky for companies to comply with American laws and may cause them to rethink their relationships there.",
+     "url": "https://www.pbs.org/newshour/politics/trump-administration-issues-new-warning-to-u-s-companies-about-risks-in-china",
+     "source": "PBS NewsHour",
+     "published": "2026-11-30T21:07:46.000Z"
+    },
+    {
+     "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
+     "summary": "Government warns of ‘elevated risks’ and says all companies doing business in China ‘should be concerned’ The United States on Monday issued a dire new warning to American companies operating in China, saying that recent moves by Beijing have led to a deteriorating business environment that makes it increasingly risky for firms to comply with US laws and may cause them to rethink their relationships there. In a joint notice issued by the state department and the homeland security department, along with the US trade representative, the Trump administration said American and other foreign compan",
+     "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+     "source": "Guardian",
+     "published": "2026-11-30T21:23:57.000Z"
+    },
+    {
+     "title": "Trump administration issues new warning to U.S. companies about risks in China",
+     "summary": "The notice comes as the outcry over chipmaker Nvidia and its CEO, Jensen Huang, has reached fever pitch in Washington but also just weeks after President Donald Trump visited China and boasted of his close ties with Chinese leader Xi Jinping",
+     "url": "https://www.thehindu.com/news/international/trump-administration-issues-new-warning-to-us-companies-about-risks-in-china/article71762744.ece",
+     "source": "The Hindu",
+     "published": "2026-11-30T21:19:07.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 30,
+   "score": 24.52,
+   "tier": "minor",
+   "sources": [
+    "PBS NewsHour",
+    "New York Times"
+   ],
+   "countries": [
+    "US"
+   ],
+   "count": 4,
+   "recent12": 0,
+   "newestHoursAgo": 14.8,
+   "keywords": [
+    "spain",
+    "far-right",
+    "right",
+    "far",
+    "reflect",
+    "election"
+   ],
+   "entities": [
+    "spain",
+    "europe",
+    "prime minister pedro sánchez"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Spain's election results reflect Europe's growing shift to the right",
+     "summary": "Spain has become the latest European country to swing to the right, as voters ousted one of the continent's most prominent left-wing leaders. The defeat of Prime Minister Pedro Sánchez has set the stage for far-right nationalists to enter the country's government for the first time since Spain emerged from dictatorship half a century ago. Romilly Weeks of ITV reports.",
+     "url": "https://www.pbs.org/newshour/show/spains-election-results-reflect-europes-growing-shift-to-the-right",
+     "source": "PBS NewsHour",
+     "published": "2026-11-30T23:55:43.000Z"
+    },
+    {
+     "title": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
+     "summary": "Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.",
+     "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
+     "source": "New York Times",
+     "published": "2026-12-01T02:55:10.000Z"
+    },
+    {
+     "title": "Far-right leaders across Europe cheer results of Spain's election and look ahead to 2027 elections",
+     "summary": "The Vox party expanded its appeal from the fringe to the mainstream, and Spanish voters brought the far-right party to the brink of power, more than 50 years after the death of dictator Francisco Franco.",
+     "url": "https://www.pbs.org/newshour/world/far-right-leaders-across-europe-cheer-results-of-spains-election-and-look-ahead-to-2027-elections",
+     "source": "PBS NewsHour",
+     "published": "2026-11-30T21:24:31.000Z"
+    },
+    {
+     "title": "The Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?",
+     "summary": "Vox, a far-right party, is riding higher than any nationalist force since the end of Spain’s dictatorship, but the extent of its influence has yet to be decided.",
+     "url": "https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html",
+     "source": "New York Times",
+     "published": "2026-12-01T08:28:58.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 31,
+   "score": 24.3,
+   "tier": "minor",
+   "sources": [
+    "PBS NewsHour",
+    "Euronews"
+   ],
+   "countries": [
+    "US",
+    "EU"
+   ],
+   "count": 2,
+   "recent12": 0,
+   "newestHoursAgo": 12.9,
+   "keywords": [
+    "aquatic",
+    "carney",
+    "shameful",
+    "athlete",
+    "canada",
+    "blast"
+   ],
+   "entities": [
+    "carney",
+    "world aquatics",
+    "canada",
+    "russian"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Carney blasts 'shameful' World Aquatics move to strip Canada of events over Russian athlete ban",
+     "summary": "Carney defends his government's refusal to allow Russian athletes to compete in Canada under their national flag while Russia's war in Ukraine continues.",
+     "url": "https://www.pbs.org/newshour/world/carney-blasts-shameful-world-aquatics-move-to-strip-canada-of-events-over-russian-athlete-ban",
+     "source": "PBS NewsHour",
+     "published": "2026-11-30T22:30:24.000Z"
+    },
+    {
+     "title": "Carney blasts 'shameful' World Aquatics' move to strip Canada of events over Russian athlete ban",
+     "summary": "World Aquatics said its decision followed extensive discussions over Canada’s restrictions. It said it remained committed to international competition “free from political intervention.”",
+     "url": "https://www.euronews.com/2026/12/01/carney-blasts-shameful-world-aquatics-move-to-strip-canada-of-events-over-russian-athlete-",
+     "source": "Euronews",
+     "published": "2026-12-01T10:21:10.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 32,
+   "score": 23.67,
+   "tier": "minor",
+   "sources": [
+    "DW",
+    "RFI"
+   ],
+   "countries": [
+    "Germany",
+    "France"
+   ],
+   "count": 2,
+   "recent12": 0,
+   "newestHoursAgo": 15.2,
+   "keywords": [
+    "macron",
+    "interfere",
+    "pen",
+    "election",
+    "france",
+    "trump"
+   ],
+   "entities": [
+    "france",
+    "macron",
+    "trump",
+    "marine",
+    "pen"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "France's Macron warns US President Trump not to interfere in election",
+     "summary": "Emmanuel Macron has said the US president should not get involved in campaigning for April presidential elections. Trump has previously praised far-right candidate Marine Le Pen.",
+     "url": "https://www.dw.com/en/france-s-macron-warns-us-president-trump-not-to-interfere-in-election/a-80102781?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "published": "2026-12-01T08:06:00.000Z"
+    },
+    {
+     "title": "Macron warns Trump against meddling in France's election as Le Pen leads polls",
+     "summary": "French President Emmanuel Macron said on Monday that United States President Donald Trump should not \"interfere\" in France's presidential election. Trump has been a vocal admirer of Marine Le Pen, the far-right candidate who is the current frontrunner in the race.",
+     "url": "https://www.rfi.fr/en/france/20261201-macron-warns-trump-against-meddling-in-france-s-election-as-le-pen-leads-polls",
+     "source": "RFI",
+     "published": "2026-12-01T00:33:34.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 33,
+   "score": 22,
    "tier": "minor",
    "sources": [
     "New York Times",
@@ -1309,560 +2063,130 @@
     "US",
     "Africa"
    ],
-   "count": 3,
-   "recent12": 1,
-   "newestHoursAgo": 1.8,
+   "count": 2,
+   "recent12": 0,
+   "newestHoursAgo": 14.4,
    "keywords": [
-    "sanchez",
-    "pedro",
-    "spain",
-    "conservat",
-    "re-electi",
-    "los"
+    "appeal",
+    "sarkozy",
+    "financ",
+    "graft",
+    "libyan",
+    "muammar"
    ],
    "entities": [
-    "spain",
-    "sunday",
-    "prime minister pedro sánchez"
+    "nicolas sarkozy",
+    "libyan"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Pedro Sánchez Loses Re-election in Spain to Conservatives",
-     "summary": "The loss by Prime Minister Pedro Sánchez on Sunday may let far-right politicians into the Spanish government for the first time in decades.",
-     "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
+     "title": "Former President of France Loses Appeal in Graft Case",
+     "summary": "Lawyers for Nicolas Sarkozy, who was found guilty of conspiring to seek campaign funding from the Libyan government of Col. Muammar el-Qaddafi, said he would lodge a further appeal.",
+     "url": "https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html",
      "source": "New York Times",
-     "published": "2026-11-30T00:35:26.000Z"
+     "published": "2026-11-30T21:13:16.000Z"
     },
     {
-     "title": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
-     "summary": "Prime Minister Pedro Sánchez, a staunch critic of President Trump, faces an uphill task to overcome a right-wing challenge in the national election on Sunday.",
-     "url": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
-     "source": "New York Times",
-     "published": "2026-11-29T18:41:42.000Z"
-    },
-    {
-     "title": "Spain set for sharp turn in immigration policy after conservatives take power",
-     "summary": "Conservative and far-right parties defeated Spain’s long-standing Prime Minister Pedro Sánchez in Sunday's elections whose results reflect a wider European demand for tighter immigration restrictions.",
-     "url": "http://www.africanews.com/2026/11/30/spain-set-for-sharp-turn-in-immigration-policy-after-conservatives-take-power/",
+     "title": "French court upholds Sarkozy jail term over Libya financing",
+     "summary": "A French appeals court on Monday upheld former president Nicolas Sarkozy's conviction and five-year prison sentence for criminal conspiracy over seeking illegal financing from late Libyan leader Muammar Gaddafi for his 2007 election campaign.",
+     "url": "http://www.africanews.com/2026/11/30/french-court-upholds-sarkozy-jail-term-over-libya-financing/",
      "source": "Africanews",
-     "published": "2026-11-30T14:31:13.000Z"
+     "published": "2026-12-01T08:52:43.000Z"
     }
    ]
   },
   {
-   "rank": 20,
-   "score": 36.08,
+   "rank": 34,
+   "score": 21.27,
    "tier": "minor",
    "sources": [
-    "France 24",
-    "Japan Times"
+    "NPR",
+    "Guardian"
    ],
    "countries": [
-    "France",
-    "Japan"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 0.6,
-   "keywords": [
-    "estonia",
-    "border",
-    "russia",
-    "close",
-    "cros",
-    "mount"
-   ],
-   "entities": [
-    "estonia",
-    "russia"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Last pedestrians cross as Estonia prepares to close border with Russia",
-     "summary": "Estonia was on Monday allowing the last people to cross into Russia before it closes its border over an alleged Moscow-orchestrated sabotage attempt. The NATO and EU member is a staunch critic of the Kremlin and its invasion of Ukraine and has frequently accused Moscow of waging a hybrid war against Kyiv's European allies. France 24's Elena Volochine has the latest from Estonia's Narva border crossing.",
-     "url": "https://www.france24.com/en/video/20261130-last-pedestrians-cross-as-estonia-prepares-to-close-border-with-russia",
-     "source": "France 24",
-     "published": "2026-11-30T15:44:01.000Z"
-    },
-    {
-     "title": "Estonia set to close border with Russia amid mounting tensions",
-     "summary": "A foiled arson attempt on a drone factory near the capital Tallinn has prompted the country to order its border points with Russia shut as of Dec. 1.",
-     "url": "https://www.japantimes.co.jp/news/2026/11/30/world/estonia-border-russia-tensions/",
-     "source": "Japan Times",
-     "published": "2026-11-30T04:35:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 21,
-   "score": 34.98,
-   "tier": "minor",
-   "sources": [
-    "France 24",
-    "New York Times"
-   ],
-   "countries": [
-    "France",
-    "US"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 4.6,
-   "keywords": [
-    "abascal",
-    "santiago",
-    "far-right",
-    "join",
-    "leader",
-    "figure"
-   ],
-   "entities": [
-    "santiago abascal"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Who is Santiago Abascal, the far-right leader who could join a new conservative government?",
-     "summary": "",
-     "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/who-is-santiago-abascal",
-     "source": "New York Times",
-     "published": "2026-11-29T22:57:23.000Z"
-    },
-    {
-     "title": "How Vox’s far-right leader Abascal became a key figure in Spanish politics",
-     "summary": "After winning Spain's election on Sunday, an incoming Peoples Party administration will depend on on the far-right Vox Party and its leader Santiago Abascal to form a government. Anti-immigration and ambiguous on his country’s legacy in the face of years of Franco’s dictatorship, Abascal has become a key figure in Spanish political life.",
-     "url": "https://www.france24.com/en/video/20261130-how-vox-s-far-right-leader-abascal-became-a-key-figure-in-spanish-politics",
-     "source": "France 24",
-     "published": "2026-11-30T11:43:11.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 22,
-   "score": 34.52,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "Africanews"
-   ],
-   "countries": [
-    "UK",
-    "Africa"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 4.7,
-   "keywords": [
-    "senegal",
-    "budget",
-    "parliamen",
-    "dissolve",
-    "faye",
-    "rejection"
-   ],
-   "entities": [
-    "senegal"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Why Senegal's president is threatening to dissolve parliament",
-     "summary": "Senegal's proposed $2.2bn IMF loan remains pending amid disputes over its budget and debt plans",
-     "url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-11-30T11:35:34.000Z"
-    },
-    {
-     "title": "Senegal's President Faye says parliamentary rejection of budget bill carries no legal weight",
-     "summary": "Senegal's President Bassirou Diomaye Faye has dismissed the National Assembly's rejection of his Supplementary Finance Act, saying it carries no legal weight.",
-     "url": "http://www.africanews.com/2026/11/30/senegals-president-faye-says-parliamentary-rejection-of-budget-bill-carries-no-legal-weigh/",
-     "source": "Africanews",
-     "published": "2026-11-30T10:26:23.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 23,
-   "score": 33.73,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "Euronews"
-   ],
-   "countries": [
-    "UK",
-    "EU"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 5.7,
-   "keywords": [
-    "lo",
-    "angel",
-    "aftershoc",
-    "earthquak",
-    "shak",
-    "southern"
-   ],
-   "entities": [
-    "los angeles"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
-     "summary": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time.",
-     "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-11-30T10:37:42.000Z"
-    },
-    {
-     "title": "Strongest Southern California quake since 2014 shakes Los Angeles area",
-     "summary": "A magnitude 5 earthquake shakes Southern California, US, sending bottles tumbling from shelves and triggering dozens of aftershocks near Los Angeles.",
-     "url": "https://www.euronews.com/video/2026/11/29/strongest-southern-california-quake-since-2014-shakes-los-angeles-area",
-     "source": "Euronews",
-     "published": "2026-11-29T18:14:13.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 24,
-   "score": 32.86,
-   "tier": "minor",
-   "sources": [
-    "RFI",
-    "Euronews"
-   ],
-   "countries": [
-    "France",
-    "EU"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 4.8,
-   "keywords": [
-    "iraq",
-    "membershi",
-    "hand",
-    "islamic",
-    "term",
-    "national"
-   ],
-   "entities": [
-    "iraq",
-    "french",
-    "islamic state",
-    "syria"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Iraq hands life terms to seven more French nationals over IS membership",
-     "summary": "Iraq on Monday sentenced seven more French nationals to life in prison for joining the Islamic State group, including a man who announced IS responsibility for a deadly 2016 attack in Nice. The sentences are part of trials for 47 French Islamists who were transferred to Iraq last year after years detained at Kurdish-run prisons in Syria.",
-     "url": "https://www.rfi.fr/en/international/20261130-iraq-hands-life-terms-to-seven-more-french-nationals-over-is-membership",
-     "source": "RFI",
-     "published": "2026-11-30T11:30:09.000Z"
-    },
-    {
-     "title": "Iraq hands life terms to seven more French nationals over Islamic State membership",
-     "summary": "IS swept through Syria and Iraq in 2014, committing massacres and forcing women and girls into sexual slavery. Supporters travelled from Europe and elsewhere to join its ranks.",
-     "url": "https://www.euronews.com/2026/11/30/iraq-hands-life-terms-to-seven-more-french-nationals-over-islamic-state-membership",
-     "source": "Euronews",
-     "published": "2026-11-30T08:23:35.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 25,
-   "score": 32.21,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "RFI"
-   ],
-   "countries": [
-    "UK",
-    "France"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 8.4,
-   "keywords": [
-    "champions",
-    "rugby",
-    "nation",
-    "final",
-    "flop",
-    "union"
-   ],
-   "entities": [
-    "nations championship"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Flop or fly? How did rugby union's Nations Championship fare in debut year?",
-     "summary": "The Nations Championship's first year was marked by a new structure and a fantastic final.",
-     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-11-30T07:52:13.000Z"
-    },
-    {
-     "title": "France edge Springboks in rugby Nations Championship final thriller",
-     "summary": "France won the inaugural Nations Championship on Sunday, defeating reigning world champions South Africa 40-34 at Twickenham.",
-     "url": "https://www.rfi.fr/en/sports/20261129-france-edge-springboks-in-rugby-nations-championship-final-thriller",
-     "source": "RFI",
-     "published": "2026-11-29T19:41:20.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 26,
-   "score": 31.71,
-   "tier": "minor",
-   "sources": [
-    "France 24",
-    "Sky News"
-   ],
-   "countries": [
-    "France",
+    "US",
     "UK"
    ],
    "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 4.7,
-   "keywords": [
-    "starlink",
-    "spacex",
-    "us",
-    "iran",
-    "forc",
-    "patently"
-   ],
-   "entities": [
-    "spacex",
-    "iran",
-    "starlink",
-    "washington post"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "SpaceX says report Iran used Starlink to attack US forces is 'patently false'",
-     "summary": "SpaceX on Sunday rejected a Washington Post report that Iran used Starlink satellite internet services in ​attacks on US ‌forces after the United States and Israel launched strikes against Iran, claiming the story was \"patently ⁠false.\" The Washington Post reported on Saturday that SpaceX CEO Elon Musk became ⁠enraged upon learning of two unauthorized uses of Starlink that his team concluded were related to Iran's efforts against US forces, citing two people familiar with internal company discussions.",
-     "url": "https://www.france24.com/en/video/20261130-spacex-says-report-iran-used-starlink-to-attack-us-forces-is-patently-false",
-     "source": "France 24",
-     "published": "2026-11-30T11:37:09.000Z"
-    },
-    {
-     "title": "SpaceX rejects report Starlink was used by Iran against US forces",
-     "summary": "SpaceX has strongly rejected a Washington Post report claiming Iran used the company's Starlink satellite internet services in attacks against US forces, describing the article as \"patently false\" and \"grossly inaccurate\".",
-     "url": "https://news.sky.com/story/spacex-rejects-report-starlink-was-used-by-iran-against-us-forces-13618113",
-     "source": "Sky News",
-     "published": "2026-11-29T18:09:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 27,
-   "score": 30.61,
-   "tier": "minor",
-   "sources": [
-    "Euronews",
-    "Africanews"
-   ],
-   "countries": [
-    "EU",
-    "Africa"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 4,
-   "keywords": [
-    "kenyan",
-    "deck",
-    "nairobi",
-    "homemade",
-    "bottle",
-    "cap"
-   ],
-   "entities": [
-    "kenyan",
-    "deejay boboss",
-    "nairobi"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Bottle caps and a fork turn Kenyan DJ into a street sensation",
-     "summary": "Kenya's Deejay Boboss amazes Nairobi crowds with a homemade DJ deck built from discarded electronics, plywood, bottle caps and a fork.",
-     "url": "https://www.euronews.com/video/2026/11/30/bottle-caps-and-a-fork-turn-kenyan-dj-into-a-street-sensation",
-     "source": "Euronews",
-     "published": "2026-11-30T10:00:47.000Z"
-    },
-    {
-     "title": "A Kenyan DJ gets Nairobi dancing with his homemade wooden deck",
-     "summary": "Paul Mwangi, known as Deejay Boboss, used his self-taught electronic skills to build a wooden DJ deck.",
-     "url": "http://www.africanews.com/2026/11/30/a-kenyan-dj-gets-nairobi-dancing-with-his-homemade-wooden-deck/",
-     "source": "Africanews",
-     "published": "2026-11-30T12:16:04.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 28,
-   "score": 29.95,
-   "tier": "minor",
-   "sources": [
-    "RFI",
-    "Euronews"
-   ],
-   "countries": [
-    "France",
-    "EU"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 7.6,
-   "keywords": [
-    "celebrate",
-    "madrid",
-    "macron",
-    "congratul",
-    "election",
-    "parti"
-   ],
-   "entities": [
-    "spain",
-    "popular party",
-    "vox"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Macron leads congratulations after right-wing parties sweep Spanish elections",
-     "summary": "French President Emmanuel Macron led the congratulations from international leaders on Monday after Spain's Popular Party (PP) and Vox dethroned Prime Minister Pedro Sanchez in the general elections.",
-     "url": "https://www.rfi.fr/en/international/20261130-france-s-macron-leads-congratulations-after-right-wing-sweeps-spanish-elections",
-     "source": "RFI",
-     "published": "2026-11-30T08:43:18.000Z"
-    },
-    {
-     "title": "Spain's conservatives celebrate election gains in Madrid",
-     "summary": "Supporters of Spain's Popular Party and Vox celebrate in Madrid as partial election results point to a parliamentary majority for the two parties.",
-     "url": "https://www.euronews.com/video/2026/11/30/spains-conservatives-celebrate-election-gains-in-madrid",
-     "source": "Euronews",
-     "published": "2026-11-30T07:33:59.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 29,
-   "score": 29.13,
-   "tier": "minor",
-   "sources": [
-    "Euronews",
-    "The Hindu"
-   ],
-   "countries": [
-    "EU",
-    "India"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 7,
-   "keywords": [
-    "bu",
-    "carry",
-    "crash",
-    "ravine",
-    "myanmar",
-    "student"
-   ],
-   "entities": [
-    "myanmar"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Myanmar bus carrying high school students crashes into ravine, killing at least 24",
-     "summary": "Myanmar has been ravaged by civil war since a 2021 coup sparked conflict between the military and various rebel factions opposed to its rule.",
-     "url": "https://www.euronews.com/2026/11/30/myanmar-bus-carrying-high-school-students-crashes-into-ravine-killing-at-least-24",
-     "source": "Euronews",
-     "published": "2026-11-30T08:43:54.000Z"
-    },
-    {
-     "title": "Myanmar bus carrying students and teachers crashes into ravine, killing at least 24",
-     "summary": "The bus, returning 19 students and several teachers and staff to Mandalay from a Buddhist ceremony, veered off the Pyin Oo Lwin-Mandalay hill road, rescue officials said",
-     "url": "https://www.thehindu.com/news/international/myanmar-bus-carrying-students-and-teachers-crashes-into-ravine-killing-at-least-24/article71760031.ece",
-     "source": "The Hindu",
-     "published": "2026-11-30T09:19:05.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 30,
-   "score": 28.05,
-   "tier": "significant",
-   "sources": [
-    "Euronews",
-    "Africanews",
-    "The Hindu"
-   ],
-   "countries": [
-    "EU",
-    "Africa",
-    "India"
-   ],
-   "count": 3,
    "recent12": 0,
-   "newestHoursAgo": 20,
+   "newestHoursAgo": 16.9,
    "keywords": [
-    "zaporizhz",
-    "odesa",
-    "ukraine",
-    "residenti",
-    "attack",
-    "injur"
+    "detect",
+    "canadian",
+    "websit",
+    "offline",
+    "activity",
+    "network"
    ],
    "entities": [
-    "ukraine",
-    "zaporizhzhia",
-    "deadly",
-    "odesa two",
-    "russian",
-    "odesa",
-    "among"
+    "the canadian"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Ukraine: Deadly attacks hit residential buildings in Zaporizhzhia and Odesa",
-     "summary": "Two people were killed and eight others injured in overnight Russian attacks on Ukraine’s Zaporizhzhia and Odesa regions. Among the injured was a 14-year-old girl rescued from the rubble in Zaporizhzhia, whose mother was killed.",
-     "url": "https://www.euronews.com/video/2026/11/29/ukraine-deadly-attacks-hit-residential-buildings-in-zaporizhzhia-and-odesa",
-     "source": "Euronews",
-     "published": "2026-11-29T20:19:01.000Z"
+     "title": "Canadian government detects suspected AI-assisted cyberattack",
+     "summary": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.",
+     "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+     "source": "NPR",
+     "published": "2026-12-01T06:21:51.000Z"
     },
     {
-     "title": "Attacks kill at least 4 in Ukraine, Russia as Moscow says it downed over 1,000 drones",
-     "summary": "In Zaporizhzhia, rescuers pulled a 14-year-old girl alive from the rubble after guided aerial bombs struck the city centre, regional Gov. Ivan Fedorov said",
-     "url": "https://www.thehindu.com/news/international/attacks-kill-at-least-4-in-ukraine-russia-as-moscow-says-it-downed-over-1000-drones/article71758318.ece",
-     "source": "The Hindu",
-     "published": "2026-11-29T15:59:04.000Z"
-    },
-    {
-     "title": "Ukraine: Deadly attacks hit residential buildings in Zaporizhzhia and Odesa",
-     "summary": "Two people were killed and eight others injured in overnight Russian attacks on Ukraine’s Zaporizhzhia and Odesa regions. Among the injured was a 14-year-old girl rescued from the rubble in Zaporizhzhia, whose mother was killed.",
-     "url": "http://www.africanews.com/2026/11/29/ukraine-deadly-attacks-hit-residential-buildings-in-zaporizhzhia-and-odesa/",
-     "source": "Africanews",
-     "published": "2026-11-29T20:19:08.000Z"
+     "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+     "summary": "Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures The Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned that some public websites and services may temporarily go offline. The Office of the Chief Information Officer said the activity was detected over the past several weeks, adding that any shutdowns would be precautionary while security patches are installed, it said. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+     "source": "Guardian",
+     "published": "2026-12-01T03:19:08.000Z"
     }
    ]
   },
   {
-   "rank": 31,
-   "score": 19.45,
+   "rank": 35,
+   "score": 20.88,
+   "tier": "minor",
+   "sources": [
+    "Euronews",
+    "Japan Times"
+   ],
+   "countries": [
+    "EU",
+    "Japan"
+   ],
+   "count": 2,
+   "recent12": 0,
+   "newestHoursAgo": 12.8,
+   "keywords": [
+    "tokyo",
+    "student",
+    "arrest",
+    "push",
+    "station",
+    "chinese"
+   ],
+   "entities": [
+    "chinese"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Chinese man arrested after student pushed to death at Tokyo station",
+     "summary": "A 19-year-old university student has died after being pushed onto railway tracks at a Tokyo train station on Monday evening. Police arrested a 20-year-old Chinese national studying at a Japanese language school at the scene.",
+     "url": "https://www.euronews.com/2026/12/01/chinese-man-arrested-after-student-pushed-to-death-at-tokyo-station",
+     "source": "Euronews",
+     "published": "2026-12-01T10:26:59.000Z"
+    },
+    {
+     "title": "Chinese student arrested after pushing woman into path of train in Tokyo",
+     "summary": "The suspect is reported to have told police he chose a station without platform doors and thought he could meet his mother if he caused a disturbance.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/01/japan/crime-legal/japan-woman-pushed-to-death-train-station/",
+     "source": "Japan Times",
+     "published": "2026-12-01T04:11:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 36,
+   "score": 19.42,
    "tier": "minor",
    "sources": [
     "BBC"
@@ -1874,318 +2198,112 @@
    "recent12": 1,
    "newestHoursAgo": 0.7,
    "keywords": [
-    "loom",
-    "likely",
-    "look",
-    "relations",
-    "bumpy",
-    "right"
+    "gang",
+    "mas",
+    "salvador",
+    "member",
+    "trial",
+    "begin"
    ],
    "entities": [
-    "spain",
-    "ties"
+    "mass",
+    "salvador many"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Spain's likely new leader looks to his right as coalition looms",
-     "summary": "Ties between the two forces must now intensify in order to form a new government - but their past relationship has been bumpy.",
-     "url": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss",
+     "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+     "summary": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
+     "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "published": "2026-11-30T15:36:37.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 32,
-   "score": 18.32,
-   "tier": "minor",
-   "sources": [
-    "Financial Times"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 0.2,
-   "keywords": [
-    "ajax",
-    "damn",
-    "commit",
-    "extra",
-    "troubl",
-    "despite"
-   ],
-   "entities": [
-    "ajax",
-    "review"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "UK commits extra £2.2bn to troubled Ajax programme despite damning report",
-     "summary": "Review identifies failures in quality control, safety oversight and military’s willingness to listen to its own personnel",
-     "url": "https://www.ft.com/content/a8d1f64c-b0aa-40ac-a9be-ddea263bba26?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-11-30T16:07:51.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 33,
-   "score": 18.26,
-   "tier": "minor",
-   "sources": [
-    "Financial Times"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 0.3,
-   "keywords": [
-    "tech",
-    "stock",
-    "bruis",
-    "rise",
-    "volatile",
-    "strain"
-   ],
-   "entities": [
-    "november"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "US tech stocks rise at end of bruising month",
-     "summary": "November has been marked by volatile trading as investors’ conviction in AI trade comes under strain",
-     "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-11-30T16:01:33.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 34,
-   "score": 18.17,
-   "tier": "minor",
-   "sources": [
-    "New York Times"
-   ],
-   "countries": [
-    "US"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 0.4,
-   "keywords": [
-    "glorify",
-    "politicia",
-    "terrorism",
-    "post",
-    "convict",
-    "social"
-   ],
-   "entities": [
-    "french politician convicted",
-    "glorifying terrorism",
-    "social media post rima hassan",
-    "european parliament",
-    "palestinian",
-    "israel"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "French Politician Convicted of Glorifying Terrorism in Social Media Post",
-     "summary": "Rima Hassan, a far-left member of the European Parliament and a staunch advocate of Palestinian rights, posted a message that quoted a perpetrator of a 1972 massacre in Israel.",
-     "url": "https://www.nytimes.com/2026/11/30/world/europe/france-rima-hassan.html",
-     "source": "New York Times",
-     "published": "2026-11-30T15:52:35.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 35,
-   "score": 18.13,
-   "tier": "minor",
-   "sources": [
-    "Euronews"
-   ],
-   "countries": [
-    "EU"
-   ],
-   "count": 4,
-   "recent12": 2,
-   "newestHoursAgo": 5.3,
-   "keywords": [
-    "bulletin",
-    "november",
-    "catch",
-    "entertain",
-    "midday",
-    "important"
-   ],
-   "entities": [
-    "november",
-    "europe",
-    "business",
-    "entertainment",
-    "politics",
-    "culture",
-    "travel",
-    "midday catch"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Latest news bulletin | November 30th, 2026 – Midday",
-     "summary": "Catch up with the most important stories from around Europe and beyond this November 30th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/11/30/latest-news-bulletin-november-30th-2026-midday",
-     "source": "Euronews",
-     "published": "2026-11-30T11:00:15.000Z"
-    },
-    {
-     "title": "Latest news bulletin | November 29th, 2026 – Midday",
-     "summary": "Catch up with the most important stories from around Europe and beyond this November 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-midday",
-     "source": "Euronews",
-     "published": "2026-11-29T11:00:15.000Z"
-    },
-    {
-     "title": "Latest news bulletin | November 30th, 2026 – Morning",
-     "summary": "Catch up with the most important stories from around Europe and beyond this November 30th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/11/30/latest-news-bulletin-november-30th-2026-morning",
-     "source": "Euronews",
-     "published": "2026-11-30T06:00:32.000Z"
-    },
-    {
-     "title": "Latest news bulletin | November 29th, 2026 – Evening",
-     "summary": "Catch up with the most important stories from around Europe and beyond this November 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-evening",
-     "source": "Euronews",
-     "published": "2026-11-29T17:00:26.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 36,
-   "score": 18.12,
-   "tier": "minor",
-   "sources": [
-    "New York Times"
-   ],
-   "countries": [
-    "US"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 0.5,
-   "keywords": [
-    "deep",
-    "scale",
-    "scope",
-    "grow",
-    "beyond",
-    "strik"
-   ],
-   "entities": [
-    "ukraine",
-    "deep strikes grow",
-    "scale",
-    "scope across russia",
-    "beyond",
-    "moscow",
-    "trump"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
-     "summary": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
-     "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
-     "source": "New York Times",
-     "published": "2026-11-30T15:48:08.000Z"
+     "published": "2026-12-01T22:32:29.000Z"
     }
    ]
   },
   {
    "rank": 37,
-   "score": 18.08,
+   "score": 18.5,
    "tier": "minor",
    "sources": [
-    "Financial Times"
+    "Guardian"
    ],
    "countries": [
     "UK"
    ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 0.6,
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 0.2,
    "keywords": [
-    "ai-enabl",
-    "cyber",
-    "pension",
-    "departmen",
-    "burnham",
-    "pos"
+    "legislati",
+    "epstein",
+    "fil",
+    "transpare",
+    "house",
+    "bill"
    ],
    "entities": [
-    "cyber",
-    "ai-enabled",
-    "burnham prime"
+    "house",
+    "legislation",
+    "representatives"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Cyber attack on UK pensions department was ‘AI-enabled’, says Burnham",
-     "summary": "Prime minister warns development of the technology without human controls poses ‘potentially significant consequences for harm’",
-     "url": "https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-11-30T15:43:34.000Z"
+     "title": "House passes second Epstein files transparency bill",
+     "summary": "Legislation brought by Trump critic Thomas Massie comes as DoJ accused of failing to comply with last year’s law The House of Representatives passed by an overwhelming margin the Epstein Files Transparency Act II on Tuesday, which seeks to strengthen the enforcement and disclosure requirements of the Epstein Files Transparency Act passed by Congress last year. The original legislation , passed last November, forced the release of millions of files held by the justice department related to the convicted sex offender Jeffrey Epstein. The new bill , introduced by congressman Thomas Massie, would ",
+     "url": "https://www.theguardian.com/us-news/2026/dec/01/house-epstein-files-transparency-act-ii",
+     "source": "Guardian",
+     "published": "2026-12-01T23:04:05.000Z"
+    },
+    {
+     "title": "US House votes to pass sweeping reforms of federal permitting rules",
+     "summary": "Legislation will narrow environmental and legal reviews to speed up big energy and infrastructure projects The US ⁠House of Representatives has voted to pass legislation that will create the most sweeping reforms of federal permitting rules for big energy and infrastructure facilities in decades, narrowing environmental and legal reviews to speed up projects. The bill,known as the Bipartisan American Affordability ​and Jobs Act or Baaja, will now go to the desk of Donald Trump, who is expected to sign it. Continue reading...",
+     "url": "https://www.theguardian.com/us-news/2026/dec/01/house-baaja-energy-bill",
+     "source": "Guardian",
+     "published": "2026-12-01T23:01:40.000Z"
     }
    ]
   },
   {
    "rank": 38,
-   "score": 17.69,
+   "score": 18.43,
    "tier": "minor",
    "sources": [
-    "BBC"
+    "New York Times"
    ],
    "countries": [
-    "UK"
+    "US"
    ],
    "count": 1,
    "recent12": 1,
-   "newestHoursAgo": 3.5,
+   "newestHoursAgo": 0,
    "keywords": [
-    "ghana",
-    "cyber-att",
-    "limit",
-    "withdrawa",
-    "payment",
-    "bank"
+    "online",
+    "possible",
+    "servic",
+    "suspend",
+    "canada",
+    "some"
    ],
    "entities": [
-    "ghana"
+    "canada warns",
+    "could suspend some online services after possible",
+    "attack hackers"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
-     "summary": "The move follows days of disruption to digital payments through banks and payment platforms.",
-     "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-11-30T12:45:13.000Z"
+     "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
+     "summary": "Hackers apparently using “A.I.-enabled tools” have been compromising online government services and sites for several weeks, the government said.",
+     "url": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
+     "source": "New York Times",
+     "published": "2026-12-01T23:16:48.000Z"
     }
    ]
   },
   {
    "rank": 39,
-   "score": 17.58,
+   "score": 18.41,
    "tier": "minor",
    "sources": [
     "Financial Times"
@@ -2195,66 +2313,66 @@
    ],
    "count": 1,
    "recent12": 1,
-   "newestHoursAgo": 1.4,
+   "newestHoursAgo": 0,
    "keywords": [
-    "token",
-    "wlfi",
-    "sink",
-    "scrutiny",
-    "low",
-    "family"
+    "sweep",
+    "infrastru",
+    "developme",
+    "overhaul",
+    "approv",
+    "energy"
    ],
    "entities": [
-    "trump",
-    "wlfi",
-    "cryptocurrency",
-    "world liberty financial"
+    "landmark"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Trump family’s WLFI token sinks to record low amid scrutiny of financing",
-     "summary": "Cryptocurrency issued by World Liberty Financial has plunged 69% over past week as venture sold other tokens to pay down debt",
-     "url": "https://www.ft.com/content/e88ef6dd-2cfe-425e-9e27-e8927443e031?syn-25a6b1a6=1",
+     "title": "US approves sweeping overhaul of energy infrastructure development",
+     "summary": "Landmark reforms could unleash billions in investment but have divided environmental groups over weakened protections",
+     "url": "https://www.ft.com/content/400d40d1-96b3-442f-ba86-6247f678110e?syn-25a6b1a6=1",
      "source": "Financial Times",
-     "published": "2026-11-30T14:53:05.000Z"
+     "published": "2026-12-01T23:15:17.000Z"
     }
    ]
   },
   {
    "rank": 40,
-   "score": 17.34,
+   "score": 18.38,
    "tier": "minor",
    "sources": [
-    "BBC"
+    "Financial Times"
    ],
    "countries": [
     "UK"
    ],
    "count": 1,
    "recent12": 1,
-   "newestHoursAgo": 4.1,
+   "newestHoursAgo": 0.1,
    "keywords": [
-    "tourist",
-    "hippo",
-    "africa",
-    "russian",
-    "south",
-    "husband"
+    "unknown",
+    "substance",
+    "uk-u",
+    "base",
+    "probe",
+    "military"
    ],
    "entities": [
-    "russian",
-    "south africa",
-    "bbc"
+    "investigators",
+    "uk-us",
+    "discovery",
+    "raf molesworth",
+    "british",
+    "american"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Russian tourist killed in South Africa hippo attack",
-     "summary": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
-     "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-11-30T12:09:09.000Z"
+     "title": "Investigators probe ‘unknown substance’ found at UK-US military base",
+     "summary": "Discovery of suspicious package at RAF Molesworth is the latest in a series of security incidents affecting British facilities shared with American armed forces",
+     "url": "https://www.ft.com/content/d7efe0f5-1c48-4be9-a1b0-90378bf705b5?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-01T23:12:04.000Z"
     }
    ]
   }
