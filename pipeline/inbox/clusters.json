@@ -1,64 +1,705 @@
 {
- "fetchedAt": "2026-12-03T04:25:19.704Z",
+ "fetchedAt": "2026-12-04T05:37:54.395Z",
  "clusters": [
   {
    "rank": 1,
-   "score": 211.83,
+   "score": 169.26,
    "tier": "major",
    "sources": [
     "BBC",
-    "NPR",
-    "PBS NewsHour",
-    "Euronews",
-    "The Hindu",
-    "Financial Times",
+    "France 24",
     "Guardian",
+    "Euronews",
+    "DW",
+    "The Hindu",
+    "Japan Times"
+   ],
+   "countries": [
+    "UK",
+    "France",
+    "EU",
+    "Germany",
+    "India",
+    "Japan"
+   ],
+   "count": 14,
+   "recent12": 9,
+   "newestHoursAgo": 4.6,
+   "keywords": [
+    "huang",
+    "jensen",
+    "nvidia",
+    "senate",
+    "hear",
+    "ceo"
+   ],
+   "entities": [
+    "jensen huang",
+    "senate",
+    "nvidia",
+    "china",
+    "chinese",
+    "nvidia ceo jensen huang",
+    "nvidia ceo",
+    "huang"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+     "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-03T23:02:31.000Z"
+    },
+    {
+     "title": "What we learned from Jensen Huang's tense Senate hearing",
+     "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
+     "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-03T22:57:43.000Z"
+    },
+    {
+     "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
+     "summary": "In his first public testimony about his affair with a suspected Chinese intelligence asset, Jensen Huang said that he did believe some restricted Nvidia chips reached China via supply chain \"leakages.\"",
+     "url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "published": "2026-12-03T14:57:00.000Z"
+    },
+    {
+     "title": "Nvidia scandal: CEO Jensen Huang questioned at Senate hearing",
+     "summary": "Nvidia CEO Jensen Huang arrived on Capitol Hill Thursday, December 3, for his first public congressional hearing where lawmakers will probe his ties to a woman accused ​of being a Chinese spy and look into exports of the company's advanced AI chips ‌to ⁠China.",
+     "url": "https://www.france24.com/en/video/20261203-nvidia-scandal-ceo-jensen-huang-questioned-at-senate-hearing",
+     "source": "France 24",
+     "published": "2026-12-03T17:10:39.000Z"
+    },
+    {
+     "title": "REPLAY: Nvidia CEO Jensen Huang testifies before US Congress",
+     "summary": "Nvidia chief executive Jensen Huang faced his first public questioning on Thursday over his affair with a suspected Chinese spy and alleged chip smuggling to China, with the Republican chairman of the US Senate Banking Committee warning him not to take part in a cover-up. Watch our replay.",
+     "url": "https://www.france24.com/en/video/20261203-replay-nvidia-ceo-jensen-huang-testifies-before-us-congress",
+     "source": "France 24",
+     "published": "2026-12-03T17:07:25.000Z"
+    },
+    {
+     "title": "Nvidia CEO Huang's public hearing reveals new details on timeline discrepancies",
+     "summary": "Nvidia CEO Jensen Huang’s testimony at a US Senate committee hearing Thursday revealed new details about his ties to Megaspeed and its former executive Alice Huang, showing that the relationship was much closer than the AI boss previously indicated. FRANCE 24's Leela Jacinto explains the web of relations and the stakes for US national security.",
+     "url": "https://www.france24.com/en/nvidia-ceo-huang-s-public-hearing-reveals-new-details-on-timeline-discrepancies",
+     "source": "France 24",
+     "published": "2026-12-03T17:52:01.000Z"
+    },
+    {
+     "title": "'Explosive session': Nvidia CEO Jensen Huang grilled on national security issues",
+     "summary": "Reinstated Nvidia CEO Jensen Huang conceded the likelihood Thursday that his company's chips have been improperly smuggled to China. Huang's public testimony before the Senate Banking Committee followed an earlier marathon closed-door interview that frustrated lawmakers and came one day after his company's top lawyer gave contradictory testimony. FRANCE 24's Leela Jacinto tells us more.",
+     "url": "https://www.france24.com/en/video/20261203-explosive-session-nvidia-ceo-jensen-huang-grilled-on-national-security-issues",
+     "source": "France 24",
+     "published": "2026-12-03T17:05:38.000Z"
+    },
+    {
+     "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – as it happened",
+     "summary": "This live blog is now closed. Jensen Huang accused of having ‘sold out’ US during tense Senate hearing Sign up for the Breaking News US email The Senate banking hearing, where Jensen Huang is facing lawmakers for the first time publicly since he was reinstated as Nvidia CEO, has begun. Huang will be questioned about his relationship with a suspected Chinese asset, how Nvidia chips have ended up in China, and whether the company fully complied with US export controls. Continue reading...",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+     "source": "Guardian",
+     "published": "2026-12-04T01:01:08.000Z"
+    },
+    {
+     "title": "Jensen Huang admits sexual affair with Nvidia employee at Senate hearing",
+     "summary": "Nvidia chief executive Jensen Huang acknowledges a sexual relationship with a senior employee during a tense US Senate hearing in Washington.",
+     "url": "https://www.euronews.com/2026/12/03/jensen-huang-admits-sexual-affair-with-nvidia-employee-at-senate-hearing",
+     "source": "Euronews",
+     "published": "2026-12-03T21:44:59.000Z"
+    },
+    {
+     "title": "Nvidia CEO admits chip smuggling overseas during US Senate hearing",
+     "summary": "Jensen Huang pledged to strengthen Nvidia's security measures as lawmakers questioned him over alleged espionage, export violations and ties to the Trump administration.",
+     "url": "https://www.euronews.com/2026/12/03/nvidia-ceo-admits-chip-smuggling-overseas-during-us-senate-hearing",
+     "source": "Euronews",
+     "published": "2026-12-03T18:26:41.000Z"
+    },
+    {
+     "title": "Jensen Huang concedes that Nvidia chips have been smuggled as part of complicated supply chain",
+     "summary": "Senators of both parties forcefully pressed Jensen Huang on his close relationship with President Donald Trump and his acknowledged affair with Alice Huang",
+     "url": "https://www.thehindu.com/news/international/jensen-huang-testifies-publicly-as-scrutiny-of-nvidia-deepens-on-capitol-hill/article71774379.ece",
+     "source": "The Hindu",
+     "published": "2026-12-03T17:48:16.000Z"
+    },
+    {
+     "title": "Nvidia CEO Jensen Huang faces public grilling at U.S. Senate",
+     "summary": "The Senate Banking Committee is due to open its hearing at 10:00 a.m. (1500 GMT)",
+     "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-faces-public-grilling-at-us-senate/article71772059.ece",
+     "source": "The Hindu",
+     "published": "2026-12-03T06:13:42.000Z"
+    },
+    {
+     "title": "Top Democrats promise tense hearing with Jensen Huang is ‘just the start’",
+     "summary": "Republicans and Democrats alike pledge more scrutiny of Nvidia CEO after grilling of tech billionaire US politics – follow live Top Democrats warned that Thursday’s high-profile grilling of Jensen Huang was “just the start” for the Nvidia CEO as they prepare to take control of the US Congress. Chuck Schumer, who will soon be the next Senate majority leader, said Huang’s testimony before the Senate banking committee today “only further makes clear he cannot be trusted to tell the truth”. Continue reading...",
+     "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-hearing-senate-democrats",
+     "source": "Guardian",
+     "published": "2026-12-03T22:58:59.000Z"
+    },
+    {
+     "title": "Nvidia’s Huang faces ridicule and rebuke from both parties over affair scandal",
+     "summary": "Republicans and Democrats alike excoriated the Nvidia CEO for believing a woman accused of spying was not seeking to benefit from their affair.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/04/world/politics/jensen-congress-hearing/",
+     "source": "Japan Times",
+     "published": "2026-12-03T23:43:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "score": 125.97,
+   "tier": "major",
+   "sources": [
+    "BBC",
+    "New York Times",
+    "France 24",
+    "Euronews",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "US",
+    "France",
+    "EU",
+    "India"
+   ],
+   "count": 5,
+   "recent12": 4,
+   "newestHoursAgo": 1.3,
+   "keywords": [
+    "gonzalez",
+    "venezuela",
+    "return",
+    "edmundo",
+    "exile",
+    "oppositio"
+   ],
+   "entities": [
+    "venezuela",
+    "edmundo gonzález",
+    "nicolás maduro",
+    "edmundo gonzález urrutia",
+    "thursday",
+    "caracas",
+    "spain"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+     "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+     "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-04T04:22:31.000Z"
+    },
+    {
+     "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+     "summary": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
+     "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
+     "source": "New York Times",
+     "published": "2026-12-04T02:36:54.000Z"
+    },
+    {
+     "title": "Venezuela opposition figure González Urrutia returns home from exile",
+     "summary": "Former Venezuelan presidential candidate Edmundo González Urrutia returned home on Thursday after two years in exile, receiving a hero's welcome from supporters who see him as the rightful winner of the 2024 election. His return comes as the country navigates a political transition following the US overthrow of Nicolás Maduro in January.",
+     "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
+     "source": "France 24",
+     "published": "2026-12-04T03:49:54.000Z"
+    },
+    {
+     "title": "Venezuela's interior minister says 'let him come' as opposition leader González prepares to return from exile",
+     "summary": "Venezuelan opposition leader Edmundo González Urrutia is expected to return to Caracas on Thursday after more than two years in exile in Spain, as senior Chavista officials soften their rhetoric following previous threats of arrest.",
+     "url": "https://www.euronews.com/2026/12/03/venezuelas-interior-minister-says-let-him-come-as-opposition-leader-gonzalez-prepares-to-r",
+     "source": "Euronews",
+     "published": "2026-12-03T08:31:44.000Z"
+    },
+    {
+     "title": "Edmundo Gonzalez, widely recognised as Venezuela’s presidential election winner, returns from exile",
+     "summary": "Gonzalez arrived at an airport outside Venezuela's capital, Caracas, on a flight from Spain, where he went into exile in September 2024",
+     "url": "https://www.thehindu.com/news/international/edmundo-gonzalez-widely-recognised-as-venezuelas-presidential-election-winner-returns-from-exile/article71775709.ece",
+     "source": "The Hindu",
+     "published": "2026-12-04T02:58:02.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "score": 106.56,
+   "tier": "major",
+   "sources": [
+    "France 24",
+    "The Hindu",
+    "Guardian",
+    "Euronews",
+    "Africanews",
+    "New York Times"
+   ],
+   "countries": [
+    "France",
+    "India",
+    "UK",
+    "EU",
+    "Africa",
+    "US"
+   ],
+   "count": 9,
+   "recent12": 1,
+   "newestHoursAgo": 10.4,
+   "keywords": [
+    "kyiv",
+    "russian",
+    "kill",
+    "mall",
+    "strik",
+    "ukraine"
+   ],
+   "entities": [
+    "kyiv",
+    "russian",
+    "ukraine",
+    "ukrainian",
+    "thursday",
+    "russia",
+    "cctv",
+    "emergency"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "The Aftermath of a Strike in Central Kyiv",
+     "summary": "Amid intensifying Russian strikes on Kyiv, Ukraine, in recent months, two strikes hit the very center of the city, an area long considered relatively safe. The attacks on Kyiv and its suburbs killed at least 10 and injured dozens, according to Ukrainian officials. Constant Méheut reports from the scene near the opera house downtown.",
+     "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
+     "source": "New York Times",
+     "published": "2026-12-03T10:31:51.000Z"
+    },
+    {
+     "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+     "summary": "Firefighters were almost done at the opera house in Kyiv when a building nearby was gutted. A day of relentless attacks on the Ukrainian capital was not over.",
+     "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+     "source": "New York Times",
+     "published": "2026-12-03T17:34:19.000Z"
+    },
+    {
+     "title": "4 killed as Kyiv mall takes direct Russian hit in third straight day of strikes",
+     "summary": "A third straight day of daytime Russian aerial attacks on Ukraine killed four people in a direct hit on a Kyiv shopping mall on Thursday, authorities said, after strikes the previous day killed 24 civilians. Russia has stepped up its drone and missile attacks on Ukraine almost five years after invading its neighbor, aiming to torment civilians and wear down the country’s resistance even as Moscow says it remains engaged in US-led talks on how to end the fighting. Those talks have delivered no breakthrough.",
+     "url": "https://www.france24.com/en/video/20261203-4-killed-as-kyiv-mall-takes-direct-russian-hit-in-third-straight-day-of-strikes",
+     "source": "France 24",
+     "published": "2026-12-03T16:17:33.000Z"
+    },
+    {
+     "title": "4 killed as Kyiv mall takes a direct Russian hit in third straight day of daytime strikes",
+     "summary": "Over three days this week, the Russian attacks have killed at least 33 civilians and given little respite to war-weary locals kept on edge by constant air raid alerts and the sound of explosions",
+     "url": "https://www.thehindu.com/news/international/4-killed-as-kyiv-mall-takes-a-direct-russian-hit-in-third-straight-day-of-daytime-strikes/article71774170.ece",
+     "source": "The Hindu",
+     "published": "2026-12-03T16:20:28.000Z"
+    },
+    {
+     "title": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
+     "summary": "Five killed and 19 hospitalised in Thursday’s strikes on mall in Obolon district and elsewhere in Ukraine’s capital Russia has bombed Kyiv for the third day in a row, striking a shopping centre in the north of the Ukrainian capital and elsewhere in attacks that killed five people and led to 19 being taken to hospital for treatment. The roof above a central lobby of the Oasis mall in the Obolon district was hit before 9am, killing four and injuring 26, according to the city’s police, in a Russian strike that was not preceded by an air raid warning. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
+     "source": "Guardian",
+     "published": "2026-12-03T19:15:52.000Z"
+    },
+    {
+     "title": "Ukraine: CCTV captures moment Russian strike hits Kyiv shopping mall",
+     "summary": "At least four people were killed and seven injured in a Russian strike on a shopping mall in Kyiv. CCTV footage captures the explosion shattering windows and damaging a shop.",
+     "url": "https://www.euronews.com/video/2026/12/03/ukraine-cctv-captures-moment-russian-strike-hits-kyiv-shopping-mall",
+     "source": "Euronews",
+     "published": "2026-12-03T15:03:50.000Z"
+    },
+    {
+     "title": "Ukraine: Russian daytime drone attacks kill 10 and injure dozens in Kyiv",
+     "summary": "At least 10 people were killed and more than 50 injured in a large-scale Russian daytime drone attack on Kyiv. Emergency crews battled fires and treated casualties across the Ukrainian capital.",
+     "url": "https://www.euronews.com/video/2026/12/03/ukraine-russian-daytime-drone-attacks-kill-10-and-injure-dozens-in-kyiv-meta-description",
+     "source": "Euronews",
+     "published": "2026-12-03T06:48:00.000Z"
+    },
+    {
+     "title": "Ukraine: CCTV captures moment Russian strike hits Kyiv shopping mall",
+     "summary": "At least four people were killed and seven injured in a Russian strike on a shopping mall in Kyiv. CCTV footage captures the explosion shattering windows and damaging a shop.",
+     "url": "http://www.africanews.com/2026/12/03/ukraine-cctv-captures-moment-russian-strike-hits-kyiv-shopping-mall/",
+     "source": "Africanews",
+     "published": "2026-12-03T15:03:56.000Z"
+    },
+    {
+     "title": "Ukraine: Russian daytime drone attacks kill 10 and injure dozens in Kyiv",
+     "summary": "At least 10 people were killed and more than 50 injured in a large-scale Russian daytime drone attack on Kyiv. Emergency crews battled fires and treated casualties across the Ukrainian capital.",
+     "url": "http://www.africanews.com/2026/12/03/ukraine-russian-daytime-drone-attacks-kill-10-and-injure-dozens-in-kyiv-meta-description/",
+     "source": "Africanews",
+     "published": "2026-12-03T08:02:25.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "score": 103.89,
+   "tier": "major",
+   "sources": [
+    "BBC",
+    "France 24",
+    "The Hindu",
+    "Guardian",
+    "New York Times"
+   ],
+   "countries": [
+    "UK",
+    "France",
+    "India",
+    "US"
+   ],
+   "count": 5,
+   "recent12": 4,
+   "newestHoursAgo": 6.1,
+   "keywords": [
+    "russia",
+    "french",
+    "transcrip",
+    "summon",
+    "ambassado",
+    "call"
+   ],
+   "entities": [
+    "russia",
+    "french",
+    "british",
+    "the kremlin",
+    "ukraine",
+    "burnham-macron",
+    "france",
+    "andy burnham"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+     "summary": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron.",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-03T18:48:17.000Z"
+    },
+    {
+     "title": "Russia Pushes Widely Dismissed Tale of French-British Plot",
+     "summary": "A widely derided “transcript” of the French and British leaders plotting against Russia has all the hallmarks of a state-sponsored disinformation campaign, analysts say.",
+     "url": "https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html",
+     "source": "New York Times",
+     "published": "2026-12-03T23:31:14.000Z"
+    },
+    {
+     "title": "'Crude forgery': Russia summons UK, French ambassadors over 'fake' Macron-Burnham call on Ukraine",
+     "summary": "Moscow summoned the British and French ambassadors on Thursday over a supposed phone conversation between Andy Burnham and Emmanuel Macron. The Kremlin says the transcript shows both countries want to drag out the war in Ukraine and are preparing for a nuclear confrontation. London and Paris have rejected the document as fake.",
+     "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine",
+     "source": "France 24",
+     "published": "2026-12-03T17:13:53.000Z"
+    },
+    {
+     "title": "Russia summons U.K., French Ambassadors over alleged Burnham-Macron call on Ukraine war",
+     "summary": "The Kremlin said the transcript ‌of the purported call was genuine ‌and ⁠showed that Paris and London ⁠wanted to keep Ukraine fighting for years and were planning for a nuclear clash with Russia",
+     "url": "https://www.thehindu.com/news/international/russia-summons-uk-french-ambassadors-over-allegedburnham-macron-call-on-ukraine-war/article71774600.ece",
+     "source": "The Hindu",
+     "published": "2026-12-03T19:21:22.000Z"
+    },
+    {
+     "title": "Russia summons UK and French ambassadors over dubious ‘transcript’ of supposed plot to extend Ukraine war",
+     "summary": "The Kremlin’s embrace of the bizarre ‘conversation’ seems to bolster its strategy of portraying France and the UK as hostile powers Russia’s foreign ministry has summoned the British and French ambassadors to Moscow over a dubious transcript of a phone call in which Andy Burnham and Emmanuel Macron supposedly plotted to aid Ukraine in order to seize Kaliningrad and drive Russia “back into the steppes”. A purported Japanese-language transcript of their phone call, which the UK has called fake and France has ridiculed as a forgery, was first posted by an anonymous blogger and then widely reporte",
+     "url": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine",
+     "source": "Guardian",
+     "published": "2026-12-03T20:00:46.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "score": 84.9,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "NPR",
+    "Financial Times",
+    "New York Times"
+   ],
+   "countries": [
+    "UK",
+    "US"
+   ],
+   "count": 4,
+   "recent12": 1,
+   "newestHoursAgo": 4.2,
+   "keywords": [
+    "modi",
+    "india",
+    "parliamen",
+    "expansion",
+    "bigger",
+    "gain"
+   ],
+   "entities": [
+    "india",
+    "modi"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+     "summary": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
+     "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-03T10:41:17.000Z"
+    },
+    {
+     "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
+     "summary": "The expansion ties to delimitation, potentially affecting representation between northern and southern states. Critics fear it could advantage Modi's strongholds, despite government assurances of fairness.",
+     "url": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
+     "source": "NPR",
+     "published": "2026-12-03T14:26:00.000Z"
+    },
+    {
+     "title": "India’s parliament is getting bigger. Will that make it more democratic?",
+     "summary": "Narendra Modi hailed a sweeping expansion as a victory for women, but critics fear it will entrench BJP rule",
+     "url": "https://www.ft.com/content/f92c9a54-ef34-48c0-a7be-270175eb9f02?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-04T01:26:31.000Z"
+    },
+    {
+     "title": "Modi Reasserts Grip on Power in India After Months of Struggle",
+     "summary": "Prime Minister Narendra Modi of India has the path to a bigger Parliament he wanted, conquering an opposition that had gained momentum from widespread youth protests.",
+     "url": "https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html",
+     "source": "New York Times",
+     "published": "2026-12-03T15:37:40.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "score": 82.37,
+   "tier": "significant",
+   "sources": [
+    "PBS NewsHour",
+    "France 24",
+    "New York Times",
+    "Japan Times"
+   ],
+   "countries": [
+    "US",
+    "France",
+    "Japan"
+   ],
+   "count": 4,
+   "recent12": 4,
+   "newestHoursAgo": 3.8,
+   "keywords": [
+    "vatican",
+    "abuse",
+    "catholic",
+    "nun",
+    "superior",
+    "religiou"
+   ],
+   "entities": [
+    "vatican",
+    "catholic"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Vatican finds that many nuns and friars in religious orders have been abused by superiors",
+     "summary": "In a highly critical in-house report, the Vatican abuse prevention commission identified Catholic religious orders as a perfect storm of potential for abuse, because nuns and priests take vows of obedience to their superiors and are often financially dependent on them.",
+     "url": "https://www.pbs.org/newshour/world/vatican-finds-that-many-nuns-and-friars-in-religious-orders-have-been-abused-by-superiors",
+     "source": "PBS NewsHour",
+     "published": "2026-12-03T17:51:07.000Z"
+    },
+    {
+     "title": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns",
+     "summary": "Having vowed obedience and often financially dependent, monks, nuns, friars and priests are seen as particularly vulnerable to abuse by their superiors.",
+     "url": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html",
+     "source": "New York Times",
+     "published": "2026-12-03T20:21:11.000Z"
+    },
+    {
+     "title": "Vatican report finds 'explosion' of cases where nuns and friars are abused by superiors",
+     "summary": "Large numbers of nuns and friars in Catholic religious orders have been sexually and spiritually abused by their superiors, a Vatican watchdog said Thursday. It cited about 24,000 complaints received in 2025 alone and called for changes to church law so these offences can be prosecuted.",
+     "url": "https://www.france24.com/en/europe/20261203-vatican-report-finds-explosion-of-cases-where-nuns-and-friars-are-abused-by-superiors",
+     "source": "France 24",
+     "published": "2026-12-03T17:45:29.000Z"
+    },
+    {
+     "title": "Vatican panel faults Catholic Church for ‘gaslighting’ abuse victims",
+     "summary": "A new, critical internal review says that victims often report feeling manipulated by bishops.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/04/world/society/vatican-abuse-commission-report/",
+     "source": "Japan Times",
+     "published": "2026-12-04T01:47:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "score": 79.63,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "New York Times",
+    "The Hindu",
     "Japan Times"
    ],
    "countries": [
     "UK",
     "US",
-    "EU",
     "India",
     "Japan"
    ],
-   "count": 10,
-   "recent12": 3,
-   "newestHoursAgo": 1.6,
+   "count": 4,
+   "recent12": 2,
+   "newestHoursAgo": 5.2,
    "keywords": [
-    "kim",
-    "north",
-    "korea",
-    "china",
-    "ti",
-    "beij"
+    "nobel",
+    "prize",
+    "peace",
+    "norway",
+    "chair",
+    "committee"
    ],
    "entities": [
-    "china",
-    "north korea",
-    "kim",
-    "beijing",
-    "kim jong",
-    "north korean",
-    "pyongyang",
-    "russia"
+    "norway",
+    "nobel peace prize"
    ],
    "soft": false,
    "items": [
     {
-     "title": "North Korea and China pledged closer ties in Kim's first state visit",
-     "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
-     "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+     "title": "Norway ousts Nobel Peace Prize chair in rare move",
+     "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
+     "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "published": "2026-12-02T05:04:02.000Z"
+     "published": "2026-12-03T15:17:53.000Z"
     },
     {
-     "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
-     "summary": "China and North Korea lauded their deepening cooperation Wednesday on the second day of North Korean leader Kim Jong Un 's first state visit to China, as Beijing and Pyongyang draw closer.",
-     "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
-     "source": "NPR",
-     "published": "2026-12-02T10:22:26.000Z"
+     "title": "Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee",
+     "summary": "The rare upheaval threatens to embroil the normally staid committee in politics and tarnish its reputation.",
+     "url": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
+     "source": "New York Times",
+     "published": "2026-12-03T19:21:14.000Z"
     },
+    {
+     "title": "Norway ruling party to axe Nobel Peace Prize committee chief",
+     "summary": "The Norwegian Nobel Prize Committee has faced politically charged criticism in recent times, notably from U.S. President Donald Trump, who openly lobbied to get the prize and attacked the committee's credibility after failing to win it",
+     "url": "https://www.thehindu.com/news/international/norway-ruling-party-to-axe-nobel-peace-prize-committee-chief/article71772052.ece",
+     "source": "The Hindu",
+     "published": "2026-12-03T06:26:54.000Z"
+    },
+    {
+     "title": "Trump says Nobel chair’s ouster shows Peace Prize ‘politically controlled’",
+     "summary": "Norway's Labour Party said Nobel Committee Chair Jorgen Watne Frydnes would not serve a second term but did not provide a reason for replacing him.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/04/world/politics/trump-nobel-peace-chair/",
+     "source": "Japan Times",
+     "published": "2026-12-04T00:27:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "score": 74.51,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "France 24",
+    "Euronews",
+    "Africanews"
+   ],
+   "countries": [
+    "UK",
+    "France",
+    "EU",
+    "Africa"
+   ],
+   "count": 4,
+   "recent12": 2,
+   "newestHoursAgo": 6.4,
+   "keywords": [
+    "gaza",
+    "heavy",
+    "rain",
+    "flood",
+    "thousand",
+    "floodwate"
+   ],
+   "entities": [
+    "gaza",
+    "heavy",
+    "thousands",
+    "the united nations",
+    "israel"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+     "summary": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month.",
+     "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-03T14:52:17.000Z"
+    },
+    {
+     "title": "Heavy rain floods tents, schools, hospitals in war-battered Gaza",
+     "summary": "Displaced ⁠Palestinians in devastated Gaza ​spent Tuesday night reinforcing worn-out tents with sandbags, but heavy rain still flooded thousands of them and swamped some hospital wards with muddy water, witnesses ​and officials said. The Hamas-run Gaza government media office said more than 20,000 tents had been flooded or damaged by the rain and strong winds, worsening the misery of the territory's more than 2 million inhabitants a year after a truce paused major warfare.",
+     "url": "https://www.france24.com/en/video/20261203-heavy-rain-floods-tents-schools-hospitals-in-war-battered-gaza",
+     "source": "France 24",
+     "published": "2026-12-03T16:19:41.000Z"
+    },
+    {
+     "title": "Gaza: Thousands of families battle floodwaters as humanitarian crisis deepens",
+     "summary": "Heavy rain, strong winds and flooding and flooding have damaged or inundated more than 2,800 shelters in Gaza. The United Nations is urging Israel to allow the immediate entry of emergency supplies and equipment.",
+     "url": "https://www.euronews.com/video/2026/12/04/gaza-thousands-of-families-battle-floodwaters-as-humanitarian-crisis-deepens",
+     "source": "Euronews",
+     "published": "2026-12-03T23:13:57.000Z"
+    },
+    {
+     "title": "Gaza: Thousands of families battle floodwaters as humanitarian crisis deepens",
+     "summary": "Heavy rain, strong winds and flooding and flooding have damaged or inundated more than 2,800 shelters in Gaza. The United Nations is urging Israel to allow the immediate entry of emergency supplies and equipment.",
+     "url": "http://www.africanews.com/2026/12/04/gaza-thousands-of-families-battle-floodwaters-as-humanitarian-crisis-deepens/",
+     "source": "Africanews",
+     "published": "2026-12-03T23:14:05.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "score": 71.25,
+   "tier": "major",
+   "sources": [
+    "PBS NewsHour",
+    "DW",
+    "The Hindu",
+    "Euronews",
+    "Africanews"
+   ],
+   "countries": [
+    "US",
+    "Germany",
+    "India",
+    "EU",
+    "Africa"
+   ],
+   "count": 5,
+   "recent12": 0,
+   "newestHoursAgo": 15,
+   "keywords": [
+    "kim",
+    "north",
+    "visit",
+    "korea",
+    "china",
+    "state"
+   ],
+   "entities": [
+    "china",
+    "north korea",
+    "chinese",
+    "kim",
+    "russia",
+    "kim jong",
+    "tianjin north korean",
+    "tianjin"
+   ],
+   "soft": false,
+   "items": [
     {
      "title": "Xi and Kim agree to deepen cooperation between China and North Korea",
      "summary": "Relations between China and North Korea have warmed in recent months, following a period in which Kim focused more heavily on strengthening ties with Russia over its war in Ukraine.",
@@ -67,340 +708,150 @@
      "published": "2026-12-03T00:22:27.000Z"
     },
     {
-     "title": "Why China rolled out the red carpet for North Korea’s Kim",
-     "summary": "First official state visit to Beijing comes as Pyongyang has strengthened ties with Moscow",
-     "url": "https://www.ft.com/content/8cb3bb86-7c5c-4053-924d-5bdacad05031?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-03T02:50:28.000Z"
+     "title": "What did North Korea's Kim get out of China state visit with Xi?",
+     "summary": "A rare state-level visit for a North Korean leader to Beijing this week came as Pyongyang is balancing its ties between China and Russia, while building up valuable diplomatic capital.",
+     "url": "https://www.dw.com/en/what-did-north-korea-s-kim-get-out-of-china-state-visit-with-xi/a-80129915?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "published": "2026-12-03T14:39:00.000Z"
     },
     {
-     "title": "China and North Korea draw closer as leaders pledge deeper cooperation",
-     "summary": "China and North Korea are seeking closer trade and political ties as Kim Jong-un's rare state visit to Beijing continues. South Korea hopes their exchanges will support peace and stability, but neither country’s account of Tuesday’s summit mentioned the North’s nuclear programme.",
-     "url": "https://www.euronews.com/2026/12/02/china-and-north-korea-draw-closer-as-leaders-pledge-deeper-cooperation",
-     "source": "Euronews",
-     "published": "2026-12-02T11:50:10.000Z"
-    },
-    {
-     "title": "North Korea’s Kim tells Xi ties with China are ‘first strategic task’",
-     "summary": "The Chinese President said “our firm support for Comrade General Secretary Kim Jong-Un’s leadership of the socialist cause of North Korea will not change”, according to a Beijing Foreign Ministry readout",
-     "url": "https://www.thehindu.com/news/international/north-koreas-kim-tells-xi-ties-with-china-are-first-strategic-task/article71768003.ece",
+     "title": "China has not accepted North Korea as nuclear weapons state, says South Korea official",
+     "summary": "Analysts and South Korean media have raised concerns that the omission ‌could signal Chinese acquiescence to North Korea's nuclear status and leave Seoul sidelined in diplomacy over the peninsula",
+     "url": "https://www.thehindu.com/news/international/china-has-not-accepted-north-korea-as-nuclear-weapons-state-says-south-korea-official/article71772899.ece",
      "source": "The Hindu",
-     "published": "2026-12-02T07:05:57.000Z"
+     "published": "2026-12-03T11:56:45.000Z"
     },
     {
-     "title": "North Korea's primary strategic task is boosting ties with China: Kim tells Xi",
-     "summary": "The Chinese President said the two countries should use the stability of their bilateral ties to counter the uncertainties of a ‌changing external environment",
-     "url": "https://www.thehindu.com/news/international/north-koreas-primary-strategic-task-is-boosting-ties-with-china-kim-tells-xi/article71766959.ece",
-     "source": "The Hindu",
-     "published": "2026-12-01T23:02:50.000Z"
-    },
-    {
-     "title": "China's Xi rolls out the red carpet for Kim Jong Un in Beijing",
-     "summary": "China's Xi Jinping welcomes North Korean leader Kim Jong Un to Beijing with military honours and bilateral talks aimed at strengthening ties.",
-     "url": "https://www.euronews.com/video/2026/12/02/chinas-xi-rolls-out-the-red-carpet-for-kim-jong-un-in-beijing",
+     "title": "China: Kim Jong Un concludes state visit with economic tour of Tianjin",
+     "summary": "North Korean leader Kim Jong Un has visited the Chinese port city of Tianjin on 2 and 3 December 2026, marking the final leg of his state visit to the country. The trip placed particular emphasis on economic development and urban planning.",
+     "url": "https://www.euronews.com/video/2026/12/03/china-kim-jong-un-concludes-state-visit-with-economic-tour-of-tianjin",
      "source": "Euronews",
-     "published": "2026-12-02T07:03:35.000Z"
+     "published": "2026-12-03T11:03:49.000Z"
     },
     {
-     "title": "By rolling out red carpet for Kim, China is positioning itself as world’s mediator",
-     "summary": "Xi knows it will be a major diplomatic coup if he can deliver Donald Trump a meeting with North Korean leader Walking down the sumptuous red carpet in Beijing’s Great Hall of the People, Kim Jong-un beamed as he approached Xi Jinping, China’s leader. The two men, three decades apart in age but joined by communist ideologies and a diplomatic alliance, greeted each other warmly as a military band provided a triumphant soundtrack on Tuesday. A choir of children dressed in matching red and black uniforms sang songs about welcoming and friendship, bobbing from side to side in perfect unison. Contin",
-     "url": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin",
-     "source": "Guardian",
-     "published": "2026-12-02T06:28:52.000Z"
-    },
-    {
-     "title": "Beijing’s warm welcome for Kim Jong Un belies tensions over Russia and Trump",
-     "summary": "Pyongyang's efforts in recent years to step out of Beijing's shadow and move closer to Moscow have shaken the North Korean-Chinese relationship.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/03/asia-pacific/politics/beijing-kim-jong-un-russia-trump/",
-     "source": "Japan Times",
-     "published": "2026-12-03T02:17:00.000Z"
+     "title": "China: Kim Jong Un concludes state visit with economic tour of Tianjin",
+     "summary": "North Korean leader Kim Jong Un has visited the Chinese port city of Tianjin on 2 and 3 December 2026, marking the final leg of his state visit to the country. The trip placed particular emphasis on economic development and urban planning.",
+     "url": "http://www.africanews.com/2026/12/03/china-kim-jong-un-concludes-state-visit-with-economic-tour-of-tianjin/",
+     "source": "Africanews",
+     "published": "2026-12-03T11:03:56.000Z"
     }
    ]
   },
   {
-   "rank": 2,
-   "score": 145.49,
-   "tier": "major",
+   "rank": 10,
+   "score": 60.94,
+   "tier": "significant",
    "sources": [
     "BBC",
-    "France 24",
     "Guardian",
+    "Japan Times"
+   ],
+   "countries": [
+    "UK",
+    "Japan"
+   ],
+   "count": 3,
+   "recent12": 3,
+   "newestHoursAgo": 0.2,
+   "keywords": [
+    "carney",
+    "target",
+    "canada",
+    "climate",
+    "project",
+    "emission"
+   ],
+   "entities": [
+    "carney",
+    "canada",
+    "house"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Carney abandons 2030 climate target as his major projects bill advances",
+     "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+     "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-04T01:41:18.000Z"
+    },
+    {
+     "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+     "summary": "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulations Mark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that puts investment in infrastructure and incentives ahead of regulations. The prime minister said on Thursday that the previous climate plan, launched after his predecessor Justin Trudeau took office in 2015, “was well intentioned and well-suited to its times”. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+     "source": "Guardian",
+     "published": "2026-12-04T05:24:32.000Z"
+    },
+    {
+     "title": "Carney unveils new climate plan, says Canada to miss emissions targets",
+     "summary": "The prime minister remains popular nationally, but he is confronting rising unease over his environmental policies.",
+     "url": "https://www.japantimes.co.jp/environment/2026/12/04/climate-change/carney-canada-emissions-target/",
+     "source": "Japan Times",
+     "published": "2026-12-04T01:31:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "score": 56.29,
+   "tier": "significant",
+   "sources": [
     "New York Times",
-    "PBS NewsHour",
-    "The Hindu"
-   ],
-   "countries": [
-    "UK",
-    "France",
-    "US",
-    "India"
-   ],
-   "count": 9,
-   "recent12": 7,
-   "newestHoursAgo": 4.2,
-   "keywords": [
-    "russian",
-    "kyiv",
-    "attack",
-    "kill",
-    "ukrainian",
-    "embassy"
-   ],
-   "entities": [
-    "russian",
-    "kyiv",
-    "ukrainian",
-    "ukraine",
-    "german",
-    "wednesday",
-    "russia",
-    "kharkiv"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-     "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
-     "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-03T00:15:42.000Z"
-    },
-    {
-     "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
-     "summary": "At least five people have died and more than 50 were injured in Ukraine after a major Russian attack on Tuesday, local authorities have said.",
-     "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-02T01:54:24.000Z"
-    },
-    {
-     "title": "The Aftermath of a Strike in Central Kyiv",
-     "summary": "Amid intensifying Russian strikes on Kyiv, Ukraine, in recent months, two strikes hit the very center of the capital Kyiv — an area long considered relatively safe, wreaking havoc on busy streets lined with restaurants and landmark buildings. The attacks on the capital Kyiv and its suburbs killed at least ten and injured dozens, according to Ukrainian officials. Constant Méheut reports from the scene near the opera house downtown.",
-     "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
-     "source": "New York Times",
-     "published": "2026-12-02T23:08:03.000Z"
-    },
-    {
-     "title": "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say",
-     "summary": "As another winter approaches, Russia has stepped up its attacks on population centers, energy facilities, ports and other transportation infrastructure.",
-     "url": "https://www.pbs.org/newshour/world/russian-attacks-in-the-cities-of-kyiv-and-kharkiv-kill-a-total-of-14-people-ukrainian-officials-say",
-     "source": "PBS NewsHour",
-     "published": "2026-12-02T17:56:27.000Z"
-    },
-    {
-     "title": "Russian strikes kill at least two dozen across Ukraine, damage German embassy in Kyiv",
-     "summary": "At least 24 people were killed in Russian drone and missile attacks across Ukraine on Wednesday that started a fire near the Ukrainian capital's landmark opera house and damaged the German embassy.",
-     "url": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv",
-     "source": "France 24",
-     "published": "2026-12-02T16:30:06.000Z"
-    },
-    {
-     "title": "'People are extremely scared': Deadly Russian drone attack hits central Kyiv",
-     "summary": "Debris ​from ​a Russian drone sparked fires ​in ‌central ⁠Kyiv ‌on Wednesday, ⁠the mayor said, ​following loud explosions. Thick black smoke billowed over the city’s opera house, a treasured landmark in the historic Old Town. Russia ‌has been attacking ‌Kyiv ​with jet-powered drones throughout the day, ​with ​at ​least four ​people killed, officials said. FRANCE 24's Gulliver Cragg reports from Kyiv, Ukraine.",
-     "url": "https://www.france24.com/en/video/20261202-people-are-extremely-scared-deadly-russian-drone-attack-hits-central-kyiv",
-     "source": "France 24",
-     "published": "2026-12-02T15:50:42.000Z"
-    },
-    {
-     "title": "Russian strike kills six at Kharkiv bus station, Zelensky demands sanctions",
-     "summary": "A Russian strike on a bus station in the Ukrainian city of Kharkiv killed six people and wounded at least 13 others on Wednesday, President Volodymyr Zelenskiy said, urging ​tougher sanctions ‌against Moscow. The strike on the busy station came in the morning, when many people ⁠were waiting for buses to depart, he said. The bus station and a nearby apartment building were damaged and dozens of buses and cars were burned or ‌wrecked.",
-     "url": "https://www.france24.com/en/video/20261202-russian-strike-kills-six-at-kharkiv-bus-station-zelensky-demands-sanctions",
-     "source": "France 24",
-     "published": "2026-12-02T17:04:26.000Z"
-    },
-    {
-     "title": "German embassy and Ukrainian opera house damaged in Russian attacks on Kyiv",
-     "summary": "Orchestra member killed hours after Moscow again calls on western diplomats to leave Ukrainian capital A Russian drone damaged the German embassy in Kyiv and the Ukrainian National Opera building, killing a member of the orchestra, hours after Moscow again called on western diplomats to evacuate the city. The Ukrainian National Opera ⁠suspended ⁠the ​troupe’s activities after the strike, which came during a wave of Russian attacks on locations across the Ukrainian capital and the neighbouring region that killed at least eight people and injured 34. Six people were killed in a strike on a bus s",
-     "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
-     "source": "Guardian",
-     "published": "2026-12-02T23:48:51.000Z"
-    },
-    {
-     "title": "Russian attack on bus station in Kharkiv kills 6 people, Ukrainian officials say",
-     "summary": "Russia has increasingly struck railways, bridges and energy facilities as the country heads into another winter in the nearly 5-year-old war",
-     "url": "https://www.thehindu.com/news/international/russian-attack-on-bus-station-in-kharkiv/article71770554.ece",
-     "source": "The Hindu",
-     "published": "2026-12-02T17:33:48.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 3,
-   "score": 123.2,
-   "tier": "major",
-   "sources": [
-    "NPR",
-    "Guardian",
-    "PBS NewsHour",
-    "France 24",
-    "Euronews"
-   ],
-   "countries": [
-    "US",
-    "UK",
-    "France",
-    "EU"
-   ],
-   "count": 7,
-   "recent12": 5,
-   "newestHoursAgo": 1.4,
-   "keywords": [
-    "huang",
-    "nvidia",
-    "jensen",
-    "lawmaker",
-    "question",
-    "closed-do"
-   ],
-   "entities": [
-    "nvidia",
-    "jensen huang",
-    "huang",
-    "china",
-    "house",
-    "chinese",
-    "washington"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
-     "summary": "Lawmakers questioning Nvidia's Jensen Huang said the testimony left them with more questions than it answered. And, Warren Buffett died at the age of 96 after decades of running Berkshire Hathaway.",
-     "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
-     "source": "NPR",
-     "published": "2026-12-02T12:06:30.000Z"
-    },
-    {
-     "title": "'Willful blindness': Lawmakers accuse Huang of not taking national security seriously",
-     "summary": "A day after lawmakers accused Jensen Huang of \"willful blindness\" to national security concerns during his testimony, congressional investigators continued looking at whether Nvidia exposed the U.S. to Chinese spying. Huang repeatedly denied having knowledge of key aspects of the business, or a role in critical vetting procedures. Nick Schifrin reports.",
-     "url": "https://www.pbs.org/newshour/show/willful-blindness-lawmakers-accuse-huang-of-not-taking-national-security-seriously",
-     "source": "PBS NewsHour",
-     "published": "2026-12-02T23:55:43.000Z"
-    },
-    {
-     "title": "Nvidia's top lawyer faces House questions after marathon interview with Jensen Huang",
-     "summary": "Huang's time on the Hill is overlapping with Nvidia's technology conference in Washington, where the company announced new partnerships and products to help AI progress.",
-     "url": "https://www.pbs.org/newshour/politics/nvidias-top-lawyer-faces-house-questions-after-marathon-interview-with-jensen-huang",
-     "source": "PBS NewsHour",
-     "published": "2026-12-02T16:08:45.000Z"
-    },
-    {
-     "title": "Jensen Huang jokes about ouster in surprise Nvidia appearance",
-     "summary": "Jensen Huang has joked about his two-week absence from Nvidia, in a surprise appearance at a conference. The chipmaker's CEO was in between two days of gruelling questioning from US lawmakers about his relationship with a suspected Chinese spy, during which he admitted some chips may have illegally entered China. Also in the show: European leaders hit back at planned export curbs as they seek to 'win the AI race,' and French consumer groups sound the alarm on 'shrinkflation' in crisp packets.",
-     "url": "https://www.france24.com/en/jensen-huang-jokes-about-ouster-in-surprise-nvidia-appearance",
-     "source": "France 24",
-     "published": "2026-12-02T22:19:54.000Z"
-    },
-    {
-     "title": "Trump’s attorney general calls Nvidia a ‘good corporate citizen’ before Jensen Huang’s public hearing – as it happened",
-     "summary": "This live blog is now closed. US lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted Huang in closed-door testimony Sign up for the Breaking News US email Howard Lutnick, the US commerce secretary, has agreed to sit before lawmakers on the Senate banking committee, after he pulled out of an appearance before the panel set for 10 December. A White House officialsaid that Lutnick “will agree to a rescheduled hearing” . Continue reading...",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
-     "source": "Guardian",
-     "published": "2026-12-03T02:59:55.000Z"
-    },
-    {
-     "title": "US lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted Huang in closed-door testimony",
-     "summary": "Tim Teter reportedly was forthright with answers that at times differed from Jensen Huang’s testimony a day earlier US lawmakers said Wednesday that Nvidia’s top lawyer, ⁠Tim Teter, was forthright ⁠in ​answering their questions and at some points contradicted his boss Jensen Huang’s answers from a day earlier. Teter appeared in a closed-door hearing about how Nvidia’s coveted ⁠AI chips ended up in China. Brian Mast, a Republican senator from Florida and chair of the House foreign affairs committee, told reporters that after hearing about nine hours of Teter’s testimony, the Nvidia lawyer “abso",
-     "url": "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang",
-     "source": "Guardian",
-     "published": "2026-12-03T01:38:26.000Z"
-    },
-    {
-     "title": "Nvidia CEO Jensen Huang makes surprise appearance at Washington conference",
-     "summary": "Huang joined a panel on safety and security, discussing autonomous systems, infrastructure and Nvidia's recent business announcements despite not being scheduled to speak.",
-     "url": "https://www.euronews.com/2026/12/02/nvidia-ceo-jensen-huang-makes-surprise-appearance-at-washington-conference",
-     "source": "Euronews",
-     "published": "2026-12-02T18:21:06.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 4,
-   "score": 117.59,
-   "tier": "major",
-   "sources": [
-    "PBS NewsHour",
-    "France 24",
     "The Hindu",
-    "Japan Times",
-    "New York Times"
+    "Japan Times"
    ],
    "countries": [
     "US",
-    "France",
     "India",
     "Japan"
    ],
-   "count": 10,
-   "recent12": 7,
-   "newestHoursAgo": 3.6,
+   "count": 6,
+   "recent12": 2,
+   "newestHoursAgo": 4.9,
    "keywords": [
     "eisenkot",
     "netanyahu",
-    "gadi",
     "oust",
     "coalition",
-    "governmen"
+    "bennett",
+    "gadi"
    ],
    "entities": [
     "eisenkot",
     "gadi eisenkot",
-    "israeli",
-    "netanyahu",
-    "benjamin netanyahu",
-    "arab",
-    "prime minister benjamin netanyahu",
-    "israel"
+    "israel",
+    "naftali bennett",
+    "netanyahu"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Eisenkot says he's close to forming an Israeli government. There are still obstacles",
-     "summary": "A unity deal with Netanyahu, whose party won the most votes in the Oct. 27 election but whose coalition is also short of a majority, appears increasingly unlikely. That means Eisenkot will have to forge some kind of partnership with Arab-led parties, ultra-Orthodox Jewish parties, or both.",
-     "url": "https://www.pbs.org/newshour/world/eisenkot-says-hes-close-to-forming-an-israeli-government-there-are-still-obstacles",
-     "source": "PBS NewsHour",
-     "published": "2026-12-02T16:32:54.000Z"
+     "title": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
+     "summary": "Naftali Bennett, a key opposition leader, had threatened to derail Gadi Eisenkot’s efforts to form a government. A mutiny in Mr. Bennett’s party put them back on track.",
+     "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
+     "source": "New York Times",
+     "published": "2026-12-03T21:02:45.000Z"
     },
     {
      "title": "Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis",
-     "summary": "Gadi Eiskenkot’s bid to unseat Benjamin Netanyahu as prime minister could depend on striking a deal with an ultra-Orthodox Jewish party.",
+     "summary": "Gadi Eisenkot’s bid to unseat Benjamin Netanyahu as prime minister could depend on striking a deal with an ultra-Orthodox Jewish party.",
      "url": "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html",
      "source": "New York Times",
-     "published": "2026-12-02T21:06:36.000Z"
+     "published": "2026-12-03T15:29:46.000Z"
     },
     {
-     "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
-     "summary": "Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.",
-     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
-     "source": "New York Times",
-     "published": "2026-12-02T05:11:24.000Z"
+     "title": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag",
+     "summary": "Eisenkot moved closer this week to forming a government, having secured deals with allied parties for a minority coalition that he has sought to bring ‌to a confidence vote in Parliament within days",
+     "url": "https://www.thehindu.com/news/international/israels-eisenkot-back-on-track-in-bid-to-oust-netanyahu-after-brief-coalition-snag/article71774302.ece",
+     "source": "The Hindu",
+     "published": "2026-12-03T16:56:50.000Z"
     },
     {
-     "title": "Israeli opposition leader says bloc ready to form new government",
-     "summary": "The leader of the Israeli opposition says he and his bloc are ready to form the country's next government, getting them one step closer to removing Benjamin Netanyahu as prime minister. That announcement came as President Trump said he and Gadi Eisenkot were \"on the same wavelength\" on Iran. It also comes as Israeli settlers in the West Bank firebombed multiple churches. Nick Schifrin reports.",
-     "url": "https://www.pbs.org/newshour/show/israeli-opposition-leader-says-bloc-ready-to-form-new-government",
-     "source": "PBS NewsHour",
-     "published": "2026-12-01T23:40:05.000Z"
-    },
-    {
-     "title": "Eisenkot ally threatens bid to oust Netanyahu over Arab party support",
-     "summary": "Israeli opposition leader Gadi Eisenkot faced a fresh obstacle Wednesday in his bid to unseat Benjamin Netanyahu after key ally Naftali Bennett ruled out backing a minority government reliant on the largest Arab party. The ultimatum threatens to derail coalition talks as a Sunday deadline approaches.",
-     "url": "https://www.france24.com/en/middle-east/20261202-eisenkot-ally-threatens-bid-to-oust-netanyahu-over-arab-party-support",
-     "source": "France 24",
-     "published": "2026-12-02T23:08:44.000Z"
-    },
-    {
-     "title": "'Last-ditch attempt'? Political tensions soar in Israel with Eisenkot poised to oust Netanyahu",
-     "summary": "A heated far-right rally on Tuesday called by Prime Minister Benjamin Netanyahu to oppose any government that would rely on Arab parties has highlighted the challenges for the new government, with opposition leader Gadi Eisenkot poised to replace the longest-serving prime minister in Israeli history this week.",
-     "url": "https://www.france24.com/en/middle-east/20261202-last-ditch-attempt-political-tensions-soar-in-israel-with-eisenkot-poised-to-oust-netanyahu",
-     "source": "France 24",
-     "published": "2026-12-02T19:10:59.000Z"
-    },
-    {
-     "title": "Eisenkot's minority coalition and challenges ahead: Toward a policy that goes beyond military force",
-     "summary": "Genie Godula welcomes Yossi Mekelberg, Senior Consulting Fellow with the MENA Programme at Chatham House. Can Gadi Eisenkot secure the parliamentary support he needs to replace Benjamin Netanyahu, and what might a change of government bring to Israel and its neighbours? Mekelberg explains the importance of the ultra-Orthodox parties and the possible parliamentary support of Ra'am. Mekelberg expresses particular concern over the protests against the prospective government and the language directed at Arab lawmakers. While stressing that protesting in a democracy is legitimate, he denounces what",
-     "url": "https://www.france24.com/en/eisenkot-s-minority-coalition-and-challenges-ahead-toward-a-policy-that-goes-beyond-military-force",
-     "source": "France 24",
-     "published": "2026-12-02T20:30:45.000Z"
+     "title": "Israeli MPs enter talks with Eisenkot after Naftali Bennett tried to veto coalition",
+     "summary": "Gadi Eisenkot has promised to present a new government before a December 6, 2026 deadline, with caretaker Prime Minister Benjamin Netanyahu looking for opportunities to stay in power",
+     "url": "https://www.thehindu.com/news/international/israeli-mps-enter-talks-with-eisenkot-after-their-leader-tried-to-veto-coalition/article71772378.ece",
+     "source": "The Hindu",
+     "published": "2026-12-03T08:44:10.000Z"
     },
     {
      "title": "Eisenkot's path to ousting Netanyahu narrows as coalition ally sets new demand",
@@ -410,202 +861,950 @@
      "published": "2026-12-03T00:37:39.000Z"
     },
     {
-     "title": "After key deal, Gadi Eisenkot says he's close to forming new Israeli government",
-     "summary": "He signed a coalition agreement with Bennett's Beyachad party, further dimming Benjamin Netanyahu's prospects of retaining the premiership",
-     "url": "https://www.thehindu.com/news/international/after-key-deal-gadi-eisenkot-says-hes-close-to-forming-new-israeli-government/article71766953.ece",
-     "source": "The Hindu",
-     "published": "2026-12-01T22:53:04.000Z"
-    },
-    {
-     "title": "Eisenkot’s path to ousting Netanyahu narrows as coalition ally sets new demand",
-     "summary": "Gadi Eisenkot was tapped to form a government after a vote in which neither he nor Prime Minister Benjamin Netanyahu secured a clear path to power.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/03/world/politics/eisenkot-netanyahu-coalition-ally/",
+     "title": "Eisenkot on cusp of new Israel government after torpedo attempt backfires",
+     "summary": "Naftali Bennett had laid down stringent conditions to support former army chief Gadi Eisenkot's government.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/04/world/politics/eisenkot-new-israel-government/",
      "source": "Japan Times",
-     "published": "2026-12-03T00:50:00.000Z"
+     "published": "2026-12-04T00:44:00.000Z"
     }
    ]
   },
   {
-   "rank": 5,
-   "score": 97.53,
+   "rank": 12,
+   "score": 53.94,
    "tier": "significant",
    "sources": [
-    "DW",
-    "France 24",
+    "RFI",
     "Euronews",
     "The Hindu"
    ],
    "countries": [
-    "Germany",
     "France",
     "EU",
     "India"
    ],
-   "count": 6,
-   "recent12": 4,
-   "newestHoursAgo": 0.2,
+   "count": 3,
+   "recent12": 1,
+   "newestHoursAgo": 3.3,
    "keywords": [
-    "epstein",
-    "fil",
-    "release",
-    "bill",
-    "pass",
-    "senate"
+    "strongest",
+    "nino",
+    "peak",
+    "ever",
+    "record",
+    "set"
    ],
    "entities": [
-    "epstein",
-    "congress",
-    "bill",
-    "trump",
-    "house",
-    "president donald trump",
-    "senate",
-    "representatives"
+    "nino",
+    "strongest",
+    "world meteorological organization"
    ],
    "soft": false,
    "items": [
     {
-     "title": "US Congress seeks further 'Epstein files' release",
-     "summary": "The latest push that could lead to the release of further Epstein files sailed through Congress with almost no resistance from either party. That puts it on the desk of President Donald Trump, who features in the files.",
-     "url": "https://www.dw.com/en/us-congress-seeks-further-epstein-files-release/a-80122636?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-12-02T19:43:00.000Z"
+     "title": "El Nino warming spell is strongest ever recorded, UN warns",
+     "summary": "The current El Nino warming pattern is the strongest ever recorded, the United Nations' weather and climate agency said Thursday, adding that it now looked set to last well into 2027.",
+     "url": "https://www.rfi.fr/en/international/20261203-el-nino-warming-spell-is-strongest-ever-recorded-un",
+     "source": "RFI",
+     "published": "2026-12-03T12:39:42.000Z"
     },
     {
-     "title": "Bill to release more Epstein files awaits Trump signature after unanimously passing Senate",
-     "summary": "The US Senate unanimously approved a proposal on Wednesday to force the release of more files related to the late convicted sex offender Jeffrey Epstein, leaving President Donald Trump to decide whether to sign it and reigniting a controversy that has dogged his second term.",
-     "url": "https://www.france24.com/en/americas/20261202-us-senate-unanimously-passes-bill-to-release-more-epstein-files-sends-to-trump",
-     "source": "France 24",
-     "published": "2026-12-02T17:05:21.000Z"
-    },
-    {
-     "title": "US Congress sends bill to force release of more Epstein files to Trump after it's passed in the Senate",
-     "summary": "The Senate approved the Epstein Files Transparency Act II by unanimous consent, with no recorded vote, a day after it cleared the House of Representatives by an overwhelming 419-4 vote. It now goes to Trump, who has not said whether he will sign it.",
-     "url": "https://www.euronews.com/2026/12/03/us-congress-sends-bill-to-force-release-of-more-epstein-files-to-trump-after-its-passed-in",
+     "title": "Strongest El Niño on record set to peak in coming weeks, UN warns",
+     "summary": "The current El Niño is the strongest since modern measurements began in 1950 and is expected to peak around December or January, the World Meteorological Organization says. The UN agency warns its impacts will continue well into 2027.",
+     "url": "https://www.euronews.com/2026/12/03/strongest-el-nino-on-record-set-to-peak-in-coming-weeks-un-warns",
      "source": "Euronews",
-     "published": "2026-12-03T04:12:37.000Z"
+     "published": "2026-12-03T15:01:44.000Z"
     },
     {
-     "title": "U.S. House approves Bill to force release of more Epstein files",
-     "summary": "The bipartisan Bill ‌was passed by the House in an overwhelming vote of 419-4, with four Republicans in opposition; it would allow State attorneys general, Epstein victims and members of Congress to challenge DOJ decisions to withhold records",
-     "url": "https://www.thehindu.com/news/international/us-house-approves-bill-to-force-release-of-more-epstein-files/article71766965.ece",
+     "title": "Strongest El Nino ever recorded set to peak December-January: UN",
+     "summary": "The naturally-occurring weather phenomenon’s impact on temperatures, rainfall and marine ecosystems will be felt long afterwards, the UN’s World Meteorological Organization said, urging countries to get ready and protect citizens",
+     "url": "https://www.thehindu.com/sci-tech/energy-and-environment/strongest-el-nino-ever-recorded-set-to-peak-december-january-un/article71772210.ece",
      "source": "The Hindu",
-     "published": "2026-12-02T06:18:09.000Z"
-    },
-    {
-     "title": "Epstein files Bill heads to Trump's desk after U.S. Senate passage",
-     "summary": "Two Democratic senators had called on the chamber to take the rare step, ‌called unanimous consent, to approve the legislation",
-     "url": "https://www.thehindu.com/news/international/epstein-files-bill-heads-to-trumps-desk-after-us-senate-passage/article71770727.ece",
-     "source": "The Hindu",
-     "published": "2026-12-02T19:06:41.000Z"
-    },
-    {
-     "title": "US House of Representatives passes bill to compel the release of more Epstein records",
-     "summary": "Epstein, a well-connected financier, killed himself in a Manhattan jail while awaiting trial in 2019 on charges he sexually abused and trafficked underage girls.",
-     "url": "https://www.euronews.com/2026/12/02/us-house-of-representatives-passes-bill-to-compel-the-release-of-more-epstein-records",
-     "source": "Euronews",
-     "published": "2026-12-02T07:25:56.000Z"
+     "published": "2026-12-04T02:18:06.000Z"
     }
    ]
   },
   {
-   "rank": 6,
-   "score": 87.95,
+   "rank": 13,
+   "score": 53.26,
    "tier": "significant",
    "sources": [
     "BBC",
-    "France 24",
-    "Japan Times",
-    "Africanews"
+    "The Hindu",
+    "France 24"
    ],
    "countries": [
     "UK",
-    "France",
-    "Japan",
-    "Africa"
+    "India",
+    "France"
    ],
    "count": 4,
    "recent12": 2,
-   "newestHoursAgo": 0.6,
+   "newestHoursAgo": 8.1,
    "keywords": [
-    "ceo",
-    "lawmaker",
-    "nvidia",
-    "blindnes",
-    "spy",
-    "huang"
+    "nino",
+    "weather",
+    "extreme",
+    "climate",
+    "global",
+    "temperatu"
    ],
    "entities": [
-    "china",
-    "nvidia ceo",
-    "huang",
-    "wednesday",
-    "nvidia ceo jensen huang"
+    "niño"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-     "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
-     "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+     "title": "Record-breaking El Niño pushes global temperatures to new heights",
+     "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+     "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "published": "2026-12-02T16:12:07.000Z"
+     "published": "2026-12-03T09:49:12.000Z"
     },
     {
-     "title": "Nvidia CEO considered hiring suspected Chinese spy for government relations role",
-     "summary": "Nvidia CEO Jensen Huang considered hiring a woman suspected of being a Chinese spy for a government relations position in China while having an affair with her, a US lawmaker said Wednesday. The revelation emerged during congressional testimony ahead of Huang's public Senate hearing on Thursday.",
-     "url": "https://www.france24.com/en/technology/20261203-nvidia-ceo-considered-hiring-suspected-chinese-spy-for-government-relations-role",
+     "title": "How El Niño is impacting global weather",
+     "summary": "The climate phenomenon will bring more floods and extreme heat, according to the UN's weather and climate body.",
+     "url": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-03T18:02:08.000Z"
+    },
+    {
+     "title": "Super El Niño and climate change fuel fears of extreme Australian summer",
+     "summary": "While much of the northern hemisphere is experiencing unseasonably warm winter temperatures, Australia is bracing for its first major heatwave of the summer. Temperatures are forecast to exceed 40°C across all mainland states and territories in the coming days. With a powerful Super El Niño adding to the effects of human-induced climate change, the country is preparing for what could be one of its most dangerous summers on record, raising concerns over extreme heat and the risk of devastating weather events.",
+     "url": "https://www.france24.com/en/video/20261203-super-el-ni%C3%B1o-and-climate-change-fuel-fears-of-extreme-australian-summer",
      "source": "France 24",
-     "published": "2026-12-03T03:47:31.000Z"
+     "published": "2026-12-03T16:16:11.000Z"
     },
     {
-     "title": "Nvidia CEO back on Capitol Hill as company’s top lawyer is grilled by lawmakers",
-     "summary": "U.S. lawmakers have questions about how the company's coveted artificial intelligence chips ended up in China.",
-     "url": "https://www.japantimes.co.jp/business/2026/12/03/tech/nvidia-ceo-lawyer-capitol-hill/",
-     "source": "Japan Times",
-     "published": "2026-12-03T01:28:00.000Z"
-    },
-    {
-     "title": "US lawmakers frustrated by Nvidia CEO's 'willful blindness' over China security threat",
-     "summary": "Nvidia CEO Jensen Huang showed \"willful blindness\" to potential national security threats, lawmakers said after a 12-hour closed door grilling.",
-     "url": "http://www.africanews.com/2026/12/02/us-lawmakers-frustrated-by-nvidia-ceos-willful-blindness-over-china-security-threat/",
-     "source": "Africanews",
-     "published": "2026-12-02T12:00:52.000Z"
+     "title": "Supersized El Niño to persist into 2027, prolonging extreme weather risk: WMO",
+     "summary": "The agency said early action would be critical, warning that El Niño could push an additional 49 million people ‌into acute food insecurity by the end of 2027",
+     "url": "https://www.thehindu.com/sci-tech/energy-and-environment/supersized-el-nino-to-persist-into-2027-prolonging-extreme-weather-risk-wmo/article71774650.ece",
+     "source": "The Hindu",
+     "published": "2026-12-03T21:32:42.000Z"
     }
    ]
   },
   {
-   "rank": 7,
-   "score": 85.49,
+   "rank": 14,
+   "score": 48.68,
    "tier": "significant",
    "sources": [
     "BBC",
-    "PBS NewsHour",
-    "The Hindu",
-    "Japan Times"
+    "New York Times",
+    "The Hindu"
    ],
    "countries": [
     "UK",
     "US",
-    "India",
+    "India"
+   ],
+   "count": 3,
+   "recent12": 1,
+   "newestHoursAgo": 10.4,
+   "keywords": [
+    "saudi",
+    "houthi",
+    "syrian",
+    "arabia",
+    "kill",
+    "exercise"
+   ],
+   "entities": [
+    "syria",
+    "houthis",
+    "syrian",
+    "yemen",
+    "saudi arabia"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+     "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
+     "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-03T19:10:57.000Z"
+    },
+    {
+     "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
+     "summary": "The head of the navy and three others died during a training exercise as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen.",
+     "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
+     "source": "New York Times",
+     "published": "2026-12-03T17:09:12.000Z"
+    },
+    {
+     "title": "At least 4 Syrian military personnel killed in Houthi attack in Saudi Arabia, officials say",
+     "summary": "The Saudi Defence Ministry said that a joint investigation committee has been formed to probe the cause of the incident",
+     "url": "https://www.thehindu.com/news/international/at-least-4-syrian-military-personnel-killed-in-houthi-attack-in-saudi-arabia-officials-say/article71774371.ece",
+     "source": "The Hindu",
+     "published": "2026-12-03T17:00:01.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "score": 38.51,
+   "tier": "minor",
+   "sources": [
+    "Financial Times",
+    "Japan Times"
+   ],
+   "countries": [
+    "UK",
     "Japan"
    ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 0,
+   "keywords": [
+    "wall",
+    "street",
+    "investor",
+    "market",
+    "spook",
+    "sleep"
+   ],
+   "entities": [
+    "wall street"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Wall Street set to open lower after new AI fears spook investors",
+     "summary": "Asian markets go into reverse with OpenAI investor SoftBank among the biggest fallers",
+     "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-04T05:35:18.000Z"
+    },
+    {
+     "title": "Wall Street is preparing for a stock market that never sleeps",
+     "summary": "Global participation in U.S. markets, the rise of retail investors and 24-hour cryptocurrency markets are driving the move to overnight trading.",
+     "url": "https://www.japantimes.co.jp/business/2026/12/04/markets/wall-street-market-never-sleeps/",
+     "source": "Japan Times",
+     "published": "2026-12-04T01:32:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 16,
+   "score": 37.68,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "Guardian"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 0.5,
+   "keywords": [
+    "discount",
+    "australia",
+    "woolworth",
+    "misl",
+    "grocery",
+    "supermark"
+   ],
+   "entities": [
+    "australian",
+    "woolworths",
+    "australia"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+     "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
+     "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-04T05:10:30.000Z"
+    },
+    {
+     "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
+     "summary": "Finding delivers blow to country’s largest supermarket chain after concluding it contravened consumer law Get our breaking news email , free app or daily news podcast Woolworths misled Australian shoppers by promoting illusory “Prices Dropped” discounts on common grocery items, the federal court has ruled in a significant rebuke of the tactics used by the supermarket sector. Justice Michael O’Bryan handed down his judgment on Friday, delivering a major blow to Australia’s largest supermarket chain, which had argued that the discounts represented genuine savings during a period of high costs. C",
+     "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
+     "source": "Guardian",
+     "published": "2026-12-04T03:04:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "score": 36.61,
+   "tier": "minor",
+   "sources": [
+    "PBS NewsHour",
+    "Financial Times"
+   ],
+   "countries": [
+    "US",
+    "UK"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 4.6,
+   "keywords": [
+    "testimony",
+    "huang",
+    "crucial",
+    "lawmaker",
+    "national",
+    "moment"
+   ],
+   "entities": [
+    "lawmakers",
+    "huang",
+    "nvidia"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "'Willful blindness': Lawmakers accuse Huang of not taking national security seriously",
+     "summary": "A day after lawmakers accused Jensen Huang of \"willful blindness\" to national security concerns during his testimony, congressional investigators continued looking at whether Nvidia exposed the U.S. to Chinese spying. Huang repeatedly denied having knowledge of key aspects of the business, or a role in critical vetting procedures. Nick Schifrin reports.",
+     "url": "https://www.pbs.org/newshour/show/willful-blindness-lawmakers-accuse-huang-of-not-taking-national-security-seriously",
+     "source": "PBS NewsHour",
+     "published": "2026-12-02T23:55:43.000Z"
+    },
+    {
+     "title": "Six crucial moments from Nvidia chief Huang’s Senate testimony",
+     "summary": "Lawmakers interrogate the tech executive over his romantic relationships and their national security implications",
+     "url": "https://www.ft.com/content/1a0de6c1-1796-4b4a-b803-87d56a705c49?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-04T01:02:35.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "score": 35.82,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "Guardian"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 2,
+   "keywords": [
+    "fee",
+    "bbc",
+    "fund",
+    "stream",
+    "service",
+    "concern"
+   ],
+   "entities": [
+    "bbc"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "US 'concerned' by reported plans to fund BBC with streaming service fee",
+     "summary": "The UK government has not confirmed recent speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-04T03:39:36.000Z"
+    },
+    {
+     "title": "Burnham revives idea of levy on all households to replace BBC licence fee",
+     "summary": "Exclusive: PM believed to have shown fresh interest in funding model previously rejected over concerns it would be seen as new tax A new household levy to fund the BBC is back on the table, after a mounting political and grassroots backlash against a plan to force users of Netflix and other streamers to pay the corporation’s licence fee. The Guardian understands Andy Burnham has expressed renewed interest in the idea of a levy paid by all households, as it could be set at a lower price than the current £180 annual fee and secure the BBC’s long-term finances. Continue reading...",
+     "url": "https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks",
+     "source": "Guardian",
+     "published": "2026-12-03T23:15:43.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 19,
+   "score": 35.04,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "Sky News"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 2.6,
+   "keywords": [
+    "billionai",
+    "number",
+    "high",
+    "record",
+    "reach",
+    "trn"
+   ],
+   "entities": [
+    "number"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Number of billionaires hits record high, banking giant says",
+     "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+     "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-04T01:51:56.000Z"
+    },
+    {
+     "title": "Number of billionaires reaches record high, report says",
+     "summary": "The number of billionaires around the world has reached a record high, with their collective wealth reaching nearly $20trn (£15.4trn), according to a new report.",
+     "url": "https://news.sky.com/story/number-of-billionaires-hits-record-high-as-their-collective-wealth-nears-20trn-report-says-13619789",
+     "source": "Sky News",
+     "published": "2026-12-04T03:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "score": 34.55,
+   "tier": "minor",
+   "sources": [
+    "PBS NewsHour",
+    "France 24"
+   ],
+   "countries": [
+    "US",
+    "France"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 6,
+   "keywords": [
+    "riyadh",
+    "houthi",
+    "rebel",
+    "war",
+    "years-lon",
+    "yemen"
+   ],
+   "entities": [
+    "riyadh",
+    "saudi arabia"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Yemen's ambassador to U.S. discusses region's widening war and civilian crisis",
+     "summary": "A missile fired by Iran-backed Houthi rebels in Yemen damaged an office building in the heart of Riyadh, Saudi Arabia. It's the latest attack in Yemen's civil war, which has flared up again amid the U.S. and Israeli war with Iran. Nick Schifrin looks at how the Houthis have gained the upper hand and discusses the latest with Jamila Ali Rajaa, Yemen's ambassador to the U.S.",
+     "url": "https://www.pbs.org/newshour/show/yemens-ambassador-to-u-s-discusses-regions-widening-war-and-civilian-crisis",
+     "source": "PBS NewsHour",
+     "published": "2026-12-03T23:35:17.000Z"
+    },
+    {
+     "title": "Houthi rebels strike central Riyadh for first time in years-long war",
+     "summary": "Saudi Arabia said Thursday that Houthi rebels targeted Riyadh with a missile, with falling debris striking an office tower in the city centre and injuring four people. The incident marks the first reported strike to hit central Riyadh in the years-long conflict between the Iran-backed group and the Saudi-led coalition.",
+     "url": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
+     "source": "France 24",
+     "published": "2026-12-03T22:39:23.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "score": 32.22,
+   "tier": "minor",
+   "sources": [
+    "New York Times",
+    "Japan Times"
+   ],
+   "countries": [
+    "US",
+    "Japan"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 4.2,
+   "keywords": [
+    "harry",
+    "meghan",
+    "security",
+    "battle",
+    "taxpayer-",
+    "protectio"
+   ],
+   "entities": [
+    "harry"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More",
+     "summary": "A committee overseeing high-profile security in Britain said the couple did not need more protection, a blow in a long-running battle over safety.",
+     "url": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
+     "source": "New York Times",
+     "published": "2026-12-03T15:05:50.000Z"
+    },
+    {
+     "title": "Prince Harry loses battle for state-funded security, U.K. media report",
+     "summary": "Harry and wife Meghan lost their official police protection when they quit frontline royal duties in 2020 during a family feud.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/04/world/prince-harry-no-state-security/",
+     "source": "Japan Times",
+     "published": "2026-12-04T01:26:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 22,
+   "score": 31.21,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "Guardian",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "India"
+   ],
+   "count": 3,
+   "recent12": 0,
+   "newestHoursAgo": 19.1,
+   "keywords": [
+    "nepal",
+    "august",
+    "flood",
+    "death",
+    "disaster",
+    "thousand"
+   ],
+   "entities": [
+    "nepal",
+    "august",
+    "nepal-china"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Nepal confirms thousands more deaths from August floods",
+     "summary": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
+     "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-03T09:28:18.000Z"
+    },
+    {
+     "title": "Thousands missing since Nepal flood disaster declared dead",
+     "summary": "Announcement by Nepali authorities brings death toll from August catastrophe to more than 5,000 Nepal has declared dead thousands of people who went missing during the catastrophic floods in August, taking the death toll from one of the worst natural disasters to hit the Himalayan country to more than 5,000. For months officials in Nepal have worked to identify the bodies of people who were killed when a towering wave of water, ice and debris swept down a valley in Nepal, caused by the collapse of a high-altitude glacier on the Nepal-China border. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
+     "source": "Guardian",
+     "published": "2026-12-03T10:29:57.000Z"
+    },
+    {
+     "title": "Nepal death toll jumps to 5,366 in August flood: disaster authority",
+     "summary": "The flood was triggered when a high-altitude glacier on the Nepal-China border collapsed, unleashing a torrent of water, ice, rock and debris",
+     "url": "https://www.thehindu.com/news/international/nepal-death-toll-jumps-to-5366-in-august-flood-disaster-authority/article71771846.ece",
+     "source": "The Hindu",
+     "published": "2026-12-03T04:33:24.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 23,
+   "score": 29.8,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "Africanews"
+   ],
+   "countries": [
+    "UK",
+    "Africa"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 9.1,
+   "keywords": [
+    "abiy",
+    "ethiopia",
+    "become",
+    "chang",
+    "ahm",
+    "president"
+   ],
+   "entities": [
+    "ethiopia"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+     "summary": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
+     "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-03T18:50:25.000Z"
+    },
+    {
+     "title": "Constitutional changes could see Abiy Ahmed become Ethiopia’s president",
+     "summary": "Ethiopia approved on Thursday constitutional changes that will pave the way for current prime minister Abiy Ahmed to become president.",
+     "url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/",
+     "source": "Africanews",
+     "published": "2026-12-03T20:30:37.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 24,
+   "score": 29.21,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "Africanews"
+   ],
+   "countries": [
+    "UK",
+    "Africa"
+   ],
    "count": 4,
-   "recent12": 4,
-   "newestHoursAgo": 4,
+   "recent12": 1,
+   "newestHoursAgo": 10.8,
+   "keywords": [
+    "boat",
+    "migrant",
+    "senegal",
+    "tragedy",
+    "dead",
+    "mauritani"
+   ],
+   "entities": [
+    "senegal",
+    "mauritania",
+    "wednesday"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Senegal families mourn after more than 100 dead in migrant boat tragedy",
+     "summary": "Families in Senegal tell the BBC of their grief after the overcrowded boat carrying migrants ran aground off the coast of Mauritania.",
+     "url": "https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-03T13:58:20.000Z"
+    },
+    {
+     "title": "What we know about the Senegal migrant boat tragedy",
+     "summary": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground.",
+     "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-03T16:26:47.000Z"
+    },
+    {
+     "title": "More than 100 feared dead on migrant boat off Mauritania",
+     "summary": "More than 100 people are feared dead on a migrant boat off the coast of Mauritania whose passengers said they ran out of food and water, the UN migration agency and local officials said Wednesday.",
+     "url": "http://www.africanews.com/2026/12/02/more-than-100-feared-dead-on-migrant-boat-off-mauritania/",
+     "source": "Africanews",
+     "published": "2026-12-03T09:08:40.000Z"
+    },
+    {
+     "title": "Senegal navy rescues 1,350 migrants from nine boats",
+     "summary": "The Senegalese Navy says it is continuing its sea rescue operations amid attempts at irregular migration. In a statement released on Wednesday, December 2, the Navy reported rescuing 1,350 migrants aboard nine boats between November 24 and December 2.",
+     "url": "http://www.africanews.com/2026/12/03/senegal-navy-rescues-1350-migrants-from-nine-boats/",
+     "source": "Africanews",
+     "published": "2026-12-03T18:48:48.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 25,
+   "score": 29.09,
+   "tier": "minor",
+   "sources": [
+    "PBS NewsHour",
+    "The Hindu"
+   ],
+   "countries": [
+    "US",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 8.7,
+   "keywords": [
+    "deploy",
+    "troop",
+    "gaza",
+    "force",
+    "internati",
+    "next"
+   ],
+   "entities": [
+    "gaza"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "U.S. general says 500 troops could deploy to Gaza within 60 days, and other Middle East news",
+     "summary": "The U.S. general leading the international force formed to demilitarize the Gaza Strip said on Thursday that roughly 500 troops could deploy within the next 60 days.",
+     "url": "https://www.pbs.org/newshour/world/u-s-general-says-500-troops-could-deploy-to-gaza-within-60-days-and-other-middle-east-news",
+     "source": "PBS NewsHour",
+     "published": "2026-12-03T20:55:17.000Z"
+    },
+    {
+     "title": "International force for Gaza says aims to deploy up to 500 troops in 'next 60 days'",
+     "summary": "The force was given various goals including overseeing Hamas' demilitarisation and facilitating aid",
+     "url": "https://www.thehindu.com/news/international/international-force-for-gaza-says-aims-to-deploy-up-to-500-troops-in-next-60-days/article71774230.ece",
+     "source": "The Hindu",
+     "published": "2026-12-03T16:46:44.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 26,
+   "score": 28.71,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "PBS NewsHour"
+   ],
+   "countries": [
+    "UK",
+    "US"
+   ],
+   "count": 2,
+   "recent12": 0,
+   "newestHoursAgo": 12.2,
+   "keywords": [
+    "compani",
+    "tech",
+    "security",
+    "call",
+    "encryptio",
+    "issue"
+   ],
+   "entities": [
+    "tech"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Tech companies issue urgent call for advanced security over AI threat",
+     "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+     "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-03T14:55:41.000Z"
+    },
+    {
+     "title": "Tech companies back U.S. call to upgrade encryption systems as cybersecurity fears mount",
+     "summary": "The National Security Agency said Wednesday that leading AI companies disclosed \"recent discoveries that impact the security\" of some cryptographic systems in current use.",
+     "url": "https://www.pbs.org/newshour/nation/tech-companies-back-u-s-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount",
+     "source": "PBS NewsHour",
+     "published": "2026-12-03T17:26:50.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 27,
+   "score": 25.69,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "Guardian"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 10.7,
+   "keywords": [
+    "robot",
+    "propos",
+    "companion",
+    "emotional",
+    "regulate",
+    "china"
+   ],
+   "entities": [
+    "china"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "China seeks to regulate relationships between humans and robots",
+     "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+     "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-03T18:53:03.000Z"
+    },
+    {
+     "title": "China proposes ‘emotions kill switch’ for robot companions",
+     "summary": "Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependent China has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion. The government has poured large resources into the country’s robotics sector, which it sees not just as a future engine of economic growth but as a potential solution to its looming demographic crisis, a vision in which robots replace the dwindling",
+     "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+     "source": "Guardian",
+     "published": "2026-12-03T15:37:09.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 28,
+   "score": 24.56,
+   "tier": "minor",
+   "sources": [
+    "France 24",
+    "Africanews"
+   ],
+   "countries": [
+    "France",
+    "Africa"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 10.9,
+   "keywords": [
+    "haiti",
+    "gang",
+    "salvadora",
+    "ground",
+    "extension",
+    "main"
+   ],
+   "entities": [
+    "haiti",
+    "port-au-prince"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Salvadoran soldiers in Haiti: A PR coup for President Bukele or real progress on the ground?",
+     "summary": "Salvadoran troops that deployed to Haiti in late October have helped Haitian forces regain ground in the capital, Port-au-Prince, that was lost to gangs for years. Residents have largely welcomed the operation, but questions remain amid a lack of transparency and over what Haiti's future might look like once its capital is reclaimed.",
+     "url": "https://www.france24.com/en/americas/20261203-salvadoran-soldiers-in-haiti-a-pr-stunt-for-bukele-or-actual-progress-on-the-ground",
+     "source": "France 24",
+     "published": "2026-12-03T18:46:17.000Z"
+    },
+    {
+     "title": "New extension of Haiti's main hospital opens in triumph against gangs",
+     "summary": "Haiti's biggest public hopital closed two years ago. Previous attempts to re-open the facility collapsed when armed groups opened fire and reasserted control of the site in Port-au-Prince.",
+     "url": "http://www.africanews.com/2026/12/03/new-extension-of-haitis-main-hospital-opens-in-triumph-against-gangs/",
+     "source": "Africanews",
+     "published": "2026-12-03T10:20:21.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 29,
+   "score": 24.36,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "Africanews"
+   ],
+   "countries": [
+    "UK",
+    "Africa"
+   ],
+   "count": 2,
+   "recent12": 0,
+   "newestHoursAgo": 12.9,
+   "keywords": [
+    "island",
+    "canary",
+    "spain",
+    "boat",
+    "november",
+    "migrant"
+   ],
+   "entities": [
+    "spain",
+    "canary islands"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+     "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
+     "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-03T16:46:35.000Z"
+    },
+    {
+     "title": "Record number of migrants arrive in Spain's Canary Islands in November",
+     "summary": "The arrival by boat of almost 16,000 people in one month has overwhelmed immigration services on El Hierro, the smallest of the islands.",
+     "url": "http://www.africanews.com/2026/12/03/record-number-of-migrants-arrive-in-spains-canary-islands-in-november/",
+     "source": "Africanews",
+     "published": "2026-12-03T12:08:42.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 30,
+   "score": 24.07,
+   "tier": "minor",
+   "sources": [
+    "France 24",
+    "RFI"
+   ],
+   "countries": [
+    "France"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 11.1,
+   "keywords": [
+    "adviser",
+    "chemical",
+    "assad",
+    "extradit",
+    "syrian",
+    "former"
+   ],
+   "entities": [
+    "france",
+    "assad",
+    "bassam",
+    "hassan",
+    "syrian",
+    "bashar",
+    "lebanon"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "France holds former Assad adviser for war crimes over 2013 Syria chemical attacks",
+     "summary": "Bassam al-Hassan, a former Syrian general and adviser to deposed president Bashar al-Assad, was placed under formal investigation in France on Thursday in connection with war crimes over chemical weapons attacks in Syria in 2013. Hassan was placed in detention after he was extradited to France from Lebanon on Wednesday, a judicial source said.",
+     "url": "https://www.france24.com/en/france/20261203-france-holds-former-assad-adviser-for-war-crimes-over-2013-syria-chemical-attacks",
+     "source": "France 24",
+     "published": "2026-12-03T18:29:43.000Z"
+    },
+    {
+     "title": "Former Syrian general and Assad adviser extradited to France over chemical attacks",
+     "summary": "A former Syrian general wanted by France for his alleged role in the 2013 chemical attacks on Eastern Ghouta has been extradited from Lebanon. Bassam al-Hassan, who served as a strategic adviser to former Syrian president Bashar al-Assad, is now in French custody – marking a significant breakthrough in efforts to bring senior figures of the former regime to justice.",
+     "url": "https://www.rfi.fr/en/international/20261203-former-syrian-general-and-assad-adviser-extradited-to-france-over-chemical-attacks",
+     "source": "RFI",
+     "published": "2026-12-03T11:46:17.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 31,
+   "score": 23.74,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "NPR"
+   ],
+   "countries": [
+    "UK",
+    "US"
+   ],
+   "count": 2,
+   "recent12": 0,
+   "newestHoursAgo": 17.9,
    "keywords": [
     "rubio",
     "nato",
-    "warn",
-    "war",
-    "poland",
-    "spread"
+    "countri",
+    "other",
+    "spread",
+    "war"
    ],
    "entities": [
-    "rubio",
     "ukraine",
-    "nato",
-    "poland"
+    "nato"
    ],
    "soft": false,
    "items": [
@@ -617,1438 +1816,203 @@
      "published": "2026-12-02T23:41:16.000Z"
     },
     {
-     "title": "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO",
-     "summary": "The United States on Wednesday warned against allowing Russia's war on Ukraine to spread as Poland urged its NATO partners to consider shooting down missiles and drones threatening the alliance's territory.",
-     "url": "https://www.pbs.org/newshour/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato",
-     "source": "PBS NewsHour",
-     "published": "2026-12-02T22:02:06.000Z"
-    },
-    {
-     "title": "Rubio warns against widening Ukraine war as Poland seeks missile shootdowns at NATO",
-     "summary": "The lack of consensus means the organisation will take no collective action, although NATO commanders are weighing what more might be sent to help Poland beyond a surveillance plane already deployed in the wake of the missile incident. Mostly, it will be up to individual nations to respond to such challenges",
-     "url": "https://www.thehindu.com/news/international/rubio-warns-of-growing-threat-of-ukraine-war-spilling-over/article71768534.ece",
-     "source": "The Hindu",
-     "published": "2026-12-02T23:03:34.000Z"
-    },
-    {
-     "title": "Rubio warns of Russia-Ukraine war spillover with ‘unimaginable’ dangers",
-     "summary": "U.S. Secretary of State Marco Rubio said there were \"alarming\" signs that the war could \"metastasize\" and spread to other countries.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/03/world/rubio-russia-ukraine-war-dangers/",
-     "source": "Japan Times",
-     "published": "2026-12-03T00:26:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 8,
-   "score": 80.06,
-   "tier": "major",
-   "sources": [
-    "BBC",
-    "The Hindu",
-    "France 24",
-    "Euronews",
-    "Africanews"
-   ],
-   "countries": [
-    "UK",
-    "India",
-    "France",
-    "EU",
-    "Africa"
-   ],
-   "count": 7,
-   "recent12": 0,
-   "newestHoursAgo": 12.2,
-   "keywords": [
-    "buffett",
-    "warren",
-    "billionai",
-    "di",
-    "oracle",
-    "omaha"
-   ],
-   "entities": [
-    "warren buffett",
-    "buffett",
-    "oracle",
-    "omaha",
-    "forbes",
-    "berkshire hathaway",
-    "known"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-     "summary": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
-     "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-02T09:37:40.000Z"
-    },
-    {
-     "title": "Where will Warren Buffett's billions go?",
-     "summary": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
-     "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-02T13:11:25.000Z"
-    },
-    {
-     "title": "Warren Buffet:The billionaire investor has died at the age of 96",
-     "summary": "Nicknamed the \"Oracle of Omaha,\" Buffett was one of the planet's richest people, worth more than $100bn when he retired earlier this year from his role as chairman of Berkshire Hathaway, according to the US magazine Forbes.",
-     "url": "https://www.france24.com/en/video/20261202-warren-buffet-the-billionaire-investor-has-died-at-the-age-of-96",
-     "source": "France 24",
-     "published": "2026-12-02T16:10:59.000Z"
-    },
-    {
-     "title": "World remembers Warren Buffett after his death at 96",
-     "summary": "Shortly after his company announced his passing, the internet was flooded with tributes from business titans who expressed deep respect for Buffett's unmatched business acumen",
-     "url": "https://www.thehindu.com/business/warren-buffet-death-tributes-pour-in-on-december-2-2026/article71767670.ece",
-     "source": "The Hindu",
-     "published": "2026-12-02T02:07:56.000Z"
-    },
-    {
-     "title": "Investing legend and billionaire philanthropist Warren Buffett dies at age 96",
-     "summary": "Known as the \"Oracle of Omaha,\" Buffett spent more than six decades building Berkshire Hathaway into a sprawling conglomerate worth about $1 trillion. Forbes estimated his personal fortune at $157.5 billion as of Tuesday.",
-     "url": "https://www.euronews.com/2026/12/02/investing-legend-and-billionaire-philantropist-warren-buffett-dies-at-age-96",
-     "source": "Euronews",
-     "published": "2026-12-02T04:06:01.000Z"
-    },
-    {
-     "title": "Warren Buffett, investing titan who appealed to the masses, dies at 96",
-     "summary": "The ‘Oracle of Omaha’ transformed Berkshire Hathaway from a struggling textile maker into a more than $1 trillion colossus owning close to 200 businesses; In 2011, he was awarded the Presidential Medal of Freedom, the nation’s highest civilian honour",
-     "url": "https://www.thehindu.com/business/warren-buffett-passes-away-at-96-berkshire-hathaway/article71766969.ece",
-     "source": "The Hindu",
-     "published": "2026-12-02T05:49:17.000Z"
-    },
-    {
-     "title": "Wall Street icon Warren Buffett, the Oracle of Omaha, dies at 96",
-     "summary": "Wall Street icon Warren Buffett has died at the age of 96. Known as the Oracle of Omaha, after his Nebraska hometown, the low-key billionaire followed a no-nonsense investment strategy to become one of world's richest people.",
-     "url": "http://www.africanews.com/2026/12/02/wall-street-icon-warren-buffett-the-oracle-of-omaha-dies-at-96/",
-     "source": "Africanews",
-     "published": "2026-12-02T10:33:04.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 9,
-   "score": 78.2,
-   "tier": "significant",
-   "sources": [
-    "BBC",
-    "France 24",
-    "Africanews",
-    "New York Times"
-   ],
-   "countries": [
-    "UK",
-    "France",
-    "Africa",
-    "US"
-   ],
-   "count": 4,
-   "recent12": 3,
-   "newestHoursAgo": 7,
-   "keywords": [
-    "mauritani",
-    "boat",
-    "migrant",
-    "dead",
-    "fear",
-    "coast"
-   ],
-   "entities": [
-    "mauritania"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
-     "summary": "The boat left the small fishing town of Bargny in Senegal carrying around 300 people, according to reports.",
-     "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-02T20:42:41.000Z"
-    },
-    {
-     "title": "Migrant Boat From Senegal Capsizes off Mauritania, Killing at Least 100",
-     "summary": "A boat carrying hundreds of migrants trying to reach Europe capsized off the coast of Mauritania, officials said.",
-     "url": "https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html",
-     "source": "New York Times",
-     "published": "2026-12-01T23:54:12.000Z"
-    },
-    {
-     "title": "Over 100 feared dead on migrant boat off Mauritania",
-     "summary": "In tonight's edition, more than 100 people are thought to have died in another migrant boat incident off the coast of Mauritania. Also, the latest finding of a report looking at governance says that although some aspects of the quality of life of countries on the continent are up, there have been sharp declines in the rule of law. And in Uganda, tributes have been pouring in after the news that Ugandan musician Jose Chameleone had died.",
-     "url": "https://www.france24.com/en/over-100-feared-dead-on-migrant-boat-off-mauritania",
-     "source": "France 24",
-     "published": "2026-12-02T21:28:11.000Z"
-    },
-    {
-     "title": "More than 100 feared dead on migrant boat off Mauritania",
-     "summary": "More than 100 people are feared dead on a migrant boat off the coast of Mauritania whose passengers said they ran out of food and water, the UN migration agency and local officials said Wednesday.",
-     "url": "http://www.africanews.com/2026/12/02/more-than-100-feared-dead-on-migrant-boat-off-mauritania/",
-     "source": "Africanews",
-     "published": "2026-12-02T18:41:09.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 10,
-   "score": 60.83,
-   "tier": "significant",
-   "sources": [
-    "BBC",
-    "Financial Times",
-    "The Hindu"
-   ],
-   "countries": [
-    "UK",
-    "India"
-   ],
-   "count": 4,
-   "recent12": 3,
-   "newestHoursAgo": 4,
-   "keywords": [
-    "paraguay",
-    "lady",
-    "launder",
-    "collapse",
-    "money",
-    "bank"
-   ],
-   "entities": [
-    "paraguay"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
-     "summary": "Leticia Ocampos, wife of jailed former President Santiago Peña, denies being a co-perpetrator in the collapse which triggered a financial crisis.",
-     "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-02T17:17:36.000Z"
-    },
-    {
-     "title": "Paraguay charges ex-first lady with laundering money through summer house",
-     "summary": "Prosecutors widen probe to include former president Santiago Peña’s wife after bank collapse",
-     "url": "https://www.ft.com/content/abe76523-8a84-4652-8d5f-d68d7e0849bf?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-02T23:04:46.000Z"
-    },
-    {
-     "title": "Paraguay arrests former first lady in probe of bank collapse that toppled her husband",
-     "summary": "Ueno Bank held hundreds of millions of dollars in public money, including retirement savings, when Paraguay's central bank seized it Nov. 3 after finding it was effectively insolvent",
-     "url": "https://www.thehindu.com/news/international/paraguay-arrests-former-first-lady-in-probe-of-bank-collapse-that-toppled-her-husband/article71766954.ece",
-     "source": "The Hindu",
-     "published": "2026-12-01T23:08:08.000Z"
-    },
-    {
-     "title": "Paraguay charges former first lady with laundering $350,000 in cash used to furnish summer home",
-     "summary": "The couple ran “a coordinated scheme” to pay in cash outside the banking system and hide the payments in their financial records, prosecutors allege in the arrest order",
-     "url": "https://www.thehindu.com/news/international/paraguay-charges-former-first-lady-with-laundering-350000-in-cash-used-to-furnish-summer-home/article71770979.ece",
-     "source": "The Hindu",
-     "published": "2026-12-03T00:26:38.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 11,
-   "score": 55.53,
-   "tier": "significant",
-   "sources": [
-    "BBC",
-    "Financial Times",
-    "The Hindu"
-   ],
-   "countries": [
-    "UK",
-    "India"
-   ],
-   "count": 3,
-   "recent12": 2,
-   "newestHoursAgo": 5.4,
-   "keywords": [
-    "ban",
-    "supreme",
-    "court",
-    "rifl",
-    "ar-15",
-    "hear"
-   ],
-   "entities": [
-    "supreme court",
-    "ar-",
-    "connecticut"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-     "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
-     "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-02T23:01:50.000Z"
-    },
-    {
-     "title": "US Supreme Court appears split on striking down assault weapon bans",
-     "summary": "Justices hear challenges to laws in Connecticut and the Chicago area that ban semi-automatic rifles, including the AR-15",
-     "url": "https://www.ft.com/content/565bbcd8-f967-4e5e-a88b-826665fd1a65?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-02T20:12:36.000Z"
-    },
-    {
-     "title": "U.S. Supreme Court to hear challenge to AR-15 bans",
-     "summary": "The case before the conservative-dominated court involves bans in Cook County, Illinois, and the northeast state of Connecticut on rifles labeled as assault weapons",
-     "url": "https://www.thehindu.com/news/international/us-supreme-court-to-hear-challenge-to-ar-15-bans/article71767895.ece",
-     "source": "The Hindu",
-     "published": "2026-12-02T05:50:46.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 12,
-   "score": 55.04,
-   "tier": "significant",
-   "sources": [
-    "DW",
-    "RFI",
-    "Guardian"
-   ],
-   "countries": [
-    "Germany",
-    "France",
-    "UK"
-   ],
-   "count": 3,
-   "recent12": 2,
-   "newestHoursAgo": 5.5,
-   "keywords": [
-    "syria",
-    "france",
-    "chemical",
-    "syrian",
-    "arrest",
-    "ex-genera"
-   ],
-   "entities": [
-    "syria",
-    "france",
-    "syrian",
-    "lebanon",
-    "bassam",
-    "hassan"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Syria general, Assad adviser extradited to France on war crime charges",
-     "summary": "Bassam Hassan, a senior Syrian military officer and adviser to former President Bashar Assad, is in custody in France, weeks after his arrest in Lebanon. He's charged with complicity in a 2013 sarin gas attack.",
-     "url": "https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-12-02T20:23:00.000Z"
-    },
-    {
-     "title": "Lebanon arrests Syria ex-general wanted by France over chemical attacks",
-     "summary": "Lebanese authorities have detained former Syrian general Bassam al-Hassan, who is wanted by France in connection with chemical attacks in Syria in 2013, officials said.",
-     "url": "https://www.rfi.fr/en/international/20261202-lebanon-arrests-syria-ex-general-wanted-by-france-over-chemical-attacks",
-     "source": "RFI",
-     "published": "2026-12-02T13:44:54.000Z"
-    },
-    {
-     "title": "Syrian ex-general accused over chemical weapons use held in France",
-     "summary": "Bassam al-Hassan arrested in connection with 2013 attacks after being extradited from Lebanon, prosecutors say Syrian former general Bassam al-Hassan has been taken into custody in France over chemical attacks in Syria in 2013 after his extradition from Lebanon, French anti-terror prosecutors said. Al-Hassan was arrested in Beirut on 18 November after an international arrest warrant was issued by France and circulated by Interpol. Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/dec/02/syria-general-arrested-france-chemical-attacks-2013-bassam-al-hassan",
-     "source": "Guardian",
-     "published": "2026-12-02T22:56:58.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 13,
-   "score": 48.86,
-   "tier": "significant",
-   "sources": [
-    "BBC",
-    "Euronews",
-    "The Hindu",
-    "Japan Times"
-   ],
-   "countries": [
-    "UK",
-    "EU",
-    "India",
-    "Japan"
-   ],
-   "count": 4,
-   "recent12": 0,
-   "newestHoursAgo": 17.2,
-   "keywords": [
-    "weapon",
-    "test",
-    "space",
-    "pentagon",
-    "china",
-    "orbit"
-   ],
-   "entities": [
-    "china",
-    "pentagon"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "China tested a new space-based weapon, Pentagon says",
-     "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
-     "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-02T11:10:28.000Z"
-    },
-    {
-     "title": "China recently conducted space-based weapons system test, Pentagon says",
-     "summary": "The US had warned for years about rivals such as China and Russia possibly weaponising a global frontier that was long agreed in treaties should be used for only peaceful purposes.",
-     "url": "https://www.euronews.com/2026/12/02/china-recently-conducted-space-based-weapons-system-test-pentagon-says",
-     "source": "Euronews",
-     "published": "2026-12-02T10:44:02.000Z"
-    },
-    {
-     "title": "China tested new space weapon in orbit in October: report",
-     "summary": "The ‌test did not create a debris field that would endanger other spacecraft, two people said; a Pentagon official confirmed the department was ‌aware of China’s space weapon test",
-     "url": "https://www.thehindu.com/sci-tech/science/china-tested-new-space-weapon-in-orbit-in-october-report/article71766747.ece",
-     "source": "The Hindu",
-     "published": "2026-12-02T08:05:49.000Z"
-    },
-    {
-     "title": "China tested new space weapon in orbit in October",
-     "summary": "The test in low-Earth orbit involved a kinetic weapon system capable of attacking another satellite with a missile or physical projectile.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/china-space-weapons/",
-     "source": "Japan Times",
-     "published": "2026-12-02T08:07:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 14,
-   "score": 48.31,
-   "tier": "significant",
-   "sources": [
-    "PBS NewsHour",
-    "Euronews",
-    "New York Times",
-    "The Hindu"
-   ],
-   "countries": [
-    "US",
-    "EU",
-    "India"
-   ],
-   "count": 4,
-   "recent12": 0,
-   "newestHoursAgo": 17.9,
-   "keywords": [
-    "west",
-    "bank",
-    "church",
-    "settler",
-    "attack",
-    "israeli"
-   ],
-   "entities": [
-    "west bank",
-    "israeli",
-    "israel"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Palestinian Americans in West Bank describe violence and threats from Israeli settlers",
-     "summary": "Israeli settlers burned a church and monastery in the occupied West Bank on Tuesday. The attacks are part of a wider pattern of violence by extremist settlers against Palestinian communities. Last week, we aired a story on a debate within Israel about the violence. Now, Nick Schifrin visits two Palestinian villages, both full of Americans, who have experienced the violence firsthand.",
-     "url": "https://www.pbs.org/newshour/show/palestinian-americans-in-west-bank-describe-violence-and-threats-from-israeli-settlers",
-     "source": "PBS NewsHour",
-     "published": "2026-12-01T23:35:45.000Z"
-    },
-    {
-     "title": "Israeli Extremists Attack 2 Churches in West Bank",
-     "summary": "The buildings were vandalized and set on fire, local officials said. The U.S. ambassador said “Israeli terrorists” were behind the attacks, and called on Israel to arrest the perpetrators.",
-     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
-     "source": "New York Times",
-     "published": "2026-12-02T03:35:59.000Z"
-    },
-    {
-     "title": "Israel dismantles six West Bank settler outposts after wave of attacks, military says",
-     "summary": "Settler outposts are communities consisting of a few individuals or families living in trailers or prefabricated homes without official Israeli government approval.",
-     "url": "https://www.euronews.com/2026/12/02/israel-dismantles-six-west-bank-settler-outposts-after-wave-of-attacks-military-says",
-     "source": "Euronews",
-     "published": "2026-12-02T08:53:13.000Z"
-    },
-    {
-     "title": "Pope slams ‘racist’ attacks on churches in West Bank",
-     "summary": "Israel said it had dismantled six settler outposts in the West Bank, a day after the attacks on two churches and a monastery",
-     "url": "https://www.thehindu.com/news/international/pope-slams-racist-attacks-on-churches-in-west-bank/article71768736.ece",
-     "source": "The Hindu",
-     "published": "2026-12-02T10:33:12.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 15,
-   "score": 47.09,
-   "tier": "significant",
-   "sources": [
-    "BBC",
-    "The Hindu",
-    "Financial Times"
-   ],
-   "countries": [
-    "UK",
-    "India"
-   ],
-   "count": 3,
-   "recent12": 1,
-   "newestHoursAgo": 9.6,
-   "keywords": [
-    "russia",
-    "ukraine",
-    "nato",
-    "warship",
-    "miliband",
-    "starlink"
-   ],
-   "entities": [
-    "russia",
-    "ukraine",
-    "miliband",
-    "nato"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
-     "summary": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries.",
-     "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-02T11:20:30.000Z"
-    },
-    {
-     "title": "Russia accuses Nato member Albania of aiding Ukraine’s warship attack",
-     "summary": "Kyiv-orchestrated drone campaign sank a Kremlin warship and damaged another of its ships in Libya last month",
-     "url": "https://www.ft.com/content/4dc5cdb3-395c-4554-ac7e-4d2df6467f5a?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-02T18:46:22.000Z"
-    },
-    {
-     "title": "U.K. Ambassador’s residence in Kyiv damaged as Russia pounds Ukraine with drones, missiles",
-     "summary": "The U.K. government summoned Russia's charge d'affaires after the drone fragments hit the building, U.K. Foreign Secretary Ed Miliband said. No one was injured",
-     "url": "https://www.thehindu.com/news/international/uk-ambassadors-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-missiles/article71767462.ece",
-     "source": "The Hindu",
-     "published": "2026-12-02T00:42:45.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 16,
-   "score": 39.27,
-   "tier": "significant",
-   "sources": [
-    "France 24",
-    "Sky News",
-    "Euronews"
-   ],
-   "countries": [
-    "France",
-    "UK",
-    "EU"
-   ],
-   "count": 3,
-   "recent12": 0,
-   "newestHoursAgo": 12.1,
-   "keywords": [
-    "salvador",
-    "trial",
-    "gang",
-    "mas",
-    "alleg",
-    "member"
-   ],
-   "entities": [
-    "salvador",
-    "barrio"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "El Salvador: Mass trial of more than 500 alleged gang members",
-     "summary": "The mass trial of more than 500 alleged leaders of the powerful Barrio 18 gang began in El Salvador on Tuesday, with the defendants collectively accused of nearly 15,000 crimes. It is the second such mass trial in the country this year and comes amid a crackdown on gangs that has alarmed human rights groups and seen some 93,000 people imprisoned since 2022.",
-     "url": "https://www.france24.com/en/video/20261202-el-salvador-mass-trial-of-more-than-500-alleged-gang-members",
-     "source": "France 24",
-     "published": "2026-12-02T16:19:35.000Z"
-    },
-    {
-     "title": "More than 560 alleged gang leaders face mass trial in El Salvador",
-     "summary": "A mass trial of 564 people who are accused of being members of one of Central America's most powerful criminal gangs has started in El Salvador.",
-     "url": "https://news.sky.com/story/more-than-560-alleged-gang-leaders-face-mass-trial-in-el-salvador-13619104",
-     "source": "Sky News",
-     "published": "2026-12-02T10:45:00.000Z"
-    },
-    {
-     "title": "El Salvador puts over 500 suspected Barrio 18 gang members on trial",
-     "summary": "More than 500 suspected Barrio 18 gang members face trial inside El Salvador's CECOT prison as part of President Nayib Bukele's anti-gang crackdown.",
-     "url": "https://www.euronews.com/video/2026/12/02/el-salvador-puts-over-500-suspected-barrio-18-gang-members-on-trial",
-     "source": "Euronews",
-     "published": "2026-12-02T11:02:38.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 17,
-   "score": 38.82,
-   "tier": "significant",
-   "sources": [
-    "Euronews",
-    "The Hindu",
-    "Africanews"
-   ],
-   "countries": [
-    "EU",
-    "India",
-    "Africa"
-   ],
-   "count": 3,
-   "recent12": 1,
-   "newestHoursAgo": 11.1,
-   "keywords": [
-    "tent",
-    "rain",
-    "heavy",
-    "gaza",
-    "flood",
-    "palestini"
-   ],
-   "entities": [
-    "heavy",
-    "palestinian"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Heavy rain floods tents of displaced Palestinian families in Gaza Strip",
-     "summary": "Heavy rain flooded tents sheltering displaced families in Gaza, leaving children cold and belongings soaked, as residents struggled to clear the water.",
-     "url": "https://www.euronews.com/video/2026/12/02/heavy-rain-floods-tents-of-displaced-palestinian-families-in-gaza-strip",
-     "source": "Euronews",
-     "published": "2026-12-02T16:19:25.000Z"
-    },
-    {
-     "title": "Heavy rain floods tents, hospitals in war-battered Gaza",
-     "summary": "The Hamas-run Gaza government media office said more than 20,000 ‌tents had been flooded or damaged by the rain and strong winds",
-     "url": "https://www.thehindu.com/news/international/heavy-rain-floods-tents-hospitals-in-war-battered-gaza/article71770524.ece",
-     "source": "The Hindu",
-     "published": "2026-12-02T17:22:19.000Z"
-    },
-    {
-     "title": "Pix of the Day, 2nd December 2026: Palestinian children lift a bucket of sand to reinforce their tents",
-     "summary": "Palestinian children lift a bucket of sand to reinforce their tents against heavy rain at a camp for displaced people in Deir al-Balah, central Gaza Strip",
-     "url": "http://www.africanews.com/2026/12/02/pix-of-the-day-2nd-december-2026-palestinian-children-lift-a-bucket-of-sand-to-reinforce-t/",
-     "source": "Africanews",
-     "published": "2026-12-02T16:05:47.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 18,
-   "score": 35.87,
-   "tier": "minor",
-   "sources": [
-    "France 24",
-    "The Hindu"
-   ],
-   "countries": [
-    "France",
-    "India"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 2.2,
-   "keywords": [
-    "appeal",
-    "fort",
-    "hood",
-    "execution",
-    "court",
-    "shooter"
-   ],
-   "entities": [
-    "appeals",
-    "fort hood",
-    "supreme court"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Appeals court clears way for Fort Hood shooter’s execution by firing squad",
-     "summary": "A US appeals court on Wednesday overturned a judge’s order blocking the scheduled execution of former Army major Nidal Hasan, convicted of killing 13 people at Fort Hood in 2009. Hasan’s lawyers said they would appeal to the Supreme Court, leaving uncertainty over whether the execution could proceed as planned on Thursday.",
-     "url": "https://www.france24.com/en/americas/20261203-appeals-court-clears-way-for-fort-hood-shooter-execution-by-firing-squad",
-     "source": "France 24",
-     "published": "2026-12-03T02:15:18.000Z"
-    },
-    {
-     "title": "U.S. appeals court allows execution of Fort Hood shooter to proceed",
-     "summary": "The decision from the 10th U.S. Circuit Court of Appeals is likely to be appealed to the U.S. Supreme Court",
-     "url": "https://www.thehindu.com/news/international/us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/article71770981.ece",
-     "source": "The Hindu",
-     "published": "2026-12-02T22:58:45.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 19,
-   "score": 35.82,
-   "tier": "minor",
-   "sources": [
-    "Financial Times",
-    "The Hindu"
-   ],
-   "countries": [
-    "UK",
-    "India"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 2.5,
-   "keywords": [
-    "grill",
-    "congres",
-    "mind",
-    "huang",
-    "republica",
-    "willful"
-   ],
-   "entities": [
-    "huang",
-    "nvidia",
-    "congress"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Huang vows to ‘keep national security in mind’ after Washington grilling",
-     "summary": "Top Republican says Nvidia boss was ‘very naive’ about China espionage as Congress demands details of affair with alleged spy",
-     "url": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-03T01:57:24.000Z"
-    },
-    {
-     "title": "Nvidia chief accused of ‘willful blindness’ after U.S. Congress grilling",
-     "summary": "The comments from the two Republican committee chairmen contrasted with the stance of President Donald Trump, who has stood by Mr. Huang throughout the crisis",
-     "url": "https://www.thehindu.com/news/international/nvidia-chief-accused-of-willful-blindness-after-us-congress-grilling/article71767697.ece",
-     "source": "The Hindu",
-     "published": "2026-12-02T08:02:05.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 20,
-   "score": 34.85,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "Japan Times"
-   ],
-   "countries": [
-    "UK",
-    "Japan"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 3.3,
-   "keywords": [
-    "mlb",
-    "owner",
-    "union",
-    "lockout",
-    "player",
-    "mlbpa"
-   ],
-   "entities": [
-    "mlb"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "MLB lockout begins after failure to agree deal",
-     "summary": "The start of the 2027 Major League Baseball season is in doubt after owners and the players' union fail to agree on a collective bargaining agreement.",
-     "url": "https://www.bbc.co.uk/sport/baseball/articles/cwp9dk7eyxkjo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-02T07:26:22.000Z"
-    },
-    {
-     "title": "MLBPA interim chief accuses MLB owners of trying to ‘bully and break’ union",
-     "summary": "Surrounded by more than 30 players, Meyer pledged that the union will not be broken.",
-     "url": "https://www.japantimes.co.jp/sports/2026/12/03/baseball/mlb/mlbpa-head-lockout-response/",
-     "source": "Japan Times",
-     "published": "2026-12-03T01:08:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 21,
-   "score": 34.83,
-   "tier": "minor",
-   "sources": [
-    "Financial Times",
-    "New York Times"
-   ],
-   "countries": [
-    "UK",
-    "US"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 7.1,
-   "keywords": [
-    "tech",
-    "washingto",
-    "go",
-    "chip",
-    "here",
-    "stock"
-   ],
-   "entities": [
-    "china"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "US tech stocks fall after Huang’s testimony in Washington",
-     "summary": "Nvidia shares lower following CEO’s admission that chips had been smuggled into China",
-     "url": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-02T21:18:00.000Z"
-    },
-    {
-     "title": "Where Chinese A.I. Goes From Here",
-     "summary": "As Washington closes loopholes on advanced Nvidia chips, China’s push for tech self-reliance faces a major test.",
-     "url": "https://www.nytimes.com/2026/12/02/world/china-ai-chips-nvidia-huawei.html",
-     "source": "New York Times",
-     "published": "2026-12-02T20:51:49.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 22,
-   "score": 34.71,
-   "tier": "minor",
-   "sources": [
-    "Financial Times",
-    "Japan Times"
-   ],
-   "countries": [
-    "UK",
-    "Japan"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 3.2,
-   "keywords": [
-    "abel",
-    "berkshire",
-    "greg",
-    "buffett",
-    "conglomer",
-    "future"
-   ],
-   "entities": [],
-   "soft": false,
-   "items": [
-    {
-     "title": "Berkshire Hathaway faces its future without Buffett",
-     "summary": "Greg Abel must chart a path forward for the $1.2tn conglomerate while preserving its distinctive investment culture",
-     "url": "https://www.ft.com/content/5880068c-16af-4db9-959f-0561d4371994?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-02T23:07:51.000Z"
-    },
-    {
-     "title": "Greg Abel on his own at Berkshire following Warren Buffett’s death",
-     "summary": "Abel has not rocked the boat since becoming the conglomerate's CEO 11 months ago, and investors appear satisfied so far with him.",
-     "url": "https://www.japantimes.co.jp/business/2026/12/03/companies/greg-abel-berkshire-warren-buffett/",
-     "source": "Japan Times",
-     "published": "2026-12-03T01:16:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 23,
-   "score": 32.93,
-   "tier": "minor",
-   "sources": [
-    "New York Times",
-    "Guardian"
-   ],
-   "countries": [
-    "US",
-    "UK"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 6.1,
-   "keywords": [
-    "sanchez",
-    "pedro",
-    "spanish",
-    "investiga",
-    "ask",
-    "police"
-   ],
-   "entities": [
-    "pedro sánchez",
-    "spain"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Spanish Police Ask to Investigate Pedro Sánchez",
-     "summary": "Critics of Pedro Sánchez, Spain’s caretaker prime minister, have long accused his allies of graft. On Wednesday, he faced direct allegations himself for the first time. His office declined to comment.",
-     "url": "https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html",
-     "source": "New York Times",
-     "published": "2026-12-02T19:10:54.000Z"
-    },
-    {
-     "title": "Pedro Sánchez denies role in alleged plot targeting corruption investigations",
-     "summary": "Outgoing PM says accusations ‘absolutely false’ after Spanish police ask judge to open investigation into him Pedro Sánchez has denied claims he was involved in an alleged plot to sabotage investigations into government corruption after Spanish police asked a national court judge to open an investigation into him. The Guardia Civil’s report claims Sánchez, the outgoing prime minister of Spain, had a “relevant role and responsibility” in the alleged plot by a suspected criminal network that sought compromising material on judges, prosecutors and police to “erode” their credibility. Continue rea",
-     "url": "https://www.theguardian.com/world/2026/dec/02/pedro-sanchez-denies-role-in-alleged-plot-targeting-corruption-investigations",
-     "source": "Guardian",
-     "published": "2026-12-02T22:17:33.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 24,
-   "score": 31.79,
-   "tier": "minor",
-   "sources": [
-    "RFI",
-    "New York Times"
-   ],
-   "countries": [
-    "France",
-    "US"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 7.5,
-   "keywords": [
-    "senegal",
-    "confident",
-    "bassirou",
-    "diomaye",
-    "faye",
-    "ousmane"
-   ],
-   "entities": [
-    "senegal"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift",
-     "summary": "In an interview with The Times, a confident Ousmane Sonko, the populist parliamentary leader in Senegal, sounded like an all-but-declared presidential candidate.",
-     "url": "https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html",
-     "source": "New York Times",
-     "published": "2026-12-02T20:58:12.000Z"
-    },
-    {
-     "title": "Pro-Russian agency publishes confidential military files on France and Senegal",
-     "summary": "A pro-Russian influence agency has published confidential documents on military cooperation between France and Senegal, in what appears to be an attempt to incite political divisions in the West African country. An RFI investigation on Wednesday confirmed the authenticity of the documents with the French military, while sources point to a Senegalese soldier suspected of supplying them to undermine President Bassirou Diomaye Faye.",
-     "url": "https://www.rfi.fr/en/international/20261202-pro-russian-agency-publishes-confidential-military-files-on-france-and-senegal-rybar",
-     "source": "RFI",
-     "published": "2026-12-02T11:46:27.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 25,
-   "score": 31.43,
-   "tier": "minor",
-   "sources": [
-    "Financial Times",
-    "Guardian"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 4.4,
-   "keywords": [
-    "student",
-    "universit",
-    "fall",
-    "regulator",
-    "foreign",
-    "financial"
-   ],
-   "entities": [],
-   "soft": false,
-   "items": [
-    {
-     "title": "English universities watchdog warns of 15% fall in foreign students",
-     "summary": "Regulator urges institutions to stop ‘over-optimistic’ financial planning as they face a hit of more than £1bn",
-     "url": "https://www.ft.com/content/557cc20f-668f-4e12-ba4c-b7d08b55f76b?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-03T00:01:02.000Z"
-    },
-    {
-     "title": "Universities in England face £1.4bn loss amid fall in foreign students, regulator says",
-     "summary": "Office for Students says at least 15 institutions have ‘acute financial concerns’ as income from international fees declines Universities are facing a £1.4bn hole in their budgets this year because of a slump in fees from international students, according to a forecast from England’s higher education regulator. The Office for Students said it had classified 15 universities in England as having “acute financial concerns”, its second most serious category , while a further 58 universities and colleges were classed as having “actual financial concerns”, with both groups subject to increased surve",
-     "url": "https://www.theguardian.com/education/2026/dec/03/universities-england-14bn-loss-fall-international-students-ofs",
-     "source": "Guardian",
-     "published": "2026-12-03T00:01:36.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 26,
-   "score": 30.69,
-   "tier": "significant",
-   "sources": [
-    "PBS NewsHour",
-    "The Hindu",
-    "RFI"
-   ],
-   "countries": [
-    "US",
-    "India",
-    "France"
-   ],
-   "count": 3,
-   "recent12": 0,
-   "newestHoursAgo": 21.6,
-   "keywords": [
-    "vaccine",
-    "ebola",
-    "congo",
-    "begin",
-    "test",
-    "strain"
-   ],
-   "entities": [
-    "congo",
-    "ebola"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "A new vaccine being tested in Congo aims to halt the spread of Ebola, which has killed more than 6,000 people",
-     "summary": "The first participants in the testing were vaccinated Monday in Bunia in Ituri Province, the epicenter of the outbreak.",
-     "url": "https://www.pbs.org/newshour/science/a-new-vaccine-being-tested-in-congo-aims-to-halt-the-spread-of-ebola-which-has-killed-more-than-6000-people",
-     "source": "PBS NewsHour",
-     "published": "2026-12-01T23:02:07.000Z"
-    },
-    {
-     "title": "DRC begins vaccine trial against Ebola strain that has killed thousands",
-     "summary": "Health workers have administered the first doses in a trial of a vaccine against the Ebola strain that has killed more than 6,000 people in the Democratic Republic of Congo's worst outbreak, raising hopes of a breakthrough in the fight against the epidemic.",
-     "url": "https://www.rfi.fr/en/africa/20261202-dr-congo-begins-vaccine-trial-against-ebola-strain-that-has-killed-thousands",
-     "source": "RFI",
-     "published": "2026-12-02T06:49:01.000Z"
-    },
-    {
-     "title": "Testing of Ebola vaccine begins in Congo, where more than 6,000 people have died",
-     "summary": "The ChAdOx1 BDBV vaccine candidate, developed by the University of Oxford and the Serum Institute of India, is one of several experiments from health authorities to slow the virus, which has no approved vaccine or treatment",
-     "url": "https://www.thehindu.com/news/international/testing-of-ebola-vaccine-begins-in-congo-where-more-than-6000-people-have-died/article71766613.ece",
-     "source": "The Hindu",
-     "published": "2026-12-02T04:50:13.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 27,
-   "score": 27.84,
-   "tier": "minor",
-   "sources": [
-    "New York Times",
-    "The Hindu"
-   ],
-   "countries": [
-    "US",
-    "India"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 10,
-   "keywords": [
-    "hezbollah",
-    "lebanon",
-    "street",
-    "harden",
-    "disarm",
-    "spill"
-   ],
-   "entities": [
-    "lebanon",
-    "hezbollah"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
-     "summary": "Supporters of Hezbollah, the Iranian-backed militia, blocked roads and clashed with the police after the government escalated efforts to rein it in.",
-     "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-     "source": "New York Times",
-     "published": "2026-12-02T18:23:29.000Z"
-    },
-    {
-     "title": "Lebanon government hardens stance on Hezbollah despite street protests",
-     "summary": "Lebanon’s army said a soldier was hit by a car and killed during the unrest, while Prime Minister Nawaf Salam pledged the perpetrator would face justice",
-     "url": "https://www.thehindu.com/news/international/lebanon-government-hardens-stance-on-hezbollah-despite-street-protests/article71767683.ece",
-     "source": "The Hindu",
-     "published": "2026-12-02T08:15:11.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 28,
-   "score": 24.53,
-   "tier": "minor",
-   "sources": [
-    "Guardian",
-    "Africanews"
-   ],
-   "countries": [
-    "UK",
-    "Africa"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 10.7,
-   "keywords": [
-    "sudan",
-    "quad",
-    "uae",
-    "ceasefire",
-    "stall",
-    "exit"
-   ],
-   "entities": [
-    "uae",
-    "sudan",
-    "quad"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
-     "summary": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan The United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian rule in Sudan. The surprise initiative also appears to be linked to an effort to lift the British veto on a former UAE diplomat’s campaign to become the next UN secretary general. Abu Dhabi’s withdrawal from the Quad, a Sudan diplomatic grouping, is designed to show the UAE wants a ceasefire and a rapid transfer to civilian rule. The UAE",
-     "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
-     "source": "Guardian",
-     "published": "2026-12-02T16:56:00.000Z"
-    },
-    {
-     "title": "UAE withdraws from Sudan Quad peace talks as ceasefire efforts stall",
-     "summary": "The United Arab Emirates on Wednesday said it was exiting the \"Quad\" group of nations that have been working to end the Sudan conflict, as talks over a peaceful resolution stall.",
-     "url": "http://www.africanews.com/2026/12/02/uae-withdraws-from-sudan-quad-peace-talks-as-ceasefire-efforts-stall/",
-     "source": "Africanews",
-     "published": "2026-12-02T17:44:27.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 29,
-   "score": 24.21,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "Africanews"
-   ],
-   "countries": [
-    "UK",
-    "Africa"
-   ],
-   "count": 2,
-   "recent12": 0,
-   "newestHoursAgo": 13,
-   "keywords": [
-    "music",
-    "ugandan",
-    "jose",
-    "chameleon",
-    "legend",
-    "di"
-   ],
-   "entities": [
-    "ugandan",
-    "jose chameleone"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Ugandan music legend Jose Chameleone dies aged 47",
-     "summary": "No official cause of death has been announced but the singer had been battling ill health in recent years.",
-     "url": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-02T09:25:26.000Z"
-    },
-    {
-     "title": "Ugandan music legend Jose Chameleone dies days before farewell concert",
-     "summary": "Ugandan musician Joseph Mayanja, who performed as Jose Chameleone, has died, his family said Wednesday, days before he was scheduled to perform at a farewell concert celebrating his 25 years in music.",
-     "url": "http://www.africanews.com/2026/12/02/ugandan-music-legend-jose-chameleone-dies-days-before-farewell-concert/",
-     "source": "Africanews",
-     "published": "2026-12-02T15:22:52.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 30,
-   "score": 19.48,
-   "tier": "minor",
-   "sources": [
-    "BBC"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 0.7,
-   "keywords": [
-    "wayne",
-    "airport",
-    "john",
-    "name",
-    "condemn",
-    "strip"
-   ],
-   "entities": [
-    "trump",
-    "john wayne",
-    "california",
-    "orange county",
-    "john wayne airport"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Trump condemns decision to strip John Wayne's name from California airport",
-     "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
-     "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-03T03:46:06.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 31,
-   "score": 18.8,
-   "tier": "minor",
-   "sources": [
-    "New York Times",
-    "Euronews"
-   ],
-   "countries": [
-    "US",
-    "EU"
-   ],
-   "count": 2,
-   "recent12": 0,
-   "newestHoursAgo": 20.6,
-   "keywords": [
-    "azerbaija",
-    "trump",
-    "gift",
-    "aliyev",
-    "carpet",
-    "walk"
-   ],
-   "entities": [
-    "azerbaijan"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Trump Removes Longtime Sanctions on Azerbaijan",
-     "summary": "Several experts criticized President Trump’s decision to promise a long-term end to sanctions without Azerbaijan taking more concrete steps toward peace with Armenia.",
-     "url": "https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html",
-     "source": "New York Times",
-     "published": "2026-12-02T00:03:52.000Z"
-    },
-    {
-     "title": "\"Can you walk on it?\": Trump gifted carpet with his face on it by Azerbaijan's Aliyev",
-     "summary": "Trump gets carpet with his face on it from Azerbaijan's president.",
-     "url": "https://www.euronews.com/2026/12/02/can-you-walk-on-it-trump-gifted-carpet-with-his-face-on-it-by-azerbaijans-aliyev",
-     "source": "Euronews",
-     "published": "2026-12-02T07:47:42.000Z"
+     "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
+     "summary": "Secretary of State Marco Rubio warns Russia's war on Ukraine could spill beyond its borders as escalating drone attacks raise fears of a wider NATO conflict.",
+     "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
+     "source": "NPR",
+     "published": "2026-12-03T11:44:42.000Z"
     }
    ]
   },
   {
    "rank": 32,
-   "score": 18.51,
+   "score": 21.43,
    "tier": "minor",
    "sources": [
     "Euronews",
-    "The Hindu"
+    "Africanews"
    ],
    "countries": [
     "EU",
-    "India"
+    "Africa"
    ],
    "count": 2,
    "recent12": 0,
-   "newestHoursAgo": 18,
+   "newestHoursAgo": 12.1,
    "keywords": [
-    "kuwait",
-    "evad",
-    "defenc",
-    "inquiry",
-    "iranian",
-    "drone"
+    "highway",
+    "verona",
+    "vehicl",
+    "italy",
+    "near",
+    "chaotic"
    ],
    "entities": [
-    "iranian",
-    "kuwait",
-    "army",
-    "iran",
-    "port shuaiba",
-    "march"
+    "italy",
+    "chaotic",
+    "verona",
+    "transpolesana",
+    "december"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Iranian drone that killed six soldiers in Kuwait evaded US defences, Army inquiry says",
-     "summary": "Iran's drone attack on the US outpost in Port Shuaiba in Kuwait on 1 March was Iran's deadliest attack on US forces during the war.",
-     "url": "https://www.euronews.com/2026/12/02/iranian-drone-that-killed-six-soldiers-in-kuwait-evaded-us-defences-army-inquiry-says",
+     "title": "Italy: Chaotic scenes as 50 vehicles collide on highway near Verona",
+     "summary": "At least 12 people have been injured, one seriously, in a massive pile-up involving around 50 vehicles on the SS434 Transpolesana highway near Verona, northern Italy, on 3 December 2026.",
+     "url": "https://www.euronews.com/video/2026/12/03/italy-chaotic-scenes-as-50-vehicles-collide-on-highway-near-verona",
      "source": "Euronews",
-     "published": "2026-12-02T10:22:45.000Z"
+     "published": "2026-12-03T17:34:33.000Z"
     },
     {
-     "title": "Iranian drone that killed 6 soldiers in Kuwait evaded U.S. defences, Army inquiry says",
-     "summary": "Dozens of other service members were wounded when the Iranian drone hit a U.S. outpost at Port Shuaiba, Kuwait, on March 1, 2026, the day after the U.S. and Israel launched the war against Iran",
-     "url": "https://www.thehindu.com/news/international/iranian-drone-that-killed-6-soldiers-in-kuwait-evaded-us-defences-army-inquiry-says/article71768004.ece",
-     "source": "The Hindu",
-     "published": "2026-12-02T05:59:13.000Z"
+     "title": "Italy: Chaotic scenes as 50 vehicles collide on highway near Verona",
+     "summary": "At least 12 people have been injured, one seriously, in a massive pile-up involving around 50 vehicles on the SS434 Transpolesana highway near Verona, northern Italy, on 3 December 2026.",
+     "url": "http://www.africanews.com/2026/12/03/italy-chaotic-scenes-as-50-vehicles-collide-on-highway-near-verona/",
+     "source": "Africanews",
+     "published": "2026-12-03T17:34:41.000Z"
     }
    ]
   },
   {
    "rank": 33,
-   "score": 18.15,
+   "score": 21.42,
    "tier": "minor",
    "sources": [
-    "Guardian"
+    "RFI",
+    "Africanews"
    ],
    "countries": [
-    "UK"
+    "France",
+    "Africa"
    ],
    "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 0.8,
+   "recent12": 0,
+   "newestHoursAgo": 13.7,
    "keywords": [
-    "victorian",
-    "daily",
-    "wilson",
-    "cabinet",
-    "leader",
-    "email"
+    "sudan",
+    "uae",
+    "exit",
+    "group",
+    "quad",
+    "effort"
    ],
    "entities": [
-    "victorian",
-    "get",
-    "thursday",
-    "saturday"
+    "sudan",
+    "uae"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Jess Wilson rewards loyal MPs and former Liberal leaders as she reveals new cabinet",
-     "summary": "Former opposition leader John Pesutto to become lower house speaker as new Victorian premier says he will bring ‘gravitas’ to role Get our daily political email , free app or daily news podcast The Victorian premier, Jess Wilson, has announced her cabinet after the Coalition’s historic victory at the Victorian election, rewarding loyal MPs and elevating three former Liberal leaders. Wilson unveiled her cabinet on Thursday afternoon, alongside the deputy premier and Nationals leader, Danny O’Brien, after the Coalition swept to power on Saturday, securing a record 71 seats in the lower house wit",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/03/jess-wilson-rewards-loyal-mps-and-former-liberal-leaders-as-she-reveals-new-cabinet-ntwnfb",
-     "source": "Guardian",
-     "published": "2026-12-03T03:38:40.000Z"
+     "title": "Sudan welcomes UAE exit from group seeking to end country's civil war",
+     "summary": "Sudan has welcomed the United Arab Emirates’ exit from a United States-led group trying to end the country’s civil war, and called for steps to halt what it described as interference in its affairs. The withdrawal has left faltering peace efforts in doubt, as the UAE faces scrutiny over allegations it has backed Sudan’s paramilitary forces.",
+     "url": "https://www.rfi.fr/en/africa/20261203-sudan-welcomes-uae-exit-from-group-seeking-to-end-country-s-civil-war",
+     "source": "RFI",
+     "published": "2026-12-03T15:58:14.000Z"
     },
     {
-     "title": "Victorian upper house MP touted as potential Labor leader sends missive to supporters on party’s ‘darkest hour’",
-     "summary": "Ryan Batchelor blames ‘policy mistakes, delivery failures’ for Labor’s crushing defeat in email Get our daily political email , free app or daily news podcast Ryan Batchelor, a Victorian Labor upper house MP touted as a potential party leader in a major break with tradition, has blamed policy mistakes and a failure to deliver for workers for its devastating election defeat. In an email to supporters on Thursday, Batchelor apologised for Saturday’s election result, which he described as the party’s “darkest hour”. With 80% of the vote counted, Labor has secured just two seats in the lower house",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/03/ryan-batchelor-email-to-supporters-victorian-labor-election-defeat",
-     "source": "Guardian",
-     "published": "2026-12-03T00:52:04.000Z"
+     "title": "UAE withdraws from Sudan Quad peace group as ceasefire efforts stall",
+     "summary": "The United Arab Emirates on Wednesday said it was exiting the \"Quad\" group of nations that have been working to end the Sudan conflict, as talks over a peaceful resolution stall.",
+     "url": "http://www.africanews.com/2026/12/02/uae-withdraws-from-sudan-quad-peace-group-as-ceasefire-efforts-stall/",
+     "source": "Africanews",
+     "published": "2026-12-03T09:32:30.000Z"
     }
    ]
   },
   {
    "rank": 34,
-   "score": 17.83,
+   "score": 19.24,
    "tier": "minor",
    "sources": [
-    "Financial Times"
+    "Euronews",
+    "Africanews"
    ],
    "countries": [
-    "UK"
+    "EU",
+    "Africa"
    ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 1,
+   "count": 2,
+   "recent12": 0,
+   "newestHoursAgo": 15.3,
    "keywords": [
-    "vietnam",
-    "rac",
-    "secure",
-    "trade",
-    "deal",
-    "south-eas"
+    "nine-metr",
+    "sun",
+    "universit",
+    "college",
+    "london",
+    "giant"
    ],
    "entities": [
-    "vietnam",
-    "south-east asian",
-    "china"
+    "giant",
+    "sun",
+    "university college london",
+    "created"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Vietnam races to secure US trade deal",
-     "summary": "South-east Asian country faces fresh tariff threats and is a vital production hub for manufacturers moving away from China",
-     "url": "https://www.ft.com/content/9b1c601c-2c9b-4070-b2a4-8d0ddaf5c6e4?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-03T03:26:18.000Z"
+     "title": "Giant nine-metre Sun lights up University College London",
+     "summary": "A spectacular nine-metre replica of the Sun is illuminating University College London. Created from more than 400,000 photographs, the installation combines artistic ambition with scientific precision.",
+     "url": "https://www.euronews.com/video/2026/12/03/giant-nine-metre-sun-lights-up-university-college-london",
+     "source": "Euronews",
+     "published": "2026-12-03T14:21:19.000Z"
+    },
+    {
+     "title": "Giant nine-metre Sun lights up University College London",
+     "summary": "A spectacular nine-metre replica of the Sun is illuminating University College London. Created from more than 400,000 photographs, the installation combines artistic ambition with scientific precision.",
+     "url": "http://www.africanews.com/2026/12/03/giant-nine-metre-sun-lights-up-university-college-london/",
+     "source": "Africanews",
+     "published": "2026-12-03T14:21:30.000Z"
     }
    ]
   },
   {
    "rank": 35,
-   "score": 17.71,
+   "score": 18.79,
    "tier": "minor",
    "sources": [
-    "Financial Times"
+    "Euronews",
+    "Africanews"
    ],
    "countries": [
-    "UK"
+    "EU",
+    "Africa"
    ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 1.2,
+   "count": 2,
+   "recent12": 0,
+   "newestHoursAgo": 16,
    "keywords": [
-    "blast",
-    "counsel",
-    "cluelessn",
-    "alarm",
-    "general",
-    "moolenaar"
+    "pakistan",
+    "white",
+    "lion",
+    "cub",
+    "peshawar",
+    "zoo"
    ],
    "entities": [
-    "nvidia",
-    "john moolenaar",
-    "tim teter",
-    "capitol hill"
+    "pakistan",
+    "peshawar zoo two",
+    "peshawar zoo"
    ],
    "soft": false,
    "items": [
     {
-     "title": "US lawmaker blasts Nvidia general counsel for ‘alarming cluelessness’",
-     "summary": "John Moolenaar characterises Tim Teter’s testimony on Capitol Hill as part of ‘a pattern of disregard for national security’",
-     "url": "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-03T03:13:30.000Z"
+     "title": "Pakistan: Two rare white lion cubs steal the show at Peshawar Zoo",
+     "summary": "Two rare white lion cubs are charming visitors at Peshawar Zoo in northwestern Pakistan. The two-month-old brothers were filmed playfully wrestling and following their mother around their enclosure.",
+     "url": "https://www.euronews.com/video/2026/12/03/pakistan-two-rare-white-lion-cubs-steal-the-show-at-peshawar-zoo",
+     "source": "Euronews",
+     "published": "2026-12-03T13:38:01.000Z"
+    },
+    {
+     "title": "Pakistan: Two rare white lion cubs steal the show at Peshawar Zoo",
+     "summary": "Two rare white lion cubs are charming visitors at Peshawar Zoo in northwestern Pakistan. The two-month-old brothers were filmed playfully wrestling and following their mother around their enclosure.",
+     "url": "http://www.africanews.com/2026/12/03/pakistan-two-rare-white-lion-cubs-steal-the-show-at-peshawar-zoo/",
+     "source": "Africanews",
+     "published": "2026-12-03T13:38:10.000Z"
     }
    ]
   },
   {
    "rank": 36,
-   "score": 17.32,
+   "score": 18.37,
    "tier": "minor",
    "sources": [
     "Financial Times"
@@ -2056,83 +2020,36 @@
    "countries": [
     "UK"
    ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 6.4,
+   "count": 1,
+   "recent12": 1,
+   "newestHoursAgo": 0.1,
    "keywords": [
-    "diesel",
-    "putin",
     "firstft",
-    "deal",
-    "legacy",
-    "course"
+    "multibill",
+    "cyber",
+    "brac",
+    "overhaul",
+    "bill"
    ],
    "entities": [
-    "trump",
-    "putin"
+    "firstft",
+    "banks",
+    "also"
    ],
    "soft": false,
    "items": [
     {
-     "title": "FirstFT: Warren Buffett’s legacy in Asia",
-     "summary": "Also in today’s newsletter: China hits back at US ‘risk’ warning and Trump’s diesel deal with Putin collapses",
-     "url": "https://www.ft.com/content/ce38c7d0-13b6-4dbf-a939-93d15781d07b?syn-25a6b1a6=1",
+     "title": "FirstFT: Banks braced for multibillion-dollar bill to overhaul cyber security",
+     "summary": "Also in today’s newsletter: ‘existential’ threat to bitcoin and gold’s weirdness",
+     "url": "https://www.ft.com/content/534aa99e-3d52-42d8-87fc-4d8a69a40b9e?syn-25a6b1a6=1",
      "source": "Financial Times",
-     "published": "2026-12-02T22:02:35.000Z"
-    },
-    {
-     "title": "Trump’s diesel deal with Putin ‘dead in the water’ as last tanker changes course",
-     "summary": "US president’s plan for Russian imports to ameliorate surge in inflation falls flat",
-     "url": "https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-02T22:02:02.000Z"
+     "published": "2026-12-04T05:31:51.000Z"
     }
    ]
   },
   {
    "rank": 37,
-   "score": 16.02,
-   "tier": "minor",
-   "sources": [
-    "France 24"
-   ],
-   "countries": [
-    "France"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 1.8,
-   "keywords": [
-    "salvadora",
-    "retake",
-    "gang-cont",
-    "territory",
-    "soldier",
-    "haiti"
-   ],
-   "entities": [
-    "haiti",
-    "salvadoran",
-    "haitian",
-    "wednesday",
-    "carrefour",
-    "port-au-prince",
-    "prime minister alix didier fils-aimé"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Haiti deploys Salvadoran soldiers in push to retake gang-controlled territory",
-     "summary": "Haitian forces joined Salvadoran soldiers on Wednesday in an operation to reclaim Carrefour, a strategic area near Port-au-Prince held by gangs for three years. The deployment comes as Prime Minister Alix Didier Fils-Aimé vows to restore government control, while the reopening of the capital’s main public hospital signals further efforts to recover territory.",
-     "url": "https://www.france24.com/en/americas/20261203-haiti-deploys-salvadoran-soldiers-in-push-to-retake-gang-controlled-territory",
-     "source": "France 24",
-     "published": "2026-12-03T02:38:05.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 38,
-   "score": 15.64,
+   "score": 18.06,
    "tier": "minor",
    "sources": [
     "New York Times"
@@ -2142,79 +2059,38 @@
    ],
    "count": 1,
    "recent12": 1,
-   "newestHoursAgo": 4.9,
+   "newestHoursAgo": 0.6,
    "keywords": [
-    "silver",
-    "tureen",
-    "sell",
-    "christie",
-    "million",
-    "nearly"
+    "apply",
+    "amnesty",
+    "let",
+    "story",
+    "spain",
+    "migrant"
    ],
    "entities": [
-    "silver tureen sells",
-    "nearly",
-    "million",
-    "record",
-    "christie",
-    "says the"
+    "spain let",
+    "million migrants apply",
+    "amnesty",
+    "story",
+    "juan bedoya",
+    "spain",
+    "spanish"
    ],
    "soft": false,
    "items": [
     {
-     "title": "A Silver Tureen Sells for Nearly $16 Million, a Record, Christie’s Says",
-     "summary": "The sale price was more than double what the auction house had expected for the serving bowl, which was sculpted during the 1730s and weighs about 44 pounds.",
-     "url": "https://www.nytimes.com/2026/12/02/world/europe/silver-tureen-christies-record-sale.html",
+     "title": "Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.",
+     "summary": "Juan Bedoya, an undocumented migrant in Spain, applied for legal status as part of a mass legalization scheme created by the outgoing Spanish government.",
+     "url": "https://www.nytimes.com/2026/12/04/world/europe/spain-immigrant-sanchez-legalization.html",
      "source": "New York Times",
-     "published": "2026-12-02T23:30:15.000Z"
+     "published": "2026-12-04T05:01:14.000Z"
     }
    ]
   },
   {
-   "rank": 39,
-   "score": 15.6,
-   "tier": "minor",
-   "sources": [
-    "PBS NewsHour"
-   ],
-   "countries": [
-    "US"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 5,
-   "keywords": [
-    "mcraven",
-    "retir",
-    "adm",
-    "politiciz",
-    "military",
-    "american"
-   ],
-   "entities": [
-    "retired adm",
-    "mcraven",
-    "america",
-    "iran",
-    "american",
-    "retired navy",
-    "william mcraven",
-    "the limits"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Retired Adm. McRaven warns against politicizing America's military",
-     "summary": "Nine months into the war with Iran, there's a debate over how and when American military force should be deployed. Retired Navy admiral and special operations commander William McRaven is weighing in with his essay \"The Limits of American Power.\" He lays out a history of leaders overreaching and overestimating the military's ability to achieve political goals. Amna Nawaz spoke with McRaven.",
-     "url": "https://www.pbs.org/newshour/show/retired-adm-mcraven-warns-against-politicizing-americas-military",
-     "source": "PBS NewsHour",
-     "published": "2026-12-02T23:25:47.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 40,
-   "score": 15.43,
+   "rank": 38,
+   "score": 18.05,
    "tier": "minor",
    "sources": [
     "Financial Times"
@@ -2224,28 +2100,99 @@
    ],
    "count": 1,
    "recent12": 1,
-   "newestHoursAgo": 5.3,
+   "newestHoursAgo": 0.6,
    "keywords": [
-    "exxon",
-    "chevron",
-    "windfall",
-    "hold",
-    "spend",
-    "despite"
+    "crypto",
+    "executiv",
+    "existenti",
+    "bitcoin",
+    "encryptio",
+    "see"
    ],
    "entities": [
-    "exxon",
-    "chevron",
-    "iran"
+    "crypto"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Exxon and Chevron hold back on capital spending despite Iran war windfall",
-     "summary": "US oil majors prioritise paying down debt and shareholder returns",
-     "url": "https://www.ft.com/content/73bd2124-1ac6-4db8-9c84-5ae95a10d6de?syn-25a6b1a6=1",
+     "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
+     "summary": "World’s largest token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+     "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
      "source": "Financial Times",
-     "published": "2026-12-02T23:05:45.000Z"
+     "published": "2026-12-04T05:00:23.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 39,
+   "score": 18.05,
+   "tier": "minor",
+   "sources": [
+    "Financial Times"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "count": 1,
+   "recent12": 1,
+   "newestHoursAgo": 0.6,
+   "keywords": [
+    "capita",
+    "wo",
+    "spur",
+    "whitehall",
+    "contingen",
+    "develop"
+   ],
+   "entities": [
+    "capita",
+    "whitehall",
+    "officials"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Capita’s financial woes spur Whitehall to develop contingency plans",
+     "summary": "Officials are examining backup options, including bringing services in-house and drafting in other contractors",
+     "url": "https://www.ft.com/content/a55467c2-e5f4-49f5-b6c4-ea10746763cb?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-04T05:00:23.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 40,
+   "score": 18.05,
+   "tier": "minor",
+   "sources": [
+    "Financial Times"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "count": 1,
+   "recent12": 1,
+   "newestHoursAgo": 0.6,
+   "keywords": [
+    "alway",
+    "catch-up",
+    "cop",
+    "wall",
+    "street",
+    "play"
+   ],
+   "entities": [
+    "wall street",
+    "america"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Wall Street’s new cops: ‘We’re always playing catch-up’",
+     "summary": "America’s insurance regulators are trying to keep up with the private capital trade",
+     "url": "https://www.ft.com/content/7c9279a5-b9dc-4d53-ac09-b2d5e135cc7b?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-04T05:00:23.000Z"
     }
    ]
   }
