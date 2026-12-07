@@ -1,410 +1,1906 @@
 {
- "fetchedAt": "2026-12-06T14:00:27.155Z",
+ "fetchedAt": "2026-12-07T16:27:19.609Z",
  "clusters": [
   {
    "rank": 1,
-   "score": 268.08,
+   "score": 257.84,
    "tier": "major",
    "sources": [
     "BBC",
-    "NPR",
-    "France 24",
-    "Financial Times",
-    "DW",
-    "Guardian",
+    "Euronews",
     "The Hindu",
+    "Africanews",
+    "France 24",
+    "NPR",
     "Sky News",
+    "Guardian",
+    "New York Times"
+   ],
+   "countries": [
+    "UK",
+    "EU",
+    "India",
+    "Africa",
+    "France",
+    "US"
+   ],
+   "count": 16,
+   "recent12": 9,
+   "newestHoursAgo": 0.4,
+   "keywords": [
+    "eisenkot",
+    "israel",
+    "gadi",
+    "governmen",
+    "netanyahu",
+    "form"
+   ],
+   "entities": [
+    "israel",
+    "gadi eisenkot",
+    "eisenkot",
+    "netanyahu",
+    "knesset",
+    "benjamin netanyahu",
+    "arab",
+    "president isaac herzog"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+     "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+     "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-07T15:21:07.000Z"
+    },
+    {
+     "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+     "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
+     "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-06T22:51:59.000Z"
+    },
+    {
+     "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+     "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
+     "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-07T13:10:26.000Z"
+    },
+    {
+     "title": "Israel's Gadi Eisenkot announces formation of government",
+     "summary": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister.",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+     "source": "NPR",
+     "published": "2026-12-06T22:49:07.000Z"
+    },
+    {
+     "title": "Gadi Eisenkot is set to become Israel's next prime minister. Here's what to know",
+     "summary": "Israeli opposition leader Gadi Eisenkot says he secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+     "source": "NPR",
+     "published": "2026-12-06T20:46:57.000Z"
+    },
+    {
+     "title": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
+     "summary": "Gadi Eisenkot’s new government must survive a critical vote in Parliament in the next week while facing potential unrest from within his own coalition.",
+     "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+     "source": "New York Times",
+     "published": "2026-12-07T16:01:51.000Z"
+    },
+    {
+     "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+     "summary": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.",
+     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+     "source": "New York Times",
+     "published": "2026-12-06T23:34:57.000Z"
+    },
+    {
+     "title": "Israel's Eisenkot a 'beleaguered, embattled leader going in'",
+     "summary": "Israel’s Gadi Eisenkot rushed Monday to build broader support before a parliamentary vote, as the far right attacked him for working with Arab lawmakers. After four weeks of negotiations, the 66-year-old army veteran has announced he can form a minority government to unseat Israel's veteran leader Benjamin Netanyahu, But, with Eisenkot still needing parliament’s approval within a week, he still faces an uphill battle to become prime minister and, of he does, things could get even tougher once he’s in the post, says France 24’s Doug Herbert.",
+     "url": "https://www.france24.com/en/video/20261207-israel-s-eisenkot-a-beleaguered-embattled-leader-going-in",
+     "source": "France 24",
+     "published": "2026-12-07T14:10:13.000Z"
+    },
+    {
+     "title": "Israel's Gadi Eisenkot looks to broaden coalition after announcing minority government",
+     "summary": "Far-right politicians have criticised Eisenkot's reliance on Arab parties, whose leaders have mostly declined to clearly assign a terrorist label to Hamas, which on 7 October 2023 led the deadliest attack ever on Israel.",
+     "url": "https://www.euronews.com/2026/12/07/israels-gadi-eisenkot-looks-to-broaden-coalition-after-announcing-minority-government",
+     "source": "Euronews",
+     "published": "2026-12-07T10:27:23.000Z"
+    },
+    {
+     "title": "Israel's Gadi Eisenkot says he has formed a government as he looks to replace Netanyahu as PM",
+     "summary": "Eisenkot told Israel's president on Sunday evening that he has enough votes to form a government, which he is set to present to parliament for approval.",
+     "url": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government",
+     "source": "Euronews",
+     "published": "2026-12-06T19:55:45.000Z"
+    },
+    {
+     "title": "Israel’s Eisenkot says ready for minority government to oust Netanyahu",
+     "summary": "Three hours before his mandate was set to expire, Mr. Eisenkot informed President Isaac Herzog that he would bring a government before parliament this week for approval to replace Mr. Netanyahu, Israel’s longest-serving Prime Minister",
+     "url": "https://www.thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece",
+     "source": "The Hindu",
+     "published": "2026-12-07T07:35:14.000Z"
+    },
+    {
+     "title": "Eisenkot says he has reached deal to become Israel's next prime minister",
+     "summary": "Israel's opposition leader Gadi Eisenkot has said he has reached an agreement to form an \"emergency government\" in Israel, in a deal that would oust Benjamin Netanyahu as prime minister.",
+     "url": "https://news.sky.com/story/netanyahus-rival-gadi-eisenkot-says-hes-ready-to-form-emergency-government-in-israel-13621025",
+     "source": "Sky News",
+     "published": "2026-12-07T00:05:00.000Z"
+    },
+    {
+     "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened",
+     "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister The American Israel Public Affairs Committee (Aipac), the most prominent pro-Israel lobby group in the US, said in a statement : “Earlier today, Gadi Eisenkot took the next step toward forming a new Israeli governing coalition, announcing that he has the votes needed to be sworn into office later this week.” “As we await the Knesset vote, any new government will require time and space to set its own direction for the future of Israel. American decision-makers should respect",
+     "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
+     "source": "Guardian",
+     "published": "2026-12-06T23:04:10.000Z"
+    },
+    {
+     "title": "Gadi Eisenkot: What to know about Yashar party leader set to be Israel’s next Prime Minister",
+     "summary": "Gadi Eisenkot, Israel’s 66-year-old former IDF chief and leader of the centrist Yashar party, is poised to unseat Prime Minister Benjamin Netanyahu; know more about the incoming Israel PM",
+     "url": "https://www.thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece",
+     "source": "The Hindu",
+     "published": "2026-12-07T11:08:10.000Z"
+    },
+    {
+     "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – live",
+     "summary": "Speaker Matan Kahana formally notified Knesset on Monday that Gadi Eisenkot was ready to form government Israel’s Eisenkot announces he can form government and oust Netanyahu Over in Tehran, Iran’s foreign minister has given his weekly briefing where he commented on Israel’s coalition-building. “Their internal disputes and which of them ultimately becomes the leader of this regime make no difference to us,” foreign ministry spokesman Esmaeil Baghaei said. Continue reading...",
+     "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
+     "source": "Guardian",
+     "published": "2026-12-07T16:05:13.000Z"
+    },
+    {
+     "title": "Israel's Eisenkot ready to present minority government, seek to broaden it",
+     "summary": "The leader of Israel's Yashar party Gadi Eisenkot says he's ready to present a minority government to parliament for its approval.",
+     "url": "http://www.africanews.com/2026/12/07/israels-eisenkot-ready-to-present-minority-government-seek-to-broaden-it/",
+     "source": "Africanews",
+     "published": "2026-12-07T11:09:49.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "score": 153.2,
+   "tier": "major",
+   "sources": [
+    "BBC",
+    "PBS NewsHour",
+    "Africanews",
+    "RFI",
     "New York Times",
     "Euronews"
    ],
    "countries": [
     "UK",
     "US",
+    "Africa",
     "France",
-    "Germany",
-    "India",
     "EU"
    ],
-   "count": 14,
-   "recent12": 5,
-   "newestHoursAgo": 4.1,
+   "count": 9,
+   "recent12": 6,
+   "newestHoursAgo": 2.8,
    "keywords": [
-    "pakistan",
-    "mine",
-    "attack",
-    "kill",
-    "min",
-    "hostag"
+    "barrow",
+    "term",
+    "gambia",
+    "third",
+    "adama",
+    "president"
    ],
    "entities": [
-    "pakistan",
-    "pakistani",
-    "reko diq",
-    "balochistan",
-    "australian",
-    "south africans",
-    "barrick",
-    "canadian"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-     "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-     "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-06T03:21:21.000Z"
-    },
-    {
-     "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-     "summary": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage.",
-     "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
-     "source": "NPR",
-     "published": "2026-12-05T10:43:08.000Z"
-    },
-    {
-     "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
-     "summary": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
-     "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
-     "source": "NPR",
-     "published": "2026-12-06T08:53:14.000Z"
-    },
-    {
-     "title": "At least 8 hostages killed in attack on Pakistan’s Reko Diq mine",
-     "summary": "Australian and two South Africans among the fatalities at the project part-owned by Canada’s Barrick",
-     "url": "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-06T08:03:46.000Z"
-    },
-    {
-     "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
-     "summary": "Five Pakistanis, an Australian and two South Africans were killed when militants seized a mining project in Balochistan province. A Pakistani soldier also died in a firefight as security forces killed all seven gunmen.",
-     "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-12-05T20:01:00.000Z"
-    },
-    {
-     "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-     "summary": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
-     "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-     "source": "New York Times",
-     "published": "2026-12-05T22:08:11.000Z"
-    },
-    {
-     "title": "At least five killed in Pakistan mine attack, dozens still held hostage",
-     "summary": "A hostage situation is underway after an attack on a mining facility in Pakistan's southwestern Balochistan province by regional separatists. Several people were killed and around two dozen more Pakistani and foreign nationals have been taken hostage. Balochistan's top official said that around 950 people had been rescued and that an operation was underway to free the remaining hostages. Story by Caroline Baum.",
-     "url": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage",
-     "source": "France 24",
-     "published": "2026-12-05T16:24:29.000Z"
-    },
-    {
-     "title": "Pakistan says all attackers are dead following a mining camp attack",
-     "summary": "An Australian and two South Africans were among eight hostages killed in an attack by militants on a copper and gold mining camp in the province of Balochistan in southwestern Pakistan, the government said Saturday. All seven attackers and a Pakistani soldier were also killed during the rescue operation that was launched at the Reko Diq mining project in Chagai district after militants took hostages, including two South Africans and two Australians who worked at the camp. The other five hostages killed were Pakistani civilians.",
-     "url": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack",
-     "source": "France 24",
-     "published": "2026-12-06T09:52:02.000Z"
-    },
-    {
-     "title": "Eight killed, including three foreigners, in separatist attack on Pakistan's Reko Diq mine",
-     "summary": "All seven attackers and a Pakistani soldier were also killed during the rescue operation that was launched at the Reko Diq mining project in Chagai district after militants took hostages, including two South Africans and two Australians who worked at the camp. The other five hostages killed were Pakistani civilians.",
-     "url": "https://www.france24.com/en/video/20261205-eight-killed-including-three-foreigners-in-separatist-attack-on-pakistan-s-reko-diq-mine",
-     "source": "France 24",
-     "published": "2026-12-05T22:02:53.000Z"
-    },
-    {
-     "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
-     "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email , free app or daily news podcast Former Australian Army soldier Shane Hudson has been identified by a federal MP as one of eight people killed by armed militants who attacked a copper-goldmine project in Pakistan. A second Australian hostage is believed to have survived, while two South Africans and five Pakistani nationals were also killed. Continue reading...",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
-     "source": "Guardian",
-     "published": "2026-12-06T09:43:22.000Z"
-    },
-    {
-     "title": "Pakistan says all attackers are dead in mining camp attack; eight hostages killed",
-     "summary": "Pakistan’s Foreign Ministry said in a statement that the attack resulted “in the tragic loss of lives of one Australian, two South African and five Pakistani nationals”; the Balochistan Liberation Front (BLF) claimed responsibility for the attack",
-     "url": "https://www.thehindu.com/news/international/foreigners-among-hostages-seized-in-militant-attack-on-pakistan-mine/article71779930.ece",
-     "source": "The Hindu",
-     "published": "2026-12-06T01:49:17.000Z"
-    },
-    {
-     "title": "Eight hostages among 16 killed after gold mine attack",
-     "summary": "An attack on a gold mine in southwest Pakistan, has left eight hostages, seven gunmen and a soldier dead, officials have said.",
-     "url": "https://news.sky.com/story/five-killed-and-foreign-nationals-held-hostage-in-pakistan-mine-attack-13620214",
-     "source": "Sky News",
-     "published": "2026-12-05T11:32:00.000Z"
-    },
-    {
-     "title": "Pakistan mine attack: 5 people killed, 950 rescued",
-     "summary": "Gunmen stormed a copper and gold mine in Pakistan operated by Canadian mining giant Barrick",
-     "url": "https://www.thehindu.com/news/international/barrick-barrick-mining-project-mining-project-militants-pakistan-hostages-updates/article71778955.ece",
-     "source": "The Hindu",
-     "published": "2026-12-05T11:29:43.000Z"
-    },
-    {
-     "title": "Attack on Canadian-operated mining project in Pakistan kills five",
-     "summary": "Pakistan's resource-rich Balochistan province has long faced a separatist insurgency, with militants accusing Islamabad of exploiting natural resources at the expense of local communities.",
-     "url": "https://www.euronews.com/2026/12/05/attack-on-canadian-operated-mining-project-in-pakistan-kills-five",
-     "source": "Euronews",
-     "published": "2026-12-05T08:35:30.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 2,
-   "score": 147.88,
-   "tier": "major",
-   "sources": [
-    "France 24",
-    "Sky News",
-    "Guardian",
-    "New York Times",
-    "Japan Times",
-    "The Hindu"
-   ],
-   "countries": [
-    "France",
-    "UK",
-    "US",
-    "Japan",
-    "India"
-   ],
-   "count": 7,
-   "recent12": 7,
-   "newestHoursAgo": 0.6,
-   "keywords": [
-    "eisenkot",
-    "deadline",
-    "netanyahu",
-    "form",
-    "governmen",
-    "israel"
-   ],
-   "entities": [
-    "israel",
-    "eisenkot",
+    "president adama barrow",
+    "barrow",
+    "adama barrow",
+    "gambia",
     "sunday",
-    "gadi eisenkot",
-    "israeli",
-    "prime minister benjamin netanyahu",
-    "netanyahu",
-    "benjamin netanyahu"
+    "the gambia",
+    "december",
+    "banjul"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
-     "summary": "Gadi Eisenkot, Benjamin Netanyahu’s chief rival, has until midnight to announce a new government. However, he may request more time from the president.",
-     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+     "title": "Gambian president wins third term in tight election",
+     "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+     "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-06T18:53:33.000Z"
+    },
+    {
+     "title": "Gambian President Adama Barrow secures third term",
+     "summary": "Barrow had been criticized for seeking a third presidential term after he had pledged earlier to introduce a two-term limit.",
+     "url": "https://www.pbs.org/newshour/world/gambian-president-adama-barrow-secures-third-term",
+     "source": "PBS NewsHour",
+     "published": "2026-12-06T23:14:59.000Z"
+    },
+    {
+     "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
+     "summary": "Adama Barrow, the leader of Gambia, once said he would be a transitional leader of his tiny West African nation.",
+     "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
      "source": "New York Times",
-     "published": "2026-12-06T13:05:48.000Z"
+     "published": "2026-12-06T21:15:58.000Z"
     },
     {
-     "title": "Israel's Eisenkot races to form government as Sunday deadline looms",
-     "summary": "Gadi Eisenkot faces a midnight deadline on Sunday to form an Israeli government that would push Prime Minister Benjamin Netanyahu out of power, or else ask for a two-week extension. The former army chief said Friday he would put a government to a Knesset vote next week, even without a majority.",
-     "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu",
-     "source": "France 24",
-     "published": "2026-12-06T08:32:22.000Z"
+     "title": "Gambia's Adama Barrow wins third term as president",
+     "summary": "Gambia’s President Adama Barrow has won a third consecutive term in office in an election dominated by rising prices and a lack of jobs that have fuelled irregular migration to Europe.",
+     "url": "https://www.rfi.fr/en/africa/20261207-gambia-s-adama-barrow-wins-third-term-as-president",
+     "source": "RFI",
+     "published": "2026-12-07T06:35:24.000Z"
     },
     {
-     "title": "Israel's Eisenkot faces deadline in bid to end Netanyahu era",
-     "summary": "Israel's ex-military chief Gadi Eisenkot, who is vying to unseat Prime Minister Benjamin Netanyahu, faces a Sunday night deadline to announce he has managed to form a new government or request another two weeks to try to ​do so. FRANCE 24's Jerusalem correspondent Noga Tarnopolsky has the details.",
-     "url": "https://www.france24.com/en/video/20261206-israel-s-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era",
-     "source": "France 24",
-     "published": "2026-12-06T07:16:55.000Z"
+     "title": "The Gambia: Thousands celebrate Barrow's election victory in Banjul",
+     "summary": "Thousands of supporters gathered in Banjul, on Sunday 6 December 2026, to celebrate President Adama Barrow's re-election. The incumbent secured a third five-year term with around 39% of the vote.",
+     "url": "https://www.euronews.com/video/2026/12/07/the-gambia-thousands-celebrate-barrows-election-victory-in-banjul",
+     "source": "Euronews",
+     "published": "2026-12-07T08:59:33.000Z"
     },
     {
-     "title": "Deadline looms for Israeli political leader trying to form government to oust Netanyahu",
-     "summary": "Israel's opposition leader Gadi Eisenkot faces a crucial deadline in his bid to unseat Prime Minister Benjamin Netanyahu, with the country's political future hanging in the balance.",
-     "url": "https://news.sky.com/story/can-netanyahu-be-ousted-rival-faces-crucial-deadline-to-form-government-13620674",
-     "source": "Sky News",
-     "published": "2026-12-06T08:28:00.000Z"
+     "title": "Gambians await vote results as incumbent Barrow seeks third term",
+     "summary": "Vote counting began Saturday in The Gambia as President Adama Barrow seeks a third term against a backdrop of high unemployment and unfulfilled constitutional reform, in what could be a tight race.",
+     "url": "http://www.africanews.com/2026/12/06/gambians-await-vote-results-as-incumbent-barrow-seeks-third-term/",
+     "source": "Africanews",
+     "published": "2026-12-07T09:50:49.000Z"
     },
     {
-     "title": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
-     "summary": "Chief rival to Netanyahu has vowed to form emergency minority government if negotiations prove unsuccessful Israeli ultra-Orthodox leaders are considering backing a government led by prime ministerial hopeful Gadi Eisenkot as the chief rival to Benjamin Netanyahu races to meet a self-imposed Sunday deadline to form a coalition. Eisenkot, a former head of Israel’s military, is trying to broker a deal with ultra-Orthodox lawmakers because several members of his own Jewish opposition bloc refuse to join a government that relies on votes from Palestinian-led parties. Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
-     "source": "Guardian",
-     "published": "2026-12-06T13:22:16.000Z"
+     "title": "Pix of the Day, 7th December 2026: Gambia's Barrow wins third presidential term",
+     "summary": "Gambia’s President Adama Barrow secured a third term on Sunday in the West African country’s election, despite voter concerns over stalled democratic reforms and economic hardship.",
+     "url": "http://www.africanews.com/2026/12/07/pix-of-the-day-7th-december-2026-gambias-barrow-wins-third-presidential-term/",
+     "source": "Africanews",
+     "published": "2026-12-07T13:38:47.000Z"
     },
     {
-     "title": "Eisenkot has until December 6 to form new Israeli government, unseat Netanyahu",
-     "summary": "The four-week window granted by the President expires at midnight, though Mr. Eisenkot can ask for a two-week extension.",
-     "url": "https://www.thehindu.com/news/international/eisenkot-has-until-midnight-to-form-new-israeli-government-unseat-netanyahu/article71783664.ece",
-     "source": "The Hindu",
-     "published": "2026-12-06T13:05:30.000Z"
+     "title": "The Gambia: Thousands celebrate Barrow's election victory in Banjul",
+     "summary": "Thousands of supporters gathered in Banjul, on Sunday 6 December 2026, to celebrate President Adama Barrow's re-election. The incumbent secured a third five-year term with around 39% of the vote.",
+     "url": "http://www.africanews.com/2026/12/07/the-gambia-thousands-celebrate-barrows-election-victory-in-banjul/",
+     "source": "Africanews",
+     "published": "2026-12-07T08:59:42.000Z"
     },
     {
-     "title": "Israel’s Eisenkot faces deadline in bid to end Netanyahu era",
-     "summary": "If he fails to form a government on Sunday, Eisenkot can request a 14-day extension from President Isaac Herzog.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/israel-eisenkot-deadline-netanyahu-era/",
-     "source": "Japan Times",
-     "published": "2026-12-06T08:59:00.000Z"
+     "title": "Gambia's Adama Barrow clinches third presidential term",
+     "summary": "Gambia’s President Adama Barrow secured a third term in Sunday’s presidential election and arrived at Banjul’s McCarthy Square that evening, where thousands of supporters celebrated his victory.",
+     "url": "http://www.africanews.com/2026/12/07/gambias-adama-barrow-clinches-third-presidential-term/",
+     "source": "Africanews",
+     "published": "2026-12-07T08:38:52.000Z"
     }
    ]
   },
   {
    "rank": 3,
-   "score": 146.71,
+   "score": 122.68,
    "tier": "major",
    "sources": [
     "BBC",
-    "France 24",
-    "Sky News",
+    "PBS NewsHour",
     "Guardian",
-    "The Hindu",
-    "Japan Times"
-   ],
-   "countries": [
-    "UK",
-    "France",
-    "India",
-    "Japan"
-   ],
-   "count": 8,
-   "recent12": 8,
-   "newestHoursAgo": 0.9,
-   "keywords": [
-    "bondi",
-    "beach",
-    "gather",
-    "shoot",
-    "anniversa",
-    "sydney"
-   ],
-   "entities": [
-    "bondi beach",
-    "sydney",
-    "hanukkah",
-    "thousands",
-    "jewish",
-    "australia",
-    "bondi",
-    "crowds"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-     "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-     "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-06T10:51:18.000Z"
-    },
-    {
-     "title": "One year on from Bondi Beach shooting, Australia remembers",
-     "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
-     "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-06T13:04:25.000Z"
-    },
-    {
-     "title": "Crowds gather at Sydney's Bondi Beach to mark anniversary of deadly anti-Semitic attack",
-     "summary": "Crowds gathered at Bondi Beach in Sydney on Sunday during the Jewish festival of Hanukkah to mark the first anniversary of the deadly shooting there that left 16 people dead and dozens injured. Police said a 32-year-old man was arrested hours before the event, without providing further details.",
-     "url": "https://www.france24.com/en/asia-pacific/20261206-man-arrested-sydney-bondi-beach-crowds-gather-mark-shooting-anniversary",
-     "source": "France 24",
-     "published": "2026-12-06T10:12:51.000Z"
-    },
-    {
-     "title": "Anniversary of Bondi Beach attack 'very difficult' for Jewish Australians",
-     "summary": "Australia's Prime ⁠Minister Anthony Albanese said ​this weekend would be hard for the country's Jewish community ​ahead of a commemoration at Bondi Beach nearly one year on from the shooting there that killed 15 at a Hanukkah celebration.",
-     "url": "https://www.france24.com/en/anniversary-of-bondi-beach-attack-very-difficult-for-jewish-australians",
-     "source": "France 24",
-     "published": "2026-12-06T10:29:52.000Z"
-    },
-    {
-     "title": "Thousands gather at Bondi Beach for one-year anniversary of terror attack",
-     "summary": "Thousands of people have gathered at Sydney's Bondi Beach for an event to commemorate a year since a deadly terror attack saw 15 people killed at a Hanukkah celebration.",
-     "url": "https://news.sky.com/story/thousands-to-gather-at-bondi-beach-on-one-year-anniversary-of-terror-attack-13620666",
-     "source": "Sky News",
-     "published": "2026-12-06T07:46:00.000Z"
-    },
-    {
-     "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
-     "summary": "Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December Get our breaking news email , free app or daily news podcast Twelve months ago, a Hanukah celebration at Sydney’s Bondi beach became the site of Australia’s worst terror attack. On Sunday, the same place was home to the largest Jewish gathering in the nation’s history. About 15,000 people gathered at Bondi Beach Park on Sunday evening for the event, titled “We Are One – From Darkness to Light”. Thousands of others gathered in areas outside the park. Continue read",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
-     "source": "Guardian",
-     "published": "2026-12-06T11:01:20.000Z"
-    },
-    {
-     "title": "Man arrested at Bondi beach ahead of event marking shooting anniversary: police",
-     "summary": "‘A 32-year-old man was arrested by officers, and an exclusion zone has been established,’ a police spokesman said.",
-     "url": "https://www.thehindu.com/news/international/man-arrested-at-bondi-beach-ahead-of-event-marking-shooting-anniversary-police/article71783180.ece",
-     "source": "The Hindu",
-     "published": "2026-12-06T07:42:55.000Z"
-    },
-    {
-     "title": "Man arrested at Bondi beach as community gathers to remember attack",
-     "summary": "The Dec. 14, 2025, attack on Bondi beach was Australia's deadliest mass shooting in decades.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/crime-legal/man-arrested-bondi-beach-attack/",
-     "source": "Japan Times",
-     "published": "2026-12-06T08:19:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 4,
-   "score": 122.43,
-   "tier": "major",
-   "sources": [
-    "BBC",
-    "France 24",
-    "RFI",
+    "Sky News",
     "Euronews",
     "The Hindu"
    ],
    "countries": [
     "UK",
-    "France",
+    "US",
     "EU",
+    "India"
+   ],
+   "count": 6,
+   "recent12": 2,
+   "newestHoursAgo": 5.6,
+   "keywords": [
+    "near",
+    "jet",
+    "down",
+    "hormuz",
+    "f-16",
+    "target"
+   ],
+   "entities": [
+    "hormuz",
+    "strait",
+    "friday",
+    "american",
+    "iran",
+    "fighter",
+    "central command",
+    "revolutionary guard"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+     "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+     "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-07T10:49:32.000Z"
+    },
+    {
+     "title": "F-16 crashed near Strait of Hormuz after 'incorrect targeting' by another U.S. aircraft, military says",
+     "summary": "U.S. Central Command said on social media that the downing on Friday followed multiple \"aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz\" by Iran's paramilitary Revolutionary Guard.",
+     "url": "https://www.pbs.org/newshour/world/f-16-crashed-near-strait-of-hormuz-after-incorrect-targeting-by-another-u-s-aircraft-military-says",
+     "source": "PBS NewsHour",
+     "published": "2026-12-06T21:49:24.000Z"
+    },
+    {
+     "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+     "summary": "US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forces US military said that an F-16 fighter jet went down near the strait of Hormuz last week due to “incorrect targeting” by another American aircraft. US Central Command (Centcom) said on social media on Sunday that the downing on Friday followed multiple “aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz” by Iran’s paramilitary Revolutionary Guard. The US military added that the pilot was in good condition after making an ",
+     "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+     "source": "Guardian",
+     "published": "2026-12-06T23:12:36.000Z"
+    },
+    {
+     "title": "F-16 went down after 'incorrect targeting' by another US aircraft",
+     "summary": "A US fighter jet went down near the Strait of Hormuz after being wrongly targeted by another American aircraft, the military has said in an early assessment.",
+     "url": "https://news.sky.com/story/f-16-went-down-near-strait-of-hormuz-after-incorrect-targeting-by-another-us-aircraft-13620992",
+     "source": "Sky News",
+     "published": "2026-12-06T20:47:00.000Z"
+    },
+    {
+     "title": "Fighter jet downed near Hormuz was 'incorrectly targeted' by own side, US military says",
+     "summary": "A pilot made an emergency ejection and was rescued after a US F-16 fighter jet went down over the Strait of Hormuz on Friday.",
+     "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says",
+     "source": "Euronews",
+     "published": "2026-12-07T04:38:25.000Z"
+    },
+    {
+     "title": "U.S. military probes friendly fire in jet downed near Iran, media reports say",
+     "summary": "An F-16 pilot was rescued following ‌an emergency ejection near the ​coast of Oman and was \"in good condition,\" ⁠the U.S. military said on December 4",
+     "url": "https://www.thehindu.com/news/international/us-military-probes-friendly-fire-in-jet-downed-near-iran-media-reports-say/article71784692.ece",
+     "source": "The Hindu",
+     "published": "2026-12-06T17:32:36.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "score": 99.46,
+   "tier": "significant",
+   "sources": [
+    "France 24",
+    "Africanews",
+    "RFI",
+    "Financial Times"
+   ],
+   "countries": [
+    "France",
+    "Africa",
+    "UK"
+   ],
+   "count": 10,
+   "recent12": 10,
+   "newestHoursAgo": 1.1,
+   "keywords": [
+    "bollore",
+    "trial",
+    "french",
+    "vincent",
+    "billionai",
+    "tycoon"
+   ],
+   "entities": [
+    "french",
+    "vincent bolloré",
+    "monday",
+    "togo",
+    "bolloré",
+    "paris",
+    "conservative french",
+    "guinea"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "French billionaire Vincent Bolloré slapped inside courthouse",
+     "summary": "Rightwing media mogul hit by former rival as he arrives for trial on corruption charges",
+     "url": "https://www.ft.com/content/a36b33e1-2c3e-4418-82fd-b3a6388c0d45?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-07T15:20:29.000Z"
+    },
+    {
+     "title": "Vincent Bolloré: French media tycoon slapped while entering court",
+     "summary": "Ultra-conservative French media tycoon Vincent Bolloré was slapped by an unidentified elderly ​man as he entered a Paris court on Monday to stand trial on charges of corrupting Togo's president between 2009 and 2011 in exchange for lucrative port contracts. Bolloré, a divisive figure in France, denies all wrongdoing.",
+     "url": "https://www.france24.com/en/video/20261207-vincent-bollor%C3%A9-french-media-tycoon-slapped-while-entering-court",
+     "source": "France 24",
+     "published": "2026-12-07T14:52:55.000Z"
+    },
+    {
+     "title": "French billionaire Vincent Bolloré slapped as he enters court for trial",
+     "summary": "French ⁠media tycoon ​Vincent Bolloré was slapped by an unidentified white-haired ​man as he entered court on Monday to stand trial on corruption and breach of trust charges. \"You ​are a thief,\" the unidentified ‌man shouted, pointing his finger at Bollore. \"You stole form Michel Rocard,\" the man added, in an ‌apparent reference to the former French prime minister, who died ​in 2016.",
+     "url": "https://www.france24.com/en/video/20261207-french-billionaire-vincent-bollor%C3%A9-slapped-as-he-enters-court-for-trial",
+     "source": "France 24",
+     "published": "2026-12-07T14:21:48.000Z"
+    },
+    {
+     "title": "Who is Vincent Bolloré, the French billionaire standing trial?",
+     "summary": "Conservative French media tycoon Vincent Bolloré will stand trial in Paris today. He and two of his executives are accused of corruption and breach of trust charges related to election campaigns in Togo and Guinea between 2009 and 2011. Ophelie Jacobson has more details on Bolloré's background.",
+     "url": "https://www.france24.com/en/video/20261207-who-is-vincent-bollor%C3%A9-the-french-billionaire-standing-trial",
+     "source": "France 24",
+     "published": "2026-12-07T14:20:41.000Z"
+    },
+    {
+     "title": "French billionaire media tycoon Bolloré stands trial on corruption charges",
+     "summary": "French ⁠media tycoon ​Vincent Bolloré will stand trial in Paris on Monday, alongside two former Bolloré group ​executives, on corruption and breach of trust charges related to election campaigns in Togo and Guinea between 2009 and 2011.",
+     "url": "https://www.france24.com/en/video/20261207-french-billionaire-media-tycoon-bollor%C3%A9-stands-trial-on-corruption-charges",
+     "source": "France 24",
+     "published": "2026-12-07T11:46:23.000Z"
+    },
+    {
+     "title": "What are the charges facing French billionaire Bolloré?",
+     "summary": "Conservative French billionaire Vincent Bolloré is set to stand trial from Monday charged with corrupting Togo's president between 2009 and 2011 in exchange for port contracts. French magistrates have accused Bolloré of providing underpriced communication services to Togolese leader Faure Gnassingbé in exchange for obtaining logistics contracts for the capital Lomé's port.",
+     "url": "https://www.france24.com/en/video/20261207-what-are-the-charges-facing-french-billionaire-bollor%C3%A9",
+     "source": "France 24",
+     "published": "2026-12-07T14:08:28.000Z"
+    },
+    {
+     "title": "French businessman Bolloré on trial over alleged bribery of Togo president",
+     "summary": "Conservative billionaire businessman Vincent Bolloré goes on trial in Paris on Monday, accused of having bribed Togolese President Faure Gnassingbé between 2009 and 2011 in order to secure contracts at the port of Lomé.",
+     "url": "https://www.rfi.fr/en/france/20261207-french-businessman-bollor%C3%A9-on-trial-over-alleged-bribery-of-togo-president",
+     "source": "RFI",
+     "published": "2026-12-07T05:39:47.000Z"
+    },
+    {
+     "title": "🔴French media tycoon Bolloré slapped in courthouse as Togo bribery trial opens",
+     "summary": "",
+     "url": "https://www.france24.com/en/france/20261207-french-media-tycoon-bollor%C3%A9-stands-trial-for-corruption-related-to-togo-guinea-elections",
+     "source": "France 24",
+     "published": "2026-12-07T13:27:06.000Z"
+    },
+    {
+     "title": "23-hour trading kicks off on five US stock exchanges, including tech-heavy Nasdaq",
+     "summary": "Almost round-the-clock trading was introduced this Monday for shares on five US stock exchanges. Investors are now able to buy and sell shares in some of the world's biggest companies for 23 hours a day, five days a week. The move was awaited by investors in Asia eager to trade US stocks during their working day. Also in this edition, a flare-up in attacks in the Strait of Hormuz reduces oil supply and French billionaire Vincent Bolloré stands trial over corruption allegations.",
+     "url": "https://www.france24.com/en/tv-shows/business/20261207-23-hour-trading-kicks-off-on-five-us-stock-exchanges-including-tech-heavy-nasdaq",
+     "source": "France 24",
+     "published": "2026-12-07T13:08:27.000Z"
+    },
+    {
+     "title": "French tycoon Bolloré to stand trial over alleged Togo port deal corruption",
+     "summary": "Conservative French billionaire Vincent Bolloré is set to stand trial from Monday charged with corrupting Togo's president between 2009 and 2011 in exchange for port contracts.",
+     "url": "http://www.africanews.com/2026/12/07/french-tycoon-bollore-to-stand-trial-over-alleged-togo-port-deal-corruption/",
+     "source": "Africanews",
+     "published": "2026-12-07T09:01:03.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "score": 93.41,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "Financial Times",
+    "Guardian",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
     "India"
    ],
    "count": 5,
    "recent12": 5,
-   "newestHoursAgo": 0.9,
+   "newestHoursAgo": 0.5,
+   "keywords": [
+    "tesla",
+    "spacex",
+    "merger",
+    "musk",
+    "elon",
+    "talk"
+   ],
+   "entities": [
+    "elon musk",
+    "tesla",
+    "spacex"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+     "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
+     "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-07T14:50:45.000Z"
+    },
+    {
+     "title": "Tesla and SpaceX end talks over blockbuster merger",
+     "summary": "Elon Musk’s companies failed to agree on terms including valuation",
+     "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-07T15:52:26.000Z"
+    },
+    {
+     "title": "SpaceX-Tesla mega-merger is still more ‘when’ than ‘if’",
+     "summary": "The maths of a $3.5tn merger didn’t stack up, but a future union of Elon Musk’s two listed companies could happen one day",
+     "url": "https://www.ft.com/content/a9adb1f6-8132-4cad-becc-1da291374177?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-07T15:37:13.000Z"
+    },
+    {
+     "title": "Elon Musk’s Tesla and SpaceX end merger talks",
+     "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ The billionaire Elon Musk’s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have created one of the world’s biggest companies. In a filing to the US stock exchange on Monday, Tesla said both companies had been “unable to reach agreement” on the terms of a combination, which Musk had supported. Continue reading...",
+     "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+     "source": "Guardian",
+     "published": "2026-12-07T15:55:11.000Z"
+    },
+    {
+     "title": "SpaceX, Tesla ‘terminated discussions’ on merger",
+     "summary": "Elon Musk is the chief executive of both companies and also serves as chairman and chief technology officer of SpaceX",
+     "url": "https://www.thehindu.com/news/international/spacex-tesla-terminated-discussions-on-merger/article71787106.ece",
+     "source": "The Hindu",
+     "published": "2026-12-07T12:49:30.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "score": 92.02,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "France 24",
+    "Guardian",
+    "Euronews"
+   ],
+   "countries": [
+    "UK",
+    "France",
+    "EU"
+   ],
+   "count": 4,
+   "recent12": 4,
+   "newestHoursAgo": 0.5,
+   "keywords": [
+    "chef",
+    "subway",
+    "chinese",
+    "york",
+    "liang",
+    "jacky"
+   ],
+   "entities": [
+    "chinese",
+    "new york",
+    "jacky"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+     "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+     "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-07T09:27:38.000Z"
+    },
+    {
+     "title": "'Sad and angry': Killing of Chinese chef sparks anger in New York and Beijing",
+     "summary": "A 13-year-old boy is to face family court on Monday accused of taking part in the fatal beating of a Chinese chef in the New York subway that has shaken the city, according to US media. The boy, who was 12 at the time of the incident, is one of three youths charged over the attack, which sparked weekend protests in New York and a demand for punishment from Beijing.",
+     "url": "https://www.france24.com/en/video/20261207-sad-and-angry-killing-of-chinese-chef-sparks-anger-in-new-york-and-beijing",
+     "source": "France 24",
+     "published": "2026-12-07T15:55:51.000Z"
+    },
+    {
+     "title": "‘Senseless violence’: outrage builds after death of chef beaten in New York subway",
+     "summary": "Zohran Mamdani says he successfully asked Trump for travel visas for the family of slain Chinese chef Jie Cai Liang With outrage building in New York City over the death of Jie Cai “Jacky” Liang who was brutally beaten in a subway station, Zohran Mamdani on Sunday said he had successfully asked Donald Trump for travel visas for the family of the slain Chinese chef. A social media post from the New York City mayor said he was “grateful” that the president had granted the request as well as one for family members of the eight people who were killed in a recent building collapse in the Flatbush a",
+     "url": "https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas",
+     "source": "Guardian",
+     "published": "2026-12-07T15:24:55.000Z"
+    },
+    {
+     "title": "\"Justice for Jacky\": Protests after Chinese chef dies in New York subway attack",
+     "summary": "The death of 42-year-old Chinese chef Jacky Liang following a subway assault in New York has prompted rallies and candlelight vigils across the US. China has urged Washington to take action against discriminatory violence, as three teenagers face charges in connection with the attack.",
+     "url": "https://www.euronews.com/2026/12/07/justice-for-jacky-protests-after-chinese-chef-dies-in-new-york-subway-attack",
+     "source": "Euronews",
+     "published": "2026-12-07T13:48:04.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "score": 80.17,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "France 24",
+    "Sky News",
+    "Euronews"
+   ],
+   "countries": [
+    "UK",
+    "France",
+    "EU"
+   ],
+   "count": 4,
+   "recent12": 4,
+   "newestHoursAgo": 4.7,
+   "keywords": [
+    "search",
+    "mh370",
+    "resum",
+    "malaysia",
+    "flight",
+    "airlin"
+   ],
+   "entities": [
+    "search",
+    "malaysia"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+     "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+     "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-07T11:28:46.000Z"
+    },
+    {
+     "title": "Malaysia resumes search for MH370 airliner missing for 12 years",
+     "summary": "Malaysia is resuming the search for Malaysia Airlines Flight MH370, the transport ministry said Monday, in fresh efforts to locate the aircraft more than 12 years after it disappeared with 239 people aboard. The renewed search began Sunday and will be carried out on an intermittent basis for 60 days in the southern Indian Ocean by deep-sea search vessel Armada 86-05, the ministry said in a statement.",
+     "url": "https://www.france24.com/en/video/20261207-malaysia-resumes-search-for-mh370-airliner-missing-for-12-years",
+     "source": "France 24",
+     "published": "2026-12-07T11:47:41.000Z"
+    },
+    {
+     "title": "Search for Malaysia Airlines flight MH370 resumes 12 years after disappearance",
+     "summary": "The search for missing Malaysia Airlines flight MH370 has resumed, renewing hope for victims' families more than a decade on from the mysterious disappearance.",
+     "url": "https://news.sky.com/story/search-for-malaysia-airlines-flight-mh370-resumes-12-years-after-disappearance-13621082",
+     "source": "Sky News",
+     "published": "2026-12-07T08:49:00.000Z"
+    },
+    {
+     "title": "Malaysia says search for missing flight MH370 that went down with 239 on board has resumed",
+     "summary": "Since 2015, fewer than 30 pieces believed to be from the aircraft, including bits of wing, landing gear and fuselage, have washed ashore thousands of kilometres apart, from Réunion to Mozambique.",
+     "url": "https://www.euronews.com/2026/12/07/malaysia-says-search-for-missing-flight-mh370-that-went-down-with-239-on-board-has-resumed",
+     "source": "Euronews",
+     "published": "2026-12-07T07:28:27.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "score": 75.72,
+   "tier": "significant",
+   "sources": [
+    "NPR",
+    "PBS NewsHour",
+    "The Hindu",
+    "New York Times",
+    "Guardian"
+   ],
+   "countries": [
+    "US",
+    "India",
+    "UK"
+   ],
+   "count": 5,
+   "recent12": 0,
+   "newestHoursAgo": 13.1,
+   "keywords": [
+    "houthi",
+    "saudi",
+    "skyscrape",
+    "hit",
+    "arabia",
+    "capital"
+   ],
+   "entities": [
+    "saudi arabia",
+    "yemen",
+    "riyadh",
+    "sunday",
+    "faisaliah tower",
+    "houthis",
+    "iran",
+    "skyscraper"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+     "summary": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
+     "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+     "source": "NPR",
+     "published": "2026-12-06T17:13:38.000Z"
+    },
+    {
+     "title": "Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+     "summary": "The strike on Faisaliah Tower in Riyadh came a day after the Houthis threatened to hit the building as well as the headquarters of state-owned oil giant Aramco.",
+     "url": "https://www.pbs.org/newshour/world/skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis",
+     "source": "PBS NewsHour",
+     "published": "2026-12-06T18:34:55.000Z"
+    },
+    {
+     "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+     "summary": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.",
+     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+     "source": "New York Times",
+     "published": "2026-12-06T23:01:32.000Z"
+    },
+    {
+     "title": "Skyscraper in Saudi Arabia's capital hit by Yemen's Houthi rebels",
+     "summary": "December 6 attack on Faisaliah Tower in Riyadh came a day after the Houthis threatened to hit the building as well as the headquarters of state-owned oil giant Aramco.",
+     "url": "https://www.thehindu.com/news/international/skyscraper-in-saudi-arabias-capital-hit-by-yemens-houthi-rebels/article71784649.ece",
+     "source": "The Hindu",
+     "published": "2026-12-07T03:18:34.000Z"
+    },
+    {
+     "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+     "summary": "Iran-backed militia have launched repeated attacks on the Gulf kingdom in recent weeks, shattering its image of security Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said, escalating tensions in the latest front in the Iran war. The drone strike on Al Faisaliah Tower in Riyadh, the second such attack in days on a high-rise, caused a blast to ring out around the city centre. Police cordoned off an area around the 267-metre (875-foot) tower as ambulances attended the scene. Continue re",
+     "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+     "source": "Guardian",
+     "published": "2026-12-07T01:05:11.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "score": 70.3,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "France 24",
+    "RFI"
+   ],
+   "countries": [
+    "UK",
+    "France"
+   ],
+   "count": 4,
+   "recent12": 4,
+   "newestHoursAgo": 0.3,
+   "keywords": [
+    "window",
+    "notre-dam",
+    "stained-g",
+    "cathedral",
+    "unveil",
+    "controver"
+   ],
+   "entities": [
+    "notre-dame",
+    "paris",
+    "monday",
+    "claire tabouret",
+    "notre-dame cathedral"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+     "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
+     "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-07T13:43:25.000Z"
+    },
+    {
+     "title": "Controversial new Notre-Dame windows unveiled in Paris",
+     "summary": "French President Emmanuel Macron was on hand to inaugurate new stained-glass windows at Notre-Dame cathedral in Paris on Monday. But the latest addition to the landmark is causing some controversy. Modern stained glass windows by artist Claire Tabouret are replacing some of the 19th century glass, despite the fact the old windows were not damaged by the 2019 fire. Opinion in France is divided on the decision.",
+     "url": "https://www.france24.com/en/video/20261207-controversial-new-notre-dame-windows-unveiled-in-paris",
+     "source": "France 24",
+     "published": "2026-12-07T15:59:11.000Z"
+    },
+    {
+     "title": "Notre-Dame cathedral in Paris unveils controversial new stained-glass windows",
+     "summary": "Six contemporary stained-glass windows have been unveiled in Paris’ Notre-Dame Cathedral, two years after its reopening following the devastating fire of April 2019. But the addition has caused a stir in some historical circles.",
+     "url": "https://www.rfi.fr/en/france/20261207-notre-dame-cathedral-in-paris-unveils-controversial-new-stained-glass-windows",
+     "source": "RFI",
+     "published": "2026-12-07T14:56:07.000Z"
+    },
+    {
+     "title": "The stained-glass standoff: How Notre-Dame's windows became the restoration's longest feud",
+     "summary": "Six contemporary stained-glass windows by artist Claire Tabouret were unveiled at Notre-Dame Cathedral on Monday, replacing 19th-century windows that survived the 2019 fire. Championed by French President Emmanuel Macron, the installation of the state-funded modern panes has angered heritage groups, who are still fighting it in court.",
+     "url": "https://www.france24.com/en/france/20261207-how-notre-dame-s-stained-glass-windows-became-the-restoration-s-longest-feud",
+     "source": "France 24",
+     "published": "2026-12-07T16:10:35.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "score": 70.02,
+   "tier": "significant",
+   "sources": [
+    "NPR",
+    "Financial Times",
+    "France 24"
+   ],
+   "countries": [
+    "US",
+    "UK",
+    "France"
+   ],
+   "count": 3,
+   "recent12": 3,
+   "newestHoursAgo": 0.8,
+   "keywords": [
+    "afd",
+    "germany",
+    "far-right",
+    "saxony-an",
+    "church",
+    "ulrich"
+   ],
+   "entities": [
+    "germany",
+    "afd",
+    "ulrich siegmund"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+     "summary": "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition.",
+     "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+     "source": "NPR",
+     "published": "2026-12-07T15:38:13.000Z"
+    },
+    {
+     "title": "Germany at ‘watershed moment’ as AfD nears power in Saxony-Anhalt",
+     "summary": "Far-right leader Ulrich Siegmund hopes to secure backing of Friedrich Merz’s conservatives in secret ballot",
+     "url": "https://www.ft.com/content/901e233d-866b-4ea8-aa46-ca83f254997b?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-07T08:19:46.000Z"
+    },
+    {
+     "title": "Germany's far-right AfD party seeks to end church asylum in Saxony-Anhalt",
+     "summary": "Since the 1980s, German church parishes have been sheltering asylum seekers facing deportation. Church protection has no legal basis and depends on agreements with regional governments. In Germany's central region of Saxony-Anhalt, the far-right AfD party – the big winner of recent elections there – wants to end it. FRANCE 24's Anne Mailliet, Willy Mahler and Nick Holdsworth report.",
+     "url": "https://www.france24.com/en/tv-shows/focus/20261207-germany-s-far-right-afd-party-seeks-to-end-church-asylum-in-saxony-anhalt",
+     "source": "France 24",
+     "published": "2026-12-07T12:50:26.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "score": 64.18,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "RFI",
+    "Africanews"
+   ],
+   "countries": [
+    "UK",
+    "France",
+    "Africa"
+   ],
+   "count": 3,
+   "recent12": 3,
+   "newestHoursAgo": 1.5,
+   "keywords": [
+    "nigeria",
+    "declar",
+    "ebola-fre",
+    "case",
+    "ebola",
+    "infection"
+   ],
+   "entities": [
+    "nigeria",
+    "ebola",
+    "swiss",
+    "ebola-free",
+    "africa"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Nigeria declared free of Ebola after 42-day monitoring period",
+     "summary": "The only confirmed case was a 42-year-old Ugandan woman who travelled to Nigeria with her Swiss diplomat husband.",
+     "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-07T11:52:50.000Z"
+    },
+    {
+     "title": "Nigeria declared Ebola-free after no new cases since October",
+     "summary": "Nigeria's health minister on Monday declared Africa's most populous country free of Ebola after 42 days without a new case following the evacuation of its only infection reported in October. The case involved a Swiss woman, who contracted the strain of Ebola linked to the ongoing outbreak in the Democratic Republic of Congo while on a trip to Uganda.",
+     "url": "https://www.rfi.fr/en/africa/20261207-nigeria-declared-ebola-free-after-no-new-cases-since-october",
+     "source": "RFI",
+     "published": "2026-12-07T13:51:14.000Z"
+    },
+    {
+     "title": "Nigeria declares Ebola-free status after 42 days with no new infections",
+     "summary": "Nigeria has officially declared itself Ebola-free. The announcement comes after 42 days without a single new case, bringing relief to Africa's most populous nation.",
+     "url": "http://www.africanews.com/2026/12/07/nigeria-declares-ebola-free-status-after-42-days-with-no-new-infections/",
+     "source": "Africanews",
+     "published": "2026-12-07T14:55:04.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "score": 61.04,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "The Hindu",
+    "NPR"
+   ],
+   "countries": [
+    "UK",
+    "India",
+    "US"
+   ],
+   "count": 3,
+   "recent12": 2,
+   "newestHoursAgo": 4.3,
+   "keywords": [
+    "schumer",
+    "chuck",
+    "senate",
+    "democrati",
+    "retire",
+    "leader"
+   ],
+   "entities": [
+    "chuck schumer",
+    "schumer"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+     "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+     "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-06T18:02:44.000Z"
+    },
+    {
+     "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+     "summary": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028.",
+     "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+     "source": "NPR",
+     "published": "2026-12-07T12:09:08.000Z"
+    },
+    {
+     "title": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028",
+     "summary": "Schumer says he's stepping aside while Democrats are in a strong position; says he will use remaining months to push party's economic initiatives",
+     "url": "https://www.thehindu.com/news/international/us-senate-democratic-leader-chuck-schumer-to-retire-in-2028/article71785687.ece",
+     "source": "The Hindu",
+     "published": "2026-12-07T05:01:05.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "score": 60.15,
+   "tier": "significant",
+   "sources": [
+    "France 24",
+    "Euronews",
+    "Africanews"
+   ],
+   "countries": [
+    "France",
+    "EU",
+    "Africa"
+   ],
+   "count": 3,
+   "recent12": 3,
+   "newestHoursAgo": 0.5,
+   "keywords": [
+    "ecuador",
+    "flood",
+    "deadly",
+    "pacific",
+    "rain",
+    "damag"
+   ],
+   "entities": [
+    "ecuador",
+    "deadly",
+    "pacific",
+    "hundreds",
+    "san vicente"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Heavy rains in Ecuador unleash deadly landslide and floods",
+     "summary": "A landslide in northwest Ecuador killed at least five children from the same family as heavy rains pelted the area, authorities said Sunday. The deaths in the rural community of Nuevo Israel happened after the landslide buried the victims’ home, although crews were able to rescue other family members.",
+     "url": "https://www.france24.com/en/video/20261207-heavy-rains-in-ecuador-unleash-deadly-landslide-and-floods",
+     "source": "France 24",
+     "published": "2026-12-07T15:56:58.000Z"
+    },
+    {
+     "title": "Ecuador: Deadly floods leave hundreds of homes damaged on Pacific coast",
+     "summary": "At least three people have died and several others are missing after torrential rains battered Ecuador's Pacific coast. Hundreds of homes have been damaged, with the town of San Vicente particularly hard hit.",
+     "url": "https://www.euronews.com/video/2026/12/07/ecuador-deadly-floods-leave-hundreds-of-homes-damaged-on-pacific-coast",
+     "source": "Euronews",
+     "published": "2026-12-07T10:04:52.000Z"
+    },
+    {
+     "title": "Ecuador: Deadly floods leave hundreds of homes damaged on Pacific coast",
+     "summary": "At least three people have died and several others are missing after torrential rains battered Ecuador's Pacific coast. Hundreds of homes have been damaged, with the town of San Vicente particularly hard hit.",
+     "url": "http://www.africanews.com/2026/12/07/ecuador-deadly-floods-leave-hundreds-of-homes-damaged-on-pacific-coast/",
+     "source": "Africanews",
+     "published": "2026-12-07T10:04:58.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "score": 59.98,
+   "tier": "significant",
+   "sources": [
+    "NPR",
+    "Euronews",
+    "The Hindu"
+   ],
+   "countries": [
+    "US",
+    "EU",
+    "India"
+   ],
+   "count": 3,
+   "recent12": 3,
+   "newestHoursAgo": 2.6,
+   "keywords": [
+    "myanmar",
+    "malaysia",
+    "repatriat",
+    "national",
+    "return",
+    "naval"
+   ],
+   "entities": [
+    "malaysia",
+    "myanmar"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
+     "summary": "Malaysia's home ministry said the move aims to address overcrowding in detention centers and reduce costs. The United Nations and rights groups have criticized the decision, citing safety concerns in Myanmar.",
+     "url": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
+     "source": "NPR",
+     "published": "2026-12-07T13:51:42.000Z"
+    },
+    {
+     "title": "Malaysia begins repatriating Myanmar migrants aboard naval vessels",
+     "summary": "Around 1,450 Myanmar nationals boarded naval vessels in Malaysia on Monday for repatriation, despite warnings from rights groups that returning to the war-torn country could put them at risk.",
+     "url": "https://www.euronews.com/2026/12/07/malaysia-begins-repatriating-myanmar-migrants-aboard-naval-vessels",
+     "source": "Euronews",
+     "published": "2026-12-07T13:00:18.000Z"
+    },
+    {
+     "title": "Malaysia sends nearly 1,500 Myanmar nationals home in new wave of return",
+     "summary": "The sea-based repatriation is the second in less than three months, as rights groups voice concern that returnees could face persecution",
+     "url": "https://www.thehindu.com/news/international/malaysia-sends-nearly-1500-myanmar-nationals-home-in-new-wave-of-return/article71785767.ece",
+     "source": "The Hindu",
+     "published": "2026-12-07T05:21:12.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "score": 57.89,
+   "tier": "significant",
+   "sources": [
+    "France 24",
+    "Euronews",
+    "Africanews"
+   ],
+   "countries": [
+    "France",
+    "EU",
+    "Africa"
+   ],
+   "count": 3,
+   "recent12": 3,
+   "newestHoursAgo": 1.7,
+   "keywords": [
+    "facial",
+    "rebuild",
+    "soldier",
+    "civilian",
+    "liv",
+    "ukraine"
+   ],
+   "entities": [
+    "ukraine",
+    "russia",
+    "ukrainian",
+    "facial",
+    "lviv",
+    "unbroken national rehabilitation centre",
+    "each"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "'Ukraine has to have its own, on-the-ground independent voice': The Kyiv Independent",
+     "summary": "The editor-in-chief of Ukraine's independent news website, The Kyiv Independent, has spoken to FRANCE 24 of the need for the nation to have its own, on-the-ground independent voice. The Kyiv Independent was born just a few months before Russia's full-scale invasion of Ukraine, after a group of journalists were fired from the Kyiv Post when its new owner took control and ended any critical stance of the Ukrainian authorities.",
+     "url": "https://www.france24.com/en/tv-shows/perspective/20261207-ukraine-has-to-have-its-own-on-the-ground-independent-voice-the-kyiv-independent",
+     "source": "France 24",
+     "published": "2026-12-07T14:48:05.000Z"
+    },
+    {
+     "title": "Ukraine: Facial prostheses help soldiers and civilians rebuild their lives",
+     "summary": "A specialist at Lviv's UNBROKEN National Rehabilitation Centre is helping Ukrainian soldiers and civilians rebuild their lives after suffering severe facial injuries during Russia's war. Each prosthesis is individually crafted to meet the patient's needs.",
+     "url": "https://www.euronews.com/video/2026/12/07/ukraine-facial-prostheses-help-soldiers-and-civilians-rebuild-their-lives",
+     "source": "Euronews",
+     "published": "2026-12-07T11:03:37.000Z"
+    },
+    {
+     "title": "Ukraine: Facial prostheses help soldiers and civilians rebuild their lives",
+     "summary": "A specialist at Lviv's UNBROKEN National Rehabilitation Centre is helping Ukrainian soldiers and civilians rebuild their lives after suffering severe facial injuries during Russia's war. Each prosthesis is individually crafted to meet the patient's needs.",
+     "url": "http://www.africanews.com/2026/12/07/ukraine-facial-prostheses-help-soldiers-and-civilians-rebuild-their-lives/",
+     "source": "Africanews",
+     "published": "2026-12-07T11:03:43.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 16,
+   "score": 56.57,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "Financial Times",
+    "Japan Times"
+   ],
+   "countries": [
+    "UK",
+    "Japan"
+   ],
+   "count": 3,
+   "recent12": 3,
+   "newestHoursAgo": 4.5,
+   "keywords": [
+    "wall",
+    "trad",
+    "street",
+    "begin",
+    "hour",
+    "stock"
+   ],
+   "entities": [
+    "wall street"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "New 23-hour-a-day Wall Street trading kicks off",
+     "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+     "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-07T11:56:44.000Z"
+    },
+    {
+     "title": "Wall Street begins 23-hour trading",
+     "summary": "Start of US stock exchange activity moves up to Asia morning",
+     "url": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-07T11:22:45.000Z"
+    },
+    {
+     "title": "Tech stocks dominate trading as Wall Street’s 23-hour day begins",
+     "summary": "Shares of Nvidia were the most active by trading value, followed by Micron Technology, Sandisk and Anthropic.",
+     "url": "https://www.japantimes.co.jp/business/2026/12/07/markets/tech-stocks-wall-street-23hour/",
+     "source": "Japan Times",
+     "published": "2026-12-07T10:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "score": 49.29,
+   "tier": "significant",
+   "sources": [
+    "Guardian",
+    "Euronews",
+    "Africanews"
+   ],
+   "countries": [
+    "UK",
+    "EU",
+    "Africa"
+   ],
+   "count": 3,
+   "recent12": 3,
+   "newestHoursAgo": 5.4,
+   "keywords": [
+    "janeiro",
+    "brazil",
+    "rio",
+    "beach",
+    "botafogo",
+    "metre"
+   ],
+   "entities": [
+    "rio",
+    "janeiro",
+    "brazil",
+    "christmas",
+    "botafogo beach",
+    "led"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
+     "summary": "Online platform lays out in detail how white people tend to have better access to jobs and infrastructure The bestselling author Bárbara Carine, 39, lives with her husband and their two children overlooking Copacabana beach in Rio de Janeiro, in one of the city’s most expensive areas. They are one of only two Black families in the 20-flat building. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
+     "source": "Guardian",
+     "published": "2026-12-07T11:00:24.000Z"
+    },
+    {
+     "title": "Brazil: Rio de Janeiro unveils giant 80-metre Christmas tree on Botafogo Beach",
+     "summary": "An 80-metre Christmas tree illuminated by more than 2.3 million LED lights has been unveiled on Rio de Janeiro's Botafogo Beach. A spectacular fireworks display marked the start of the festive season.",
+     "url": "https://www.euronews.com/video/2026/12/07/brazil-rio-de-janeiro-unveils-giant-80-metre-christmas-tree-on-botafogo-beach",
+     "source": "Euronews",
+     "published": "2026-12-07T07:45:14.000Z"
+    },
+    {
+     "title": "Brazil: Rio de Janeiro unveils giant 80-metre Christmas tree on Botafogo Beach",
+     "summary": "An 80-metre Christmas tree illuminated by more than 2.3 million LED lights has been unveiled on Rio de Janeiro's Botafogo Beach. A spectacular fireworks display marked the start of the festive season.",
+     "url": "http://www.africanews.com/2026/12/07/brazil-rio-de-janeiro-unveils-giant-80-metre-christmas-tree-on-botafogo-beach/",
+     "source": "Africanews",
+     "published": "2026-12-07T10:08:10.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "score": 38.8,
+   "tier": "minor",
+   "sources": [
+    "New York Times",
+    "The Hindu"
+   ],
+   "countries": [
+    "US",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 1.2,
+   "keywords": [
+    "vietnam",
+    "tower",
+    "trump",
+    "hanoi",
+    "million",
+    "plan"
+   ],
+   "entities": [
+    "vietnam"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
+     "summary": "Facing steep U.S. tariffs again, Vietnam is favoring a project in Hanoi that enriches the Trump family, on land linked to the developer of a Trump golf course.",
+     "url": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+     "source": "New York Times",
+     "published": "2026-12-07T15:15:09.000Z"
+    },
+    {
+     "title": "Vietnam publishes $920 million ‘Trump Tower’ plans for Hanoi",
+     "summary": "Construction on the “mixed-use tower” and 30 low-rise villas will spread over 3.4 hectares (8.4 acres) and is due to start in the third quarter of 2027 for completion in 2033",
+     "url": "https://www.thehindu.com/news/international/vietnam-publishes-920-million-trump-tower-plans-for-hanoi/article71786462.ece",
+     "source": "The Hindu",
+     "published": "2026-12-07T10:03:34.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 19,
+   "score": 37.71,
+   "tier": "minor",
+   "sources": [
+    "France 24",
+    "Euronews"
+   ],
+   "countries": [
+    "France",
+    "EU"
+   ],
+   "count": 3,
+   "recent12": 3,
+   "newestHoursAgo": 2.9,
+   "keywords": [
+    "hezbollah",
+    "beirut",
+    "supporter",
+    "road",
+    "block",
+    "sixth"
+   ],
+   "entities": [
+    "hezbollah",
+    "beirut",
+    "sunday",
+    "iran-backed",
+    "president joseph aoun"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Hezbollah supporters protest in Beirut as unrest flares for 6th day",
+     "summary": "Unrest flared for the sixth day in a row in Beirut on Sunday as supporters of Hezbollah stepped up protests against the Lebanese government over its crackdown on the Iran-backed group, blocking the main road to Beirut airport despite an appeal from President Joseph Aoun to avoid further escalation.",
+     "url": "https://www.france24.com/en/video/20261207-hezbollah-supporters-protest-in-beirut-as-unrest-flares-for-6th-day",
+     "source": "France 24",
+     "published": "2026-12-07T11:38:20.000Z"
+    },
+    {
+     "title": "Lebanon: Hezbollah supporters block Beirut airport road",
+     "summary": "Hezbollah supporters obstructed routes to Lebanon's only international airport on Sunday in a sixth day of protests after authorities referred 13 people accused of smuggling explosives for the Iran-backed group to the Judicial Council – a court that deals with national security cases. President Joseph Aoun called for demonstrations to remain peaceful.",
+     "url": "https://www.france24.com/en/video/20261207-lebanon-hezbollah-supporters-block-beirut-airport-road",
+     "source": "France 24",
+     "published": "2026-12-07T11:37:55.000Z"
+    },
+    {
+     "title": "Hezbollah supporters block Beirut roads for sixth consecutive day amid rising tensions",
+     "summary": "Hezbollah supporters blocked major roads in Beirut and its suburbs for a sixth consecutive day on Sunday, as tensions mounted over a government decision involving a seized weapons shipment.",
+     "url": "https://www.euronews.com/2026/12/07/hezbollah-supporters-block-beirut-roads-for-sixth-consecutive-day-amid-rising-tensions",
+     "source": "Euronews",
+     "published": "2026-12-07T13:32:21.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "score": 37.39,
+   "tier": "minor",
+   "sources": [
+    "PBS NewsHour",
+    "The Hindu"
+   ],
+   "countries": [
+    "US",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 2.3,
+   "keywords": [
+    "pearl",
+    "harbor",
+    "anniversa",
+    "american",
+    "attack",
+    "observe"
+   ],
+   "entities": [
+    "pearl harbor",
+    "americans"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "How a fateful night out 85 years ago may have saved an Army private's life from Pearl Harbor attack",
+     "summary": "Monday marks the 85th anniversary of the Pearl Harbor attack, which killed just over 2,400 Americans and drew the United States into World War II.",
+     "url": "https://www.pbs.org/newshour/nation/how-a-fateful-night-out-85-years-ago-may-have-saved-an-army-privates-life-from-pearl-harbor-attack",
+     "source": "PBS NewsHour",
+     "published": "2026-12-07T14:08:24.000Z"
+    },
+    {
+     "title": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the U.S. into WWII",
+     "summary": "Americans are marking the 85th anniversary of Japan’s surprise attack on U.S. forces at Pearl Harbor",
+     "url": "https://www.thehindu.com/news/international/americans-observe-the-85th-anniversary-of-pearl-harbor-attack-that-thrust-the-us-into-wwii/article71785890.ece",
+     "source": "The Hindu",
+     "published": "2026-12-07T05:43:38.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "score": 36.28,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 4.6,
+   "keywords": [
+    "tiger",
+    "online",
+    "white",
+    "predator",
+    "defendant",
+    "sentence"
+   ],
+   "entities": [
+    "white tiger"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
+     "summary": "The defendant was accused of multiple crimes online, including coercing a 13-year-old to take his own life while live-streaming.",
+     "url": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-07T11:52:38.000Z"
+    },
+    {
+     "title": "German court gives 9-1/2-year sentence in 'White Tiger' online murder case",
+     "summary": "Prosecutors had sought a 10-year sentence for the 22-year-old ‌defendant, accused of operating under the online alias “White Tiger” and committing a range of ‌online offences against children and teenagers between ‌2021 ⁠and 2023",
+     "url": "https://www.thehindu.com/news/international/german-court-gives-9-12-year-sentence-in-white-tiger-online-murder-case/article71786709.ece",
+     "source": "The Hindu",
+     "published": "2026-12-07T11:38:01.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 22,
+   "score": 35.9,
+   "tier": "minor",
+   "sources": [
+    "Financial Times",
+    "Guardian"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 0.4,
+   "keywords": [
+    "missil",
+    "zelenskyy",
+    "burnham",
+    "ukraine",
+    "pledg",
+    "russia"
+   ],
+   "entities": [
+    "burnham",
+    "ukraine",
+    "zelenskyy",
+    "russia"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Burnham pledges new missiles for Ukraine during Zelenskyy visit",
+     "summary": "Support comes as supplies of US-made Patriot missiles dwindle and Russia intensifies its bombardment of Kyiv and other cities",
+     "url": "https://www.ft.com/content/7d72501b-97cc-4477-b9fc-5e219fd53b2c?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-07T16:02:54.000Z"
+    },
+    {
+     "title": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – UK politics live",
+     "summary": "Ukrainian president warned Russia wants to ‘destroy’ Britain’s financial markets ahead of his meeting at No 10 Zelenskyy said Ukraine has not let its moral standards slip in the way Russia had during the war. He said: We have not become the dragon in our fight against the dragon. Our drones do not hunt children. It is very important that Britain has taken up the issue of using Russia’s frozen assets to help Ukraine defend itself against Russia’s war. Please remember, it’s Ukraine that now stands in the way of those killers who don’t care whose life they destroy, who don’t care whether there is",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+     "source": "Guardian",
+     "published": "2026-12-07T15:58:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 23,
+   "score": 35.7,
+   "tier": "minor",
+   "sources": [
+    "NPR",
+    "DW"
+   ],
+   "countries": [
+    "US",
+    "Germany"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 5.3,
+   "keywords": [
+    "assad",
+    "syria",
+    "minoriti",
+    "ouster",
+    "obstacl",
+    "worry"
+   ],
+   "entities": [
+    "assad",
+    "syria"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Two years after the fall of Assad regime, some Syrian minorities worry for the future",
+     "summary": "Two years after Assad's fall, Syria's minorities on the Mediterranean coast are mourning loved ones lost to violence and questioning whether there is a place for them in the new Syria.",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future",
+     "source": "NPR",
+     "published": "2026-12-06T22:49:03.000Z"
+    },
+    {
+     "title": "Syria 2 years after Assad's ouster: Progress, but obstacles remain",
+     "summary": "Two years after the end of the Assad dictatorship, Syria's new leadership has international recognition and reconstruction aid. But inside the country, problems with security, justice, politics and human rights remain.",
+     "url": "https://www.dw.com/en/syria-2-years-after-assad-s-ouster-progress-but-obstacles-remain/a-80143413?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "published": "2026-12-07T11:07:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 24,
+   "score": 34.98,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "RFI"
+   ],
+   "countries": [
+    "UK",
+    "France"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 6,
+   "keywords": [
+    "pen",
+    "italy",
+    "spain",
+    "meloni",
+    "alliance",
+    "hopeful"
+   ],
+   "entities": [
+    "french",
+    "pen",
+    "italy"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+     "summary": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
+     "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-06T17:18:09.000Z"
+    },
+    {
+     "title": "France's Le Pen calls for alliance with Italy, Spain to reform EU",
+     "summary": "French far right leader Marine Le Pen, the frontrunner in the French presidential election, has called for an alliance between France, Italy and Spain to reform the European Union, in a rare foreign campaign stop in Rome.",
+     "url": "https://www.rfi.fr/en/france/20261207-france-s-le-pen-calls-for-alliance-with-italy-spain-to-reform-eu",
+     "source": "RFI",
+     "published": "2026-12-07T10:29:56.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 25,
+   "score": 34.77,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "Africanews"
+   ],
+   "countries": [
+    "UK",
+    "Africa"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 4.5,
+   "keywords": [
+    "port",
+    "africa",
+    "cyber",
+    "south",
+    "disruptio",
+    "transnet"
+   ],
+   "entities": [
+    "south africa"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "South Africa's ports face fresh disruption after cyber threat",
+     "summary": "The threat has been contained but it will likely add more pressure to a struggling port network.",
+     "url": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-07T08:37:10.000Z"
+    },
+    {
+     "title": "South Africa’s Transnet begins restoring port operations after cyberattack",
+     "summary": "The cyber incident was detected on Friday, December 4, after malicious software was found in one of the systems used to manage container operations. Transnet subsequently isolated the affected system and declared force majeure on Sunday.",
+     "url": "http://www.africanews.com/2026/12/07/south-africas-transnet-begins-restoring-port-operations-after-cyberattack/",
+     "source": "Africanews",
+     "published": "2026-12-07T11:57:44.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 26,
+   "score": 34.73,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "Africanews"
+   ],
+   "countries": [
+    "UK",
+    "Africa"
+   ],
+   "count": 3,
+   "recent12": 3,
+   "newestHoursAgo": 6.7,
+   "keywords": [
+    "tragedy",
+    "senegal",
+    "migrant",
+    "dakar",
+    "senegales",
+    "pirogue"
+   ],
+   "entities": [
+    "senegal",
+    "senegalese",
+    "bargny",
+    "dakar"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+     "summary": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
+     "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-07T07:11:13.000Z"
+    },
+    {
+     "title": "Senegal president vows 'solutions' to migration after latest tragedy",
+     "summary": "Senegalese President Bassirou Diomaye Faye visited families in Bargny, a suburb near Dakar, after a migrant pirogue tragedy that left people missing and presumed dead.",
+     "url": "http://www.africanews.com/2026/12/06/senegal-president-vows-solutions-to-migration-after-latest-tragedy/",
+     "source": "Africanews",
+     "published": "2026-12-07T09:08:10.000Z"
+    },
+    {
+     "title": "Senegal repatriates 28 migrants to Dakar after pirogue tragedy",
+     "summary": "Twenty-eight migrants were repatriated to Dakar from Dakhla in Western Sahara as part of an operation to return 3,100 Senegalese nationals following a migrant boat tragedy in Bargny that left several people missing and presumed dead.",
+     "url": "http://www.africanews.com/2026/12/06/senegal-repatriates-28-migrants-to-dakar-after-pirogue-tragedy/",
+     "source": "Africanews",
+     "published": "2026-12-07T09:46:26.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 27,
+   "score": 34.19,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 5.3,
+   "keywords": [
+    "pakistan",
+    "mine",
+    "india",
+    "agency",
+    "reject",
+    "accusatio"
+   ],
+   "entities": [
+    "pakistan",
+    "india"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+     "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
+     "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-07T11:11:22.000Z"
+    },
+    {
+     "title": "India rejects Pakistan’s accusation of its role in deadly mine attack",
+     "summary": "Pakistan Interior Minister Mohsin Naqvi said he had no doubt that India’s intelligence agency, known as RAW, was behind the attack and that Pakistan had evidence to support the accusation",
+     "url": "https://www.thehindu.com/news/international/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack/article71784517.ece",
+     "source": "The Hindu",
+     "published": "2026-12-07T01:29:18.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 28,
+   "score": 33.32,
+   "tier": "minor",
+   "sources": [
+    "PBS NewsHour",
+    "The Hindu"
+   ],
+   "countries": [
+    "US",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 4.6,
+   "keywords": [
+    "cia",
+    "ukraine",
+    "intellige",
+    "queri",
+    "quality",
+    "ratcliffe"
+   ],
+   "entities": [
+    "cia",
+    "russia",
+    "ukraine"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "CIA chief says Russia won't end Ukraine war this winter, touts Trump's 'strategic patience' on Iran",
+     "summary": "In a rare, wide-ranging interview, the American spy chief said he personally delivered a warning of military action from Trump to Cuba's leaders, noted that U.S. intelligence knows exactly what Iran is doing with its nuclear program and revealed that he doesn't trust the word of the leaders of the nation's top adversaries.",
+     "url": "https://www.pbs.org/newshour/world/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trumps-strategic-patience-on-iran",
+     "source": "PBS NewsHour",
+     "published": "2026-12-06T17:52:24.000Z"
+    },
+    {
+     "title": "Kremlin queries quality of CIA intelligence on Ukraine after Ratcliffe questions data Putin gets",
+     "summary": "Even though there appears to be no immediate prospect of the war ending anytime soon, Russia and ‌Ukraine are keen that the U.S. recognises their respective battlefield progress, something that ‌both ⁠sides feel could influence their position in negotiations",
+     "url": "https://www.thehindu.com/news/international/kremlin-queries-quality-of-ciaintelligence-on-ukraine-after-ratcliffe-questions-data-putin-gets/article71786796.ece",
+     "source": "The Hindu",
+     "published": "2026-12-07T11:49:17.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 29,
+   "score": 30.37,
+   "tier": "minor",
+   "sources": [
+    "Financial Times",
+    "Japan Times"
+   ],
+   "countries": [
+    "UK",
+    "Japan"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 7.2,
+   "keywords": [
+    "stealth",
+    "air",
+    "china",
+    "fighter",
+    "show",
+    "officer"
+   ],
+   "entities": [
+    "china"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "China touts stealth fighters and humanoid robots at Zhuhai air show",
+     "summary": "Beijing’s biennial showcase of military tech aims to demonstrate military ambitions and deter rivals",
+     "url": "https://www.ft.com/content/a0fe7fae-3a7a-45b3-ac22-cae3a2c074e6?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-07T09:17:32.000Z"
+    },
+    {
+     "title": "China showcases stealth fighters and drones at biggest air show as U.S. officers look on",
+     "summary": "A top U.S. Air Force officer was among the attendees, the latest sign of thawing working-level ties between the countries' militaries.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/07/asia-pacific/china-fighters-drones-us-officers/",
+     "source": "Japan Times",
+     "published": "2026-12-07T05:12:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 30,
+   "score": 29.2,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "RFI",
+    "Euronews"
+   ],
+   "countries": [
+    "UK",
+    "France",
+    "EU"
+   ],
+   "count": 3,
+   "recent12": 0,
+   "newestHoursAgo": 24.1,
+   "keywords": [
+    "ebola",
+    "outbreak",
+    "congo",
+    "violence",
+    "escalat",
+    "contain"
+   ],
+   "entities": [
+    "congo",
+    "ebola",
+    "world health organization"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+     "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+     "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-06T14:08:35.000Z"
+    },
+    {
+     "title": "DRC violence risks making halting Ebola spread 'nearly impossible', says WHO",
+     "summary": "Escalating violence in the Democratic Republic of Congo is threatening to make the Ebola outbreak raging in the country \"nearly impossible\" to contain, the World Health Organization chief said Sunday.",
+     "url": "https://www.rfi.fr/en/africa/20261206-drc-violence-risks-making-halting-ebola-spread-nearly-impossible-says-who",
+     "source": "RFI",
+     "published": "2026-12-06T11:45:12.000Z"
+    },
+    {
+     "title": "WHO: Escalating violence in the DR Congo threatens efforts to contain Ebola outbreak",
+     "summary": "The current Ebola epidemic has already killed over 6,200 people in the DR Congo since it was declared in May.",
+     "url": "https://www.euronews.com/2026/12/06/who-escalating-violence-in-the-dr-congo-threatens-efforts-to-contain-ebola-outbreak",
+     "source": "Euronews",
+     "published": "2026-12-06T16:20:22.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 31,
+   "score": 26.89,
+   "tier": "significant",
+   "sources": [
+    "NPR",
+    "PBS NewsHour",
+    "The Hindu"
+   ],
+   "countries": [
+    "US",
+    "India"
+   ],
+   "count": 3,
+   "recent12": 0,
+   "newestHoursAgo": 24.7,
    "keywords": [
     "hama",
     "gaza",
-    "military",
-    "w",
+    "israeli",
+    "kill",
     "strike",
-    "sabih"
+    "military"
    ],
    "entities": [
+    "israeli",
     "hamas",
-    "gaza",
     "israel",
-    "nafez sabih",
-    "sunday",
+    "yahya sinwar",
     "october"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Hamas military chief killed in overnight Gaza strike",
-     "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-     "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-06T12:17:02.000Z"
+     "title": "Israeli strike kills Hamas military chief in Gaza",
+     "summary": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+     "source": "NPR",
+     "published": "2026-12-06T14:55:35.000Z"
     },
     {
-     "title": "Middle East live: Israel kills head of Hamas military wing in Gaza strike",
-     "summary": "The Israeli army killed Nafez Sabih, the commander of Hamas's military wing, in an overnight strike in Gaza, Israel's Prime Minister Benjamin Netanyahu said Sunday. It comes as the US military is investigating whether ​friendly fire led to the downing of an F-16 fighter jet near the ​Strait ‌of Hormuz. Follow our live coverage for the latest updates from the Middle East.",
-     "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
-     "source": "France 24",
-     "published": "2026-12-06T06:15:29.000Z"
-    },
-    {
-     "title": "Israel says killed Hamas military commander in Gaza",
-     "summary": "Israel on Sunday said the army had killed a commander of Hamas's military wing in an overnight strike in Gaza.",
-     "url": "https://www.rfi.fr/en/international/20261206-israel-says-killed-hamas-military-commander-in-gaza",
-     "source": "RFI",
-     "published": "2026-12-06T08:47:13.000Z"
-    },
-    {
-     "title": "Israel says its forces killed head of Hamas' military wing in Gaza",
-     "summary": "Nafez Sabih is the fifth Hamas military wing chief to have been targeted since the Gaza war began in October 2023.",
-     "url": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
-     "source": "Euronews",
-     "published": "2026-12-06T07:39:22.000Z"
+     "title": "Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza",
+     "summary": "Nafiz Sobaih was the third leader of Hamas' military wing killed by Israel since the militant group's longtime leader, Yahya Sinwar, was struck in October 2024.",
+     "url": "https://www.pbs.org/newshour/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza",
+     "source": "PBS NewsHour",
+     "published": "2026-12-06T15:45:29.000Z"
     },
     {
      "title": "Israeli strike kills Hamas’ military chief Nafez Sabih in Gaza",
@@ -416,831 +1912,104 @@
    ]
   },
   {
-   "rank": 5,
-   "score": 119.2,
-   "tier": "major",
+   "rank": 32,
+   "score": 25.61,
+   "tier": "minor",
    "sources": [
-    "NPR",
-    "Japan Times",
-    "Guardian",
-    "Sky News",
-    "Euronews",
-    "The Hindu"
-   ],
-   "countries": [
-    "US",
-    "Japan",
-    "UK",
-    "EU",
-    "India"
-   ],
-   "count": 6,
-   "recent12": 1,
-   "newestHoursAgo": 4.7,
-   "keywords": [
-    "tunnel",
-    "fire",
-    "china",
-    "deadliest",
-    "kill",
-    "trapp"
-   ],
-   "entities": [
-    "china",
-    "chinese",
-    "jikeng",
-    "cctv",
-    "twenty-six"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
-     "summary": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus",
-     "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
-     "source": "NPR",
-     "published": "2026-12-06T09:20:25.000Z"
-    },
-    {
-     "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
-     "summary": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported. “A heavy duty semi-trailer truck caught fire, trapping vehicles and people” in the Jikeng tunnel on the Shenyang-Haikou expressway in the eastern province of Fujian at about 11.50pm on Friday, the state broadcaster CCTV reported on Saturday. Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
-     "source": "Guardian",
-     "published": "2026-12-05T13:01:34.000Z"
-    },
-    {
-     "title": "Highway tunnel fire in China kills 26",
-     "summary": "Twenty-six people have died after a truck caught fire and trapped vehicles in a tunnel in south-eastern China, state media has reported.",
-     "url": "https://news.sky.com/story/highway-tunnel-fire-in-china-kills-26-13620181",
-     "source": "Sky News",
-     "published": "2026-12-05T08:34:00.000Z"
-    },
-    {
-     "title": "China tunnel fire kills 26 in world's deadliest such blaze in years",
-     "summary": "The blaze was the world's deadliest road tunnel fire in years. Previous major tunnel fires have occurred in South Korea, northern China and in the Mont Blanc tunnel between France and Italy.",
-     "url": "https://www.euronews.com/2026/12/05/china-tunnel-fire-kills-26-in-worlds-deadliest-such-blaze-in-years",
-     "source": "Euronews",
-     "published": "2026-12-05T11:33:51.000Z"
-    },
-    {
-     "title": "China tunnel fire kills 26, world’s deadliest in years",
-     "summary": "An initial report said 26 people were found trapped on site, with 22 showing “no signs of life”, while another four people were taken to hospital for treatment",
-     "url": "https://www.thehindu.com/news/international/fire-breaks-out-in-china-traffic-tunnel-killing-several/article71779877.ece",
-     "source": "The Hindu",
-     "published": "2026-12-05T16:15:48.000Z"
-    },
-    {
-     "title": "China tunnel fire kills 26, world’s deadliest in years",
-     "summary": "Most of the dead were passengers on a bus behind a semitrailer that caught fire inside of the Jikeng tunnel, Chinese broadcaster CCTV has said.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/china-tunnel-fire-kills-26/",
-     "source": "Japan Times",
-     "published": "2026-12-05T23:01:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 6,
-   "score": 112,
-   "tier": "major",
-   "sources": [
-    "BBC",
-    "France 24",
-    "Euronews",
     "The Hindu",
-    "New York Times"
-   ],
-   "countries": [
-    "UK",
-    "France",
-    "EU",
-    "India",
-    "US"
-   ],
-   "count": 6,
-   "recent12": 1,
-   "newestHoursAgo": 4.1,
-   "keywords": [
-    "hezbollah",
-    "protest",
-    "lebanese",
-    "vow",
-    "indefinit",
-    "lebanon"
-   ],
-   "entities": [
-    "hezbollah",
-    "lebanon",
-    "lebanese",
-    "iran-backed"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Hezbollah says it is launching political campaign to defend its existence",
-     "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
-     "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-05T18:55:01.000Z"
-    },
-    {
-     "title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
-     "summary": "Escalating protests in Beirut, the Lebanese capital, over recent days have laid bare a simmering dispute over the government’s efforts to disarm the Iran-backed militia.",
-     "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
-     "source": "New York Times",
-     "published": "2026-12-05T15:13:11.000Z"
-    },
-    {
-     "title": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares",
-     "summary": "Lebanese President Joseph Aoun on Sunday warned against escalation following clashes between pro-Hezbollah protesters and security forces.",
-     "url": "https://www.france24.com/en/hezbollah-vows-to-protest-lebanon-govt-indefinitely-as-violence-flares",
-     "source": "France 24",
-     "published": "2026-12-06T09:55:01.000Z"
-    },
-    {
-     "title": "Hezbollah chief vows to protest Lebanese government 'indefinitely' as violence flares",
-     "summary": "Hezbollah leader Naim Qassem said Saturday that the Iran-backed group would continue its campaign of protests and other forms of civil action against Lebanon's government, which he accused of threatening the militant group's \"existence\". Prime Minister Nawaf Salam said more than 80 soldiers and security forces have been hurt in clashes this week.",
-     "url": "https://www.france24.com/en/middle-east/20261205-hezbollah-chief-vows-to-protest-lebanese-government-indefinitely-as-violence-flares",
-     "source": "France 24",
-     "published": "2026-12-05T19:27:20.000Z"
-    },
-    {
-     "title": "Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate",
-     "summary": "Hezbollah has refused to disarm until Israel withdraws from areas it occupies in southern Lebanon, some of which have been levelled by detonations.",
-     "url": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca",
-     "source": "Euronews",
-     "published": "2026-12-05T20:24:09.000Z"
-    },
-    {
-     "title": "Hezbollah leader vows more protests against Lebanese government",
-     "summary": "Hundreds of the group's supporters have taken to the streets in recent days to voice their disapproval at the referral of the explosives case to the judiciary, resulting in clashes between pro-Hezbollah demonstrators and security forces",
-     "url": "https://www.thehindu.com/news/international/hezbollah-leader-vows-more-protests-against-lebanese-government/article71781820.ece",
-     "source": "The Hindu",
-     "published": "2026-12-05T17:04:58.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 7,
-   "score": 86.75,
-   "tier": "significant",
-   "sources": [
-    "France 24",
-    "RFI",
-    "Financial Times",
     "Japan Times"
    ],
    "countries": [
-    "France",
-    "UK",
+    "India",
     "Japan"
    ],
-   "count": 6,
-   "recent12": 6,
-   "newestHoursAgo": 3.4,
-   "keywords": [
-    "meloni",
-    "pen",
-    "meet",
-    "allianc",
-    "europe",
-    "eye"
-   ],
-   "entities": [
-    "meloni",
-    "pen",
-    "europe",
-    "france",
-    "european",
-    "french",
-    "marine",
-    "italian prime minister giorgia meloni"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Le Pen to meet Meloni in surprise rapprochement",
-     "summary": "Far-right French presidential frontrunner and Italian prime minister seek common ground amid a rising conservative tide in Europe",
-     "url": "https://www.ft.com/content/382ba688-d94d-43c1-8c42-871618a28b8f?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-06T05:00:15.000Z"
-    },
-    {
-     "title": "Meloni meets Le Pen : the rise of far-right parties in Europe",
-     "summary": "Richard Werly, France & Europe correspondent for swiss media Blick, is our guest.",
-     "url": "https://www.france24.com/en/meloni-meets-le-pen-the-rise-of-far-right-parties-in-europe",
-     "source": "France 24",
-     "published": "2026-12-06T10:35:23.000Z"
-    },
-    {
-     "title": "France's Le Pen meets Meloni with eye on new European alliances",
-     "summary": "French presidential election frontrunner Marine Le Pen meets Italian Prime Minister Giorgia Meloni on Sunday as she looks to build key alliances in Europe in case of victory.",
-     "url": "https://www.france24.com/en/france-s-le-pen-meets-meloni-with-eye-on-new-european-alliances",
-     "source": "France 24",
-     "published": "2026-12-06T10:16:44.000Z"
-    },
-    {
-     "title": "France's Le Pen meets Meloni with eye on new European alliances",
-     "summary": "French presidential election frontrunner Marine Le Pen meets Italian Prime Minister Giorgia Meloni on Sunday as she looks to build key alliances in Europe in case of victory.",
-     "url": "https://www.rfi.fr/en/international/20261206-france-s-le-pen-meets-meloni-with-eye-on-new-european-alliances",
-     "source": "RFI",
-     "published": "2026-12-06T06:23:42.000Z"
-    },
-    {
-     "title": "France's Le Pen to meet Meloni in Rome with eye on new European alliances",
-     "summary": "French far-right presidential candidate Marine Le Pen is due to address an annual gathering of Italian Prime Minister Giorgia Meloni's ruling Brothers of Italy party in Rome on Sunday, looking to build future alliances with likeminded leaders in Europe despite key differences with Meloni over the EU, NATO and the war in Ukraine.",
-     "url": "https://www.france24.com/en/europe/20261206-france-s-le-pen-to-meet-meloni-in-rome-with-eye-on-new-european-alliances",
-     "source": "France 24",
-     "published": "2026-12-06T06:23:21.000Z"
-    },
-    {
-     "title": "Meloni and Le Pen seek to mend ties as Europe’s right eyes electoral gains",
-     "summary": "Both look ahead to elections next year that could reshape Europe's political balance.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/meloni-le-pen-ties-europe-electoral-gains/",
-     "source": "Japan Times",
-     "published": "2026-12-06T08:54:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 8,
-   "score": 82.84,
-   "tier": "significant",
-   "sources": [
-    "BBC",
-    "France 24",
-    "Euronews",
-    "The Hindu"
-   ],
-   "countries": [
-    "UK",
-    "France",
-    "EU",
-    "India"
-   ],
-   "count": 9,
-   "recent12": 4,
-   "newestHoursAgo": 7.2,
-   "keywords": [
-    "hood",
-    "fort",
-    "squad",
-    "fir",
-    "execution",
-    "hasan"
-   ],
-   "entities": [
-    "fort hood",
-    "nidal hasan",
-    "texas",
-    "saturday",
-    "army major nidal hasan"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "US military executes Fort Hood attacker by firing squad",
-     "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-     "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-05T21:48:29.000Z"
-    },
-    {
-     "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
-     "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
-     "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-06T02:39:16.000Z"
-    },
-    {
-     "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-     "summary": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
-     "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-05T08:54:40.000Z"
-    },
-    {
-     "title": "US Army firing squad executes Fort Hood shooter Nidal Hasan",
-     "summary": "A US Army firing squad executed Nidal Hasan, a former Army psychiatrist who killed 13 people in a 2009 terrorist attack at the Fort Hood military base, on Saturday. The execution took place in Texas and was the first carried out by the US military since 1961. Details and analysis by FRANCE 24 correspondent in Los Angeles, Loïc Pialat.",
-     "url": "https://www.france24.com/en/video/20261205-us-army-firing-squad-executes-fort-hood-shooter-nidal-hasan",
-     "source": "France 24",
-     "published": "2026-12-05T21:56:42.000Z"
-    },
-    {
-     "title": "🔴 US military puts Fort Hood shooter to death by firing squad, first time since 1961",
-     "summary": "",
-     "url": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
-     "source": "France 24",
-     "published": "2026-12-05T19:40:17.000Z"
-    },
-    {
-     "title": "US military executes Fort Hood shooter Nidal Hasan by firing squad",
-     "summary": "Former US Army Major Nidal Hasan has been executed at Fort Hood, more than 17 years after killing 13 people in a shooting at the Texas military base.",
-     "url": "https://www.euronews.com/2026/12/05/us-military-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
-     "source": "Euronews",
-     "published": "2026-12-05T20:40:07.000Z"
-    },
-    {
-     "title": "US military carries out execution of Fort Hood attacker by firing squad",
-     "summary": "Nidal Hasan was pronounced dead at 1:17 pm local time on Saturday, the US army said in a press release. President Donald Trump called the execution an \"act of justice.\"",
-     "url": "https://www.euronews.com/2026/12/06/us-military-carries-out-execution-of-fort-hood-attacker-by-firing-squad",
-     "source": "Euronews",
-     "published": "2026-12-06T06:51:13.000Z"
-    },
-    {
-     "title": "Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood",
-     "summary": "Hasan's lawyers spent his final hours on a series of appeals, including one that the U.S. Supreme Court denied about 10 minutes before the execution was scheduled to happen",
-     "url": "https://www.thehindu.com/news/international/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood/article71782010.ece",
-     "source": "The Hindu",
-     "published": "2026-12-06T02:49:30.000Z"
-    },
-    {
-     "title": "Fort Hood families, survivors meet Nidal Hasan’s execution with anguish and relief",
-     "summary": "More than 50 family members of victims and survivors returned to Fort Hood to witness the U.S. military's first execution since 1961",
-     "url": "https://www.thehindu.com/news/international/fort-hood-families-survivors-meet-nidal-hasans-execution-with-anguish-and-relief/article71783002.ece",
-     "source": "The Hindu",
-     "published": "2026-12-06T03:34:56.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 9,
-   "score": 78.32,
-   "tier": "significant",
-   "sources": [
-    "DW",
-    "RFI",
-    "Africanews",
-    "The Hindu"
-   ],
-   "countries": [
-    "Germany",
-    "France",
-    "Africa",
-    "India"
-   ],
-   "count": 7,
-   "recent12": 2,
-   "newestHoursAgo": 5.6,
-   "keywords": [
-    "barrow",
-    "third",
-    "incumbent",
-    "term",
-    "gambian",
-    "president"
-   ],
-   "entities": [
-    "gambians",
-    "barrow",
-    "gambia",
-    "adama barrow",
-    "saturday",
-    "europe",
-    "president adama barrow",
-    "west african"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Barrow seeking third term in Gambia's presidential election",
-     "summary": "Polls show incumbent Adama Barrow is on course for a third election victory, despite rising voter concern about inflation and the country's unstable electricity supply.",
-     "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-12-06T05:56:00.000Z"
-    },
-    {
-     "title": "Incumbent Barrow seeks third term as Gambia votes for president",
-     "summary": "Gambians vote in a presidential election on Saturday, with incumbent Adama Barrow favoured ​to win despite voter concerns about rising prices and a lack of jobs fuelling persistent irregular migration to Europe.",
-     "url": "https://www.rfi.fr/en/africa/20261205-incumbent-barrow-seeks-third-term-as-gambia-votes-for-president",
-     "source": "RFI",
-     "published": "2026-12-05T09:07:55.000Z"
-    },
-    {
-     "title": "Gambians vote in presidential poll as incumbent Barrow seeks third term",
-     "summary": "The tiny West African nation has 1.1 million registered voters, many of whom cite the high cost of living, electricity cuts and government corruption as among their primary concerns",
-     "url": "https://www.thehindu.com/news/international/gambians-vote-in-presidential-poll-as-incumbent-barrow-seeks-third-term/article71781858.ece",
-     "source": "The Hindu",
-     "published": "2026-12-05T17:14:55.000Z"
-    },
-    {
-     "title": "Voting underway in Gambia's tightly contested presidential election",
-     "summary": "Gambians began voting Saturday in a presidential election that could give incumbent Adama Barrow a third term, despite criticism over stalled democratic reforms and a lack of jobs that has pushed young people to risk dangerous sea crossings to Europe",
-     "url": "http://www.africanews.com/2026/12/05/voting-underway-in-gambias-tightly-contested-presidential-election/",
-     "source": "Africanews",
-     "published": "2026-12-05T14:31:24.000Z"
-    },
-    {
-     "title": "Gambians vote for next president with incumbent seeking a third term",
-     "summary": "President Adama Barrow is favored to win a third term despite stalled democratic reforms and a lack of jobs that has pushed young Gambians to risk dangerous sea crossings to Europe",
-     "url": "http://www.africanews.com/2026/12/05/gambians-vote-for-next-president-with-incumbent-seeking-a-third-term/",
-     "source": "Africanews",
-     "published": "2026-12-05T08:06:55.000Z"
-    },
-    {
-     "title": "Gambians await vote results as incumbent Barrow seeks third term",
-     "summary": "Vote counting began Saturday in The Gambia as President Adama Barrow seeks a third term against a backdrop of high unemployment and unfulfilled constitutional reform, in what could be a tight race",
-     "url": "http://www.africanews.com/2026/12/06/gambians-await-vote-results-as-incumbent-barrow-seeks-third-term/",
-     "source": "Africanews",
-     "published": "2026-12-06T08:25:52.000Z"
-    },
-    {
-     "title": "President Adama Barrow casts ballot in Gambian election",
-     "summary": "Barrow, of the National People's Party, faces six challengers in the small West African country, which is almost entirely surrounded by Senegal",
-     "url": "http://www.africanews.com/2026/12/05/president-adama-barrow-casts-ballot-in-gambian-election/",
-     "source": "Africanews",
-     "published": "2026-12-05T15:33:25.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 10,
-   "score": 58.38,
-   "tier": "significant",
-   "sources": [
-    "BBC",
-    "Guardian",
-    "Sky News"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 3,
-   "recent12": 3,
-   "newestHoursAgo": 0.6,
-   "keywords": [
-    "surfer",
-    "shark",
-    "australia",
-    "attack",
-    "di",
-    "human"
-   ],
-   "entities": [
-    "surfer",
-    "phillip davies"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Surfer dies in shark attack in eastern Australia",
-     "summary": "Police identified the surfer as 22-year-old Phillip Davies, according to local media reports.",
-     "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-06T13:24:41.000Z"
-    },
-    {
-     "title": "Surfer in his 20s killed in suspected shark attack on NSW south coast",
-     "summary": "Police say search called off after man reported to have been attacked by shark at Handkerchief beach, south of Narooma, on Sunday Get our breaking news email , free app or daily news podcast A local surfer has been identified as the young man killed in a shark attack in front of onlookers at an isolated New South Wales beach. Partial human remains and a broken board were earlier found in the search for Phillip Davies, a 22-year-old surfer who went missing from Handkerchief beach on Sunday morning. Continue reading...",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
-     "source": "Guardian",
-     "published": "2026-12-06T07:27:39.000Z"
-    },
-    {
-     "title": "Human remains found after shark attacks surfer in Australia",
-     "summary": "A man has died after being mauled by a shark while ​surfing at a beach in Australia's New ‌South Wales state, police have said.",
-     "url": "https://news.sky.com/story/human-remains-found-after-shark-attack-on-surfer-in-australia-13620642",
-     "source": "Sky News",
-     "published": "2026-12-06T02:30:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 11,
-   "score": 56.09,
-   "tier": "significant",
-   "sources": [
-    "PBS NewsHour",
-    "France 24",
-    "Euronews"
-   ],
-   "countries": [
-    "US",
-    "France",
-    "EU"
-   ],
-   "count": 3,
+   "count": 2,
    "recent12": 1,
-   "newestHoursAgo": 4.2,
+   "newestHoursAgo": 8.1,
    "keywords": [
-    "iran",
-    "doha",
-    "forum",
-    "war",
-    "volatile",
-    "remain"
+    "sri",
+    "lankan",
+    "death",
+    "detainee",
+    "recurrenc",
+    "fre"
    ],
    "entities": [
-    "iran"
+    "sri lankan"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration",
-     "summary": "The annual Doha Forum in Qatar's capital brought together a region that has seen key economic and other infrastructure targeted in the war that still has no end in sight.",
-     "url": "https://www.pbs.org/newshour/world/iran-says-war-with-u-s-remains-volatile-as-leaders-at-doha-forum-voice-frustration",
-     "source": "PBS NewsHour",
-     "published": "2026-12-05T17:03:49.000Z"
+     "title": "Sri Lankan freed from Saudi death sentence returns home",
+     "summary": "The case had sparked concern in Sri Lanka, a major source of migrant labour for Saudi Arabia where hundreds of thousands of Sri Lankans work mainly in domestic and low-skilled jobs",
+     "url": "https://www.thehindu.com/news/international/sri-lankan-freed-from-saudi-death-sentence-returns-home/article71784627.ece",
+     "source": "The Hindu",
+     "published": "2026-12-06T16:22:46.000Z"
     },
     {
-     "title": "Iran says war with US remains volatile as leaders attend Doha Forum",
-     "summary": "Regional and international leaders voiced concern Saturday over the lack of a clear exit strategy for the U.S.- Iran war, while Iran's top diplomat warned that “it is a fact that at any moment things can go out of control.”",
-     "url": "https://www.france24.com/en/iran-says-war-with-us-remains-volatile-as-leaders-attend-doha-forum",
-     "source": "France 24",
-     "published": "2026-12-06T09:47:29.000Z"
-    },
-    {
-     "title": "War has made Iran 'stronger', foreign minister claims in defiant speech at Doha Forum",
-     "summary": "Iran's foreign minister warned that tensions with Washington could spiral out of control, saying Tehran was prepared for further fighting but remained open to talks. He also addressed Iran's nuclear programme, Gulf security and the war in Lebanon.",
-     "url": "https://www.euronews.com/2026/12/05/war-has-made-iran-stronger-foreign-minister-claims-in-defiant-speech-at-doha-forum",
-     "source": "Euronews",
-     "published": "2026-12-05T17:55:21.000Z"
+     "title": "Aid worker hopes court ruling on Sri Lankan detainee’s death will prevent recurrence",
+     "summary": "Ratnayake Liyanage Wishma Sandamali, 33, died while detained at an immigration facility in March 2021.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/crime-legal/sri-lankan-detainee-supporter/",
+     "source": "Japan Times",
+     "published": "2026-12-07T08:23:00.000Z"
     }
    ]
   },
   {
-   "rank": 12,
-   "score": 47.46,
-   "tier": "significant",
+   "rank": 33,
+   "score": 19.46,
+   "tier": "minor",
    "sources": [
-    "BBC",
-    "The Hindu",
-    "France 24",
+    "Euronews",
     "Africanews"
    ],
    "countries": [
-    "UK",
-    "India",
-    "France",
+    "EU",
     "Africa"
    ],
    "count": 4,
    "recent12": 0,
-   "newestHoursAgo": 18.9,
-   "keywords": [
-    "strait",
-    "hormuz",
-    "down",
-    "f-16",
-    "pilot",
-    "fighter"
-   ],
-   "entities": [
-    "strait",
-    "hormuz",
-    "iran"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-     "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-     "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-05T19:04:15.000Z"
-    },
-    {
-     "title": "Is friendly fire to blame for the US F-16 crash in the Strait of Hormuz?",
-     "summary": "An F-16 fighter jet that crashed Friday near the Strait of Hormuz appears to have been the victim of friendly fire. Initially, the Iranian military had claimed to have shot down the aircraft, but it now says it was shot down by mistake by another US F-16. US Central Command has not yet confirmed this account and officials say an investigation into the causes of the crash is underway. Details and analysis by FRANCE 24 international affairs editor Kethevane Gorjestani.",
-     "url": "https://www.france24.com/en/is-friendly-fire-to-blame-for-the-us-f-16-crash-in-the-strait-of-hormuz",
-     "source": "France 24",
-     "published": "2026-12-05T16:25:48.000Z"
-    },
-    {
-     "title": "F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump",
-     "summary": "The President, however, said it’s unclear exactly what happened to the plane, whether it was shot down or had mechanical issues as the Iran war stretches past nine months",
-     "url": "https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece",
-     "source": "The Hindu",
-     "published": "2026-12-05T09:19:46.000Z"
-    },
-    {
-     "title": "U.S. F-16 fighter jet goes down over the Strait of Hormuz, Iran says",
-     "summary": "Iran's main military command, Khatam al-Anbiya Central Headquarters, said on Saturday that the crash of a U.S. F-16 fighter aircraft in the Strait of Hormuz the previous day was caused by friendly fire",
-     "url": "http://www.africanews.com/2026/12/05/us-f-16-fighter-jet-goes-down-over-the-strait-of-hormuz-iran-says/",
-     "source": "Africanews",
-     "published": "2026-12-05T17:02:04.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 13,
-   "score": 36.98,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "Financial Times"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 2.8,
-   "keywords": [
-    "democrat",
-    "defund",
-    "trump",
-    "runn",
-    "tech",
-    "preview"
-   ],
-   "entities": [
-    "trump",
-    "democrats",
-    "congress"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-     "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
-     "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-06T01:04:36.000Z"
-    },
-    {
-     "title": "Trump is running out of time in Iran as Democrats vow to defund his war",
-     "summary": "Lawmakers in new Congress could force a US withdrawal by blocking funds",
-     "url": "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-06T11:12:24.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 14,
-   "score": 36.98,
-   "tier": "minor",
-   "sources": [
-    "France 24",
-    "Financial Times"
-   ],
-   "countries": [
-    "France",
-    "UK"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 4,
-   "keywords": [
-    "nvidia",
-    "chipmaker",
-    "reduce",
-    "dependenc",
-    "leon",
-    "marchand"
-   ],
-   "entities": [
-    "nvidia",
-    "jensen huang"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Chipmakers seek to reduce dependence on Nvidia",
-     "summary": "SK Hynix and TSMC rely on Jensen Huang’s company for nearly a fifth of their revenues",
-     "url": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-06T05:00:06.000Z"
-    },
-    {
-     "title": "The week in pictures: Sanchez defeated, Nvidia boss in Congress, Léon Marchand on another level",
-     "summary": "FRANCE 24 looks back at some of the week’s most striking images, from Spain's lurch to the right in a snap election that ended the Pedro Sanchez era to Nvidia boss Jensen Huang's grilling in Congress and French swimming superstar Léon Marchand's four world records at the short course championships in Beijing.",
-     "url": "https://www.france24.com/en/europe/20261206-the-week-in-pictures-sanchez-defeated-jensen-huang-in-congress-leon-marchand-on-another-level",
-     "source": "France 24",
-     "published": "2026-12-06T10:00:18.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 15,
-   "score": 36.79,
-   "tier": "minor",
-   "sources": [
-    "RFI",
-    "Euronews"
-   ],
-   "countries": [
-    "France",
-    "EU"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 1.4,
-   "keywords": [
-    "parliamen",
-    "cypriot",
-    "turkish",
-    "local",
-    "election",
-    "cypru"
-   ],
-   "entities": [
-    "turkish cypriots"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Northern Cyprus votes in parliamentary, local elections",
-     "summary": "Turkish Cypriots began voting in parliamentary and local elections on Sunday in a ballot whose outcome may affect the prospects for fresh negotiations over the divided island.",
-     "url": "https://www.rfi.fr/en/international/20261206-northern-cyprus-votes-in-parliamentary-local-elections",
-     "source": "RFI",
-     "published": "2026-12-06T08:55:35.000Z"
-    },
-    {
-     "title": "Turkish Cypriots head to the polls in pivotal parliamentary and local elections",
-     "summary": "The vote comes a year after Turkish Cypriots overwhelmingly elected Tufan Erhürman as president of the self-declared territory in the island's north. Erhürman is a pro-reunification figure who is in favour of resuming talks with Greek Cypriots.",
-     "url": "https://www.euronews.com/2026/12/06/turkish-cypriots-head-to-the-polls-in-pivotal-parliamentary-and-local-elections",
-     "source": "Euronews",
-     "published": "2026-12-06T12:35:36.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 16,
-   "score": 35.55,
-   "tier": "minor",
-   "sources": [
-    "France 24",
-    "Sky News"
-   ],
-   "countries": [
-    "France",
-    "UK"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 1.3,
-   "keywords": [
-    "weaponis",
-    "li",
-    "exclave",
-    "russia",
-    "intention",
-    "kaliningr"
-   ],
-   "entities": [
-    "europe",
-    "russia",
-    "russian"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Europe has 'no intention' of blockading Russia's Kaliningrad exclave, French FM says",
-     "summary": "Europe has no intention of imposing a blockade on the Russian exclave of Kaliningrad, French Minister Jean-Noël Barrot said Sunday during a visit to neighbouring Lithuania. He dismissed allegations that the French and British leaders had voiced hopes of Russia losing the Baltic Sea exclave in a phone call as Kremlin \"propaganda\".",
-     "url": "https://www.france24.com/en/europe/20261206-europe-has-no-intention-of-blockading-russia-kaliningrad-says-french-fm",
-     "source": "France 24",
-     "published": "2026-12-06T12:45:25.000Z"
-    },
-    {
-     "title": "MI6 chief warns of weaponised Russian lies boosted by AI during key election year",
-     "summary": "The UK expects Russia to unleash a barrage of weaponised lies next year in an attempt to create division and undermine democracies across Europe, the head of MI6 has signalled.",
-     "url": "https://news.sky.com/story/mi6-chief-blaise-metreweli-warns-of-russian-lies-boosted-by-ai-set-to-sway-key-european-elections-13620602",
-     "source": "Sky News",
-     "published": "2026-12-06T00:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 17,
-   "score": 34.47,
-   "tier": "minor",
-   "sources": [
-    "Euronews",
-    "Africanews"
-   ],
-   "countries": [
-    "EU",
-    "Africa"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 0.5,
+   "newestHoursAgo": 17.6,
    "keywords": [
     "santa",
-    "clau",
-    "chisinau",
     "christma",
-    "moldova",
-    "parade"
+    "liverpool",
+    "street",
+    "annual",
+    "clau"
    ],
    "entities": [
-    "moldova",
-    "santa claus",
-    "chi",
     "christmas",
-    "around",
-    "saturday",
-    "december"
+    "december",
+    "santas",
+    "liverpool",
+    "santa dash",
+    "sunday",
+    "families",
+    "moldova"
    ],
    "soft": false,
    "items": [
+    {
+     "title": "UK: 13,000 Santas take to Liverpool's streets for annual Christmas run",
+     "summary": "A sea of 13,000 Santas descended on Liverpool for the 23rd edition of the annual Santa Dash on Sunday 6 December 2026. Families, friends and even dogs joined the five-kilometre festive run.",
+     "url": "https://www.euronews.com/video/2026/12/06/uk-13000-santas-take-to-liverpools-streets-for-annual-christmas-run",
+     "source": "Euronews",
+     "published": "2026-12-06T22:49:31.000Z"
+    },
     {
      "title": "Moldova: Santa Claus parade marks opening of Chișinău Christmas market",
      "summary": "Around 500 people dressed as Santa Claus paraded through the streets of Chișinău on Saturday 5 December 2026, marking the start of the festive season. The festivities culminated in the lighting of the city's Christmas tree as heavy snow began to fall.",
      "url": "https://www.euronews.com/video/2026/12/06/moldova-santa-claus-parade-marks-opening-of-chisinau-christmas-market",
      "source": "Euronews",
      "published": "2026-12-06T13:31:53.000Z"
+    },
+    {
+     "title": "UK: 13,000 Santas take to Liverpool's streets for annual Christmas run",
+     "summary": "A sea of 13,000 Santas descended on Liverpool for the 23rd edition of the annual Santa Dash on Sunday 6 December 2026. Families, friends and even dogs joined the five-kilometre festive run.",
+     "url": "http://www.africanews.com/2026/12/06/uk-13000-santas-take-to-liverpools-streets-for-annual-christmas-run/",
+     "source": "Africanews",
+     "published": "2026-12-06T22:49:40.000Z"
     },
     {
      "title": "Moldova: Santa Claus parade marks opening of Chișinău Christmas market",
@@ -1252,151 +2021,184 @@
    ]
   },
   {
-   "rank": 18,
-   "score": 33.83,
+   "rank": 34,
+   "score": 18.98,
    "tier": "minor",
    "sources": [
-    "New York Times",
-    "Africanews"
+    "PBS NewsHour",
+    "The Hindu"
    ],
    "countries": [
     "US",
-    "Africa"
+    "India"
    ],
    "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 2.7,
+   "recent12": 0,
+   "newestHoursAgo": 20.3,
    "keywords": [
-    "unique",
-    "marble",
-    "vot",
-    "system",
-    "uncertain",
-    "dropp"
+    "israeli",
+    "eisenkot",
+    "form",
+    "governmen",
+    "approval",
+    "unseat"
    ],
-   "entities": [],
+   "entities": [
+    "israeli",
+    "eisenkot"
+   ],
    "soft": false,
    "items": [
     {
-     "title": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
-     "summary": "An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.",
-     "url": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
-     "source": "New York Times",
-     "published": "2026-12-05T13:23:06.000Z"
+     "title": "Israeli opposition leader Eisenkot says he has formed a new government for parliament approval",
+     "summary": "The Knesset, or parliament, will vote in the coming days on approval of the government, followed by swearing-in and an official handoff of power. The vote must take place within seven days of Eisenkot's notification.",
+     "url": "https://www.pbs.org/newshour/world/israeli-opposition-leader-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval",
+     "source": "PBS NewsHour",
+     "published": "2026-12-06T20:07:09.000Z"
     },
     {
-     "title": "'There's merit to the marble': Gambians proud of unique voting system",
-     "summary": "As Gambians voted in presidential polls on Saturday, they made their choice known in a unique way -- by dropping a marble into a colourful bucket that corresponded to their preferred candidate, which then triggered a bell",
-     "url": "http://www.africanews.com/2026/12/06/theres-merit-to-the-marble-gambians-proud-of-unique-voting-system/",
-     "source": "Africanews",
-     "published": "2026-12-06T11:16:04.000Z"
+     "title": "Eisenkot has until December 6 to form new Israeli government, unseat Netanyahu",
+     "summary": "The four-week window granted by the President expires at midnight, though Mr. Eisenkot can ask for a two-week extension.",
+     "url": "https://www.thehindu.com/news/international/eisenkot-has-until-midnight-to-form-new-israeli-government-unseat-netanyahu/article71783664.ece",
+     "source": "The Hindu",
+     "published": "2026-12-06T13:05:30.000Z"
     }
    ]
   },
   {
-   "rank": 19,
-   "score": 33.54,
+   "rank": 35,
+   "score": 18.55,
    "tier": "minor",
    "sources": [
-    "The Hindu",
-    "Japan Times"
+    "Guardian"
    ],
    "countries": [
-    "India",
-    "Japan"
+    "UK"
    ],
    "count": 3,
    "recent12": 2,
-   "newestHoursAgo": 2.6,
+   "newestHoursAgo": 2.4,
    "keywords": [
-    "water",
-    "philippin",
-    "china",
-    "cannon",
-    "ship",
-    "coast"
+    "australia",
+    "ga",
+    "adam",
+    "morton",
+    "household",
+    "climate"
    ],
    "entities": [
-    "china",
-    "chinese"
+    "sign",
+    "adam morton",
+    "clear air",
+    "australia",
+    "australian"
    ],
    "soft": false,
    "items": [
     {
-     "title": "China fires water cannon at Philippine vessel in South China Sea",
-     "summary": "Manila said the Chinese research ship was operating illegally inside its maritime zone ​for nine days",
-     "url": "https://www.thehindu.com/news/international/china-fires-water-cannon-at-philippine-vessel-in-south-china-sea/article71783055.ece",
-     "source": "The Hindu",
-     "published": "2026-12-06T03:42:13.000Z"
+     "title": "Australia lags behind Asian trading partners in electrification, report finds",
+     "summary": "WWF-Australia says structural shift across Asia towards electricity and domestic sources of energy leaves Australian economy exposed Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Major Asian economies that rely on fossil fuel imports are electrifying at a faster rate than Australia, leaving Australian households and the national economy vulnerable as markets for coal and gas exports threaten to dry up, according to a new analysis. Nine of Australia’s main fossil fuel customers – China, Japan, South Korea, India, Vietnam, Taiwan, Singapore, Thailand and",
+     "url": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
+     "source": "Guardian",
+     "published": "2026-12-06T14:01:00.000Z"
     },
     {
-     "title": "Philippines says China fired water cannon at ship in latest row",
-     "summary": "The confrontation occurred in waters off the northern coast of the Philippines' main island of Luzon, which is near Taiwan.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/philippines-china-water-cannon/",
-     "source": "Japan Times",
-     "published": "2026-12-05T23:00:00.000Z"
+     "title": "Deep cuts to home battery program could affect 430,000 Australian households, modelling shows",
+     "summary": "Even 25% cut to rebate could reduce uptake by 123,000 homes over next 10 years, reducing their opportunity to lower energy bills, renewable groups warn Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here The Albanese government has been warned that deep cuts to a home battery subsidy program could mean hundreds of thousands of Australians miss out on the chance to reduce their energy bills. The federal government’s Cheaper Home Batteries program, which has made Australia a global leader in residential energy storage, is one of several areas facing an uncerta",
+     "url": "https://www.theguardian.com/environment/2026/dec/07/cheaper-home-batteries-program-cuts-energy-bills-australia-mid-year-budget",
+     "source": "Guardian",
+     "published": "2026-12-07T08:01:07.000Z"
     },
     {
-     "title": "China Coast Guard expels Japanese fishing boat from disputed waters",
-     "summary": "China's coast guard said it drove away a Japanese fishing boat that had \"intruded\" into Chinese waters near islands claimed by both countries.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/06/japan/china-expels-japanese-fishing-boat-senkakus/",
-     "source": "Japan Times",
-     "published": "2026-12-06T11:27:00.000Z"
+     "title": "Chevron’s LNG plant in WA burned off six times more gas than expected, FOI reveals",
+     "summary": "Documents show greenhouse gas footprint of Gorgon gas project off Pilbara coast significantly larger than estimated, while also releasing unburned methane Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here A giant Chevron fossil fuel plant in Western Australia has burned off excess gas at a level six times higher than initially expected, substantially adding to its large greenhouse gas footprint, figures obtained using freedom of information laws show. The revelation follows a separate investigation by WA regulators that found Chevron’s Gorgon liquefied nat",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/08/chevron-lng-pilbara-greenhouse-gas-footprint-methane-flaring-six-times-higher",
+     "source": "Guardian",
+     "published": "2026-12-07T14:00:27.000Z"
     }
    ]
   },
   {
-   "rank": 20,
-   "score": 33.45,
+   "rank": 36,
+   "score": 18.42,
    "tier": "minor",
    "sources": [
-    "Guardian",
-    "Japan Times"
+    "New York Times"
    ],
    "countries": [
-    "UK",
-    "Japan"
+    "US"
    ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 1.4,
+   "count": 1,
+   "recent12": 1,
+   "newestHoursAgo": 0,
    "keywords": [
-    "schumer",
-    "chuck",
-    "senate",
-    "democrati",
-    "york",
-    "retire"
+    "study",
+    "deport",
+    "trauma",
+    "abuse",
+    "migrant",
+    "countri"
    ],
    "entities": [
-    "chuck schumer",
-    "senate democratic",
-    "new york"
+    "migrants deported",
+    "third countries report abuse",
+    "trauma",
+    "study finds the",
+    "united states"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Chuck Schumer to step aside in 2028 after bid to oust him as Senate Democratic leader",
-     "summary": "New York senator confirms he will not seek re-election amid calls for change in the party after midterms success The New York senator Chuck Schumer, after fending off a bid to oust him as the Senate Democratic leader, plans to announce that he will not seek re-election in 2028. Schumer’s office confirmed the news originally reported in the New York Times. Continue reading...",
-     "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
-     "source": "Guardian",
-     "published": "2026-12-06T12:37:51.000Z"
-    },
-    {
-     "title": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028, he tells NYT",
-     "summary": "Schumer has faced questions about whether he could win another term in New York, with some Democrats demanding a change at the top.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/chuck-schumer-to-retire/",
-     "source": "Japan Times",
-     "published": "2026-12-06T12:26:00.000Z"
+     "title": "Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds",
+     "summary": "The study, based on evaluations commissioned to support litigation against the policy, is the first systematic look at the physical and mental toll on migrants deported from the United States to places where they have no ties.",
+     "url": "https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html",
+     "source": "New York Times",
+     "published": "2026-12-07T16:27:01.000Z"
     }
    ]
   },
   {
-   "rank": 21,
-   "score": 31.09,
+   "rank": 37,
+   "score": 18.35,
    "tier": "minor",
    "sources": [
-    "Financial Times",
+    "Financial Times"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "count": 1,
+   "recent12": 1,
+   "newestHoursAgo": 0.1,
+   "keywords": [
+    "ecb",
+    "act",
+    "decisivel",
+    "bond",
+    "turmoil",
+    "vow"
+   ],
+   "entities": [
+    "next ecb",
+    "pablo hernández",
+    "cos"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Next ECB president vows to ‘act decisively’ in event of bond market turmoil",
+     "summary": "Pablo Hernández de Cos stresses that the central bank’s fight against inflation must not be compromised by the financing needs of heavily indebted governments.",
+     "url": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-07T16:20:11.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 38,
+   "score": 18.27,
+   "tier": "minor",
+   "sources": [
     "Guardian"
    ],
    "countries": [
@@ -1404,853 +2206,105 @@
    ],
    "count": 2,
    "recent12": 2,
-   "newestHoursAgo": 4.7,
+   "newestHoursAgo": 0.6,
    "keywords": [
-    "releas",
-    "businessm",
-    "dubai",
-    "british",
-    "detain",
-    "detention"
+    "youth",
+    "tran",
+    "supreme",
+    "hear",
+    "argument",
+    "parental"
    ],
    "entities": [
-    "dubai",
-    "british"
+    "supreme"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Dubai releases British businessman detained for 18 years",
-     "summary": "High-profile detention had posed possible obstacle to support for UAE diplomat to lead UN",
-     "url": "https://www.ft.com/content/7bd7a57f-2c6a-45a2-a309-85cddc13a251?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-06T09:17:02.000Z"
-    },
-    {
-     "title": "British businessman released after 18 years’ imprisonment in Dubai",
-     "summary": "Ryan Cornelius, 72, freed after pressure from UK government and UN group over his ‘arbitrary’ detention A British businessman has been released from “arbitrary” imprisonment in Dubai after 18 years. Ryan Cornelius, 72, was detained in the United Arab Emirates in 2008 on suspicion of fraud. He was convicted in 2011 along with three others, including his business partner Charles Ridley, of defrauding Dubai Islamic Bank (DIB). Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
+     "title": "Supreme court to hear arguments on parental rights in trans youth cases – US politics live",
+     "summary": "Justices to hear case on whether parents have ability to sue a state when trans youth run away from home, enter state-run shelters and seek gender-affirming care treatment Sign up for the Breaking News US email Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a report published last week suggested it may have reached a turning point, with a forecast that the US population is set to decline for only the second time since census records began in 1970. Researchers at the Brookings Institution and the American Enterprise Insti",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
      "source": "Guardian",
-     "published": "2026-12-06T08:26:16.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 22,
-   "score": 29.07,
-   "tier": "minor",
-   "sources": [
-    "Guardian",
-    "The Hindu"
-   ],
-   "countries": [
-    "UK",
-    "India"
-   ],
-   "count": 3,
-   "recent12": 2,
-   "newestHoursAgo": 8.3,
-   "keywords": [
-    "ukraine",
-    "winter",
-    "cia",
-    "moscow",
-    "chief",
-    "russia"
-   ],
-   "entities": [
-    "ukraine",
-    "cia",
-    "russian",
-    "moscow",
-    "russia"
-   ],
-   "soft": false,
-   "items": [
+     "published": "2026-12-07T15:52:43.000Z"
+    },
     {
-     "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
-     "summary": "⁠John Ratcliffe says Russian president plans to break Kyiv this winter but that Kremlin’s assessment of the war was ‘rosier’ than that of US intelligence Vladimir Putin is unlikely to consider a diplomatic end to the Ukraine war until at ⁠least next spring, the director of the CIA has said. The Kremlin was poised to fight through the winter while Ukraine ⁠holds its ground, ⁠John Ratcliffe said, but Putin might be forced to the negotiating ⁠table as more Russians see Ukraine’s longer-range strikes hitting targets in Moscow and St Petersburg. Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
+     "title": "US supreme court to weigh challenge to trans youth protection law",
+     "summary": "Supreme court to hear arguments in case dealing with a Washington state law, trans youth and parental rights The supreme court is hearing arguments on Monday in a case that deals with transgender youth and parental rights, issues that have been increasingly scrutinized in courts and public policy. At issue is whether a group of parents and organizations have the legal right to sue over a 2023 Washington state law intended to protect transgender kids – and also those seeking reproductive healthcare – in the state’s youth shelter system. Continue reading...",
+     "url": "https://www.theguardian.com/us-news/2026/dec/07/supreme-court-trans-youth-washington",
      "source": "Guardian",
-     "published": "2026-12-06T05:15:15.000Z"
-    },
-    {
-     "title": "CIA chief says Russia won’t end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran",
-     "summary": "The American spy chief said he personally delivered a warning of military action from Mr. Trump to Cuba's leaders, noted that U.S. intelligence knows exactly what Iran is doing with its nuclear programme and revealed that he doesn't trust the word of the leaders of the nation's top adversaries",
-     "url": "https://www.thehindu.com/news/international/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trumps-strategic-patience-on-iran/article71783033.ece",
-     "source": "The Hindu",
-     "published": "2026-12-06T05:45:21.000Z"
-    },
-    {
-     "title": "Over 6,00,000 Russian troops killed in Ukraine since Moscow invaded, U.K. MI6 spy agency chief says",
-     "summary": "“Costs are being felt across Russia: nationwide fuel shortages, a ballooning budget deficit, a sovereign wealth fund bled dry,” Metreweli said; “Russia is destroying its economy in service of the war.”",
-     "url": "https://www.thehindu.com/news/international/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-uk-mi6-spy-agency-chief-says/article71780720.ece",
-     "source": "The Hindu",
-     "published": "2026-12-05T12:20:46.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 23,
-   "score": 28.26,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "The Hindu"
-   ],
-   "countries": [
-    "UK",
-    "India"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 11,
-   "keywords": [
-    "mangione",
-    "luigi",
-    "unitedhea",
-    "ceo",
-    "thompson",
-    "apologis"
-   ],
-   "entities": [
-    "luigi mangione"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-     "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-     "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-05T20:46:13.000Z"
-    },
-    {
-     "title": "Luigi Mangione says he’s ‘not a hero’, apologises for killing UnitedHealthcare CEO",
-     "summary": "Mangione admitted in court this summer that he came to New York to kill Thompson and then shot him from behind on a Manhattan street on December 4, 2024",
-     "url": "https://www.thehindu.com/news/international/luigi-mangione-says-hes-not-a-hero-apologises-for-killing-unitedhealthcare-ceo/article71782970.ece",
-     "source": "The Hindu",
-     "published": "2026-12-06T03:01:05.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 24,
-   "score": 27.06,
-   "tier": "minor",
-   "sources": [
-    "Sky News",
-    "Euronews"
-   ],
-   "countries": [
-    "UK",
-    "EU"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 7.9,
-   "keywords": [
-    "mi6",
-    "catastrop",
-    "potential",
-    "warn",
-    "threat",
-    "risk"
-   ],
-   "entities": [],
-   "soft": false,
-   "items": [
-    {
-     "title": "World may face 'unprecedented danger' over 'exponential technological change', MI6 chief warns",
-     "summary": "The head of MI6 has proposed a crisis hotline with China on artificial intelligence threats as she warned of \"potentially catastrophic risks\" involving chemical, biological and autonomous weapons.",
-     "url": "https://news.sky.com/story/british-spies-tracking-catastrophic-risks-involving-ai-and-chemical-weapons-mi6-chief-warns-13620184",
-     "source": "Sky News",
-     "published": "2026-12-05T08:48:00.000Z"
-    },
-    {
-     "title": "MI6 chief warns of 'potentially catastrophic' AI risks and cyber threats",
-     "summary": "The head of MI6 has warned that artificial intelligence could accelerate cyberattacks, enable the development of dangerous weapons and outpace human ability to control it.",
-     "url": "https://www.euronews.com/2026/12/06/mi6-chief-warns-of-potentially-catastrophic-ai-risks-and-cyber-threats",
-     "source": "Euronews",
-     "published": "2026-12-06T06:03:42.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 25,
-   "score": 23.84,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "The Hindu"
-   ],
-   "countries": [
-    "UK",
-    "India"
-   ],
-   "count": 2,
-   "recent12": 0,
-   "newestHoursAgo": 15,
-   "keywords": [
-    "india",
-    "indian",
-    "drama",
-    "slam",
-    "proxy",
-    "winn"
-   ],
-   "entities": [
-    "india",
-    "indian"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "The Pakistani dramas winning fans in India – despite the divide",
-     "summary": "Indian viewers are embracing Pakistani dramas, drawn by relatable stories despite growing political tensions.",
-     "url": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-05T23:02:49.000Z"
-    },
-    {
-     "title": "India slams Pakistan over ‘Indian proxy’ link to Balochistan attack",
-     "summary": "Indian government sources dismissed the allegations as “propaganda”, indicating the attack was a result of the internal insurgency",
-     "url": "https://www.thehindu.com/news/international/india-slams-pakistan-over-indian-proxy-link-to-balochistan-attack/article71781927.ece",
-     "source": "The Hindu",
-     "published": "2026-12-05T22:25:28.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 26,
-   "score": 19.57,
-   "tier": "minor",
-   "sources": [
-    "Euronews"
-   ],
-   "countries": [
-    "EU"
-   ],
-   "count": 4,
-   "recent12": 2,
-   "newestHoursAgo": 3,
-   "keywords": [
-    "bulletin",
-    "december",
-    "important",
-    "politic",
-    "midday",
-    "catch"
-   ],
-   "entities": [
-    "december",
-    "europe",
-    "business",
-    "entertainment",
-    "politics",
-    "culture",
-    "travel",
-    "midday catch"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Latest news bulletin | December 6th, 2026 – Midday",
-     "summary": "Catch up with the most important stories from around Europe and beyond this December 6th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-midday",
-     "source": "Euronews",
-     "published": "2026-12-06T11:00:15.000Z"
-    },
-    {
-     "title": "Latest news bulletin | December 5th, 2026 – Midday",
-     "summary": "Catch up with the most important stories from around Europe and beyond this December 5th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-midday",
-     "source": "Euronews",
-     "published": "2026-12-05T11:00:15.000Z"
-    },
-    {
-     "title": "Latest news bulletin | December 6th, 2026 – Morning",
-     "summary": "Catch up with the most important stories from around Europe and beyond this December 6th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-morning",
-     "source": "Euronews",
-     "published": "2026-12-06T06:00:32.000Z"
-    },
-    {
-     "title": "Latest news bulletin | December 5th, 2026 – Evening",
-     "summary": "Catch up with the most important stories from around Europe and beyond this December 5th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-evening",
-     "source": "Euronews",
-     "published": "2026-12-05T17:00:26.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 27,
-   "score": 18.34,
-   "tier": "soft",
-   "sources": [
-    "RFI",
-    "New York Times",
-    "The Hindu"
-   ],
-   "countries": [
-    "France",
-    "US",
-    "India"
-   ],
-   "count": 3,
-   "recent12": 1,
-   "newestHoursAgo": 6.3,
-   "keywords": [
-    "spy",
-    "peril",
-    "conflict",
-    "mi6",
-    "chief",
-    "warn"
-   ],
-   "entities": [
-    "britain",
-    "russia"
-   ],
-   "soft": true,
-   "items": [
-    {
-     "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
-     "summary": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
-     "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
-     "source": "New York Times",
-     "published": "2026-12-05T23:31:49.000Z"
-    },
-    {
-     "title": "UK spy chief urges collective action over AI 'peril'",
-     "summary": "The head of Britain's MI6 intelligence service warned Saturday of the danger posed by AI, urging countries, businesses and individuals all to prepare for a new era of cyber disruption.",
-     "url": "https://www.rfi.fr/en/international/20261205-uk-spy-chief-urges-collective-action-over-ai-peril",
-     "source": "RFI",
-     "published": "2026-12-05T12:17:37.000Z"
-    },
-    {
-     "title": "U.K. MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
-     "summary": "Blaise Metreweli, told a conference in Doha the peril from AI was real and, set against a backdrop of global tensions, might confront the world with “unprecedented danger”",
-     "url": "https://www.thehindu.com/news/international/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexorable/article71783299.ece",
-     "source": "The Hindu",
-     "published": "2026-12-06T07:44:51.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 28,
-   "score": 18.09,
-   "tier": "minor",
-   "sources": [
-    "Euronews"
-   ],
-   "countries": [
-    "EU"
-   ],
-   "count": 3,
-   "recent12": 1,
-   "newestHoursAgo": 0.9,
-   "keywords": [
-    "qatar",
-    "doha",
-    "forum",
-    "urg",
-    "cooperati",
-    "gulf"
-   ],
-   "entities": [
-    "qatar",
-    "doha forum"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Qatar urges Europe to work together with the Gulf as one bloc during Doha Forum meetings",
-     "summary": "Qatar and the Gulf are seeking cooperation with Europe as one bloc, in a joint effort to address global wars and geopolitical rivalries. During high-level meetings at the Doha Forum in Qatar, European and Gulf leaders discussed the urgency for diplomacy and cooperation in defence, energy and trade.",
-     "url": "https://www.euronews.com/2026/12/06/qatar-urges-europe-to-work-together-with-the-gulf-as-one-bloc-during-doha-forum-meetings",
-     "source": "Euronews",
-     "published": "2026-12-06T13:08:08.000Z"
-    },
-    {
-     "title": "Doha Forum: Al-Sharaa describes a new Syria, Turkey urges new regional security, Russia's new \"grand strategy\"",
-     "summary": "Addressing the Doha Forum in Qatar, Syria's president presented his country as an emerging destination for investment and energy transit, while Turkey called for greater regional security cooperation and Russia reaffirmed its opposition to Ukraine joining NATO.",
-     "url": "https://www.euronews.com/2026/12/05/al-sharaa-says-syria-is-an-investment-opportunity-as-turkey-urges-new-regional-security-ow",
-     "source": "Euronews",
-     "published": "2026-12-05T20:21:20.000Z"
-    },
-    {
-     "title": "Qatar and partners are doing 'everything we can' to push peace process, as Doha Forum opens",
-     "summary": "Qatar has pledged to continue mediating between Washington and Tehran despite difficulties in reaching a deal, while the UN chief has called for freedom of navigation through Hormuz and stressed that Middle East peace depends on Palestinian statehood.",
-     "url": "https://www.euronews.com/2026/12/05/qatar-and-partners-are-doing-everything-we-can-to-push-peace-process-as-doha-forum-opens",
-     "source": "Euronews",
-     "published": "2026-12-05T11:59:30.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 29,
-   "score": 17.99,
-   "tier": "minor",
-   "sources": [
-    "France 24",
-    "RFI"
-   ],
-   "countries": [
-    "France"
-   ],
-   "count": 2,
-   "recent12": 0,
-   "newestHoursAgo": 18.6,
-   "keywords": [
-    "banquet",
-    "vann",
-    "protester",
-    "rally",
-    "feast",
-    "far-right"
-   ],
-   "entities": [
-    "french",
-    "vannes"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Food fighters & the French feast police",
-     "summary": "The “Giant Banquet that makes France Dance” is the strap line of the Canon Francais, a french touring banquet company that goes up and down the country organising feasts for thousands of people. They sit at long tables sharing regional food, wear berets and sing old chansons. It is constantly sold out. For two consecutive weekends, it has become the target of left wing protesters, claiming it is a Trojan horse, a banquet that blankets attempts to spread far right ideology. Hundreds of riot officers have been deployed to the city of Vannes today, to police the feast. The company says it’s a vic",
-     "url": "https://www.france24.com/en/tv-shows/spotlight/20261205-food-fighters-the-french-feast-police",
-     "source": "France 24",
-     "published": "2026-12-05T19:27:20.000Z"
-    },
-    {
-     "title": "France protesters rally against Vannes banquets they view as far-right events",
-     "summary": "French police on Saturday pushed back protesters who for a second weekend in a row tried to block people from attending communal banquets accused of fostering far-right ideas.",
-     "url": "https://www.rfi.fr/en/france/20261205-france-protesters-rally-against-vannes-banquets-they-view-as-far-right-events",
-     "source": "RFI",
-     "published": "2026-12-05T14:09:12.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 30,
-   "score": 17.24,
-   "tier": "minor",
-   "sources": [
-    "Financial Times"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 2,
-   "keywords": [
-    "hint",
-    "path",
-    "f",
-    "any",
-    "interest",
-    "rat"
-   ],
-   "entities": [
-    "fed",
-    "market questions"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Will the Fed drop any hints about the path of interest rates in 2027?",
-     "summary": "Market Questions is the FT’s guide to the week ahead",
-     "url": "https://www.ft.com/content/f5c76d49-0f4e-43fa-95c0-b2f60ec00ebd?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-06T12:00:07.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 31,
-   "score": 17.24,
-   "tier": "minor",
-   "sources": [
-    "Financial Times"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 2,
-   "keywords": [
-    "poland",
-    "caught",
-    "japan",
-    "britain",
-    "liberalis",
-    "underpinn"
-   ],
-   "entities": [
-    "how poland",
-    "japan",
-    "britain economic"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "How Poland caught up with Japan and Britain",
-     "summary": "Economic liberalisation has underpinned the nation’s quiet ascent",
-     "url": "https://www.ft.com/content/246093b5-dd81-4a2b-ad96-4284ddbbb29e?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-06T12:00:07.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 32,
-   "score": 16.89,
-   "tier": "minor",
-   "sources": [
-    "RFI"
-   ],
-   "countries": [
-    "France"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 0.2,
-   "keywords": [
-    "cholera",
-    "aid",
-    "yemen",
-    "camp",
-    "grow",
-    "displacem"
-   ],
-   "entities": [
-    "cholera",
-    "yemen",
-    "united states",
-    "european",
-    "houthi",
-    "cases",
-    "norwegian refugee council",
-    "amran"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Cholera fears grow in Yemen displacement camps as aid groups run short of funds",
-     "summary": "Cholera is spreading through camps for displaced people in northern Yemen, where United States and European funding cuts and sanctions on Houthi rebels – who control much of the region – have forced multiple aid groups to pull out. Cases have been reported in three camps where the Norwegian Refugee Council works in Amran province, its secretary-general Jan Egeland told RFI.",
-     "url": "https://www.rfi.fr/en/international/20261206-cholera-fears-grow-in-yemen-displacement-camps-as-aid-groups-run-short-of-funds",
-     "source": "RFI",
-     "published": "2026-12-06T13:48:38.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 33,
-   "score": 16.83,
-   "tier": "minor",
-   "sources": [
-    "BBC"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 5,
-   "keywords": [
-    "cutt",
-    "contact",
-    "devastat",
-    "family",
-    "peace",
-    "found"
-   ],
-   "entities": [
-    "cutting",
-    "some",
-    "africa"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "'Cutting contact with my family was devastating, but I found peace'",
-     "summary": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
-     "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-06T08:58:29.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 34,
-   "score": 16.67,
-   "tier": "minor",
-   "sources": [
-    "Financial Times"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 3,
-   "keywords": [
-    "ga",
-    "blitz",
-    "pipeline",
-    "demand",
-    "spark",
-    "giant"
-   ],
-   "entities": [
-    "eqt",
-    "trump"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "US gas giant says reforms could spark pipeline blitz to meet rising demand",
-     "summary": "EQT chief executive says Trump’s decision to block offshore wind farms was a catalyst for landmark US permitting deal",
-     "url": "https://www.ft.com/content/88880f3c-bff9-4041-a023-b68a0431502b?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-06T11:00:07.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 35,
-   "score": 16.67,
-   "tier": "minor",
-   "sources": [
-    "Financial Times"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 3,
-   "keywords": [
-    "flame-thr",
-    "learn",
-    "diplomacy",
-    "wall",
-    "art",
-    "street"
-   ],
-   "entities": [
-    "wall street",
-    "tom lauria",
-    "now"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "A Wall Street flame-thrower learns the art of diplomacy",
-     "summary": "Tom Lauria made a career out of blowing up deals. Now two telecom tycoons need the star bankruptcy lawyer to make them",
-     "url": "https://www.ft.com/content/fce2a8dd-6945-4c78-804b-d2fff646dccd?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-06T11:00:07.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 36,
-   "score": 16.2,
-   "tier": "minor",
-   "sources": [
-    "New York Times"
-   ],
-   "countries": [
-    "US"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 3.9,
-   "keywords": [
-    "ousmane",
-    "sonko",
-    "senegal",
-    "bassirou",
-    "diomaye",
-    "faye"
-   ],
-   "entities": [
-    "ousmane sonko",
-    "bassirou diomaye faye",
-    "inside senegal",
-    "political rift",
-    "the times",
-    "senegal"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift",
-     "summary": "In an interview with The Times, a confident Ousmane Sonko, the populist parliamentary leader in Senegal, sounded like an all-but-declared presidential candidate.",
-     "url": "https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html",
-     "source": "New York Times",
-     "published": "2026-12-06T10:09:03.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 37,
-   "score": 16.14,
-   "tier": "minor",
-   "sources": [
-    "New York Times"
-   ],
-   "countries": [
-    "US"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 4,
-   "keywords": [
-    "nino",
-    "weaken",
-    "natural",
-    "warm",
-    "defense",
-    "key"
-   ],
-   "entities": [
-    "niño",
-    "weakening",
-    "key natural defense against warming drought",
-    "pacific"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
-     "summary": "Drought, heat and wildfires linked to the Pacific weather pattern have sharply reduced the absorption of carbon dioxide by forests and soil.",
-     "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
-     "source": "New York Times",
-     "published": "2026-12-06T10:02:14.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 38,
-   "score": 15.77,
-   "tier": "minor",
-   "sources": [
-    "RFI"
-   ],
-   "countries": [
-    "France"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 2.3,
-   "keywords": [
-    "ebola",
-    "impossibl",
-    "drc",
-    "halt",
-    "violence",
-    "nearly"
-   ],
-   "entities": [
-    "drc",
-    "ebola",
-    "who escalating",
-    "democratic republic",
-    "congo",
-    "world health organization",
-    "sunday"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "DRC violence risks making halting Ebola spread 'nearly impossible', says WHO",
-     "summary": "Escalating violence in the Democratic Republic of Congo is threatening to make the Ebola outbreak raging in the country \"nearly impossible\" to contain, the World Health Organization chief said Sunday.",
-     "url": "https://www.rfi.fr/en/africa/20261206-drc-violence-risks-making-halting-ebola-spread-nearly-impossible-says-who",
-     "source": "RFI",
-     "published": "2026-12-06T11:45:12.000Z"
+     "published": "2026-12-07T14:32:50.000Z"
     }
    ]
   },
   {
    "rank": 39,
-   "score": 15.57,
+   "score": 18.22,
    "tier": "minor",
    "sources": [
-    "The Hindu"
+    "Financial Times"
    ],
    "countries": [
-    "India"
+    "UK"
    ],
    "count": 1,
    "recent12": 1,
-   "newestHoursAgo": 0.1,
+   "newestHoursAgo": 0.3,
    "keywords": [
-    "taiwan",
-    "detect",
-    "aircraft",
-    "protect",
-    "sovereign",
-    "ship"
+    "mexico",
+    "minimum",
+    "wage",
+    "double",
+    "digit",
+    "ninth"
    ],
    "entities": [
-    "taiwan",
-    "chinese",
-    "president",
-    "armed",
-    "ministry"
+    "mexico",
+    "basic"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Taiwan detects Chinese military aircraft, ships as President vows to protect island's sovereignty",
-     "summary": "Taiwan’s Armed forces monitored the activities and deployed combat air patrol aircraft, naval vessels and coastal missile systems in response, the Ministry said in its statement",
-     "url": "https://www.thehindu.com/news/international/taiwan-detects-chinese-military-aircraft-ships-as-president-vows-to-protect-islands-sovereignty/article71783915.ece",
-     "source": "The Hindu",
-     "published": "2026-12-06T13:53:35.000Z"
+     "title": "Mexico raises minimum wage by double digits for ninth time",
+     "summary": "Basic salary is almost four times 2018 levels at $17.55 per day, but some economists warn it could now hurt formal job creation",
+     "url": "https://www.ft.com/content/00edc096-30e5-4959-be30-1622563a7747?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-07T16:06:58.000Z"
     }
    ]
   },
   {
    "rank": 40,
-   "score": 15.53,
+   "score": 18.15,
    "tier": "minor",
    "sources": [
-    "The Hindu"
+    "Financial Times"
    ],
    "countries": [
-    "India"
+    "UK"
    ],
    "count": 1,
    "recent12": 1,
-   "newestHoursAgo": 0.2,
+   "newestHoursAgo": 0.4,
    "keywords": [
-    "plateau",
-    "nigeria",
-    "toll",
-    "ris",
-    "death",
-    "local"
+    "delay",
+    "quarterly",
+    "nvidia",
+    "shar",
+    "fall",
+    "chipmaker"
    ],
    "entities": [
-    "nigeria plateau",
-    "plateau",
-    "muslim",
-    "nigeria",
-    "christian"
+    "nvidia",
+    "chipmaker"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Nigeria Plateau attack death toll rises to 80, says local official",
-     "summary": "Plateau is one of the states where the ​predominantly Muslim north of Nigeria ‌meets the largely Christian south",
-     "url": "https://www.thehindu.com/news/international/nigeria-plateau-attack-death-toll-rises-to-80-says-local-official/article71783888.ece",
-     "source": "The Hindu",
-     "published": "2026-12-06T13:49:11.000Z"
+     "title": "Nvidia shares fall 5% after delay to quarterly report",
+     "summary": "Chipmaker’s decline puts pressure on tech stocks in early trading",
+     "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-07T16:00:23.000Z"
     }
    ]
   }
