@@ -1,68 +1,1267 @@
 {
- "fetchedAt": "2026-12-10T20:22:31.619Z",
+ "fetchedAt": "2026-12-11T21:32:22.309Z",
  "clusters": [
   {
    "rank": 1,
-   "score": 297.32,
+   "score": 298.4,
    "tier": "major",
    "sources": [
     "BBC",
-    "Japan Times",
-    "The Hindu",
-    "NPR",
-    "PBS NewsHour",
     "France 24",
-    "New York Times",
+    "Guardian",
+    "PBS NewsHour",
+    "The Hindu",
     "Euronews",
     "Africanews",
-    "Guardian"
+    "New York Times",
+    "Financial Times",
+    "RFI"
    ],
    "countries": [
     "UK",
-    "Japan",
-    "India",
-    "US",
     "France",
+    "US",
+    "India",
     "EU",
     "Africa"
    ],
    "count": 12,
-   "recent12": 11,
-   "newestHoursAgo": 0.2,
+   "recent12": 12,
+   "newestHoursAgo": 0.4,
    "keywords": [
-    "putin",
+    "kyiv",
+    "kill",
+    "car",
+    "bomb",
     "ukraine",
-    "conferenc",
-    "nuclear",
-    "russia",
-    "russian"
+    "attack"
    ],
    "entities": [
+    "kyiv",
     "ukraine",
-    "putin",
-    "russia",
     "russian",
-    "thursday",
-    "nato",
-    "moscow",
-    "russian president vladimir putin"
+    "ukrainian",
+    "russia",
+    "friday",
+    "zaporizhzhia",
+    "zelensky"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-     "summary": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
-     "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+     "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+     "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+     "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "published": "2026-12-10T13:44:50.000Z"
+     "published": "2026-12-11T21:09:39.000Z"
     },
     {
-     "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
-     "summary": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy.",
-     "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
-     "source": "NPR",
-     "published": "2026-12-10T13:18:59.000Z"
+     "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+     "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
+     "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-11T16:43:48.000Z"
     },
+    {
+     "title": "Kyiv car bomb kills 4, including a senior military commander, and Russian bus attack kills 20",
+     "summary": "The car bombing came after the U.N. warned of a steep rise in civilian casualties in Ukraine and amid an escalation of Russia's aerial bombardment of its neighbor, including a Friday missile strike on a bus in southeastern Ukraine that killed 20 people.",
+     "url": "https://www.pbs.org/newshour/world/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20",
+     "source": "PBS NewsHour",
+     "published": "2026-12-11T17:12:33.000Z"
+    },
+    {
+     "title": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital",
+     "summary": "The unusual sabotage attack raised questions of new tactics on Russia’s part to strike at Ukraine.",
+     "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
+     "source": "New York Times",
+     "published": "2026-12-11T18:52:52.000Z"
+    },
+    {
+     "title": "Car bomb kills three senior military officers in Kyiv",
+     "summary": "Ukraine blames Russia for explosion that also killed former National Guardsman",
+     "url": "https://www.ft.com/content/793b8c32-a079-46e9-8f2a-df128a1a3c00?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-11T14:05:10.000Z"
+    },
+    {
+     "title": "War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25",
+     "summary": "Russia struck two buses in the southern Ukrainian city of Zaporizhzhia on Friday, killing at least 25 people, Ukrainian officials said. The strikes came the same day a suspected Russian car bombing left four people in the Ukrainian capital Kyiv dead, among them senior military officials, according to Kyiv. Zelensky described the strike on the city bus as \"absolutely insane, savage.\" FRANCE 24's Gulliver Cragg reports.",
+     "url": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25",
+     "source": "France 24",
+     "published": "2026-12-11T16:56:22.000Z"
+    },
+    {
+     "title": "Kyiv opera hopes for ‘fairytale ending’ with Christmas ballet after deadly strike",
+     "summary": "Artists at Ukraine's National Opera are preparing to stage a Christmas ballet celebrating their country's cultural heritage, despite a Russian drone strike that killed a member of their orchestra and badly damaged the opera house in central Kyiv.",
+     "url": "https://www.rfi.fr/en/international/20261211-kyiv-opera-hopes-for-fairytale-ending-with-christmas-ballet-after-deadly-strike",
+     "source": "RFI",
+     "published": "2026-12-11T12:05:33.000Z"
+    },
+    {
+     "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
+     "summary": "Volodymyr Zelenskyy describes Zaporizhzhia incident as ‘insane and savage’ and a deliberate attack by Moscow Russia has killed 20 people in a strike on a public bus in south-eastern Ukraine described by Volodymyr Zelenskyy as insane and savage, as four people including one of Ukraine’s most senior and decorated military officers were killed by a booby-trap car bomb in Kyiv. “Sadly, many people have been killed,” the Ukrainian president said after the bus attack in Zaporizhzhia. “An absolutely insane, savage Russian strike … The strike was deliberate, and the Russians could not have been unawar",
+     "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+     "source": "Guardian",
+     "published": "2026-12-11T15:48:47.000Z"
+    },
+    {
+     "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
+     "summary": "Ukraine’s president Volodymyr Zelenskyy said an attack on a bus in Zaporizhzhia was ‘absolutely insane, savage Four killed in suspected car bombing in central Kyiv Pivoting to Ukraine, the office of the country’s prosecutor general said that this morning’s explosion in central Kyiv has been provisionally classified as a terrorist act as it opened an investigation into the case. “The circumstances of the explosion are being established. The pre-trial investigation is being conducted by investigators from the Main Directorate of the Security Service of Ukraine (SBU) for the city of Kyiv and the ",
+     "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+     "source": "Guardian",
+     "published": "2026-12-11T16:40:42.000Z"
+    },
+    {
+     "title": "Kyiv car bomb kills 4, including a senior military commander, and Russian bus attack kills 20",
+     "summary": "The car bomb is believed to be the highest-profile attack of its kind in the Ukrainian capital",
+     "url": "https://www.thehindu.com/news/international/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20/article71805394.ece",
+     "source": "The Hindu",
+     "published": "2026-12-11T17:18:41.000Z"
+    },
+    {
+     "title": "Ukraine: Four killed in car explosion in central Kyiv",
+     "summary": "Four people were killed in a car explosion in central Kyiv on Friday 11 December 2026, according to police and Mayor Vitali Klitschko. The incident occurred during a Russian air attack, although investigators have yet to establish any connection between the two.",
+     "url": "https://www.euronews.com/video/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv",
+     "source": "Euronews",
+     "published": "2026-12-11T13:02:05.000Z"
+    },
+    {
+     "title": "Ukraine: Four killed in car explosion in central Kyiv",
+     "summary": "Four people were killed in a car explosion in central Kyiv on Friday 11 December 2026, according to police and Mayor Vitali Klitschko. The incident occurred during a Russian air attack, although investigators have yet to establish any connection between the two.",
+     "url": "http://www.africanews.com/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv/",
+     "source": "Africanews",
+     "published": "2026-12-11T13:02:14.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "score": 243.75,
+   "tier": "major",
+   "sources": [
+    "BBC",
+    "The Hindu",
+    "PBS NewsHour",
+    "Euronews",
+    "Guardian",
+    "Africanews",
+    "New York Times",
+    "France 24",
+    "RFI"
+   ],
+   "countries": [
+    "UK",
+    "India",
+    "US",
+    "EU",
+    "Africa",
+    "France"
+   ],
+   "count": 25,
+   "recent12": 11,
+   "newestHoursAgo": 2.4,
+   "keywords": [
+    "eisenkot",
+    "israel",
+    "netanyahu",
+    "gadi",
+    "benjamin",
+    "prime"
+   ],
+   "entities": [
+    "israel",
+    "benjamin netanyahu",
+    "eisenkot",
+    "gadi eisenkot",
+    "netanyahu",
+    "israeli",
+    "prime minister",
+    "thursday"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+     "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+     "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-11T11:40:39.000Z"
+    },
+    {
+     "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+     "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+     "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-11T00:12:22.000Z"
+    },
+    {
+     "title": "Trump invites Israel's Eisenkot to the White House as both sides seek to mend ties",
+     "summary": "President Donald Trump has invited new Israeli Prime Minister Gadi Eisenkot to meet him at the White House, as both leaders quickly signaled interest in improving a historically close relationship that had deteriorated under Benjamin Netanyahu.",
+     "url": "https://www.pbs.org/newshour/world/eisenkot-vows-to-change-the-course-of-israel-as-world-leaders-congratulate-the-new-prime-minister",
+     "source": "PBS NewsHour",
+     "published": "2026-12-11T15:18:04.000Z"
+    },
+    {
+     "title": "Eisenkot takes power in Israel, ending Netanyahu's long rule as prime minister",
+     "summary": "After three decades of Benjamin Netanyahu dominating the country's political landscape, Israel has a new prime minister. Former military chief Gadi Eisenkot takes office following weeks of painstaking coalition negotiations after an October election produced no clear winner. Nick Schifrin reports.",
+     "url": "https://www.pbs.org/newshour/show/eisenkot-takes-power-in-israel-ending-netanyahus-long-rule-as-prime-minister",
+     "source": "PBS NewsHour",
+     "published": "2026-12-10T23:55:59.000Z"
+    },
+    {
+     "title": "Eisenkot sworn in as Israel's next prime minister after winning vote in parliament",
+     "summary": "His victory on Thursday, while narrow, sends Benjamin Netanyahu into the opposition and disbands the most nationalist and religious government in Israeli history.",
+     "url": "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament",
+     "source": "PBS NewsHour",
+     "published": "2026-12-10T20:39:48.000Z"
+    },
+    {
+     "title": "Israel will have a new prime minister if parliament backs Eisenkot's government",
+     "summary": "If a majority of voting lawmakers back Gadi Eisenkot, a former military chief, he and his Cabinet would be sworn in immediately, ending Israel's most far-right government ever.",
+     "url": "https://www.pbs.org/newshour/world/israel-will-have-a-new-prime-minister-if-parliament-backs-eisenkots-government",
+     "source": "PBS NewsHour",
+     "published": "2026-12-10T15:49:56.000Z"
+    },
+    {
+     "title": "Read Gadi Eisenkot’s Speech to Israel’s Parliament",
+     "summary": "Before he was voted in as prime minister on Thursday, Mr. Eisenkot praised President Trump and promised a sharp break from Benjamin Netanyahu’s policies.",
+     "url": "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html",
+     "source": "New York Times",
+     "published": "2026-12-10T21:54:55.000Z"
+    },
+    {
+     "title": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
+     "summary": "Mr. Eisenkot, a center-right opposition leader, denied Benjamin Netanyahu’s far-right government another term by forming an unwieldy coalition and vowing to close a chapter “of rupture and division.”",
+     "url": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
+     "source": "New York Times",
+     "published": "2026-12-11T19:06:10.000Z"
+    },
+    {
+     "title": "Yair Golan Replaces Itamar Ben-Gvir in Israel’s New Government",
+     "summary": "The coalition partners assuming positions in Gadi Eisenkot’s government include Avigdor Liberman, Liran Avisar Ben Horin, Yair Lapid and Yair Golan.",
+     "url": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html",
+     "source": "New York Times",
+     "published": "2026-12-10T21:41:00.000Z"
+    },
+    {
+     "title": "Palestinians React to New Israeli Government and Netanyahu’s Ouster",
+     "summary": "Residents of Gaza and the West Bank said they hoped Israel’s new leader, Gadi Eisenkot, would improve their dire circumstances.",
+     "url": "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html",
+     "source": "New York Times",
+     "published": "2026-12-11T18:39:47.000Z"
+    },
+    {
+     "title": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in office",
+     "summary": "Israel's new Prime ​Minister Gadi Eisenkot vowed to boost the size of the military and expand reservist ranks on his first full day in office on Friday. Eisenkot also met his predecessor Benjamin Netanyahu, now head of the opposition.",
+     "url": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office",
+     "source": "France 24",
+     "published": "2026-12-11T18:02:58.000Z"
+    },
+    {
+     "title": "Eisenkot urges unity as France hopes for a 'new chapter' with Israel",
+     "summary": "Israel's new Prime Minister Gadi Eisenkot appealed for national unity on his first full day in office on Friday, as his predecessor Benjamin Netanyahu called for street protests against the new government. France and other European countries hope to rebuild ties with Israel, but questions remain over its policies on Gaza.",
+     "url": "https://www.rfi.fr/en/international/20261211-eisenkot-urges-unity-as-france-hopes-for-a-new-chapter-with-israel",
+     "source": "RFI",
+     "published": "2026-12-11T12:42:06.000Z"
+    },
+    {
+     "title": "Bye-bye, Bibi? In Israel, a Netanyahu comeback looks harder than ever",
+     "summary": "Benjamin Netanyahu, one of the world's most polarising leaders, has managed to bulldoze his way to the top of Israeli politics repeatedly over three decades. Losing power again, he is unlikely to go far from the scene, although his path to another return could be more difficult this time. Netanyahu, 77, has already vowed to wage \"a daily battle\" against Eisenkot's government, calling on Israelis to demonstrate on Saturday evening to bring it down.",
+     "url": "https://www.france24.com/en/video/20261211-bye-bye-bibi-in-israel-a-netanyahu-comeback-looks-harder-than-ever",
+     "source": "France 24",
+     "published": "2026-12-11T15:37:07.000Z"
+    },
+    {
+     "title": "From Trump to Modi: How world leaders reacted to Gadi Eisenkot becoming new Israeli PM",
+     "summary": "As Gadi Eisenkot replaced Benjamin Netanyahu as Israel’s Prime Minister, world leaders and top officials congratulated him",
+     "url": "https://www.thehindu.com/news/international/how-world-leaders-reacted-to-new-israel-pm-gadi-eisenkot-appointment/article71802969.ece",
+     "source": "The Hindu",
+     "published": "2026-12-11T12:17:22.000Z"
+    },
+    {
+     "title": "Gadi Eisenkot confirmed as Israel's prime minister with Netanyahu ousted",
+     "summary": "Israel’s parliament approved a new government led by former military chief Gadi Eisenkot in a 58–50 confidence vote, ending Benjamin Netanyahu’s premiership. The vote marks a major political shift in Israel after weeks of intense coalition negotiations.",
+     "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
+     "source": "Euronews",
+     "published": "2026-12-10T17:00:59.000Z"
+    },
+    {
+     "title": "Gadi Eisenkot: What to know about Israel’s new Prime Minister",
+     "summary": "Gadi Eisenkot, Israel’s 66-year-old former IDF chief and leader of the centrist Yashar party, ousted the long-serving leader Benjamin Netanyahu as Israel’s Prime Minister; know more about the new Israel PM",
+     "url": "https://www.thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece",
+     "source": "The Hindu",
+     "published": "2026-12-11T03:21:32.000Z"
+    },
+    {
+     "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
+     "summary": "In today’s newsletter: ​The fall of Benjamin Netanyahu marks a shift in the country’s governance, but it remains to be seen what new PM Gadi Eisenkot can achieve Good morning. The Netanyahu era is over – for now, at least. Last night, after weeks of negotiations, members of the Knesset voted in a new Israeli government. The “change bloc”, led by newly elected prime minister, Gadi Eisenkot, has taken charge. Benjamin Netanyahu, who across three terms has spent almost 20 years in power – making him the longest-serving leader in Israel’s history – has been forced into opposition. Ukraine | Vladim",
+     "url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
+     "source": "Guardian",
+     "published": "2026-12-11T06:44:48.000Z"
+    },
+    {
+     "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+     "summary": "New leader tells Knesset he will heal ‘national rupture and division’ after years of far-right government Gadi Eisenkot has been sworn in as Israel’s prime minister, promising to heal “national rupture and division” and restore his country’s international standing, after four years of far-right rule. On Thursday the former military chief won a confidence vote on his new government in the Knesset by a vote of 58 to 50. Eisenkot’s opponents shouted at lawmakers who voted in favour. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+     "source": "Guardian",
+     "published": "2026-12-10T22:55:10.000Z"
+    },
+    {
+     "title": "Israel Parliament approves Eisenkot as Prime Minister, ousting Netanyahu",
+     "summary": "Gadi Eisenkot took oath to become Israel’s new Prime Minister; 58 lawmakers voted in favour and 50 against Mr. Eisenkot's government, with 12 lawmakers abstaining or absent",
+     "url": "https://www.thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece",
+     "source": "The Hindu",
+     "published": "2026-12-11T08:52:08.000Z"
+    },
+    {
+     "title": "Eisenkot pledges a ‘new chapter for Israel’ as world leaders welcome his rise to power",
+     "summary": "Israel’s new Prime Minister Gadi Eisenkot has promised to lead the country in a new direction after narrowly defeating Benjamin Netanyahu in a parliamentary vote. However, the former army general acknowledged that Israel remains deeply divided and that political change may take time.",
+     "url": "https://www.euronews.com/2026/12/11/eisenkot-pledges-a-new-chapter-for-israel-as-world-leaders-welcome-his-rise-to-power",
+     "source": "Euronews",
+     "published": "2026-12-11T16:17:59.000Z"
+    },
+    {
+     "title": "Who are the ministers in Gadi Eisenkot’s new Israel government?",
+     "summary": "Eisenkot, who ousted longest-serving PM Benjamin Netanyahu, leads the 38th Israeli government. Liran Avisar Ben Horin is slated to become Israel’s first female finance minister",
+     "url": "https://www.thehindu.com/news/international/gadi-eisenkotisraelprime-minister-whoare-ministers-in-new-government/article71803014.ece",
+     "source": "The Hindu",
+     "published": "2026-12-11T13:20:24.000Z"
+    },
+    {
+     "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+     "summary": "The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails Benjamin Netanyahu has been ousted as Israel’s prime minister, but no one acquainted with his long career is writing his political obituary just yet – let alone declaring the end of the Netanyahu era. He has dominated Israeli politics for three decades, but has spent more than 10 of those years out of government. He has been ousted from the prime minister’s office twice before, in 1999 and 2021 – and after the first of those defeats left politics altogether – but",
+     "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
+     "source": "Guardian",
+     "published": "2026-12-10T20:24:24.000Z"
+    },
+    {
+     "title": "World leaders welcome Eisenkot’s election – as it happened",
+     "summary": "This blog is now closed. See our full reports: Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu Explained: is this the end of Netanyahu’s political career? About an hour after Netanyahu’s arrival at the Knesset , Gadi Eisenkot has been pictured walking into the Israeli parliament. He is on course to pull off a narrow victory in a confidence vote for a new minority government. in Jerusalem Continue reading...",
+     "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+     "source": "Guardian",
+     "published": "2026-12-11T02:40:37.000Z"
+    },
+    {
+     "title": "Gadi Eisenkot becomes Israel’s prime minister after narrow confidence vote",
+     "summary": "Gadi Eisenkot ousted the polarising Benjamin Netanyahu as Israel's prime minister on Thursday, promising to get to work healing the country's divisions and rehabilitating an international image battered by the Gaza war and settler violence in the West Bank.",
+     "url": "http://www.africanews.com/2026/12/11/gadi-eisenkot-becomes-israels-prime-minister-after-narrow-confidence-vote/",
+     "source": "Africanews",
+     "published": "2026-12-11T08:51:29.000Z"
+    },
+    {
+     "title": "Gaza: Palestinians do not expect change under Netanyahu's successor",
+     "summary": "Palestinians in Gaza expressed a mixture of cautious hope and skepticism on Friday about Israel’s incoming government under Gadi Eisenkot, with many saying they expected little change after years of devastation under former prime minister Benjamin Netanyahu",
+     "url": "http://www.africanews.com/2026/12/11/gaza-palestinians-do-not-expect-change-under-netanyahus-successor/",
+     "source": "Africanews",
+     "published": "2026-12-11T15:49:09.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "score": 164.5,
+   "tier": "major",
+   "sources": [
+    "BBC",
+    "PBS NewsHour",
+    "Guardian",
+    "The Hindu",
+    "France 24",
+    "New York Times",
+    "Japan Times"
+   ],
+   "countries": [
+    "UK",
+    "US",
+    "India",
+    "France",
+    "Japan"
+   ],
+   "count": 7,
+   "recent12": 7,
+   "newestHoursAgo": 4.6,
+   "keywords": [
+    "monkey",
+    "punch",
+    "di",
+    "zoo",
+    "toy",
+    "viral"
+   ],
+   "entities": [
+    "punch",
+    "japan",
+    "japanese",
+    "ichikawa",
+    "friday",
+    "tokyo"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+     "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
+     "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-11T12:32:25.000Z"
+    },
+    {
+     "title": "Punch, the orphaned monkey in Japan that moved many worldwide, has died",
+     "summary": "Punch, the orphaned monkey at a Japanese zoo that clung to a stuffed orangutan toy and stole the hearts of many people worldwide, has died at 16 months, zoo officials said Friday.",
+     "url": "https://www.pbs.org/newshour/world/punch-the-orphaned-monkey-in-japan-that-moved-many-worldwide-has-died",
+     "source": "PBS NewsHour",
+     "published": "2026-12-11T15:44:20.000Z"
+    },
+    {
+     "title": "Punch the Monkey, Who Went Viral With His Stuffed Orangutan, Dies From Parasitic Infection",
+     "summary": "The endearing macaque had been suffering from a parasitic infection, zoo officials in Japan said. He was 16 months old.",
+     "url": "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html",
+     "source": "New York Times",
+     "published": "2026-12-11T15:27:43.000Z"
+    },
+    {
+     "title": "Punch the adorable monkey has died",
+     "summary": "The little monkey had become a real star after being spotted at Ichikawa Zoo, near Tokyo, clutching a stuffed toy to his chest. His story melted hearts worldwide, after people learned that he was abandoned by his mother and was rejected by other macaques at the zoo.",
+     "url": "https://www.france24.com/en/video/20261211-punch-the-adorable-monkey-has-died",
+     "source": "France 24",
+     "published": "2026-12-11T16:54:32.000Z"
+    },
+    {
+     "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
+     "summary": "Zoo says one-year-old macaque died next to his beloved orangutan plushie after falling ill this week A young macaque whose friendship with a cuddly toy stole the hearts of animal lovers around the world has died, according to the zoo in Japan where he lived. Punch, a one-year-old Japanese macaque, died on Friday at a veterinary facility at Ichikawa city zoo after falling ill this week, the zoo said on social media. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
+     "source": "Guardian",
+     "published": "2026-12-11T10:32:12.000Z"
+    },
+    {
+     "title": "Baby monkey Punch, global internet sensation, dies in Japan: zoo",
+     "summary": "The young macaque shot to stardom after he was seen clinging to a plush orangutan toy from IKEA for comfort at a zoo in Ichikawa outside Tokyo",
+     "url": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece",
+     "source": "The Hindu",
+     "published": "2026-12-11T10:59:50.000Z"
+    },
+    {
+     "title": "Punch the viral monkey dies at the age of 1",
+     "summary": "Punch was diagnosed with balantidiasis, a rare intestinal infection, after zoo keepers found he had lost his appetite, the mayor of Ichikawa said.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/punch-monkey-dies/",
+     "source": "Japan Times",
+     "published": "2026-12-11T09:58:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "score": 134.83,
+   "tier": "major",
+   "sources": [
+    "PBS NewsHour",
+    "Africanews",
+    "Euronews",
+    "New York Times",
+    "The Hindu",
+    "France 24"
+   ],
+   "countries": [
+    "US",
+    "Africa",
+    "EU",
+    "India",
+    "France"
+   ],
+   "count": 11,
+   "recent12": 2,
+   "newestHoursAgo": 4.5,
+   "keywords": [
+    "pillay",
+    "nobel",
+    "navi",
+    "peace",
+    "prize",
+    "laureate"
+   ],
+   "entities": [
+    "navi pillay",
+    "nobel peace prize",
+    "thursday",
+    "december",
+    "oslo",
+    "international criminal court",
+    "norway",
+    "south african"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Nobel Peace Prize winner Navi Pillay condemns U.S. and Russian attacks on the ICC",
+     "summary": "Nobel Peace Prize winner Navi Pillay used her acceptance speech on Thursday to condemn attacks on the International Criminal Court from the world's biggest powers and ask global citizens to rally in defense of justice and human rights.",
+     "url": "https://www.pbs.org/newshour/world/nobel-peace-prize-winner-navi-pillay-condemns-u-s-and-russian-attacks-on-the-icc",
+     "source": "PBS NewsHour",
+     "published": "2026-12-10T23:55:39.000Z"
+    },
+    {
+     "title": "Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.",
+     "summary": "In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.",
+     "url": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html",
+     "source": "New York Times",
+     "published": "2026-12-10T16:43:10.000Z"
+    },
+    {
+     "title": "'Life and death moment': International Criminal Court faces growing threats",
+     "summary": "Nobel Peace Prize laureate Navi Pillay has condemned US and Russian actions against the International Criminal Court (ICC), warning of growing threats to its independence. The Trump administration has announced sanctions targeting the court, raising concerns over its ability to operate. As calls grow for the European Union to step in and protect the ICC, FRANCE 24's Eve Jackson speaks to Rosa Freedman, Professor of Law, Conflict and Global Development at the University of Reading.",
+     "url": "https://www.france24.com/en/video/20261211-life-and-death-moment-international-criminal-court-faces-growing-threats",
+     "source": "France 24",
+     "published": "2026-12-11T17:02:11.000Z"
+    },
+    {
+     "title": "Norway: Hundreds march by torchlight to honour Nobel laureate Navi Pillay",
+     "summary": "Hundreds of people took to the streets of Oslo on Thursday 10 December 2026 for a traditional torchlight procession honouring South African jurist Navi Pillay, the 2026 Nobel Peace Prize laureate, hours after she called for the defence of international justice and human rights.",
+     "url": "https://www.euronews.com/video/2026/12/11/norway-hundreds-march-by-torchlight-to-honour-nobel-laureate-navi-pillay",
+     "source": "Euronews",
+     "published": "2026-12-11T08:00:12.000Z"
+    },
+    {
+     "title": "South Africa's Navi Pillay receives 2026 Nobel Peace Prize in Oslo",
+     "summary": "South African jurist Navi Pillay received the 2026 Nobel Peace Prize at Oslo City Hall. The former UN human rights chief was honoured for her efforts to promote peace and international law.",
+     "url": "https://www.euronews.com/video/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo",
+     "source": "Euronews",
+     "published": "2026-12-10T17:36:26.000Z"
+    },
+    {
+     "title": "Living through apartheid in South Africa taught me change is possible, says Navi Pillay, as she receives Nobel Peace Prize",
+     "summary": "“I grew up in a country where simply because of ‌the colour of my skin I was treated as a lesser human being. Growing up I never ‌thought ⁠that apartheid would end in my lifetime,” she said in her speech",
+     "url": "https://www.thehindu.com/news/international/navi-pillay-receives-nobel-peace-prize-in-norway-says-living-through-apartheid-taught-her-change-is-possible/article71800003.ece",
+     "source": "The Hindu",
+     "published": "2026-12-10T15:46:38.000Z"
+    },
+    {
+     "title": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to International Criminal Court",
+     "summary": "On December 7, the ICC's 125 member states unanimously approved a resolution setting out terms for diplomatic contacts ​with the U.S. as the ICC tries ‌to mitigate or delay U.S. sanctions against it",
+     "url": "https://www.thehindu.com/news/international/nobel-peace-prize-laureate-pillay-urges-europe-to-give-practical-support-to-international-criminal-court/article71799657.ece",
+     "source": "The Hindu",
+     "published": "2026-12-10T17:20:28.000Z"
+    },
+    {
+     "title": "Pix of the Day, 10th December 2026: Nobel Peace Prize winner Navi Pillay defends ICC",
+     "summary": "South African human rights lawyer and former UN human rights chief Navi Pillay received the 2026 Nobel Peace Prize at a ceremony in Oslo, Norway on Thursday.",
+     "url": "http://www.africanews.com/2026/12/10/pix-of-the-day-10th-december-2026-nobel-peace-prize-winner-navi-pillay-defends-icc/",
+     "source": "Africanews",
+     "published": "2026-12-10T16:07:38.000Z"
+    },
+    {
+     "title": "Norway: Hundreds march by torchlight to honour Nobel laureate Navi Pillay",
+     "summary": "Hundreds of people took to the streets of Oslo on Thursday 10 December 2026 for a traditional torchlight procession honouring South African jurist Navi Pillay, the 2026 Nobel Peace Prize laureate, hours after she called for the defence of international justice and human rights.",
+     "url": "http://www.africanews.com/2026/12/11/norway-hundreds-march-by-torchlight-to-honour-nobel-laureate-navi-pillay/",
+     "source": "Africanews",
+     "published": "2026-12-11T08:00:19.000Z"
+    },
+    {
+     "title": "South Africa's Navi Pillay receives 2026 Nobel Peace Prize in Oslo",
+     "summary": "South African jurist Navi Pillay received the 2026 Nobel Peace Prize at Oslo City Hall. The former UN human rights chief was honoured for her efforts to promote peace and international law.",
+     "url": "http://www.africanews.com/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo/",
+     "source": "Africanews",
+     "published": "2026-12-10T17:36:34.000Z"
+    },
+    {
+     "title": "Nobel Peace laureate Navi Pillay receives prize in Oslo ceremony",
+     "summary": "The South African jurist and former UN human rights chief was recognised for her decades-long efforts to promote peace and international law.",
+     "url": "http://www.africanews.com/2026/12/10/nobel-peace-laureate-navi-pillay-receives-prize-in-oslo-ceremony/",
+     "source": "Africanews",
+     "published": "2026-12-11T10:23:56.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "score": 95.04,
+   "tier": "significant",
+   "sources": [
+    "NPR",
+    "DW",
+    "New York Times",
+    "The Hindu"
+   ],
+   "countries": [
+    "US",
+    "Germany",
+    "India"
+   ],
+   "count": 5,
+   "recent12": 2,
+   "newestHoursAgo": 0.6,
+   "keywords": [
+    "china",
+    "trump",
+    "g20",
+    "meet",
+    "summit",
+    "jinp"
+   ],
+   "entities": [
+    "china",
+    "trump",
+    "president trump",
+    "jinping",
+    "miami",
+    "beijing",
+    "washington"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Trump set to meet Xi for the fourth time this year at G20 summit",
+     "summary": "Leaders from the world's biggest economies gather in Florida next week. A fourth in-person meeting between President Trump and China's Xi Jinping is one of the most consequential events expected.",
+     "url": "https://www.npr.org/2026/12/11/nx-s1-6069882/trump-set-to-meet-xi-for-the-fourth-time-this-year-at-g20-summit",
+     "source": "NPR",
+     "published": "2026-12-11T20:54:21.000Z"
+    },
+    {
+     "title": "What does China want to achieve at Trump's G20 summit?",
+     "summary": "At the G20 summit in Miami next week, China will have a prominent stage to highlight its vision of the future of the global economic order.",
+     "url": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "published": "2026-12-11T13:29:00.000Z"
+    },
+    {
+     "title": "Xi’s Trump Card: Play Nice With the President and Tune Out Washington",
+     "summary": "As China’s leader, Xi Jinping, heads to Miami to meet with President Trump, Beijing is avoiding a fight with Washington while strengthening its hand for the future.",
+     "url": "https://www.nytimes.com/2026/12/11/world/asia/xi-trump-china-g20-miami.html",
+     "source": "New York Times",
+     "published": "2026-12-11T07:48:07.000Z"
+    },
+    {
+     "title": "China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says",
+     "summary": "Supporters of Youlin Chen, a Boston-based seismologist, have urged President Trump to press Xi Jinping for his release when the leaders meet next week.",
+     "url": "https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html",
+     "source": "New York Times",
+     "published": "2026-12-11T00:11:36.000Z"
+    },
+    {
+     "title": "Trump says will extend China trade truce",
+     "summary": "Ahead of the G20 gathering, tension remains high between the world's two biggest economies with Beijing warning it could take \"necessary measures\" after Washington unveiled new tariffs that also impact China",
+     "url": "https://www.thehindu.com/news/international/trump-says-will-extend-china-trade-truce/article71801264.ece",
+     "source": "The Hindu",
+     "published": "2026-12-10T17:42:50.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "score": 93.63,
+   "tier": "significant",
+   "sources": [
+    "PBS NewsHour",
+    "Financial Times",
+    "New York Times",
+    "Guardian"
+   ],
+   "countries": [
+    "US",
+    "UK"
+   ],
+   "count": 4,
+   "recent12": 4,
+   "newestHoursAgo": 0.3,
+   "keywords": [
+    "holiday",
+    "putin",
+    "ukraine",
+    "trump",
+    "ceasefire",
+    "prisoner"
+   ],
+   "entities": [
+    "trump",
+    "ukraine",
+    "putin",
+    "russian"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
+     "summary": "President Donald Trump said Russian President Vladimir Putin agreed Friday to a pair of holiday ceasefires in Ukraine and completed arrangements for an exchange of thousands of Russian and Ukrainian prisoners next week.",
+     "url": "https://www.pbs.org/newshour/world/putin-says-trump-informed-him-of-the-decision-to-free-russian-journalist-arrested-in-the-u-s-earlier-this-month",
+     "source": "PBS NewsHour",
+     "published": "2026-12-11T17:52:29.000Z"
+    },
+    {
+     "title": "Trump, Putin and Zelenskyy agree to Ukraine ‘holiday ceasefire’",
+     "summary": "US president says Russian leader to pause fighting after ‘productive’ phone call",
+     "url": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-11T20:24:53.000Z"
+    },
+    {
+     "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+     "summary": "The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap. Ukraine’s president, Volodymyr Zelensky, said he supports the pause in fighting.",
+     "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+     "source": "New York Times",
+     "published": "2026-12-11T21:05:26.000Z"
+    },
+    {
+     "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
+     "summary": "Senate takes key step towards passing bill, with final vote expected later today; Trump says Russian president agreed to ‘holiday ceasefire’ in war with Ukraine Sign up for the Breaking News US email A federal appeals court has blocked Donald Trump ’s administration from punishing Democratic senator Mark Kelly over his remarks urging service members to refuse unlawful orders, finding the move probably violated constitutional free speech protections . The ⁠US court of ⁠appeals for ​the District of Columbia circuit upheld a lower court’s order that barred the US defense department from censuring",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+     "source": "Guardian",
+     "published": "2026-12-11T21:14:30.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "score": 92.37,
+   "tier": "significant",
+   "sources": [
+    "France 24",
+    "Guardian",
+    "The Hindu",
+    "Euronews"
+   ],
+   "countries": [
+    "France",
+    "UK",
+    "India",
+    "EU"
+   ],
+   "count": 5,
+   "recent12": 5,
+   "newestHoursAgo": 0.3,
+   "keywords": [
+    "milwaukee",
+    "islamic",
+    "shoot",
+    "victim",
+    "multiple",
+    "center"
+   ],
+   "entities": [
+    "milwaukee",
+    "milwaukee islamic",
+    "islamic",
+    "friday",
+    "police",
+    "wisconsin",
+    "continue",
+    "there"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Two people, including suspected shooter, reported dead at Milwaukee Islamic Center",
+     "summary": "Police were responding Friday to a shooting at the Islamic Dawa Center in Milwaukee, where there were possibly \"multiple victims”, according to the mayor’s office. So far, two people, including the suspected shooter, were reported dead while a third person was injured.",
+     "url": "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office",
+     "source": "France 24",
+     "published": "2026-12-11T20:37:07.000Z"
+    },
+    {
+     "title": "Milwaukee Islamic center shooting latest updates: police respond to incident as official says ‘multiple victims’ possible",
+     "summary": "Milwaukee police said there was a large police presence at the center and described it as an active scene Police respond to shooting at the Milwaukee Islamic Da’wa Center Senator Tammy Baldwin of Wisconsin released a statement on social media saying she has “been briefed on the situation in Milwaukee, and my office is in touch with the local officials.” “My heart hurts for the victims, the Islamic community, and all of Milwaukee, and I thank our first responders for their swift response,” she added. “I stand ready to support in any way I can.” Continue reading...",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
+     "source": "Guardian",
+     "published": "2026-12-11T21:11:33.000Z"
+    },
+    {
+     "title": "Police respond to shooting at the Milwaukee Islamic Da’wa Center",
+     "summary": "Spokesperson for mayor of Wisconsin city says ‘there appear to be multiple victims’ Milwaukee Islamic center shooting – latest updates Police were responding to a shooting at the Milwaukee Islamic Da’wa Center on Friday afternoon, with the local mayor saying there could be “multiple victims”. Officers responded to shooting at the Islamic center. “There appear to be multiple victims of a shooting,” said Jeff Fleming, spokesperson for Cavalier Johnson, mayor of the Wisconsin city. Continue reading...",
+     "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+     "source": "Guardian",
+     "published": "2026-12-11T20:49:41.000Z"
+    },
+    {
+     "title": "Shooting at U.S. Islamic centre in Milwaukee, mayor’s office says ‘multiple victims’",
+     "summary": "“There appear to be multiple victims of a shooting,” said Jeff Fleming, spokesperson for Milwaukee Mayor Cavalier Johnson.",
+     "url": "https://www.thehindu.com/news/international/shooting-at-us-islamic-centre-in-milwaukee-victims/article71805771.ece",
+     "source": "The Hindu",
+     "published": "2026-12-11T20:49:36.000Z"
+    },
+    {
+     "title": "Multiple victims feared in Milwaukee Islamic centre shooting",
+     "summary": "Authorities have yet to confirm the number or condition of the victims, while it remains unclear whether the suspected gunman has been taken into custody.",
+     "url": "https://www.euronews.com/2026/12/11/multiple-victims-feared-in-milwaukee-islamic-centre-shooting",
+     "source": "Euronews",
+     "published": "2026-12-11T20:32:39.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "score": 81.45,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "PBS NewsHour",
+    "France 24",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "US",
+    "France",
+    "India"
+   ],
+   "count": 4,
+   "recent12": 2,
+   "newestHoursAgo": 6,
+   "keywords": [
+    "huang",
+    "nvidia",
+    "chip",
+    "sal",
+    "jensen",
+    "overhaul"
+   ],
+   "entities": [
+    "nvidia",
+    "china",
+    "huang",
+    "jensen huang",
+    "capitol hill",
+    "republican"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+     "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+     "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-11T11:15:53.000Z"
+    },
+    {
+     "title": "Jensen Huang returns to Capitol Hill as probes deepen into AI chip sales",
+     "summary": "Huang's questioning by the House Intelligence Committee marks his third appearance before Congress and comes as both Democratic and Republican lawmakers dig into Nvidia's business with China, the United States' chief rival in developing artificial intelligence technology.",
+     "url": "https://www.pbs.org/newshour/politics/jensen-huang-returns-to-capitol-hill-as-probes-deepen-into-ai-chip-sales",
+     "source": "PBS NewsHour",
+     "published": "2026-12-10T17:57:58.000Z"
+    },
+    {
+     "title": "Nvidia CEO Jensen Huang's apology does little to calm lawmakers' anger",
+     "summary": "Embattled Nvidia CEO Jensen Huang apologised Thursday for exercising “poor judgment about security,” but did little to ease the mounting anger and outrage on Capitol Hill from lawmakers investigating how his company’s most high-end chips made their way to China. The House Intelligence Committee's Republican chairman, Rick Crawford of Arkansas, said he was “disappointed” at Huang's inability to answer their questions during a nearly three-hour closed-door session. The ranking Democrat, Jim Himes of Connecticut, called the Nvidia situation a “counterintelligence catastrophe.”",
+     "url": "https://www.france24.com/en/video/20261211-nvidia-ceo-jensen-huang-s-apology-does-little-to-calm-lawmakers-anger",
+     "source": "France 24",
+     "published": "2026-12-11T15:30:53.000Z"
+    },
+    {
+     "title": "Nvidia boss pledges overhaul of AI chip sales to stop China diversion",
+     "summary": "Nvidia would introduce a new regime of physical inspections and monitoring of equipment locations while requiring cloud providers to identify end users and obtain necessary U.S. export licenses, said Jensen Huang",
+     "url": "https://www.thehindu.com/news/international/nvidia-boss-pledges-overhaul-of-ai-chip-sales-to-stop-china-diversion/article71802540.ece",
+     "source": "The Hindu",
+     "published": "2026-12-11T03:51:03.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "score": 56.32,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "The Hindu",
+    "Africanews"
+   ],
+   "countries": [
+    "UK",
+    "India",
+    "Africa"
+   ],
+   "count": 3,
+   "recent12": 3,
+   "newestHoursAgo": 4.5,
+   "keywords": [
+    "cyclone",
+    "maldiv",
+    "kaani",
+    "disaster",
+    "declar",
+    "lanka"
+   ],
+   "entities": [
+    "maldives",
+    "cyclone kaani"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+     "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+     "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-11T17:03:26.000Z"
+    },
+    {
+     "title": "Maldives hit by cyclone for first time in 150 years",
+     "summary": "Cyclone Kaani entered the archipelago after midnight, as President Mohamed Muizzu declared a national state of disaster and about 5,000 residents were evacuated",
+     "url": "https://www.thehindu.com/news/international/maldives-hit-by-cyclone-for-first-time-in-150-years/article71802911.ece",
+     "source": "The Hindu",
+     "published": "2026-12-11T10:13:16.000Z"
+    },
+    {
+     "title": "Cyclone Kaani makes rare landfall in Maldives, no major damage reported",
+     "summary": "The storm, the first to hit the island nation directly in close to 150 years, brought persistent rain, strong winds, and rising seas, with water pushing ashore on the low-lying islands.",
+     "url": "http://www.africanews.com/2026/12/11/cyclone-kaani-makes-rare-landfall-in-maldives-no-significant-damage-reported/",
+     "source": "Africanews",
+     "published": "2026-12-11T13:52:24.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "score": 55.11,
+   "tier": "significant",
+   "sources": [
+    "France 24",
+    "Euronews",
+    "Africanews"
+   ],
+   "countries": [
+    "France",
+    "EU",
+    "Africa"
+   ],
+   "count": 6,
+   "recent12": 2,
+   "newestHoursAgo": 4.6,
+   "keywords": [
+    "tel",
+    "aviv",
+    "israeli",
+    "netanyahu",
+    "hundred",
+    "danc"
+   ],
+   "entities": [
+    "gadi eisenkot",
+    "benjamin netanyahu",
+    "hundreds",
+    "israelis",
+    "netanyahu",
+    "tel aviv",
+    "thursday",
+    "israel"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Eisenkot's coalition: United against Netanyahu, but divided on what comes next?",
+     "summary": "Gadi Eisenkot's rise to power marks the end of Benjamin Netanyahu's long tenure as prime minister and the formation of a new Israeli government. But beyond their shared opposition to Netanyahu, what do the members of Eisenkot's coalition actually have in common? And will that be enough to govern effectively? FRANCE 24 spoke to Udi Sommer, Professor of Political Science at Tel Aviv University and founding head of the Barak Leadership Center.",
+     "url": "https://www.france24.com/en/video/20261211-eisenkot-s-coalition-united-against-netanyahu-but-divided-on-what-comes-next",
+     "source": "France 24",
+     "published": "2026-12-11T16:58:28.000Z"
+    },
+    {
+     "title": "'We can breathe': Tel Aviv party celebrates Netanyahu fall",
+     "summary": "Hundreds of liberal Israelis danced and cracked open bottles of champagne on Thursday in Tel Aviv as they rejoiced at the fall of their longtime nemesis, Benjamin Netanyahu, after he was ousted as prime minister. Netanyahu, who has been in and out of power for three decades, had governed since December 2022 with the far right. He left office on Thursday, weeks after elections, as new Prime Minister Gadi Eisenkot cobbled together a diverse coalition that includes both the left and right.",
+     "url": "https://www.france24.com/en/video/20261211-we-can-breathe-tel-aviv-party-celebrates-netanyahu-fall",
+     "source": "France 24",
+     "published": "2026-12-11T15:37:57.000Z"
+    },
+    {
+     "title": "Israel: Champagne, dancing and flares as Tel Aviv celebrates Netanyahu's exit",
+     "summary": "Hundreds of Israelis took to the streets of Tel Aviv on Thursday evening to celebrate Gadi Eisenkot's swearing-in as prime minister, bringing Benjamin Netanyahu's latest four-year tenure to an end.",
+     "url": "https://www.euronews.com/video/2026/12/11/israel-champagne-dancing-and-flares-as-tel-aviv-celebrates-netanyahus-exit",
+     "source": "Euronews",
+     "published": "2026-12-11T07:04:07.000Z"
+    },
+    {
+     "title": "'We can breathe': Israelis celebrate in Tel Aviv as Eisenkot sworn in as prime minister",
+     "summary": "Hundreds of Israelis gathered in Tel Aviv to celebrate as former general Gadi Eisenkot was sworn in as the country's new prime minister. Activists and demonstrators welcomed the end of Benjamin Netanyahu's time in office, expressing hopes for accountability over the October 7 attacks.",
+     "url": "https://www.euronews.com/2026/12/11/we-can-breathe-israelis-celebrate-in-tel-aviv-as-eisenkot-sworn-in-as-prime-minister",
+     "source": "Euronews",
+     "published": "2026-12-11T09:00:17.000Z"
+    },
+    {
+     "title": "Israel: Champagne, dancing and flares as Tel Aviv celebrates Netanyahu's exit",
+     "summary": "Hundreds of Israelis took to the streets of Tel Aviv on Thursday evening to celebrate Gadi Eisenkot's swearing-in as prime minister, bringing Benjamin Netanyahu's latest four-year tenure to an end.",
+     "url": "http://www.africanews.com/2026/12/11/israel-champagne-dancing-and-flares-as-tel-aviv-celebrates-netanyahus-exit/",
+     "source": "Africanews",
+     "published": "2026-12-11T07:04:16.000Z"
+    },
+    {
+     "title": "Israel: Hundreds rally against potential Eisenkot-led Israeli government",
+     "summary": "Dozens of Israelis gathered outside the Knesset on Thursday to protest ahead of a vote on a government led by opposition leader Gadi Eisenkot",
+     "url": "http://www.africanews.com/2026/12/10/israel-hundreds-rally-against-potential-eisenkot-led-israeli-government/",
+     "source": "Africanews",
+     "published": "2026-12-11T09:18:50.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "score": 53.88,
+   "tier": "significant",
+   "sources": [
+    "New York Times",
+    "Guardian",
+    "Japan Times"
+   ],
+   "countries": [
+    "US",
+    "UK",
+    "Japan"
+   ],
+   "count": 3,
+   "recent12": 2,
+   "newestHoursAgo": 4.1,
+   "keywords": [
+    "germany",
+    "state",
+    "afd",
+    "far-right",
+    "premier",
+    "since"
+   ],
+   "entities": [
+    "germany",
+    "afd",
+    "ulrich siegmund"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Who Are the Leaders of Germany’s 1st Far-Right State Government Since 1945?",
+     "summary": "The Alternative for Germany took power in an eastern state on Tuesday. It has since announced an all-male cabinet and appointed people with both extremist and centrist backgrounds.",
+     "url": "https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html",
+     "source": "New York Times",
+     "published": "2026-12-11T10:34:23.000Z"
+    },
+    {
+     "title": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
+     "summary": "Friedrich Merz’s party seek to exclude Mike Mohring after Ulrich Siegmund appointed him state secretary Germany’s Christian Democrats have moved to expel a once-respected MP and regional leader after he took up a position in the new government of the far-right populist Ulrich Siegmund. The federal executive committee of the CDU, the party of the chancellor, Friedrich Merz, voted unanimously to exclude Mike Mohring, a former state party chair, after he accepted the invitation from the Alternative für Deutschland’s (AfD) first ever state leader, and the first far-right head in Germany since 1945",
+     "url": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader",
+     "source": "Guardian",
+     "published": "2026-12-11T17:26:22.000Z"
+    },
+    {
+     "title": "AfD premier challenges Germany’s ‘firewall’ against far right",
+     "summary": "Ulrich Siegmund, the newly elected state premier of Saxony-Anhalt, described mainstream political parties' policy of non-cooperation as an \"illusion.\"",
+     "url": "https://www.japantimes.co.jp/news/2026/12/11/world/politics/afd-challenges-german-firewall/",
+     "source": "Japan Times",
+     "published": "2026-12-11T04:32:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "score": 49.36,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "Guardian",
+    "Japan Times",
+    "New York Times"
+   ],
+   "countries": [
+    "UK",
+    "Japan",
+    "US"
+   ],
+   "count": 4,
+   "recent12": 0,
+   "newestHoursAgo": 17.2,
+   "keywords": [
+    "carney",
+    "canada",
+    "foreign",
+    "spy",
+    "service",
+    "agency"
+   ],
+   "entities": [
+    "canada",
+    "carney"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+     "summary": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
+     "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-10T18:01:01.000Z"
+    },
+    {
+     "title": "Canada Will Create Its First Foreign Spy Agency, Carney Says",
+     "summary": "The move is part of a plan to modernize the country’s ability to collect intelligence at home and abroad as its relationship with the United States sours.",
+     "url": "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html",
+     "source": "New York Times",
+     "published": "2026-12-10T20:36:03.000Z"
+    },
+    {
+     "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+     "summary": "Carney says agency, equivalent to UK’s MI6, will mean ‘greater strategic autonomy’ after decades relying on US Canada will launch its first foreign spy agency amid a rupture of geopolitical alliances and has pledged to use its new powers “to determine its own destiny”. Announcing the plan on Thursday, Mark Carney, the prime minister, said Canada was the only member of the G7 group of industrialised democracies without its own foreign spy service. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+     "source": "Guardian",
+     "published": "2026-12-10T20:12:34.000Z"
+    },
+    {
+     "title": "Canada to launch foreign intel service, Carney says",
+     "summary": "The new Canadian service will aim to work more closely with NATO, European and Nordic partners.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/11/world/canada-foreign-spy-agency/",
+     "source": "Japan Times",
+     "published": "2026-12-11T04:19:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "score": 44.65,
+   "tier": "significant",
+   "sources": [
+    "New York Times",
+    "Guardian",
+    "Africanews"
+   ],
+   "countries": [
+    "US",
+    "UK",
+    "Africa"
+   ],
+   "count": 4,
+   "recent12": 1,
+   "newestHoursAgo": 9.7,
+   "keywords": [
+    "ban",
+    "visa",
+    "eritrea",
+    "eritrean",
+    "reject",
+    "back"
+   ],
+   "entities": [
+    "eritrea",
+    "britain",
+    "african",
+    "home office",
+    "continue",
+    "eritreans"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "U.K. Bans Travel Visas for Eritreans Over Deportation Dispute",
+     "summary": "The travel visa ban is the first that Britain has imposed on an entire country. A cabinet minister said the African nation had refused to take back failed asylum seekers.",
+     "url": "https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html",
+     "source": "New York Times",
+     "published": "2026-12-10T19:29:13.000Z"
+    },
+    {
+     "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+     "summary": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country. Yemane Meskel, Eritrea’s information minister, told Agence France-Presse on Friday that his country’s government did not accept forced repatriation of refugees. Continue reading...",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+     "source": "Guardian",
+     "published": "2026-12-11T11:48:18.000Z"
+    },
+    {
+     "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+     "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers Tell us: are you affected by UK’s ban on entries from Eritrea? All Eritreans have been banned from visiting the UK in an unprecedented move by the UK government, prompting concern from refugee and human rights organisations. The Home Office said it was the first time visas had been suspended for an entire country and followed the Eritrean government’s refusal to take back criminals and those whose applications for refuge had been dismissed. Continue reading...",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+     "source": "Guardian",
+     "published": "2026-12-10T17:42:51.000Z"
+    },
+    {
+     "title": "Eritrea condemns UK visa ban, rejects forced repatriations",
+     "summary": "Britain on Thursday said it was blocking visas for all Eritreans over the country's refusal to take back rejected migrants, the first time UK visas have been suspended for an entire country, the interior ministry said.",
+     "url": "http://www.africanews.com/2026/12/11/uk-blocks-visas-for-eritreans-over-deportation-dispute/",
+     "source": "Africanews",
+     "published": "2026-12-11T08:47:43.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "score": 42.36,
+   "tier": "minor",
+   "sources": [
+    "New York Times",
+    "The Hindu"
+   ],
+   "countries": [
+    "US",
+    "India"
+   ],
+   "count": 4,
+   "recent12": 2,
+   "newestHoursAgo": 0.7,
+   "keywords": [
+    "modi",
+    "canada",
+    "india",
+    "visit",
+    "narendra",
+    "prime"
+   ],
+   "entities": [
+    "india",
+    "modi",
+    "canada",
+    "prime minister narendra modi"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Narenda Modi, India’s Prime Minister, Visits Canada and the U.S.: What to Know",
+     "summary": "Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.",
+     "url": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
+     "source": "New York Times",
+     "published": "2026-12-11T20:48:57.000Z"
+    },
+    {
+     "title": "PM Modi four-nation tour LIVE: Modi arrives in Canada for two-day visit",
+     "summary": "India and Canada signed a series of agreements focussing on students, skilled workers, customs assistance and food safety regulations ahead of Prime Minister Narendra Modi's visit to the North American country",
+     "url": "https://www.thehindu.com/news/international/pm-nanrendra-modi-four-nation-tour-canada-mark-carney-czech-republic-prague-us-belgium-live-updates-december-11-2026/article71802979.ece",
+     "source": "The Hindu",
+     "published": "2026-12-11T19:25:56.000Z"
+    },
+    {
+     "title": "India trusted partner, says Canada’s vision document; Carney to skip Modi rally in Toronto amid protests",
+     "summary": "India and Canada are negotiating a Comprehensive Economic Partnership Agreement (CEPA) that could expand bilateral trade from U.S. $9 billion in 2024-25 to U.S. $50 billion by 2030",
+     "url": "https://www.thehindu.com/news/national/canada-calls-india-trusted-partner-ahead-of-modis-visit-in-first-foreign-policy-framework-in-over-two-decades/article71799134.ece",
+     "source": "The Hindu",
+     "published": "2026-12-11T07:22:27.000Z"
+    },
+    {
+     "title": "Modi congratulates Israel’s new Prime Minister Eisenkot, hails India’s ‘enduring friendship’",
+     "summary": "“I look forward to working with him to take our Special Strategic Partnership to new heights for the benefit of our peoples and for regional peace and stability,” Prime Minister Narendra Modi wrote in a post on X.",
+     "url": "https://www.thehindu.com/news/national/modi-congratulates-israels-new-prime-minister-eisenkot-hails-indias-enduring-friendship/article71801664.ece",
+     "source": "The Hindu",
+     "published": "2026-12-11T03:10:03.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "score": 38.27,
+   "tier": "significant",
+   "sources": [
+    "PBS NewsHour",
+    "The Hindu",
+    "New York Times",
+    "Euronews"
+   ],
+   "countries": [
+    "US",
+    "India",
+    "EU"
+   ],
+   "count": 4,
+   "recent12": 0,
+   "newestHoursAgo": 24.9,
+   "keywords": [
+    "putin",
+    "nuclear",
+    "conferenc",
+    "russia",
+    "boast",
+    "year-end"
+   ],
+   "entities": [
+    "putin",
+    "russia",
+    "ukraine",
+    "nato"
+   ],
+   "soft": false,
+   "items": [
     {
      "title": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference",
      "summary": "MOSCOW (AP) — President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the nearly five-year conflict takes an increasing toll on the Russian economy. The 74-year-old Putin, who has led the country for more than a quarter-century, uses the annual year-end event to project strength and air his views on domestic and...",
@@ -75,28 +1274,7 @@
      "summary": "President Vladimir V. Putin of Russia used his annual news conference to issue a broadside against Ukraine’s European allies.",
      "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
      "source": "New York Times",
-     "published": "2026-12-10T13:42:04.000Z"
-    },
-    {
-     "title": "Putin takes questions on Ukraine war at annual press conference and phone-in",
-     "summary": "President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the nearly five-year conflict takes an increasing toll on the Russian economy. The 74-year-old Putin, who has led the country for more than a quarter-century, uses the annual year-end event to project strength and air his views on domestic and global affairs, mixing sharp criticism of the West with promises of more social payments.",
-     "url": "https://www.france24.com/en/video/20261210-putin-takes-questions-on-ukraine-war-at-annual-press-conference-and-phone-in",
-     "source": "France 24",
-     "published": "2026-12-10T16:00:55.000Z"
-    },
-    {
-     "title": "Putin declines to give timeline to end Ukraine war at annual end-of-year news conference",
-     "summary": "Russian President Vladimir Putin declined to give a timeline on ending the Ukraine war during his yearly marathon news conference on Thursday. Asked by reporters on the end of the conflict, he spoke at length about failed negotiations and mentioned Moscow's ultimate goal of seizing the entirety of Ukraine's Donetsk region.",
-     "url": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference",
-     "source": "France 24",
-     "published": "2026-12-10T16:11:58.000Z"
-    },
-    {
-     "title": "Russian military claims troops are closing in on major Ukrainian city as Putin vows more advances",
-     "summary": "The statements appeared to run counter to U.S. efforts to broker an end to the war, which began nearly five years ago with Russia's full-scale invasion of Ukraine",
-     "url": "https://www.thehindu.com/news/international/russian-military-claims-troops-are-closing-in-on-major-ukrainian-city-as-putin-vows-more-advances/article71797017.ece",
-     "source": "The Hindu",
-     "published": "2026-12-09T17:40:11.000Z"
+     "published": "2026-12-10T20:40:48.000Z"
     },
     {
      "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in his year-end news conference",
@@ -111,242 +1289,229 @@
      "url": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference",
      "source": "Euronews",
      "published": "2026-12-10T20:11:18.000Z"
-    },
-    {
-     "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened",
-     "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for ​independent newspaper Novaya Gazeta, ⁠to 5 years and 10 months ⁠in prison, ​ the newspaper’s ‌spokesperson said in comments reported by Reuters. Roldugin was ‌detained on Thursday in a case involving alleged misuse of personal ‌data following a search of ​his home and a raid by masked security ⁠agents on the ​offices of ​Novaya Gazeta, ​one o",
-     "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
-     "source": "Guardian",
-     "published": "2026-12-10T16:23:31.000Z"
-    },
-    {
-     "title": "Putin doubles down on Ukraine war aims as Russians ask when it will end",
-     "summary": "Speaking during his annual question-and-answer session with the Russian people, Putin talked up what he said was Russia's battlefield success.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/10/world/russia-ukraine-war-aims/",
-     "source": "Japan Times",
-     "published": "2026-12-10T12:38:00.000Z"
-    },
-    {
-     "title": "Putin refuses to give timeline for end of Ukraine invasion",
-     "summary": "Russian President Vladimir Putin on Thursday declined to say when the Ukraine war would end, vowed to bolster defences in the Kaliningrad exclave and touted Moscow's nuclear arsenal in a hawkish warning to Kyiv and the West.",
-     "url": "http://www.africanews.com/2026/12/10/putin-refuses-to-give-timeline-for-end-of-ukraine-invasion/",
-     "source": "Africanews",
-     "published": "2026-12-10T13:22:34.000Z"
     }
    ]
   },
   {
-   "rank": 2,
-   "score": 195.73,
-   "tier": "major",
+   "rank": 16,
+   "score": 38.18,
+   "tier": "minor",
    "sources": [
-    "NPR",
-    "PBS NewsHour",
-    "France 24",
-    "Africanews",
-    "New York Times",
-    "Guardian",
+    "RFI",
     "Euronews"
    ],
    "countries": [
-    "US",
     "France",
-    "Africa",
-    "UK",
     "EU"
    ],
-   "count": 15,
-   "recent12": 13,
-   "newestHoursAgo": 0.1,
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 0.3,
    "keywords": [
-    "eisenkot",
-    "israel",
-    "gadi",
-    "parliamen",
-    "governmen",
-    "vote"
+    "macron",
+    "caribbean",
+    "melenchon",
+    "pen",
+    "french",
+    "oversea"
    ],
    "entities": [
-    "gadi eisenkot",
-    "israel",
-    "eisenkot",
-    "israeli",
-    "knesset",
-    "thursday",
-    "netanyahu",
-    "orthodox"
+    "macron",
+    "french caribbean"
    ],
    "soft": false,
    "items": [
     {
-     "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
-     "summary": "With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel's parliament is expected to approve a new government led by Gadi Eisenkot.",
-     "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
-     "source": "NPR",
-     "published": "2026-12-10T12:19:15.000Z"
+     "title": "Macron admits record in French Caribbean ‘not good enough’ ahead of final visit",
+     "summary": "French President Emmanuel Macron has conceded that his record in the French Caribbean has fallen short, as he begins a three-day visit to the region on Friday, with residents divided over his time in office.",
+     "url": "https://www.rfi.fr/en/france/20261211-macron-admits-record-in-french-caribbean-not-good-enough-ahead-of-final-visit",
+     "source": "RFI",
+     "published": "2026-12-11T10:45:45.000Z"
     },
     {
-     "title": "What to know about Israel's new government",
-     "summary": "Israel's parliament is expected to vote Thursday to approve a new government led by Gadi Eisenkot. Israel's 38th government is expected to be sworn in Thursday afternoon local time, following the historic elections in October.",
-     "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government",
-     "source": "NPR",
-     "published": "2026-12-10T09:44:44.000Z"
-    },
-    {
-     "title": "Israel will have a new prime minister if parliament backs Eisenkot's government",
-     "summary": "If a majority of voting lawmakers back Gadi Eisenkot, a former military chief, he and his Cabinet would be sworn in immediately, ending Israel's most far-right government ever.",
-     "url": "https://www.pbs.org/newshour/world/israel-will-have-a-new-prime-minister-if-parliament-backs-eisenkots-government",
-     "source": "PBS NewsHour",
-     "published": "2026-12-10T15:49:56.000Z"
-    },
-    {
-     "title": "Israel's Gadi Eisenkot strikes deal with ultra-Orthodox party, boosting bid to become prime minister",
-     "summary": "Israeli opposition leader Gadi Eisenkot struck a deal with an ultra-Orthodox party that significantly increased the odds that his bid to become prime minister succeeds in Thursday's vote in parliament.",
-     "url": "https://www.pbs.org/newshour/world/israels-gadi-eisenkot-strikes-deal-with-ultra-orthodox-party-boosting-bid-to-become-prime-minister",
-     "source": "PBS NewsHour",
-     "published": "2026-12-09T20:59:41.000Z"
-    },
-    {
-     "title": "Read Gadi Eisenkot’s speech to Israel’s Parliament.",
-     "summary": "",
-     "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/read-gadi-eisenkots-speech-to-israels-parliament",
-     "source": "New York Times",
-     "published": "2026-12-10T18:12:15.000Z"
-    },
-    {
-     "title": "New era for Israel? Eisenkot's bid to break with the Netanyahu years",
-     "summary": "Does it mark the start of a new era for Israel? Former army chief of staff Gadi Eisenkot corralling a larger-than-expected left to right, Arab to Jewish ultra-Orthodox coalition to unseat the country’s longest-serving prime minister. We’ll ask about that vote of confidence in parliament and whether Israel’s first leader of North African descent has what it takes to federate a highly-splintered, highly-polarized nation.",
-     "url": "https://www.france24.com/en/tv-shows/the-debate/20261210-new-era-for-israel-eisenkot-s-bid-to-break-with-the-netanyahu-years",
-     "source": "France 24",
-     "published": "2026-12-10T19:50:36.000Z"
-    },
-    {
-     "title": "REPLAY: Israel’s Eisenkot addresses Knesset ahead of vote on new govt",
-     "summary": "Israeli lawmakers expressed sharply contrasting views in the Knesset on Thursday, December 10, as parliament prepared to vote on a new government led by Gadi Eisenkot, with supporters expressing optimism about a change in leadership and opponents warning of political and security concerns. The Knesset session began at 5:30 pm (1530 GMT) with Eisenkot standing to present his new government. Watch our replay.",
-     "url": "https://www.france24.com/en/video/20261210-replay-israel-s-eisenkot-addresses-knesset-ahead-of-vote-on-new-govt",
-     "source": "France 24",
-     "published": "2026-12-10T16:55:42.000Z"
-    },
-    {
-     "title": "Israel: Who's who in Gadi Eisenkot's proposed government",
-     "summary": "Gadi Eisenkot is expected to narrowly win a Knesset confidence vote on Thursday that would end Benjamin Netanyahu's time in office and install a fragile minority government. From hawkish defence pick Avigdor Lieberman to left-winger Yair Golan, here are the key figures set to take charge.",
-     "url": "https://www.france24.com/en/middle-east/20261210-israel-who-s-who-in-gadi-eisenkot-s-proposed-government",
-     "source": "France 24",
-     "published": "2026-12-10T13:30:43.000Z"
-    },
-    {
-     "title": "🔴Live: Israeli parliament approves Eisenkot’s new govt, ousting Netanyahu",
-     "summary": "",
-     "url": "https://www.france24.com/en/middle-east/20261210-live-israel-on-brink-of-new-era-as-parliament-set-to-vote-on-eisenkot-government",
-     "source": "France 24",
-     "published": "2026-12-10T20:16:13.000Z"
-    },
-    {
-     "title": "Knesset to vote on installing new Israeli government on Thursday",
-     "summary": "Opposition tables vote as it repeals key parts of Benjamin Netanyahu’s policies undermining independent judiciary Israel’s opposition has repealed key parts of Benjamin Netanyahu’s attack on the independence of the judicial system and tabled a vote to install a new government for 2pm (12 noon GMT) on Thursday. Prime minister-in-waiting Gadi Eisenkot sealed his path to power by persuading an ultra-Orthodox party to break its long-term alliance with Netanyahu, in a deal finalised on Wednesday. Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
-     "source": "Guardian",
-     "published": "2026-12-09T17:28:04.000Z"
-    },
-    {
-     "title": "Right-wing protesters rally against Eisenkot's proposed government",
-     "summary": "Hundreds of right-wing protesters gather outside Israel's Knesset in Jerusalem to oppose Gadi Eisenkot's proposed government and its Arab party backing.",
-     "url": "https://www.euronews.com/video/2026/12/10/right-wing-protesters-rally-against-eisenkots-proposed-government",
+     "title": "Macron embarks on farewell tour as Mélenchon and Le Pen vie for overseas votes",
+     "summary": "Emmanuel Macron is touring the French Caribbean to take stock of his presidency, while Jean-Luc Mélenchon and Marine Le Pen court potentially decisive overseas voters ahead of 2027: Mélenchon in Martinique and Guadeloupe, Le Pen in the Indian Ocean.",
+     "url": "https://www.euronews.com/2026/12/11/macron-embarks-on-farewell-tour-as-melenchon-and-le-pen-vie-for-overseas-votes",
      "source": "Euronews",
-     "published": "2026-12-10T14:18:54.000Z"
-    },
-    {
-     "title": "Knesset begins vote, with Eisenkot on verge of ousting Netanyahu as prime minister – live",
-     "summary": "Netanyahu, who faces being replaced as PM, says a government run by Eisenkot will collapse ‘sooner than you think’ About an hour after Netanyahu’s arrival at the Knesset , Gadi Eisenkot has been pictured walking into the Israeli parliament. He is on course to pull off a narrow victory in a confidence vote for a new minority government. in Jerusalem Continue reading...",
-     "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-     "source": "Guardian",
-     "published": "2026-12-10T20:14:12.000Z"
-    },
-    {
-     "title": "Israeli parliament to vote on new government that could replace Netanyahu",
-     "summary": "Israel’s parliament is set to hold a confidence vote on a government led by former military chief Gadi Eisenkot, potentially ending Benjamin Netanyahu’s premiership. The vote follows weeks of coalition talks after Netanyahu’s alliance lost its parliamentary majority.",
-     "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
-     "source": "Euronews",
-     "published": "2026-12-10T17:00:59.000Z"
-    },
-    {
-     "title": "Who is Gadi Eisenkot, Israel's potential next prime minister?",
-     "summary": "The 66-year-old son of Moroccan-Jewish immigrants could make history as the first Israeli prime minister with roots in the Middle East or North Africa.",
-     "url": "http://www.africanews.com/2026/12/10/who-is-gadi-eisenkot-israels-potential-next-prime-minister/",
-     "source": "Africanews",
-     "published": "2026-12-10T11:14:43.000Z"
-    },
-    {
-     "title": "Right-wing protesters rally against Eisenkot's proposed government",
-     "summary": "Hundreds of right-wing protesters gather outside Israel's Knesset in Jerusalem to oppose Gadi Eisenkot's proposed government and its Arab party backing.",
-     "url": "http://www.africanews.com/2026/12/10/right-wing-protesters-rally-against-eisenkots-proposed-government/",
-     "source": "Africanews",
-     "published": "2026-12-10T15:17:25.000Z"
+     "published": "2026-12-11T21:14:40.000Z"
     }
    ]
   },
   {
-   "rank": 3,
-   "score": 135.39,
-   "tier": "major",
+   "rank": 17,
+   "score": 38.12,
+   "tier": "minor",
    "sources": [
-    "PBS NewsHour",
-    "New York Times",
-    "Guardian",
-    "The Hindu",
-    "Africanews",
-    "Euronews"
+    "NPR",
+    "France 24"
    ],
    "countries": [
     "US",
-    "UK",
-    "India",
-    "Africa",
-    "EU"
+    "France"
    ],
-   "count": 7,
-   "recent12": 3,
-   "newestHoursAgo": 2.9,
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 3.1,
    "keywords": [
-    "houthi",
-    "saudi",
-    "riyadh",
-    "yemen",
-    "tower",
-    "hit"
+    "abu",
+    "dhabi",
+    "guggenhei",
+    "open",
+    "art",
+    "pop"
+   ],
+   "entities": [],
+   "soft": false,
+   "items": [
+    {
+     "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
+     "summary": "Guggenheim Abu Dhabi museum opens to the public 20 years after its inception, revealing an architectural marvel with regional pieces alongside the giants of modern art.",
+     "url": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
+     "source": "NPR",
+     "published": "2026-12-11T18:26:52.000Z"
+    },
+    {
+     "title": "More than a landmark: Guggenheim opens in Abu Dhabi",
+     "summary": "The spectacular curves of Frank Gehry's signature style are now part of the skyline on Saadiyat island in Abu Dhabi, as the emirate welcomes the newest branch of the Guggenheim. FRANCE 24's Eve Jackson takes us through this significant moment for Abu Dhabi's cultural landscape and tells us about the art and artists involved in this mammoth project.",
+     "url": "https://www.france24.com/en/tv-shows/arts24/20261211-more-than-a-landmark-guggenheim-opens-in-abu-dhabi",
+     "source": "France 24",
+     "published": "2026-12-11T15:55:14.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "score": 36.66,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "New York Times"
+   ],
+   "countries": [
+    "UK",
+    "US"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 5.9,
+   "keywords": [
+    "blockade",
+    "cuba",
+    "worsen",
+    "crisi",
+    "mental",
+    "bit"
+   ],
+   "entities": [],
+   "soft": false,
+   "items": [
+    {
+     "title": "Cubans' mental health at breaking point as US blockade bites",
+     "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
+     "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-11T06:03:06.000Z"
+    },
+    {
+     "title": "What to Know About the U.S. Blockade of Cuba",
+     "summary": "The Trump administration has cut off oil imports for nearly a year, worsening a humanitarian crisis.",
+     "url": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
+     "source": "New York Times",
+     "published": "2026-12-11T15:39:36.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 19,
+   "score": 33.18,
+   "tier": "minor",
+   "sources": [
+    "RFI",
+    "The Hindu"
+   ],
+   "countries": [
+    "France",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 4.5,
+   "keywords": [
+    "afghan",
+    "afghanist",
+    "represent",
+    "taliban",
+    "kabul",
+    "unsc"
    ],
    "entities": [
-    "riyadh",
+    "afghanistan",
+    "afghan",
+    "kabul"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Taliban gain diplomatic foothold in Europe as governments push to deport Afghans",
+     "summary": "Despite European countries not formally recognising the Taliban government in Afghanistan, the regime's representatives are establishing a diplomatic presence in Europe as governments negotiate over the deportation of Afghan nationals. Germany and Norway have already accredited envoys from Kabul, while France has not ruled out accepting representatives of the regime. An RFI investigation reveals how these contacts are expanding.",
+     "url": "https://www.rfi.fr/en/international/20261211-taliban-gain-diplomatic-foothold-in-europe-as-governments-push-to-deport-afghans",
+     "source": "RFI",
+     "published": "2026-12-11T17:01:36.000Z"
+    },
+    {
+     "title": "At UNSC, India condemns Pakistan \"weaponising\" Afghanistan's access to world in breach of international standards",
+     "summary": "Delivering a pointed critique of the authorities in Kabul, India’s Permanent Representative P. Harish said, ‘Afghanistan’s aspirations for economic self-reliance cannot be fully realised without harnessing the talent, skills and entrepreneurial potential of Afghan women’",
+     "url": "https://www.thehindu.com/news/national/at-unsc-india-condemns-pakistan-weaponising-afghanistans-access-to-world-in-breach-of-international-standards/article71802796.ece",
+     "source": "The Hindu",
+     "published": "2026-12-11T10:35:41.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "score": 33.04,
+   "tier": "minor",
+   "sources": [
+    "Euronews",
+    "The Hindu"
+   ],
+   "countries": [
+    "EU",
+    "India"
+   ],
+   "count": 4,
+   "recent12": 1,
+   "newestHoursAgo": 4.4,
+   "keywords": [
     "saudi",
     "yemen",
-    "houthis",
-    "kingdom tower",
     "houthi",
-    "saudis",
+    "tower",
+    "riyadh",
+    "capital"
+   ],
+   "entities": [
+    "saudi",
+    "yemen",
+    "houthi",
+    "riyadh",
     "the houthis"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Houthis strike central Riyadh with direct hit on Saudi landmark",
-     "summary": "Iran-backed Houthi rebels struck a prominent skyscraper in Riyadh, injuring more than a dozen people in the Saudi capital. The attack comes as the Houthis expand their control in neighboring Yemen and the kingdom struggles to fend off an escalating wave of strikes. Nick Schifrin reports.",
-     "url": "https://www.pbs.org/newshour/show/houthi-strikeshouthis-strike-central-riyadh-with-direct-hit-on-saudi-landmark",
-     "source": "PBS NewsHour",
-     "published": "2026-12-09T23:50:08.000Z"
+     "title": "Saudi-led coalition launched widespread strikes on Yemen.",
+     "summary": "Yemen was reportedly hit with multiple Saudi strikes on Thursday, including in the country's capital, Sanaa.",
+     "url": "https://www.euronews.com/video/2026/12/10/saudi-led-coalition-launched-widespread-strikes-on-yemen",
+     "source": "Euronews",
+     "published": "2026-12-10T16:25:50.000Z"
     },
     {
-     "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
-     "summary": "The attack on Kingdom Tower was the latest in a string of aerial assaults on Riyadh, the Saudi capital. The militia said the strikes were retaliation for Saudi attacks in Yemen.",
-     "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-     "source": "New York Times",
-     "published": "2026-12-09T19:27:05.000Z"
-    },
-    {
-     "title": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
-     "summary": "Attack injures 13 people and is second strike on a skyscraper in Saudi capital in a week Saudi Arabia’s Kingdom Tower, one of Riyadh’s most distinctive skyscrapers, has been damaged in the latest attack by the Houthis on the kingdom. Thirteen people ⁠were injured when a ​projectile launched by the Iran-aligned Yemeni group struck the tower, Saudi Arabia’s civil defence authority said in the early hours of Wednesday. Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
-     "source": "Guardian",
-     "published": "2026-12-09T19:00:14.000Z"
+     "title": "Yemen’s Houthis threaten Saudi capital's towers, Jeddah port",
+     "summary": "Houthi military spokesman Yahya Saree said Jeddah port had become a “legitimate target” in ‌response to Saudi strikes on Yemen’s Hodeidah port",
+     "url": "https://www.thehindu.com/news/international/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port/article71805290.ece",
+     "source": "The Hindu",
+     "published": "2026-12-11T17:07:59.000Z"
     },
     {
      "title": "Houthi media say Saudis hit Yemen after Riyadh tower attack",
@@ -356,1100 +1521,110 @@
      "published": "2026-12-10T17:25:59.000Z"
     },
     {
-     "title": "Yemen’s Houthis say they targeted Riyadh tower and Jeddah port",
-     "summary": "The Houthis struck one of the Saudi capital’s tallest skyscrapers, wounding 13 people and inflicting serious damage to the structure that houses a luxury hotel and high-profile offices",
-     "url": "https://www.thehindu.com/news/international/yemens-houthis-say-they-targeted-riyadh-tower-and-jeddah-port/article71796105.ece",
+     "title": "Saudi crown prince will skip G20 summit in Florida as Houthi attacks escalate",
+     "summary": "The Houthis have rattled the Kingdom with missile and drone attacks targeting Saudi infrastructure, including Riyadh's King Khalid International Airport and energy facilities",
+     "url": "https://www.thehindu.com/news/international/saudi-crown-prince-will-skip-g20-summit-in-florida-as-houthi-attacks-escalate/article71802600.ece",
      "source": "The Hindu",
-     "published": "2026-12-09T14:27:27.000Z"
-    },
-    {
-     "title": "Saudi-led coalition launched widespread strikes on Yemen.",
-     "summary": "Yemen was reportedly hit with multiple Saudi strikes on Thursday, including in the country's capital, Sanaa.",
-     "url": "https://www.euronews.com/video/2026/12/10/saudi-led-coalition-launched-widespread-strikes-on-yemen",
-     "source": "Euronews",
-     "published": "2026-12-10T16:25:50.000Z"
-    },
-    {
-     "title": "Houthi media say Saudis hit Yemen after Riyadh tower attack",
-     "summary": "The Saudi-led coalition launched widespread strikes on Yemen on Thursday, Houthi media reported, a day after the group hit a landmark skyscraper in the heart of Riyadh.",
-     "url": "http://www.africanews.com/2026/12/10/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/",
-     "source": "Africanews",
-     "published": "2026-12-10T14:30:51.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 4,
-   "score": 122.53,
-   "tier": "major",
-   "sources": [
-    "NPR",
-    "PBS NewsHour",
-    "The Hindu",
-    "France 24",
-    "Guardian"
-   ],
-   "countries": [
-    "US",
-    "India",
-    "France",
-    "UK"
-   ],
-   "count": 5,
-   "recent12": 3,
-   "newestHoursAgo": 0.2,
-   "keywords": [
-    "dres",
-    "diana",
-    "revenge",
-    "princes",
-    "auction",
-    "million"
-   ],
-   "entities": [
-    "diana",
-    "princess diana",
-    "june",
-    "prince charles"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Why Princess Diana's beloved revenge dress sold for $7.2 million",
-     "summary": "Princess Diana's revenge dress set a world auction record at Sotheby's in New York. The little black dress that once stole the headlines is making them again.",
-     "url": "https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys",
-     "source": "NPR",
-     "published": "2026-12-10T09:44:25.000Z"
-    },
-    {
-     "title": "Iconic 'revenge dress' worn by Princess Diana auctioned $7.2 million",
-     "summary": "Diana wore the dress on June 29, 1994, the broadcast date of an interview in which the then-Prince Charles acknowledged he had cheated on her.",
-     "url": "https://www.pbs.org/newshour/world/iconic-revenge-dress-worn-by-princess-diana-auctioned-7-2-million",
-     "source": "PBS NewsHour",
-     "published": "2026-12-09T19:02:46.000Z"
-    },
-    {
-     "title": "The Little Black Dress: From shopgirls, to Coco Chanel, to Diana's revenge",
-     "summary": "With Princess Diana's so-called revenge dress reaching a record-breaking $7.2 million at auction, we take a look at the history of the little black dress. We dive into why Diana's dress has become a symbol of empowerment and how other women, like Coco Chanel, Anne of Brittany, Queen Victoria and, above all, shopgirls made \"la petite robe noire\" an emblematic fashion statement and a societal one too.",
-     "url": "https://www.france24.com/en/tv-shows/entre-nous/20261210-the-little-black-dress-from-shopgirls-to-coco-chanel-to-diana-s-revenge",
-     "source": "France 24",
-     "published": "2026-12-10T15:32:27.000Z"
-    },
-    {
-     "title": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million",
-     "summary": "Diana wore the dress on June 29, 1994, the broadcast date of an interview in which the then-Prince Charles acknowledged infidelity.",
-     "url": "https://www.thehindu.com/news/international/princess-dianas-iconic-black-revenge-dress-sells-at-auction-for-72-million/article71797039.ece",
-     "source": "The Hindu",
-     "published": "2026-12-09T17:47:54.000Z"
-    },
-    {
-     "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
-     "summary": "‘I know what I’m buying,’ says owner of Museo de la Moda, a fashion museum in Santiago, Chile, that acquired garment The buyer of the $5.8m (£4.4m) “ revenge dress ” worn by Diana, Princess of Wales, has been revealed as a fashion museum in Santiago, Chile. The Museo de la Moda confirmed to the Guardian that they acquired the garment on Wednesday, after Page Six reported that they did so for two reasons: to include it in their permanent collection and also as part of a collaboration with the Musée des Arts Décoratifs in Paris on its upcoming “Diana: The Power of Fashion” exhibition. Continue r",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
-     "source": "Guardian",
-     "published": "2026-12-10T20:13:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 5,
-   "score": 122.46,
-   "tier": "major",
-   "sources": [
-    "France 24",
-    "The Hindu",
-    "Africanews",
-    "Euronews",
-    "New York Times"
-   ],
-   "countries": [
-    "France",
-    "India",
-    "Africa",
-    "EU",
-    "US"
-   ],
-   "count": 13,
-   "recent12": 10,
-   "newestHoursAgo": 2.8,
-   "keywords": [
-    "pillay",
-    "nobel",
-    "peace",
-    "navi",
-    "prize",
-    "receiv"
-   ],
-   "entities": [
-    "nobel peace prize",
-    "navi pillay",
-    "pillay",
-    "south africa",
-    "south african",
-    "thursday",
-    "icc",
-    "oslo"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.",
-     "summary": "In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.",
-     "url": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html",
-     "source": "New York Times",
-     "published": "2026-12-10T16:43:10.000Z"
-    },
-    {
-     "title": "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible",
-     "summary": "Nobel Peace Prize laureate Navi Pillay said on Thursday that ​seeing the defeat of apartheid and South Africa's transition to democracy had taught her change was possible, offering hope as the world again faces dark times. Pillay, 85, represented South Africa's first democratic leader Nelson Mandela during the apartheid era as well as other members of the African National Congress imprisoned at Robben Island. She later became a judge on several international courts, including the ICC, and is a judge with the International Court of Justice at The Hague.",
-     "url": "https://www.france24.com/en/video/20261210-nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-change-is-possible",
-     "source": "France 24",
-     "published": "2026-12-10T16:05:48.000Z"
-    },
-    {
-     "title": "REPLAY: S. African judge Navi Pillay receives Nobel Peace Prize in Oslo",
-     "summary": "Veteran jurist and international law advocate Navi Pillay received her Nobel Peace Prize in Oslo on Thursday at a ceremony snubbed by Israel. Pillay, who chaired a UN commission that found Israel had committed genocide in Gaza, said on the eve of the ceremony that the post-World War II international legal order would survive the serious challenges it faces today.",
-     "url": "https://www.france24.com/en/video/20261210-replay-s-african-judge-navi-pillay-receives-nobel-peace-prize-in-oslo",
-     "source": "France 24",
-     "published": "2026-12-10T15:32:18.000Z"
-    },
-    {
-     "title": "Living through apartheid in South Africa taught me change is possible, says Navi Pillay, as she receives Nobel Peace Prize",
-     "summary": "“I grew up in a country where simply because of ‌the colour of my skin I was treated as a lesser human being. Growing up I never ‌thought ⁠that apartheid would end in my lifetime,” she said in her speech",
-     "url": "https://www.thehindu.com/news/international/navi-pillay-receives-nobel-peace-prize-in-norway-says-living-through-apartheid-taught-her-change-is-possible/article71800003.ece",
-     "source": "The Hindu",
-     "published": "2026-12-10T15:46:38.000Z"
-    },
-    {
-     "title": "South Africa's Navi Pillay receives 2026 Nobel Peace Prize in Oslo",
-     "summary": "South African jurist Navi Pillay received the 2026 Nobel Peace Prize at Oslo City Hall. The former UN human rights chief was honoured for her efforts to promote peace and international law.",
-     "url": "https://www.euronews.com/video/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo",
-     "source": "Euronews",
-     "published": "2026-12-10T17:36:26.000Z"
-    },
-    {
-     "title": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to International Criminal Court",
-     "summary": "On December 7, the ICC's 125 member states unanimously approved a resolution setting out terms for diplomatic contacts ​with the U.S. as the ICC tries ‌to mitigate or delay U.S. sanctions against it",
-     "url": "https://www.thehindu.com/news/international/nobel-peace-prize-laureate-pillay-urges-europe-to-give-practical-support-to-international-criminal-court/article71799657.ece",
-     "source": "The Hindu",
-     "published": "2026-12-10T17:20:28.000Z"
-    },
-    {
-     "title": "Navanethem ‘Navi’ Pillay: 5 facts about 2026 Nobel Peace Prize winner",
-     "summary": "Justice Pillay has been a judge on several international courts, including the International Criminal Court and ​the International Criminal Tribunal for Rwanda.",
-     "url": "https://www.thehindu.com/news/international/navanethem-navi-pillay-facts-about-2026-nobel-peace-prize-winner/article71564112.ece",
-     "source": "The Hindu",
-     "published": "2026-12-10T07:16:20.000Z"
-    },
-    {
-     "title": "Nobel Prize 2026: Full list of this year’s winners",
-     "summary": "Navanethem “Navi” Pillay, a South African judge of Indian origin, won the Nobel Peace Prize",
-     "url": "https://www.thehindu.com/news/international/nobel-prize-2026-date-timings-ist-how-to-watch/article71546193.ece",
-     "source": "The Hindu",
-     "published": "2026-12-10T06:59:03.000Z"
-    },
-    {
-     "title": "Navi Pillay | The jurist and a redemption",
-     "summary": "The Nobel Peace Prize for 2026 is as much a recognition of the South African jurist’s lifelong commitment to justice for the oppressed and the powerless as it is a rebuke to the idea that might is right",
-     "url": "https://www.thehindu.com/news/international/navi-pillay-the-jurist-and-a-redemption/article71569258.ece",
-     "source": "The Hindu",
-     "published": "2026-12-10T07:13:14.000Z"
-    },
-    {
-     "title": "ICC is 'not going away', says Nobel Peace Prize winner Navi Pillay",
-     "summary": "Nobel Peace Prize winner Navi Pillay, a South African jurist, said Wednesday that the international legal order established after World War II will survive the serious challenges it faces today.",
-     "url": "http://www.africanews.com/2026/12/09/icc-is-not-going-away-says-nobel-peace-prize-winner-pillay/",
-     "source": "Africanews",
-     "published": "2026-12-10T08:58:34.000Z"
-    },
-    {
-     "title": "South Africa's Navi Pillay receives 2026 Nobel Peace Prize in Oslo",
-     "summary": "South African jurist Navi Pillay received the 2026 Nobel Peace Prize at Oslo City Hall. The former UN human rights chief was honoured for her efforts to promote peace and international law.",
-     "url": "http://www.africanews.com/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo/",
-     "source": "Africanews",
-     "published": "2026-12-10T17:36:34.000Z"
-    },
-    {
-     "title": "Nobel Peace laureate Navi Pillay receives prize in Oslo ceremony",
-     "summary": "The South African jurist and former UN human rights chief was recognised for her decades-long efforts to promote peace and international law.",
-     "url": "http://www.africanews.com/2026/12/10/nobel-peace-laureate-navi-pillay-receives-prize-in-oslo-ceremony/",
-     "source": "Africanews",
-     "published": "2026-12-10T16:10:51.000Z"
-    },
-    {
-     "title": "Pix of the Day, 10th December 2026: Nobel Peace Prize winner Navi Pillay defends ICC",
-     "summary": "South African human rights lawyer and former UN human rights chief Navi Pillay received the 2026 Nobel Peace Prize at a ceremony in Oslo, Norway on Thursday.",
-     "url": "http://www.africanews.com/2026/12/10/pix-of-the-day-10th-december-2026-nobel-peace-prize-winner-navi-pillay-defends-icc/",
-     "source": "Africanews",
-     "published": "2026-12-10T16:07:38.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 6,
-   "score": 104.87,
-   "tier": "major",
-   "sources": [
-    "BBC",
-    "New York Times",
-    "DW",
-    "Guardian",
-    "Euronews",
-    "The Hindu"
-   ],
-   "countries": [
-    "UK",
-    "US",
-    "Germany",
-    "EU",
-    "India"
-   ],
-   "count": 6,
-   "recent12": 1,
-   "newestHoursAgo": 12,
-   "keywords": [
-    "drone",
-    "helicopte",
-    "target",
-    "colombian",
-    "espriella",
-    "president"
-   ],
-   "entities": [
-    "espriella",
-    "colombia",
-    "pasto",
-    "colombian president abelardo",
-    "ecuador",
-    "colombian president"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-     "summary": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
-     "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-10T06:07:39.000Z"
-    },
-    {
-     "title": "Colombia’s President Says He Was Targeted in a Drone Attack",
-     "summary": "President Abelardo De La Espriella said a drone armed with explosives had targeted his helicopter. Instead, it killed a woman blocks from the landing pad.",
-     "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
-     "source": "New York Times",
-     "published": "2026-12-10T08:24:59.000Z"
-    },
-    {
-     "title": "Colombia president says he was targeted by drone strike",
-     "summary": "Colombian President Abelardo De La Espriella called the incident in Pasto a \"terrorist attack,\" with US Secretary of State Marco Rubio expressing his concern. One person was killed and another injured.",
-     "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-12-10T04:04:00.000Z"
-    },
-    {
-     "title": "Colombia president says his helicopter targeted in drone attack",
-     "summary": "One woman killed in incident that Abelardo de la Espriella called a ‘terrorist attack’ in the city of Pasto Colombia’s president, Abelardo de la Espriella, claimed on Wednesday that his helicopter had been the target of a drone attack that left one person dead and another seriously injured. In a video posted on the presidency’s social media accounts, De la Espriella said a “terrorist attack” had targeted his helicopter in Pasto, the capital of Nariño, a department bordering Ecuador where criminal groups have a strong presence. Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
-     "source": "Guardian",
-     "published": "2026-12-09T23:29:12.000Z"
-    },
-    {
-     "title": "Drone attack on Colombian President De la Espriella's helicopter kills one",
-     "summary": "A drone aimed at the helicopter of Colombian President Abelardo de la Espriella missed its target in the city of Pasto, close to Ecuador, killing one person and seriously injuring another.",
-     "url": "https://www.euronews.com/2026/12/10/drone-attack-on-colombian-president-de-la-espriellas-helicopter-kills-one",
-     "source": "Euronews",
-     "published": "2026-12-10T04:08:17.000Z"
-    },
-    {
-     "title": "Colombian President says his helicopter targeted by drone strike, one dead",
-     "summary": "'Prison or grave'",
-     "url": "https://www.thehindu.com/news/international/colombian-president-says-his-helicopter-targeted-by-drone-strike-one-dead/article71798146.ece",
-     "source": "The Hindu",
-     "published": "2026-12-10T01:11:40.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 7,
-   "score": 96.53,
-   "tier": "significant",
-   "sources": [
-    "BBC",
-    "Guardian",
-    "Financial Times",
-    "New York Times"
-   ],
-   "countries": [
-    "UK",
-    "US"
-   ],
-   "count": 4,
-   "recent12": 4,
-   "newestHoursAgo": 0.2,
-   "keywords": [
-    "canada",
-    "spy",
-    "carney",
-    "agency",
-    "foreign",
-    "plan"
-   ],
-   "entities": [
-    "canada",
-    "carney"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
-     "summary": "Canada is the only G7 nation without its own dedicate foreign spy service, and has relied on intelligence collected from allies like the UK and the US.",
-     "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-10T18:01:01.000Z"
-    },
-    {
-     "title": "Canada plans to launch new overseas spy agency",
-     "summary": "Prime Minister Mark Carney says lack of intelligence officers abroad puts country ‘at a disadvantage’",
-     "url": "https://www.ft.com/content/b36a36d9-2772-4ee0-89f5-2f24d55889f6?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-10T15:54:51.000Z"
-    },
-    {
-     "title": "Canada Will Create Its First Foreign Spy Agency, Carney Says",
-     "summary": "The move is part of a plan to modernize the country’s ability to collect intelligence at home and abroad as its relationship with the United States sours.",
-     "url": "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html",
-     "source": "New York Times",
-     "published": "2026-12-10T17:34:15.000Z"
-    },
-    {
-     "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
-     "summary": "Carney says agency, equivalent to UK’s MI6, will mean ‘greater strategic autonomy’ after decades relying on US Canada will launch its first foreign spy agency amid a rupture of geopolitical alliances and has pledged to use its new powers “to determine its own destiny”. Announcing the plan on Thursday, Mark Carney, the prime minister, said Canada was the only member of the G7 group of industrialised democracies without its own foreign spy service. Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
-     "source": "Guardian",
-     "published": "2026-12-10T20:12:34.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 8,
-   "score": 69.36,
-   "tier": "significant",
-   "sources": [
-    "BBC",
-    "DW",
-    "Sky News",
-    "The Hindu"
-   ],
-   "countries": [
-    "UK",
-    "Germany",
-    "India"
-   ],
-   "count": 4,
-   "recent12": 2,
-   "newestHoursAgo": 8.8,
-   "keywords": [
-    "huang",
-    "jensen",
-    "salary",
-    "nvidia",
-    "cut",
-    "potential"
-   ],
-   "entities": [
-    "nvidia",
-    "jensen huang"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-     "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
-     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-10T10:10:25.000Z"
-    },
-    {
-     "title": "Nvidia chief Jensen Huang's salary slashed to $1",
-     "summary": "Nvidia drastically reduced Jensen Huang's annual base salary to $1 after reinstating him as CEO. While he will also not get any bonuses until 2028, he will get to testify before US lawmakers again.",
-     "url": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-12-10T06:44:00.000Z"
-    },
-    {
-     "title": "Nvidia cuts Jensen Huang's salary by 99.9999%",
-     "summary": "Nvidia has cut the annual base salary of its reinstated CEO Jensen Huang to $1 (77p) - with the company warning it could face large penalties for potential breaches of US export laws.",
-     "url": "https://news.sky.com/story/nvidia-cuts-jensen-huangs-salary-to-1-and-admits-it-could-face-large-penalties-13622153",
-     "source": "Sky News",
-     "published": "2026-12-10T02:04:00.000Z"
-    },
-    {
-     "title": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock",
-     "summary": "",
-     "url": "https://www.thehindu.com/news/international/nvidia-boss-jensen-huang-agrees-to-1-salary-forfeits-189-million-in-stock/article71798143.ece",
-     "source": "The Hindu",
-     "published": "2026-12-10T11:32:47.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 9,
-   "score": 64.28,
-   "tier": "significant",
-   "sources": [
-    "BBC",
-    "New York Times",
-    "Euronews"
-   ],
-   "countries": [
-    "UK",
-    "US",
-    "EU"
-   ],
-   "count": 3,
-   "recent12": 3,
-   "newestHoursAgo": 3.4,
-   "keywords": [
-    "tiger",
-    "search",
-    "escap",
-    "india",
-    "elephant",
-    "loose"
-   ],
-   "entities": [
-    "india",
-    "chennai"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Elephants join search for Indian tiger on the loose for six days",
-     "summary": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
-     "url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-10T09:53:36.000Z"
-    },
-    {
-     "title": "Hunt for an Escaped Tiger Transfixes India",
-     "summary": "Since Saturday, a search near the city of Chennai has drawn alarm, amusement and a sweeping operation to find the big cat.",
-     "url": "https://www.nytimes.com/2026/12/10/world/asia/tiger-south-india-search.html",
-     "source": "New York Times",
-     "published": "2026-12-10T16:59:26.000Z"
-    },
-    {
-     "title": "Camera trap captures escaped tiger as search enters sixth day in India",
-     "summary": "Authorities in southern India continued searching for a 12-year-old tiger that escaped from a zoo near Chennai on Saturday. Two trained elephants joined teams using drones and other equipment to track the animal through forested areas.",
-     "url": "https://www.euronews.com/2026/12/10/camera-trap-captures-escaped-tiger-as-search-enters-sixth-day-in-india",
-     "source": "Euronews",
-     "published": "2026-12-10T13:47:01.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 10,
-   "score": 63.49,
-   "tier": "significant",
-   "sources": [
-    "New York Times",
-    "Guardian",
-    "The Hindu"
-   ],
-   "countries": [
-    "US",
-    "UK",
-    "India"
-   ],
-   "count": 3,
-   "recent12": 3,
-   "newestHoursAgo": 0.9,
-   "keywords": [
-    "eritrean",
-    "ban",
-    "visa",
-    "deportati",
-    "refusal",
-    "dispute"
-   ],
-   "entities": [
-    "britain",
-    "eritrean",
-    "eritrea"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "U.K. Bans Travel Visas for Eritreans Over Deportation Dispute",
-     "summary": "The travel visa ban is the first that Britain has imposed on an entire country. A cabinet minister said the African nation had refused to take back failed asylum seekers.",
-     "url": "https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html",
-     "source": "New York Times",
-     "published": "2026-12-10T19:29:13.000Z"
-    },
-    {
-     "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
-     "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers Tell us: are you affected by UK’s ban on entries from Eritrea? All Eritreans have been banned from visiting the UK in an unprecedented move by the UK government, prompting concern from refugee and human rights organisations. The Home Office said it was the first time visas had been suspended for an entire country and followed the Eritrean government’s refusal to take back criminals and those whose applications for refuge had been dismissed. The picture on this article was changed on 10 Decembe",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
-     "source": "Guardian",
-     "published": "2026-12-10T17:42:51.000Z"
-    },
-    {
-     "title": "U.K. bars Eritrean nationals, citing refusal to accept deportations",
-     "summary": "It is the first time Britain has put a blanket visa ban on all visitors ‌from one country, Interior Minister Shabana Mahmood said, adding that she took action after ‌warning Eritrea over the issue in October",
-     "url": "https://www.thehindu.com/news/international/uk-bars-eritrean-nationals-citing-refusal-to-accept-deportations/article71799501.ece",
-     "source": "The Hindu",
-     "published": "2026-12-10T12:45:20.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 11,
-   "score": 61.95,
-   "tier": "significant",
-   "sources": [
-    "New York Times",
-    "The Hindu",
-    "Japan Times"
-   ],
-   "countries": [
-    "US",
-    "India",
-    "Japan"
-   ],
-   "count": 3,
-   "recent12": 3,
-   "newestHoursAgo": 0.6,
-   "keywords": [
-    "impeach",
-    "korea",
-    "justice",
-    "south",
-    "chief",
-    "martial"
-   ],
-   "entities": [
-    "south korea"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "​In a First, South Korea’s Supreme Court Chief Justice Is Impeached",
-     "summary": "​The push to remove Jo Hee-de illustrated the political polarization in South Korea. The Constitutional Court has the final say on his fate.",
-     "url": "https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html",
-     "source": "New York Times",
-     "published": "2026-12-10T19:44:30.000Z"
-    },
-    {
-     "title": "South Korea parliament impeaches Chief Justice over martial law cases",
-     "summary": "It is the first time in ⁠South Korea’s modern history that a chief justice has been impeached",
-     "url": "https://www.thehindu.com/news/international/south-korea-parliament-impeaches-chief-justice-over-martial-law-cases/article71799100.ece",
-     "source": "The Hindu",
-     "published": "2026-12-10T09:46:55.000Z"
-    },
-    {
-     "title": "South Korea parliament impeaches chief justice over martial law cases",
-     "summary": "It is the first time in South Korea's modern history that a chief justice has been impeached.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/crime-legal/sk-chief-justice-impeach/",
-     "source": "Japan Times",
-     "published": "2026-12-10T10:38:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 12,
-   "score": 60.37,
-   "tier": "significant",
-   "sources": [
-    "BBC",
-    "Euronews",
-    "Africanews"
-   ],
-   "countries": [
-    "UK",
-    "EU",
-    "Africa"
-   ],
-   "count": 3,
-   "recent12": 1,
-   "newestHoursAgo": 1,
-   "keywords": [
-    "chernihiv",
-    "shopp",
-    "ukrainian",
-    "rubble",
-    "strike",
-    "woman"
-   ],
-   "entities": [
-    "ukrainian",
-    "russian",
-    "ukraine",
-    "woman",
-    "chernihiv"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-     "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
-     "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-10T19:23:11.000Z"
-    },
-    {
-     "title": "Ukraine: Woman found dead under rubble of Chernihiv shopping centre",
-     "summary": "A Russian strike destroyed a shopping centre in Chernihiv, killing a woman and wounding at least 33 people were wounded in attacks across the northern Ukrainian city.",
-     "url": "https://www.euronews.com/video/2026/12/10/ukraine-woman-found-dead-under-rubble-of-chernihiv-shopping-centre",
-     "source": "Euronews",
-     "published": "2026-12-10T08:03:13.000Z"
-    },
-    {
-     "title": "Ukraine: Woman found dead under rubble of Chernihiv shopping centre",
-     "summary": "A Russian strike destroyed a shopping centre in Chernihiv, killing a woman and wounding at least 33 people were wounded in attacks across the northern Ukrainian city.",
-     "url": "http://www.africanews.com/2026/12/10/ukraine-woman-found-dead-under-rubble-of-chernihiv-shopping-centre/",
-     "source": "Africanews",
-     "published": "2026-12-10T08:03:20.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 13,
-   "score": 58.02,
-   "tier": "significant",
-   "sources": [
-    "France 24",
-    "RFI",
-    "New York Times"
-   ],
-   "countries": [
-    "France",
-    "US"
-   ],
-   "count": 3,
-   "recent12": 2,
-   "newestHoursAgo": 3.1,
-   "keywords": [
-    "ginette",
-    "kolinka",
-    "di",
-    "survivor",
-    "holocaust",
-    "prominent"
-   ],
-   "entities": [
-    "ginette kolinka",
-    "france",
-    "auschwitz-birkenau"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Ginette Kolinka, Prominent French Holocaust Survivor, Dies at 101",
-     "summary": "For decades, she would not speak about her ordeal in Nazi death camps. Later in life, she decided to share her story.",
-     "url": "https://www.nytimes.com/2026/12/10/world/europe/ginette-kolinka-dead.html",
-     "source": "New York Times",
-     "published": "2026-12-10T17:19:15.000Z"
-    },
-    {
-     "title": "France's Ginette Kolinka, among last Auschwitz survivors, dies at 101",
-     "summary": "French Holocaust survivor Ginette Kolinka, one of the last survivors of the Auschwitz-Birkenau death camp, has died at the age of 101, President Emmanuel Macron announced, hailing her as \"the conscience of a century\". She tirelessly shared her experiences in schools and on television programmes. Several books were written about her life, while a graphic novel, \"Adieu Birkenau\" (\"Farewell Birkenau\"), was published in 2023.",
-     "url": "https://www.france24.com/en/video/20261210-france-s-ginette-kolinka-among-last-auschwitz-survivors-dies-at-101",
-     "source": "France 24",
-     "published": "2026-12-10T13:25:51.000Z"
-    },
-    {
-     "title": "Ginette Kolinka, leading voice of Holocaust remembrance in France, dies aged 101",
-     "summary": "Ginette Kolinka, one of France’s most prominent Holocaust survivors, who was sent to Auschwitz-Birkenau in 1944 and subsequently Bergen-Belsen and Theresienstadt, has died aged 101.",
-     "url": "https://www.rfi.fr/en/france/20261210-ginette-kolinka-a-leading-voice-of-holocaust-remembrance-in-france-dies-at-101",
-     "source": "RFI",
-     "published": "2026-12-10T06:52:20.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 14,
-   "score": 46.18,
-   "tier": "significant",
-   "sources": [
-    "France 24",
-    "Japan Times",
-    "Guardian"
-   ],
-   "countries": [
-    "France",
-    "Japan",
-    "UK"
-   ],
-   "count": 3,
-   "recent12": 1,
-   "newestHoursAgo": 6.9,
-   "keywords": [
-    "nusseibeh",
-    "uae",
-    "sudan",
-    "ground",
-    "race",
-    "gain"
-   ],
-   "entities": [
-    "uae",
-    "sudan",
-    "emirati",
-    "lana nusseibeh",
-    "nusseibeh"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "UN Security Council steps up search for Guterres's successor",
-     "summary": "The UN Security Council is holding another informal vote in its search for the next secretary-general, with Emirati candidate Lana Nusseibeh gaining ground on Costa Rica's Rebeca Grynspan in the latest poll. But Britain's opposition to Nusseibeh, amid concerns over the UAE's role in the war in Sudan, could complicate the race. The Security Council is under pressure to agree on a successor to António Guterres, whose second term ends on December 31.",
-     "url": "https://www.france24.com/en/video/20261210-un-security-council-steps-up-search-for-guterres-s-successor",
-     "source": "France 24",
-     "published": "2026-12-10T13:27:02.000Z"
-    },
-    {
-     "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
-     "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that raise fresh controversy over Lana Nusseibeh’s bid to lead the United Nations. The documents, seen by the Guardian, show that Emirati officials urged the UN to investigate an independent expert who had collated data of suspicious flights from the UAE to Chad, where illegal weapons trafficking into Sudan had been monitore",
-     "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
-     "source": "Guardian",
-     "published": "2026-12-10T06:00:20.000Z"
-    },
-    {
-     "title": "UAE’s Nusseibeh gains ground in race to become U.N. chief despite Sudan concerns",
-     "summary": "Diplomats familiar with the contest say that just one of the five veto-wielding permanent members is still holding out against Nusseibeh's candidacy.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/10/world/politics/uae-nusseibeh-un-chief-sudan/",
-     "source": "Japan Times",
-     "published": "2026-12-10T07:21:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 15,
-   "score": 45.41,
-   "tier": "significant",
-   "sources": [
-    "RFI",
-    "The Hindu",
-    "Japan Times"
-   ],
-   "countries": [
-    "France",
-    "India",
-    "Japan"
-   ],
-   "count": 3,
-   "recent12": 1,
-   "newestHoursAgo": 7.4,
-   "keywords": [
-    "oust",
-    "netanyahu",
-    "course",
-    "eisenkot",
-    "israel",
-    "become"
-   ],
-   "entities": [
-    "eisenkot",
-    "israel"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Eisenkot on course to become Israel PM, ousting Netanyahu",
-     "summary": "Former army chief Gadi Eisenkot was on course Thursday to become Israel's prime minister, ending the long tenure of Benjamin Netanyahu who has sharply divided both the country and the world.",
-     "url": "https://www.rfi.fr/en/international/20261210-eisenkot-on-course-to-become-israel-pm-ousting-netanyahu",
-     "source": "RFI",
-     "published": "2026-12-10T01:31:50.000Z"
-    },
-    {
-     "title": "Eisenkot on course to become Israel PM, ousting Netanyahu",
-     "summary": "After inconclusive elections on October 27, Eisenkot cobbled together a diverse coalition that ranges from left to right, includes secular and ultra-Orthodox Jews and enjoys outside support from Arab-Israelis",
-     "url": "https://www.thehindu.com/news/international/eisenkot-on-course-to-become-israel-pm-ousting-netanyahu/article71799726.ece",
-     "source": "The Hindu",
-     "published": "2026-12-10T12:56:44.000Z"
-    },
-    {
-     "title": "The challenges awaiting Israel’s Eisenkot if he ousts Netanyahu",
-     "summary": "Among those challenges are those related to the Gaza Strip and Iran, in matters of politics and diplomacy.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/10/world/politics/israel-eisenkot-challenges-netanyahu/",
-     "source": "Japan Times",
-     "published": "2026-12-10T07:30:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 16,
-   "score": 43.13,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "New York Times"
-   ],
-   "countries": [
-    "UK",
-    "US"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 2,
-   "keywords": [
-    "danish",
-    "prank",
-    "coerc",
-    "show",
-    "subject",
-    "comedian"
-   ],
-   "entities": [
-    "danish",
-    "rasmus wallbridge"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-     "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
-     "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-10T15:21:37.000Z"
-    },
-    {
-     "title": "Danish Network Coerced the Man It Pranked in TV Show, Inquiry Finds",
-     "summary": "Investigators reported that a Danish comedian, Rasmus Wallbridge, who had been tricked by his friends into thinking he was making a movie, was coerced into participating.",
-     "url": "https://www.nytimes.com/2026/12/10/world/europe/denmark-bullying-rasmus-show.html",
-     "source": "New York Times",
-     "published": "2026-12-10T18:22:45.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 17,
-   "score": 40.18,
-   "tier": "minor",
-   "sources": [
-    "PBS NewsHour",
-    "Guardian"
-   ],
-   "countries": [
-    "US",
-    "UK"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 0.2,
-   "keywords": [
-    "huang",
-    "jensen",
-    "chip",
-    "committee",
-    "hill",
-    "prob"
-   ],
-   "entities": [
-    "jensen huang",
-    "senate"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Jensen Huang returns to Capitol Hill as probes deepen into AI chip sales",
-     "summary": "The classified meeting before the House Intelligence Committee will be the third appearance before Congress for Huang, following a blistering public session last week in the Senate.",
-     "url": "https://www.pbs.org/newshour/politics/jensen-huang-returns-to-capitol-hill-as-probes-deepen-into-ai-chip-sales",
-     "source": "PBS NewsHour",
-     "published": "2026-12-10T17:57:58.000Z"
-    },
-    {
-     "title": "Jensen Huang says affair with alleged Chinese spy ‘reflected poor judgment about security’ in statement to House committee – live",
-     "summary": "Nvidia CEO is expected to tell lawmakers of ‘significant change’ to stop chip diversions to China as closed-door hearing begins Sign up for the Breaking News US email Trump also gave faint and rare praise to Alexandria Ocasio-Cortez, the progressive congresswoman who announced she would run for US Senate in 2028. “I give her a lot of credit, she came from a different place in life, she was a bartender, we all know a lot of bartenders, and now she’ll be a senator most likely, so I give her a lot of credit,” Trump said. Continue reading...",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
-     "source": "Guardian",
-     "published": "2026-12-10T20:12:56.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 18,
-   "score": 39.85,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "PBS NewsHour"
-   ],
-   "countries": [
-    "UK",
-    "US"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 4.4,
-   "keywords": [
-    "patel",
-    "unannounc",
-    "visit",
-    "fbi",
-    "director",
-    "kash"
-   ],
-   "entities": [
-    "fbi director kash patel",
-    "russia",
-    "attorney general todd blanche"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-     "summary": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
-     "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-10T11:20:41.000Z"
-    },
-    {
-     "title": "FBI Director Kash Patel made unannounced visit to Russia, U.S. attorney general confirms",
-     "summary": "It was not immediately clear with whom Patel met, but Attorney General Todd Blanche, asked at an unrelated news conference about the visit, said the trip was about \"coordination and work and discussions\" with Russian officials.",
-     "url": "https://www.pbs.org/newshour/politics/fbi-director-kash-patel-made-unannounced-visit-to-russia-u-s-attorney-general-confirms",
-     "source": "PBS NewsHour",
-     "published": "2026-12-10T16:00:21.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 19,
-   "score": 39.67,
-   "tier": "minor",
-   "sources": [
-    "PBS NewsHour",
-    "Guardian"
-   ],
-   "countries": [
-    "US",
-    "UK"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 0.5,
-   "keywords": [
-    "statu",
-    "temporary",
-    "protect",
-    "lebanon",
-    "eligible",
-    "end"
-   ],
-   "entities": [
-    "temporary protected status",
-    "thursday"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Trump administration ends Temporary Protected Status for Lebanon",
-     "summary": "The decision announced Thursday by the Department of Homeland Security comes as the White House moves to make more immigrants in the U.S. eligible for deportation.",
-     "url": "https://www.pbs.org/newshour/world/trump-administration-ends-temporary-status-for-lebanon",
-     "source": "PBS NewsHour",
-     "published": "2026-12-10T19:04:12.000Z"
-    },
-    {
-     "title": "US ends temporary protected status for eligible Lebanese people",
-     "summary": "Announcement comes as US state department warns American citizens: ‘Do not travel to Lebanon for any reason’ The US is terminating temporary protected status (TPS) for Lebanon, ending protections for eligible Lebanese nationals living in the United States. On Thursday, Markwayne Mullin, homeland security secretary, announced the decision, saying: “After reviewing conditions in the country and consulting with appropriate US government agencies, I have determined that Lebanon no longer continues to meet the law’s requirements to be designated for Temporary Protected Status.” Continue reading...",
-     "url": "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended",
-     "source": "Guardian",
-     "published": "2026-12-10T19:50:03.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 20,
-   "score": 38.74,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "DW"
-   ],
-   "countries": [
-    "UK",
-    "Germany"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 4.2,
-   "keywords": [
-    "chatgpt",
-    "chat",
-    "stroke",
-    "canadian",
-    "spot",
-    "shoot"
-   ],
-   "entities": [
-    "chatgpt"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "ChatGPT spots man is having stroke in chat about tech support",
-     "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
-     "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-10T16:09:02.000Z"
-    },
-    {
-     "title": "What role did ChatGPT play in Canadian school shooting?",
-     "summary": "A female shooter planned her attack using ChatGPT, according to chat logs recently made public during a court case. It's not the first time ChatGPT has given murderous advice.",
-     "url": "https://www.dw.com/en/what-role-did-chatgpt-play-in-canadian-school-shooting/a-80184856?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-12-10T05:43:00.000Z"
+     "published": "2026-12-11T03:49:55.000Z"
     }
    ]
   },
   {
    "rank": 21,
-   "score": 38.5,
+   "score": 32.01,
    "tier": "minor",
    "sources": [
-    "PBS NewsHour",
-    "New York Times"
+    "France 24",
+    "Africanews"
    ],
    "countries": [
-    "US"
+    "France",
+    "Africa"
    ],
    "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 0.1,
+   "recent12": 2,
+   "newestHoursAgo": 4.2,
    "keywords": [
-    "here",
-    "arctic",
-    "ocean",
-    "acidifica",
-    "card",
-    "green"
+    "spain",
+    "italy",
+    "senegal",
+    "french",
+    "meanwhile",
+    "u-17"
    ],
    "entities": [
-    "here"
+    "french",
+    "italy",
+    "spain"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Record greening, worsening ocean acidification. Here's what's in the 2026 Arctic Report Card",
-     "summary": "The Arctic, along with its ice, snow and permafrost, is warming about three times the global average. And that has profound implications for people, wildlife and the planet.",
-     "url": "https://www.pbs.org/newshour/science/record-greening-worsening-ocean-acidification-heres-whats-in-the-2026-arctic-report-card",
-     "source": "PBS NewsHour",
-     "published": "2026-12-09T23:01:35.000Z"
+     "title": "French elections 'a sort of Armageddon' for the EU: Italy's former PM Enrico Letta",
+     "summary": "Big shifts are happening in Europe. Spain's parliamentary election clearly confirmed a swing to the right and the far right. Meanwhile, the French far right has signalled it wants to create a \"Europe of nations\" with like-minded political forces in Italy and in Spain. Next year, we might be witnessing a very different Europe, in which the traditional Franco-German \"engine\" of integration has ground to a halt.",
+     "url": "https://www.france24.com/en/tv-shows/talking-europe/20261211-french-elections-a-sort-of-armageddon-for-the-eu-italy-s-former-pm-enrico-letta",
+     "source": "France 24",
+     "published": "2026-12-11T17:22:50.000Z"
     },
     {
-     "title": "Here’s the latest.",
-     "summary": "",
-     "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/heres-the-latest",
-     "source": "New York Times",
-     "published": "2026-12-10T20:15:04.000Z"
+     "title": "FIFA U-17 : Senegal beaten by Spain in semi-final, sets sights on third place",
+     "summary": "Senegal will now face France in Sunday's third-place playoff, after the French side suffered a heavy 3-0 defeat against Italy. Spain, meanwhile, will take on Italy",
+     "url": "http://www.africanews.com/2026/12/11/fifa-u-17-senegal-beaten-by-spain-in-semi-final-sets-sights-on-third-place/",
+     "source": "Africanews",
+     "published": "2026-12-11T11:39:06.000Z"
     }
    ]
   },
   {
    "rank": 22,
-   "score": 38.22,
+   "score": 32.01,
    "tier": "minor",
    "sources": [
-    "New York Times",
+    "Euronews",
+    "The Hindu"
+   ],
+   "countries": [
+    "EU",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 4.2,
+   "keywords": [
+    "deploy",
+    "long-rang",
+    "missil",
+    "near",
+    "japan",
+    "russia"
+   ],
+   "entities": [
+    "japan"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Japan deploys long-range missiles near Russia amid souring relations with Moscow",
+     "summary": "Russia had lodged a protest at the Japanese embassy in Moscow on Monday over the planned installation.",
+     "url": "https://www.euronews.com/2026/12/11/japan-deploys-long-range-missiles-near-russia-amid-souring-relations-with-moscow",
+     "source": "Euronews",
+     "published": "2026-12-11T09:58:26.000Z"
+    },
+    {
+     "title": "Japan deploys long-range missiles near Russia",
+     "summary": "The installation is part of Japan's efforts to boost its ‘counterstrike’ capabilities to discourage potential enemy attack",
+     "url": "https://www.thehindu.com/news/international/japan-deploys-long-range-missiles-near-russia/article71805430.ece",
+     "source": "The Hindu",
+     "published": "2026-12-11T17:22:36.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 23,
+   "score": 31.34,
+   "tier": "minor",
+   "sources": [
+    "NPR",
     "The Hindu"
    ],
    "countries": [
@@ -1457,859 +1632,777 @@
     "India"
    ],
    "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 0.5,
-   "keywords": [
-    "liberman",
-    "lapid",
-    "centrist",
-    "israel",
-    "yair",
-    "golan"
-   ],
-   "entities": [
-    "israel",
-    "eisenkot"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Yair Golan Could Replace Itamar Ben-Gvir in Israel’s New Government",
-     "summary": "The coalition partners expected to assume positions in an Eisenkot government include Avigdor Liberman, Liran Avisar Ben Horin, Yair Lapid, Yaakov Asher and Yair Golan.",
-     "url": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html",
-     "source": "New York Times",
-     "published": "2026-12-10T19:51:22.000Z"
-    },
-    {
-     "title": "Israel’s Eisenkot names Liberman, centrist Lapid as Ministers",
-     "summary": "Mr. Eisenkot rejected accusations by Netanyahu that he was forming a government with Israel’s “enemies”.",
-     "url": "https://www.thehindu.com/news/international/israels-eisenkot-names-liberman-centrist-lapid-as-ministers/article71797396.ece",
-     "source": "The Hindu",
-     "published": "2026-12-09T23:20:20.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 23,
-   "score": 36.96,
-   "tier": "minor",
-   "sources": [
-    "Financial Times",
-    "The Hindu"
-   ],
-   "countries": [
-    "UK",
-    "India"
-   ],
-   "count": 2,
    "recent12": 2,
-   "newestHoursAgo": 2.7,
+   "newestHoursAgo": 7.6,
    "keywords": [
-    "truce",
-    "extend",
-    "china",
-    "trade",
-    "trump",
-    "g20"
+    "indonesia",
+    "vice",
+    "elect",
+    "pick",
+    "agricultu",
+    "president"
    ],
    "entities": [
-    "trump",
-    "china"
+    "indonesia"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Trump says US and China will extend trade truce",
-     "summary": "US president to meet China’s Xi Jinping at G20 summit next week",
-     "url": "https://www.ft.com/content/00375092-f1a0-47d3-bb60-4b26c3ca1de6?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-10T14:36:18.000Z"
+     "title": "Indonesia elects new vice president as authorities probe alleged plot",
+     "summary": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.",
+     "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+     "source": "NPR",
+     "published": "2026-12-11T13:55:39.000Z"
     },
     {
-     "title": "Trump says will extend China trade truce",
-     "summary": "Ahead of the G20 gathering, tension remains high between the world's two biggest economies with Beijing warning it could take \"necessary measures\" after Washington unveiled new tariffs that also impact China",
-     "url": "https://www.thehindu.com/news/international/trump-says-will-extend-china-trade-truce/article71801264.ece",
+     "title": "Indonesia parliament picks Agriculture Minister as new Vice President",
+     "summary": "Indonesian lawmakers convened for a special session Friday to elect a successor to Vice President Gibran Rakabuming Raka",
+     "url": "https://www.thehindu.com/news/international/indonesia-parliament-picks-agriculture-minister-as-new-vice-president/article71803415.ece",
      "source": "The Hindu",
-     "published": "2026-12-10T17:42:50.000Z"
+     "published": "2026-12-11T09:33:03.000Z"
     }
    ]
   },
   {
    "rank": 24,
-   "score": 36.61,
+   "score": 31.24,
    "tier": "minor",
    "sources": [
-    "BBC",
-    "Guardian"
+    "RFI",
+    "Africanews"
    ],
    "countries": [
-    "UK"
+    "France",
+    "Africa"
    ],
    "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 1.3,
+   "recent12": 1,
+   "newestHoursAgo": 3.6,
    "keywords": [
-    "subway",
-    "crime",
-    "york",
-    "city",
-    "liang",
-    "jie"
+    "medieval",
+    "church",
+    "sudan",
+    "centuri",
+    "desert",
+    "largest"
    ],
    "entities": [
-    "new york city"
+    "sudan"
    ],
    "soft": false,
    "items": [
     {
-     "title": "How much crime is there on the New York City subway?",
-     "summary": "The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system.",
-     "url": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-10T16:46:44.000Z"
+     "title": "Huge medieval church unearthed in Sudan after centuries",
+     "summary": "In the vast expanse of Sudan's northern desert, archaeologists have resumed work after a hiatus imposed by war on a dig that has uncovered what could be the country's largest medieval church.",
+     "url": "https://www.rfi.fr/en/africa/20261211-huge-medieval-church-unearthed-in-sudan-after-centuries",
+     "source": "RFI",
+     "published": "2026-12-11T04:27:52.000Z"
     },
     {
-     "title": "Trump seeks harsher sentences for minors after New York subway killing",
-     "summary": "US president signs order outlining legislation around minors who commit crimes amid plans to launch federal taskforce Donald Trump is putting pressure on states to impose harsher punishments for minors who commit violent crimes and require that they be considered adults as his administration pushes a nationwide crackdown. The US president and his top officials have sought in recent days to pile pressure on New York City, insisting a surge of federal law enforcement was “the only path forward” after a group of teens brutally killed 42-year-old Jacky Jie Cai Liang on the subway. Continue reading",
-     "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-federal-crime-taskforce-us-cities",
-     "source": "Guardian",
-     "published": "2026-12-10T19:03:15.000Z"
+     "title": "Sudan's largest medieval church emerges from the desert after years of war",
+     "summary": "At a time when war continues to threaten Sudan's cultural heritage, the excavation at Old Dongola is helping recover a remarkable chapter of African history, revealing the scale, influence and international connections of a Christian kingdom that flourished centuries ago.",
+     "url": "http://www.africanews.com/2026/12/11/sudans-largest-medieval-church-emerges-from-the-desert-after-years-of-war/",
+     "source": "Africanews",
+     "published": "2026-12-11T17:54:08.000Z"
     }
    ]
   },
   {
    "rank": 25,
-   "score": 35.74,
+   "score": 30.4,
    "tier": "minor",
    "sources": [
-    "Financial Times",
-    "Guardian"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 0.5,
-   "keywords": [
-    "turner",
-    "simeon",
-    "barclay",
-    "win",
-    "prize",
-    "art"
-   ],
-   "entities": [
-    "simeon barclay"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Motorway-inspired performance art wins Turner Prize",
-     "summary": "Huddersfield-born artist Simeon Barclay is awarded £25,000 for ‘The Ruin’ spoken word piece",
-     "url": "https://www.ft.com/content/e5fde6c6-60d0-4690-a7b9-54d264c64fc3?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-10T19:50:19.000Z"
-    },
-    {
-     "title": "Simeon Barclay wins Turner prize with exploration of masculinity, memory and M62",
-     "summary": "West Yorkshire-based artist’s video installation capturing landscape of post-industrial north picks up £25,000 award An artwork exploring masculinity, memory and the lesser-known joys of the M62 has earned Simeon Barclay the 2026 Turner prize. The Huddersfield-born, Leeds-based artist was crowned winner of Britain’s most important contemporary art prize at a ceremony on Thursday evening in Middlesbrough. Continue reading...",
-     "url": "https://www.theguardian.com/artanddesign/2026/dec/10/simeon-barclay-wins-turner-prize",
-     "source": "Guardian",
-     "published": "2026-12-10T19:50:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 26,
-   "score": 34.81,
-   "tier": "significant",
-   "sources": [
-    "RFI",
     "Euronews",
     "Africanews"
    ],
    "countries": [
-    "France",
     "EU",
     "Africa"
-   ],
-   "count": 3,
-   "recent12": 0,
-   "newestHoursAgo": 14.6,
-   "keywords": [
-    "outskirt",
-    "fire",
-    "france",
-    "ravag",
-    "swimm",
-    "complex"
-   ],
-   "entities": [
-    "france",
-    "wednesday",
-    "december",
-    "major",
-    "paris",
-    "camille-muffat aquatic centre",
-    "rosny-sous-bois",
-    "nearly"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "France sees highest number of attacks on journalists at protests globally",
-     "summary": "France saw more attacks on reporters covering protests than any other country this year, with most cases blamed on law enforcement officers, Reporters Without Borders said in its annual report released on Wednesday. Journalist killings worldwide fell to a 20-year low in 2026, with 35 losing their lives as a result of their work in the year to 1 December.",
-     "url": "https://www.rfi.fr/en/international/20261210-france-sees-highest-number-of-attacks-on-journalists-at-protests-globally",
-     "source": "RFI",
-     "published": "2026-12-10T05:45:25.000Z"
-    },
-    {
-     "title": "France: Major fire ravages swimming complex on the outskirts of Paris",
-     "summary": "A major fire engulfed the Camille-Muffat Aquatic Centre in Rosny-sous-Bois, on the eastern outskirts of Paris, on Wednesday 9 December 2026, causing part of its roof to collapse. Nearly 130 firefighters were deployed. No injuries were reported.",
-     "url": "https://www.euronews.com/video/2026/12/09/france-major-fire-ravages-swimming-complex-on-the-outskirts-of-paris",
-     "source": "Euronews",
-     "published": "2026-12-09T18:12:32.000Z"
-    },
-    {
-     "title": "France: Major fire ravages swimming complex on the outskirts of Paris",
-     "summary": "A major fire engulfed the Camille-Muffat Aquatic Centre in Rosny-sous-Bois, on the eastern outskirts of Paris, on Wednesday 9 December 2026, causing part of its roof to collapse. Nearly 130 firefighters were deployed. No injuries were reported.",
-     "url": "http://www.africanews.com/2026/12/09/france-major-fire-ravages-swimming-complex-on-the-outskirts-of-paris/",
-     "source": "Africanews",
-     "published": "2026-12-09T18:12:40.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 27,
-   "score": 34.62,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "Guardian"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 3,
-   "keywords": [
-    "afd",
-    "germany",
-    "far-right",
-    "east",
-    "ulrich",
-    "siegmund"
-   ],
-   "entities": [
-    "germany",
-    "afd"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "What can Germany's far-right AfD do with its new power in east?",
-     "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
-     "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-10T16:12:12.000Z"
-    },
-    {
-     "title": "AfD’s Ulrich Siegmund joins Germany’s 16 state leaders at meeting led by Merz",
-     "summary": "Other premiers at odds over how to interact with the new far-right leader of Saxony-Anhalt at gathering in Berlin The newly elected state leader of Saxony-Anhalt, the first far-right head of a German state since 1945, said his presence at a gathering of the country’s 16 state premiers on Thursday was an “important and historic symbol of democracy”. Having been sworn into office on Tuesday, Ulrich Siegmund’s presence in Berlin marks the first time the anti-immigrant Alternative für Deutschland has participated at the meeting to discuss wide-ranging federal policies. It was called by the chancel",
-     "url": "https://www.theguardian.com/world/2026/dec/10/afd-ulrich-siegmund-germany-state-leaders-meeting-merz",
-     "source": "Guardian",
-     "published": "2026-12-10T17:22:57.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 28,
-   "score": 32.97,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "Euronews"
-   ],
-   "countries": [
-    "UK",
-    "EU"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 7.4,
-   "keywords": [
-    "gang",
-    "drug",
-    "crocodil",
-    "bodi",
-    "ecuador",
-    "ecuadorea"
-   ],
-   "entities": [
-    "ecuador"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
-     "summary": "Ecuador's government launched a long-running security operation against gangs after murder rates soared.",
-     "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-10T10:18:59.000Z"
-    },
-    {
-     "title": "Ecuador troops find crocodiles at drug gang 'torture centre'",
-     "summary": "Officials say the reptiles may have been used to get rid of bodies, in one of the grimmest finds yet in the country's war on drug gangs.",
-     "url": "https://www.euronews.com/2026/12/10/ecuador-troops-find-crocodiles-at-drug-gang-torture-centre",
-     "source": "Euronews",
-     "published": "2026-12-10T12:56:01.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 29,
-   "score": 31.81,
-   "tier": "minor",
-   "sources": [
-    "France 24",
-    "Africanews"
-   ],
-   "countries": [
-    "France",
-    "Africa"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 4.3,
-   "keywords": [
-    "niger",
-    "mali",
-    "burkina",
-    "faso",
-    "sahel",
-    "prioritis"
-   ],
-   "entities": [
-    "niger",
-    "mali",
-    "burkina faso"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Europe weighs renewed cooperation with Niger, Mali and Burkina Faso",
-     "summary": "Italy has handed over military equipment to Niger, highlighting its continued engagement with the country's military authorities at a time when much of Europe has scaled back ties. The move comes as nine EU member states urge Brussels to resume cooperation with Mali, Burkina Faso and Niger, all of which have distanced themselves from Western powers in recent years. The push has sparked debate across Europe and Africa.",
-     "url": "https://www.france24.com/en/video/20261210-europe-weighs-renewed-cooperation-with-niger-mali-and-burkina-faso",
-     "source": "France 24",
-     "published": "2026-12-10T16:01:41.000Z"
-    },
-    {
-     "title": "EU urged to prioritise human rights in any dealings with Sahel bloc",
-     "summary": "Three rights groups said deteriorating human rights in Burkina Faso, Niger, and Mali made unconditional rapprochement \"concerning\".",
-     "url": "http://www.africanews.com/2026/12/10/eu-urged-to-prioritise-human-rights-in-any-dealings-with-sahel-bloc/",
-     "source": "Africanews",
-     "published": "2026-12-10T14:56:01.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 30,
-   "score": 31.67,
-   "tier": "minor",
-   "sources": [
-    "France 24",
-    "RFI"
-   ],
-   "countries": [
-    "France"
    ],
    "count": 2,
    "recent12": 2,
    "newestHoursAgo": 4.2,
    "keywords": [
-    "warfare",
-    "macron",
-    "transform",
-    "artificia",
-    "intellige",
-    "french"
+    "name",
+    "calf",
+    "chester",
+    "rare",
+    "rhino",
+    "steal"
    ],
    "entities": [
-    "france",
-    "french"
+    "rare",
+    "chester zoo",
+    "friday",
+    "december",
+    "visitors"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Artificial Intelligence: World entering ‘new age’ of warfare, says Macron",
-     "summary": "Artificial intelligence and other technological advances are “transforming the art of war” and France must evolve to keep up, French president Emmanuel Macron warned Thursday as he gave a speech at Paris's École de guerre officer training school.",
-     "url": "https://www.france24.com/en/video/20261210-artificial-intelligence-world-entering-new-age-of-warfare-says-macron",
-     "source": "France 24",
-     "published": "2026-12-10T16:12:20.000Z"
+     "title": "UK: Rare rhino calf steals the show at Chester Zoo but still needs a name",
+     "summary": "A two-month-old greater one-horned rhinoceros calf has made his public debut at Chester Zoo on Friday 11 December 2026, two months after his birth. Visitors are being invited to help choose a name for the rare new arrival. A public vote will choose his name.",
+     "url": "https://www.euronews.com/video/2026/12/11/uk-rare-rhino-calf-steals-the-show-at-chester-zoo-but-still-needs-a-name",
+     "source": "Euronews",
+     "published": "2026-12-11T17:17:28.000Z"
     },
     {
-     "title": "France's Macron calls for military transformation as AI transforms warfare",
-     "summary": "French President Emmanuel Macron has called for an “existential” effort to transform the armed forces in response to advances in artificial intelligence, urging higher defence spending and greater European cooperation around French AI company Mistral.",
-     "url": "https://www.rfi.fr/en/france/20261210-france-s-macron-calls-for-military-transformation-as-ai-transforms-warfare",
-     "source": "RFI",
-     "published": "2026-12-10T14:26:32.000Z"
+     "title": "UK: Rare rhino calf steals the show at Chester Zoo but still needs a name",
+     "summary": "A two-month-old greater one-horned rhinoceros calf has made his public debut at Chester Zoo on Friday 11 December 2026, two months after his birth. Visitors are being invited to help choose a name for the rare new arrival. A public vote will choose his name.",
+     "url": "http://www.africanews.com/2026/12/11/uk-rare-rhino-calf-steals-the-show-at-chester-zoo-but-still-needs-a-name/",
+     "source": "Africanews",
+     "published": "2026-12-11T17:17:34.000Z"
     }
    ]
   },
   {
-   "rank": 31,
-   "score": 31.55,
+   "rank": 26,
+   "score": 30.2,
    "tier": "minor",
    "sources": [
-    "Euronews",
+    "DW",
     "The Hindu"
    ],
    "countries": [
-    "EU",
+    "Germany",
     "India"
    ],
    "count": 2,
    "recent12": 1,
-   "newestHoursAgo": 3.3,
+   "newestHoursAgo": 7.6,
    "keywords": [
-    "save",
-    "school",
-    "energy",
-    "iran",
-    "province",
-    "fuel"
+    "hama",
+    "resistanc",
+    "gaza",
+    "strong",
+    "palestini",
+    "vow"
    ],
    "entities": [
-    "iran"
+    "hamas"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Tehran residents react as Iran shuts schools and banks to save fuel",
-     "summary": "Iran has shut schools, government offices and public facilities for a day as authorities seek to conserve fuel amid worsening energy shortages.",
-     "url": "https://www.euronews.com/2026/12/09/tehran-residents-react-as-iran-shuts-schools-and-banks-to-save-fuel",
-     "source": "Euronews",
-     "published": "2026-12-09T15:45:51.000Z"
+     "title": "How strong is Hamas in Gaza after years of war?",
+     "summary": "More than three years after the October 7 attacks, Hamas has lost much of its military leadership and suffered heavy losses. Yet the group remains armed and controls parts of Gaza.",
+     "url": "https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "published": "2026-12-11T13:57:00.000Z"
     },
     {
-     "title": "Iranian province closes schools, universities to save energy",
-     "summary": "The conflict and Washington's economic pressure campaign against Iran have exacerbated the pressures already felt from decades of economic sanctions",
-     "url": "https://www.thehindu.com/news/international/iranian-province-closes-schools-universities-to-save-energy/article71800974.ece",
+     "title": "Hamas vows Palestinians will continue resistance under new Israeli government",
+     "summary": "“Changing faces or governments within the Zionist entity does not alter its reality as a settler-colonial replacement project,” said Hamas",
+     "url": "https://www.thehindu.com/news/international/hamas-vows-palestinians-will-continue-resistance-under-new-israeli-government/article71801671.ece",
      "source": "The Hindu",
-     "published": "2026-12-10T17:01:34.000Z"
+     "published": "2026-12-10T23:02:00.000Z"
     }
    ]
   },
   {
-   "rank": 32,
-   "score": 31.42,
+   "rank": 27,
+   "score": 29.46,
    "tier": "minor",
    "sources": [
-    "France 24",
-    "RFI"
-   ],
-   "countries": [
-    "France"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 4.4,
-   "keywords": [
-    "hard-left",
-    "melenchon",
-    "content",
-    "lfi",
-    "shar",
-    "facebook"
-   ],
-   "entities": [
-    "jean-luc mélenchon",
-    "facebook"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "France hard-left leader faces fresh antisemitism allegations",
-     "summary": "French left-wing presidential candidate Jean-Luc Mélenchon came under renewed fire on Thursday over reports that antisemitic and conspiratorial content had been reposted on his Facebook accounts. Investigative outlet Mediapart said it had identified at least six problematic posts shared between June and September on the official and personal Facebook accounts of the leader of the hard-left France Unbowed (LFI) party, most of which were quickly removed.",
-     "url": "https://www.france24.com/en/video/20261210-france-hard-left-leader-faces-fresh-antisemitism-allegations",
-     "source": "France 24",
-     "published": "2026-12-10T15:58:21.000Z"
-    },
-    {
-     "title": "Hard-left LFI party leader Mélenchon accused of sharing anti-Semitic content",
-     "summary": "Hard-left France Unbowed leader and presidential candidate Jean-Luc Mélenchon has been accused of sharing anti-Semitic and conspiracy-related content on Facebook. He has rejected the accusations, with his campaign team saying the posts were shared accidentally by his social media staff.",
-     "url": "https://www.rfi.fr/en/france/20261210-hard-left-lfi-party-leader-m%C3%A9lenchon-accused-of-sharing-anti-semitic-content",
-     "source": "RFI",
-     "published": "2026-12-10T12:20:52.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 33,
-   "score": 30.84,
-   "tier": "minor",
-   "sources": [
-    "RFI",
+    "Euronews",
     "Africanews"
    ],
    "countries": [
-    "France",
+    "EU",
     "Africa"
    ],
    "count": 2,
    "recent12": 2,
-   "newestHoursAgo": 5.3,
+   "newestHoursAgo": 5.2,
    "keywords": [
-    "drc",
-    "eastern",
-    "six-month",
-    "ebola",
-    "health",
-    "insecurit"
+    "chinese",
+    "beij",
+    "ti",
+    "closer",
+    "africa-ch",
+    "rebalance"
    ],
    "entities": [
-    "drc",
-    "democratic republic",
-    "congo"
+    "chinese",
+    "beijing"
    ],
    "soft": false,
    "items": [
     {
-     "title": "WHO urges six-month truce in DRC to protect Ebola health workers",
-     "summary": "The World Health Organization has urged the United Nations Security Council to call for a six-month truce between warring parties in eastern Democratic Republic of the Congo to allow Ebola teams to work safely. Meanwhile, the United States has suspended risk bonuses paid to government-employed health workers, raising further concerns about the response to the outbreak.",
-     "url": "https://www.rfi.fr/en/africa/20261210-who-urges-six-month-truce-in-drc-to-protect-ebola-health-workers",
-     "source": "RFI",
-     "published": "2026-12-10T15:05:46.000Z"
+     "title": "UK plays down Chinese claim of closer military ties",
+     "summary": "The talks are a long-running channel between the two armed forces, and they came three weeks after Beijing's defence minister made the first such visit to London in 26 years.",
+     "url": "https://www.euronews.com/2026/12/11/china-says-it-has-agreed-to-expand-military-ties-with-uk",
+     "source": "Euronews",
+     "published": "2026-12-11T16:21:05.000Z"
     },
     {
-     "title": "UN warns against insecurity in eastern DRC as MONUSCO mandate nears expiry",
-     "summary": "“Unfortunately, sustained efforts have not yet led to a cessation of hostilities, and the situation in eastern DRC remains deeply concerning,” the head of the UN mission in the Democratic Republic of the Congo told the Security Council.",
-     "url": "http://www.africanews.com/2026/12/10/un-warns-against-insecurity-in-eastern-drc-as-monusco-mandate-nears-expiry/",
+     "title": "Africa-China: Countries seek to rebalance economic ties with Beijing [Business Africa]",
+     "summary": "Niger’s sanctions against three Chinese oil companies highlight efforts by some African countries to redefine the terms of their economic partnership with Beijing amid persistent trade imbalances.",
+     "url": "http://www.africanews.com/2026/12/10/africa-china-countries-seek-to-rebalance-economic-ties-with-beijing-business-africa/",
      "source": "Africanews",
-     "published": "2026-12-10T08:43:06.000Z"
+     "published": "2026-12-11T11:54:37.000Z"
     }
    ]
   },
   {
-   "rank": 34,
-   "score": 30.79,
+   "rank": 28,
+   "score": 26.69,
    "tier": "minor",
    "sources": [
-    "BBC",
+    "Euronews",
     "Africanews"
    ],
    "countries": [
-    "UK",
+    "EU",
     "Africa"
    ],
    "count": 2,
    "recent12": 2,
    "newestHoursAgo": 8.1,
    "keywords": [
-    "nigerian",
-    "nigeria",
-    "dry-run",
-    "ballot",
-    "shot",
-    "demand"
+    "odesa",
+    "dnipro",
+    "wound",
+    "strik",
+    "kill",
+    "russian"
    ],
    "entities": [
-    "nigeria",
-    "nigerians"
+    "ukraine",
+    "russian",
+    "odesa",
+    "dnipro russian",
+    "dnipro",
+    "december",
+    "firefighters"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Nigeria demands justice after citizen is shot dead by South African police",
-     "summary": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa",
-     "url": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-10T12:14:04.000Z"
+     "title": "Ukraine: Russian strikes kill two and wound ten in Odesa and Dnipro",
+     "summary": "Russian strikes on Odesa and Dnipro on 10 and 11 December 2026 killed two people and injured ten others. Firefighters battled multiple blazes as residential buildings and businesses sustained extensive damage.",
+     "url": "https://www.euronews.com/video/2026/12/11/ukraine-russian-strikes-kill-two-and-wound-ten-in-odesa-and-dnipro",
+     "source": "Euronews",
+     "published": "2026-12-11T13:23:23.000Z"
     },
     {
-     "title": "Nigerian election agency conducts major dry-run ballot",
-     "summary": "Nigerians will be heading to the polls in a general election on January 16. But in the face of continued violent attacks from armed groups on civilians across the country, Nigeria's electoral agency, INEC, last month conducted a dry-run ballot in nearly 77,000 polling units.",
-     "url": "http://www.africanews.com/2026/12/09/nigerian-election-agency-conducts-major-dry-run-ballot/",
+     "title": "Ukraine: Russian strikes kill two and wound ten in Odesa and Dnipro",
+     "summary": "Russian strikes on Odesa and Dnipro on 10 and 11 December 2026 killed two people and injured ten others. Firefighters battled multiple blazes as residential buildings and businesses sustained extensive damage.",
+     "url": "http://www.africanews.com/2026/12/11/ukraine-russian-strikes-kill-two-and-wound-ten-in-odesa-and-dnipro/",
      "source": "Africanews",
-     "published": "2026-12-10T09:06:40.000Z"
+     "published": "2026-12-11T13:23:33.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 29,
+   "score": 26.54,
+   "tier": "minor",
+   "sources": [
+    "New York Times",
+    "The Hindu"
+   ],
+   "countries": [
+    "US",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 11.5,
+   "keywords": [
+    "standoff",
+    "scotch",
+    "whisky",
+    "india",
+    "britain",
+    "dispute"
+   ],
+   "entities": [
+    "india",
+    "britain"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
+     "summary": "There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.",
+     "url": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
+     "source": "New York Times",
+     "published": "2026-12-11T10:04:24.000Z"
+    },
+    {
+     "title": "India, U.K. ease Scotch whisky standoff with release of 50,000 litres, but tariff dispute persists",
+     "summary": "Britain wants the shipments to benefit from the more favourable rate, while India insists they must be assessed under the customs category corresponding to their form at import",
+     "url": "https://www.thehindu.com/news/national/india-uk-ease-scotch-whisky-standoff-with-release-of-50000-litres-but-tariff-dispute-persists/article71802608.ece",
+     "source": "The Hindu",
+     "published": "2026-12-11T03:08:17.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 30,
+   "score": 22.95,
+   "tier": "minor",
+   "sources": [
+    "DW",
+    "New York Times"
+   ],
+   "countries": [
+    "Germany",
+    "US"
+   ],
+   "count": 2,
+   "recent12": 0,
+   "newestHoursAgo": 17.5,
+   "keywords": [
+    "von",
+    "der",
+    "leyen",
+    "ursula",
+    "term",
+    "third"
+   ],
+   "entities": [
+    "ursula",
+    "leyen"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Ursula von der Leyen rules out third term as EU chief",
+     "summary": "Von der Leyen did not say what she plans to do when her current term ends in 2029, but stressed that she wanted to spend more time with family.",
+     "url": "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "published": "2026-12-11T04:01:00.000Z"
+    },
+    {
+     "title": "Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term",
+     "summary": "A famed workaholic who has centralized power within the European Union’s executive arm, Ms. von der Leyen is planning an exit.",
+     "url": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
+     "source": "New York Times",
+     "published": "2026-12-10T22:42:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 31,
+   "score": 22.42,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 0,
+   "newestHoursAgo": 16.8,
+   "keywords": [
+    "dario",
+    "amodei",
+    "person",
+    "time",
+    "nam",
+    "anthropic"
+   ],
+   "entities": [],
+   "soft": false,
+   "items": [
+    {
+     "title": "Who is Time Person of The Year Dario Amodei?",
+     "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
+     "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-11T04:44:15.000Z"
+    },
+    {
+     "title": "Time names Anthropic CEO Dario Amodei as Person of the Year",
+     "summary": "\"For pioneering a new form of intelligence, for giving voice to the promise and the risks of this new age, and for leading an epoch-defining race, Dario Amodei is TIME's 2026 Person of the Year,\" the magazine's editor-in-chief Sam Jacobs wrote in a letter to readers",
+     "url": "https://www.thehindu.com/news/international/time-names-anthropic-ceo-dario-amodei-as-person-of-the-year/article71801291.ece",
+     "source": "The Hindu",
+     "published": "2026-12-10T17:46:44.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 32,
+   "score": 20.05,
+   "tier": "minor",
+   "sources": [
+    "Euronews",
+    "Africanews"
+   ],
+   "countries": [
+    "EU",
+    "Africa"
+   ],
+   "count": 2,
+   "recent12": 0,
+   "newestHoursAgo": 14,
+   "keywords": [
+    "earthquak",
+    "send",
+    "fresh",
+    "resident",
+    "venezuela",
+    "street"
+   ],
+   "entities": [
+    "fresh",
+    "venezuela",
+    "caracas",
+    "guaira",
+    "thursday",
+    "december",
+    "june"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Fresh earthquake sends residents into the streets of Venezuela's capital",
+     "summary": "A moderate earthquake shook Caracas and the neighbouring coastal state of La Guaira on Thursday 10 December 2026, sending frightened residents into the streets. The tremor revived memories of June's devastating earthquakes.",
+     "url": "https://www.euronews.com/video/2026/12/11/fresh-earthquake-sends-residents-into-the-streets-of-venezuelas-capital",
+     "source": "Euronews",
+     "published": "2026-12-11T07:29:23.000Z"
+    },
+    {
+     "title": "Fresh earthquake sends residents into the streets of Venezuela's capital",
+     "summary": "A moderate earthquake shook Caracas and the neighbouring coastal state of La Guaira on Thursday 10 December 2026, sending frightened residents into the streets. The tremor revived memories of June's devastating earthquakes.",
+     "url": "http://www.africanews.com/2026/12/11/fresh-earthquake-sends-residents-into-the-streets-of-venezuelas-capital/",
+     "source": "Africanews",
+     "published": "2026-12-11T07:29:28.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 33,
+   "score": 18.6,
+   "tier": "minor",
+   "sources": [
+    "Euronews"
+   ],
+   "countries": [
+    "EU"
+   ],
+   "count": 4,
+   "recent12": 2,
+   "newestHoursAgo": 4.5,
+   "keywords": [
+    "bulletin",
+    "december",
+    "catch",
+    "entertain",
+    "important",
+    "stori"
+   ],
+   "entities": [
+    "december",
+    "europe",
+    "business",
+    "entertainment",
+    "politics",
+    "culture",
+    "travel",
+    "evening catch"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Latest news bulletin | December 11th, 2026 – Evening",
+     "summary": "Catch up with the most important stories from around Europe and beyond this December 11th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+     "url": "https://www.euronews.com/video/2026/12/11/latest-news-bulletin-december-11th-2026-evening",
+     "source": "Euronews",
+     "published": "2026-12-11T17:00:26.000Z"
+    },
+    {
+     "title": "Latest news bulletin | December 10th, 2026 – Evening",
+     "summary": "Catch up with the most important stories from around Europe and beyond this December 10th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+     "url": "https://www.euronews.com/video/2026/12/10/latest-news-bulletin-december-10th-2026-evening",
+     "source": "Euronews",
+     "published": "2026-12-10T17:00:26.000Z"
+    },
+    {
+     "title": "Latest news bulletin | December 11th, 2026 – Morning",
+     "summary": "Catch up with the most important stories from around Europe and beyond this December 11th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+     "url": "https://www.euronews.com/video/2026/12/11/latest-news-bulletin-december-11th-2026-morning",
+     "source": "Euronews",
+     "published": "2026-12-11T06:00:32.000Z"
+    },
+    {
+     "title": "Latest news bulletin | December 11th, 2026 – Midday",
+     "summary": "Catch up with the most important stories from around Europe and beyond this December 11th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+     "url": "https://www.euronews.com/video/2026/12/11/latest-news-bulletin-december-11th-2026-midday",
+     "source": "Euronews",
+     "published": "2026-12-11T11:00:15.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 34,
+   "score": 18.32,
+   "tier": "minor",
+   "sources": [
+    "PBS NewsHour"
+   ],
+   "countries": [
+    "US"
+   ],
+   "count": 1,
+   "recent12": 1,
+   "newestHoursAgo": 0.2,
+   "keywords": [
+    "lebanon",
+    "hezbollah",
+    "intensify",
+    "struggle",
+    "pressure",
+    "disarm"
+   ],
+   "entities": [
+    "why lebanon",
+    "hezbollah",
+    "united states",
+    "beirut",
+    "lebanon"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Why Lebanon's government and Hezbollah are in an intensifying power struggle",
+     "summary": "The rising pressure to disarm Hezbollah, including pressure the United States is applying on officials in Beirut, comes as Lebanon's economy is in tatters.",
+     "url": "https://www.pbs.org/newshour/world/why-lebanons-government-and-hezbollah-are-in-an-intensifying-power-struggle",
+     "source": "PBS NewsHour",
+     "published": "2026-12-11T21:21:23.000Z"
     }
    ]
   },
   {
    "rank": 35,
-   "score": 30,
+   "score": 18.28,
    "tier": "minor",
    "sources": [
-    "New York Times",
     "Guardian"
    ],
    "countries": [
-    "US",
     "UK"
    ],
    "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 7.8,
+   "recent12": 2,
+   "newestHoursAgo": 0.6,
    "keywords": [
-    "seismolog",
-    "wife",
-    "youlin",
-    "chen",
-    "china",
-    "secretly"
+    "mancheste",
+    "burnham",
+    "club",
+    "meet",
+    "city",
+    "andy"
    ],
    "entities": [
-    "youlin chen",
-    "jinping"
+    "andy burnham",
+    "manchester city"
    ],
    "soft": false,
    "items": [
     {
-     "title": "China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says",
-     "summary": "Supporters of Youlin Chen, a Boston-based seismologist, have urged President Trump to press Xi Jinping for his release when the leaders meet next week.",
-     "url": "https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html",
-     "source": "New York Times",
-     "published": "2026-12-10T12:35:38.000Z"
+     "title": "Andy Burnham had 54 meetings with Manchester City officials, records show",
+     "summary": "Details of events prime minister attended while Greater Manchester mayor disclosed amid scandal over club’s finances Andy Burnham had 54 meetings and engagements linked to Manchester City during his eight years as mayor of the region, newly released documents reveal. Two of the engagements published were with Khaldoon al-Mubarak, the chair of the football club, including a “significant” one-to-one at an investment summit in 2021. Continue reading...",
+     "url": "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show",
+     "source": "Guardian",
+     "published": "2026-12-11T20:58:21.000Z"
     },
     {
-     "title": "US seismologist was put on ‘secret’ trial in China because he is American, wife says",
-     "summary": "Trump and Xi have discussed Youlin Chen, who has studied underground nuclear tests, twice this year with the US leader expected to raise his case again at the G20 China has put an American seismologist on trial despite US efforts to secure his release, his family confirmed, a move that comes before President Donald Trump is expected to meet Chinese leader Xi Jinping next week. Youlin Chen , who has researched how to detect underground nuclear tests using seismological data, “had a one-day secret trial” on 20 October, his wife, Yufang Rong, said in a statement shared with AFP on Wednesday. Cont",
-     "url": "https://www.theguardian.com/world/2026/dec/10/american-citizen-youlin-chen-secret-trial-china-nuclear-research-trump-xi-jinping-meeting",
+     "title": "No 10 publishes Man City dossier outlining Burnham’s meetings with club – as it happened",
+     "summary": "Downing St releases details of 54 events which covered the period when he was mayor of Greater Manchester Full report: Andy Burnham had 54 meetings with Manchester City officials, records show Burnham ordered the GMCA to conduct a “manual trawl” of his interactions with Manchester City in October, which was handed in to No 10 on 11 November. Publication was then delayed after No 10 ordered further searches. This is understood to have uncovered additional events, including an awards dinner attended by Burnham and club representatives. It is essential that the government, and especially the prim",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
      "source": "Guardian",
-     "published": "2026-12-10T01:08:08.000Z"
+     "published": "2026-12-11T20:54:06.000Z"
     }
    ]
   },
   {
    "rank": 36,
-   "score": 28.52,
+   "score": 18.25,
    "tier": "minor",
    "sources": [
-    "DW",
-    "RFI"
+    "BBC"
    ],
    "countries": [
-    "Germany",
-    "France"
+    "UK"
    ],
-   "count": 2,
+   "count": 1,
    "recent12": 1,
-   "newestHoursAgo": 10.7,
+   "newestHoursAgo": 2.6,
    "keywords": [
-    "euro",
-    "digital",
-    "payment",
-    "reach",
-    "system",
-    "dependenc"
+    "call-up",
+    "flee",
+    "mountain",
+    "intensifi",
+    "eritrean",
+    "doubl"
    ],
    "entities": [
-    "europe"
+    "eritreans"
    ],
    "soft": false,
    "items": [
     {
-     "title": "EU reaches key agreement on digital euro",
-     "summary": "The digital euro is intended to complement cash and be Europe's response to a growing dependency on US payment systems such as Visa and MasterCard.",
-     "url": "https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-12-10T09:40:00.000Z"
-    },
-    {
-     "title": "EU agrees to create digital euro to cut reliance on US payment systems",
-     "summary": "The EU reached a deal on Thursday to create a digital version of the euro, which Europe believes will help the bloc cut its dependency on US payment systems.",
-     "url": "https://www.rfi.fr/en/international/20261210-eu-agrees-to-create-digital-euro-to-cut-reliance-on-us-payment-systems",
-     "source": "RFI",
-     "published": "2026-12-10T06:37:47.000Z"
+     "title": "Eritreans flee to the mountains as military call-up intensifies",
+     "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+     "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-11T18:56:18.000Z"
     }
    ]
   },
   {
    "rank": 37,
-   "score": 28.52,
+   "score": 18.2,
    "tier": "minor",
    "sources": [
-    "Euronews",
-    "Africanews"
+    "Financial Times"
    ],
    "countries": [
-    "EU",
-    "Africa"
+    "UK"
    ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 6.2,
+   "count": 1,
+   "recent12": 1,
+   "newestHoursAgo": 0.4,
    "keywords": [
-    "hong",
-    "kong",
-    "calligrap",
-    "rac",
-    "robot",
-    "skill"
+    "sell-off",
+    "recover",
+    "stock",
+    "wall",
+    "indic",
+    "tech-l"
    ],
    "entities": [
-    "hong kong",
-    "world artificial intelligence global innovation conference",
-    "thursday",
-    "december"
+    "wall street"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Hong Kong: From running races to calligraphy, robots show off their skills",
-     "summary": "From racing against human runners to playing musical instruments and practising calligraphy, humanoid robots showcased their talents at the World Artificial Intelligence Global Innovation Conference in Hong Kong on Thursday 10 December 2026.",
-     "url": "https://www.euronews.com/video/2026/12/10/hong-kong-from-running-races-to-calligraphy-robots-show-off-their-skills",
-     "source": "Euronews",
-     "published": "2026-12-10T14:12:46.000Z"
-    },
-    {
-     "title": "Hong Kong: From running races to calligraphy, robots show off their skills",
-     "summary": "From racing against human runners to playing musical instruments and practising calligraphy, humanoid robots showcased their talents at the World Artificial Intelligence Global Innovation Conference in Hong Kong on Thursday 10 December 2026.",
-     "url": "http://www.africanews.com/2026/12/10/hong-kong-from-running-races-to-calligraphy-robots-show-off-their-skills/",
-     "source": "Africanews",
-     "published": "2026-12-10T14:12:54.000Z"
+     "title": "US stocks recover after sell-off",
+     "summary": "Wall Street indices gain as fall in oil price helps to halt tech-led decline",
+     "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-11T21:09:56.000Z"
     }
    ]
   },
   {
    "rank": 38,
-   "score": 28.02,
+   "score": 18.14,
    "tier": "minor",
    "sources": [
-    "DW",
-    "Africanews"
+    "Financial Times"
    ],
    "countries": [
-    "Germany",
-    "Africa"
+    "UK"
    ],
-   "count": 2,
+   "count": 1,
    "recent12": 1,
-   "newestHoursAgo": 8.4,
+   "newestHoursAgo": 0.5,
    "keywords": [
-    "ukraine",
-    "kaliningr",
-    "post-war",
-    "russia",
-    "billion",
-    "invasion"
+    "tumbl",
+    "four-mont",
+    "low",
+    "oil",
+    "iran",
+    "hop"
    ],
    "entities": [
-    "ukraine",
-    "russia"
+    "oil",
+    "iran",
+    "brent",
+    "benjamin netanyahu",
+    "israeli",
+    "house"
    ],
    "soft": false,
    "items": [
     {
-     "title": "How Russia's war against Ukraine is changing life in Kaliningrad",
-     "summary": "Kaliningrad was long thought of as the most \"European\" part of Russia. But since Russia's full-scale invasion of Ukraine, it's become increasingly isolated. On social media, residents talk of fear and financial woes.",
-     "url": "https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-12-10T05:46:00.000Z"
-    },
-    {
-     "title": "Ukraine's post-war defence could cost up to $900 billion: FT report",
-     "summary": "Ukraine may need to spend as much as $900 billion to maintain its armed forces and military equipment after Russia's invasion ends, according to findings by the Financial Times,",
-     "url": "http://www.africanews.com/2026/12/10/ft-report-ukraines-post-war-defence-could-cost-up-to-900-billion/",
-     "source": "Africanews",
-     "published": "2026-12-10T11:59:09.000Z"
+     "title": "Oil tumbles to four-month low over Iran peace hopes",
+     "summary": "Brent crude falls as much as 7.1% following ousting of Benjamin Netanyahu as Israeli PM and House resolution to restrict US military involvement",
+     "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-11T21:04:24.000Z"
     }
    ]
   },
   {
    "rank": 39,
-   "score": 26.65,
+   "score": 18.1,
    "tier": "minor",
    "sources": [
-    "The Hindu",
-    "Japan Times"
+    "Financial Times"
    ],
    "countries": [
-    "India",
-    "Japan"
+    "UK"
    ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 8.2,
+   "count": 1,
+   "recent12": 1,
+   "newestHoursAgo": 0.5,
    "keywords": [
-    "missil",
-    "fir",
-    "straight",
-    "korea",
-    "ballistic",
-    "north"
+    "toxic",
+    "investor",
+    "plan",
+    "burnham",
+    "warn",
+    "busines"
    ],
    "entities": [
-    "north korea"
+    "business",
+    "burnham",
+    "labour mps",
+    "christmas"
    ],
    "soft": false,
    "items": [
     {
-     "title": "North Korea fires ballistic missiles into sea for second straight day",
-     "summary": "South Korea's Joint Chiefs of Staff said several missiles flew from North Korea's capital region more than 900 kilometres toward the country's eastern waters",
-     "url": "https://www.thehindu.com/news/international/north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day/article71799482.ece",
-     "source": "The Hindu",
-     "published": "2026-12-10T12:11:11.000Z"
-    },
-    {
-     "title": "North Korea fires ballistic missiles for second straight day, Seoul says",
-     "summary": "Thursday's launches came just a day after a similar set of missiles were fired by Pyongyang.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/politics/north-korea-missiles-seoul-military/",
-     "source": "Japan Times",
-     "published": "2026-12-10T10:03:00.000Z"
+     "title": "Business leaders warn Burnham’s 10-year plan could be ‘toxic’ for investors",
+     "summary": "Labour MPs and officials are nervous the plan is a ‘rush job’ put out before the Christmas break",
+     "url": "https://www.ft.com/content/54720cdf-2a70-46a3-83da-c722651d56f6?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-11T21:00:06.000Z"
     }
    ]
   },
   {
    "rank": 40,
-   "score": 25.6,
+   "score": 17.77,
    "tier": "minor",
    "sources": [
-    "Euronews",
-    "Africanews"
+    "New York Times"
    ],
    "countries": [
-    "EU",
-    "Africa"
+    "US"
    ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 9.4,
+   "count": 1,
+   "recent12": 1,
+   "newestHoursAgo": 1.1,
    "keywords": [
-    "snow",
-    "globe",
-    "giant",
-    "mock",
-    "trump-eps",
-    "epstein"
+    "every",
+    "minut",
+    "cyberatta",
+    "australia",
+    "authoriti",
+    "wave"
    ],
    "entities": [
-    "giant",
-    "trump-epstein",
-    "new york",
-    "christmas",
-    "donald trump",
-    "jeffrey epstein",
-    "times square",
-    "wednesday"
+    "cyberattacks hit australia every six minutes",
+    "authorities say prime minister anthony albanese",
+    "group"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Giant snow globe mocking Trump-Epstein ties unveiled in New York",
-     "summary": "A giant Christmas snow globe depicting Donald Trump and the late convicted sex offender Jeffrey Epstein appeared in New York's Times Square on Wednesday 9 December 2026. The satirical installation highlights the US president's past association with Epstein.",
-     "url": "https://www.euronews.com/video/2026/12/10/giant-snow-globe-mocking-trump-epstein-ties-unveiled-in-new-york",
-     "source": "Euronews",
-     "published": "2026-12-10T10:58:41.000Z"
-    },
-    {
-     "title": "Giant snow globe mocking Trump-Epstein ties unveiled in New York",
-     "summary": "A giant Christmas snow globe depicting Donald Trump and the late convicted sex offender Jeffrey Epstein appeared in New York's Times Square on Wednesday 9 December 2026. The satirical installation highlights the US president's past association with Epstein.",
-     "url": "http://www.africanews.com/2026/12/10/giant-snow-globe-mocking-trump-epstein-ties-unveiled-in-new-york/",
-     "source": "Africanews",
-     "published": "2026-12-10T10:58:47.000Z"
+     "title": "Cyberattacks Hit Australia Every Six Minutes, Authorities Say",
+     "summary": "Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.",
+     "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
+     "source": "New York Times",
+     "published": "2026-12-11T20:26:30.000Z"
     }
    ]
   }
