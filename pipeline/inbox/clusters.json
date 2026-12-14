@@ -1,752 +1,898 @@
 {
- "fetchedAt": "2026-12-13T19:35:27.697Z",
+ "fetchedAt": "2026-12-14T21:46:08.904Z",
  "clusters": [
   {
    "rank": 1,
-   "score": 193.21,
+   "score": 231.01,
    "tier": "major",
    "sources": [
-    "NPR",
-    "France 24",
-    "New York Times",
-    "Guardian",
-    "Financial Times",
-    "Sky News",
+    "BBC",
     "The Hindu",
-    "Japan Times"
+    "Africanews",
+    "France 24",
+    "Guardian",
+    "PBS NewsHour",
+    "Euronews",
+    "Financial Times"
    ],
    "countries": [
-    "US",
-    "France",
     "UK",
     "India",
-    "Japan"
+    "Africa",
+    "France",
+    "US",
+    "EU"
    ],
-   "count": 8,
-   "recent12": 6,
-   "newestHoursAgo": 3.7,
+   "count": 13,
+   "recent12": 11,
+   "newestHoursAgo": 0.1,
    "keywords": [
-    "tel",
-    "aviv",
-    "netanyahu",
-    "thousand",
-    "ralli",
-    "israeli"
+    "putin",
+    "g20",
+    "ukraine",
+    "leader",
+    "russia",
+    "vladimir"
    ],
    "entities": [
-    "tel aviv",
-    "israel",
-    "benjamin netanyahu",
-    "thousands",
-    "netanyahu",
-    "israelis",
-    "israeli",
-    "police"
+    "putin",
+    "ukraine",
+    "russia",
+    "russian",
+    "vladimir putin",
+    "trump",
+    "european",
+    "president donald trump"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Protest against Israel's new government leads to arrests",
-     "summary": "Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Netanyahu's departure.",
-     "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
-     "source": "NPR",
-     "published": "2026-12-13T11:52:27.000Z"
+     "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+     "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+     "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-14T19:35:45.000Z"
     },
     {
-     "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
-     "summary": "Supporters of Benjamin Netanyahu, the former prime minister, clashed with the police in Tel Aviv and shouted anti-Arab slogans. Thousands also rallied in support of the new government.",
-     "url": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
-     "source": "New York Times",
-     "published": "2026-12-13T10:01:04.000Z"
+     "title": "Putin tells the G20 that Russia is open to peace with Ukraine. But European leaders hit back hard",
+     "summary": "Russian President Vladimir Putin told the world's top economies Monday that Moscow is open to a peaceful settlement with Ukraine, but he faced harsh criticism from European leaders who charged that he is the sole person responsible for the conflict.",
+     "url": "https://www.pbs.org/newshour/politics/putin-tells-the-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard",
+     "source": "PBS NewsHour",
+     "published": "2026-12-14T21:41:43.000Z"
     },
     {
-     "title": "Netanyahu says bid to return to power has ‘only just begun’",
-     "summary": "Thousands of rightwing Israelis answered now former premier’s call to rally in Tel Aviv on Saturday night",
-     "url": "https://www.ft.com/content/0dc1bd13-0a91-4e5e-9cf3-2a60b8d0ceff?syn-25a6b1a6=1",
+     "title": "Putin appearance at G20 overshadows Trump’s Miami summit",
+     "summary": "Russian president’s hardline comments condemned by European leaders",
+     "url": "https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1",
      "source": "Financial Times",
-     "published": "2026-12-13T14:59:10.000Z"
+     "published": "2026-12-14T20:11:51.000Z"
     },
     {
-     "title": "Israelis hold rival rallies for and against Eisenkot, Netanyahu supporters clash with police",
-     "summary": "Supporters of new Israeli Prime Minister Gadi Eisenkot celebrated his victory at a rally on Tel Aviv's Hostage Square Saturday night while Benjamin Netanyahu's far-right supporters gathered at Kaplan Street chanted \"theft\" and \"Death to Arabs\". Anti-Eisenkot protesters clashed with police, who made 16 arrests following violent incidents.",
-     "url": "https://www.france24.com/en/israelis-hold-rival-rallies-for-and-against-eisenkot",
+     "title": "Putin denies Russian 'invasion' of Ukraine in speech to G20",
+     "summary": "President Vladimir Putin on Monday insisted at a G20 summit hosted by his US counterpart Donald Trump that Russia did not invade Ukraine. Speaking by remote video link to the summit in Doral, Florida, Putin said that Russia's nearly five-year war in the country -- the biggest conflict in Europe since World War II -- is about \"self-determination.\" \"It is not about an invasion of Ukraine by Russian troops, but the need to respect the legitimate rights of people to exercise their rights of self-determination,\" he told the summit in Miami, apparently referring to the Russian-speaking population of",
+     "url": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20",
      "source": "France 24",
-     "published": "2026-12-13T06:43:19.000Z"
+     "published": "2026-12-14T20:07:37.000Z"
     },
     {
-     "title": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest",
-     "summary": "Police in Tel Aviv injured as group attack journalists and threaten Palestinian-Israeli politician Thousands of Israelis joined a violent, racist protest against their new government on Saturday night, shouting “death to Arabs” and threatening an elected Knesset member. They injured police, attacked journalists and vandalised cars driven by Palestinian citizens of Israel. Benjamin Netanyahu, who was replaced as prime minister late on Thursday, applauded the crowd. “We have only just begun. Proud of the masses from the people of Israel who came today,” he said in a post on X. Continue reading..",
-     "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
-     "source": "Guardian",
-     "published": "2026-12-13T15:54:54.000Z"
+     "title": "🔴 Live: 'Russia is ready to work with Ukraine, US and Europe,' Putin says at G20",
+     "summary": "",
+     "url": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely",
+     "source": "France 24",
+     "published": "2026-12-14T17:00:49.000Z"
     },
     {
-     "title": "Netanyahu 'proud' of demonstrators after clashes in Tel Aviv, saying 'we've only just begun'",
-     "summary": "Former prime minister Benjamin Netanyahu praised the thousands of supporters who rallied in Tel Aviv against Israel's new government last night, saying \"we've only just begun\".",
-     "url": "https://news.sky.com/story/netanyahu-proud-of-demonstrators-after-violent-clashes-in-tel-aviv-13623301",
-     "source": "Sky News",
-     "published": "2026-12-13T12:24:00.000Z"
+     "title": "G20 Summit: Russian FM absent from family photo",
+     "summary": "US President Donald Trump hosted G20 leaders at his Miami golf club on Monday, with Russia's Foreign Minister Sergei Lavrov absent from the summit family photo amid tensions over Ukraine.",
+     "url": "https://www.france24.com/en/g20-summit-russian-fm-absent-from-family-photo",
+     "source": "France 24",
+     "published": "2026-12-14T18:39:13.000Z"
     },
     {
-     "title": "Thousands join Tel Aviv rallies for and against new Israeli government",
-     "summary": "Netanyahu had called on his supporters to gather at Tel Aviv's Kaplan Street, a particularly symbolic choice given that in 2023 it saw some of Israel's largest-ever protests against his plan to weaken the independence of the judiciary",
-     "url": "https://www.thehindu.com/news/international/thousands-join-tel-aviv-rallies-for-and-against-new-israeli-government/article71810500.ece",
+     "title": "U.K.’s Burnham vows to call out Putin over Ukraine at G20",
+     "summary": "Vladimir Putin was invited to ‌the G20, but is sending his foreign minister, Sergei Lavrov, instead",
+     "url": "https://www.thehindu.com/news/international/uks-burnham-vows-to-call-out-putin-over-ukraine-at-g20/article71811828.ece",
      "source": "The Hindu",
-     "published": "2026-12-13T12:45:47.000Z"
+     "published": "2026-12-14T03:41:02.000Z"
     },
     {
-     "title": "Thousands join Tel Aviv rallies for and against new Israeli government",
-     "summary": "The demonstrations took place at the end of Gadi Eisenkot's second full day as Israel's new prime minister.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/tel-aviv-rallies-israeli-government/",
-     "source": "Japan Times",
-     "published": "2026-12-13T01:52:00.000Z"
+     "title": "U.S. President Donald Trump urges respect for Vladimir Putin as U.K. vows to ‘call out’ Russia at G20",
+     "summary": "Mr. Putin declined an invitation to attend the summit, but Mr. Trump said that the Russian leader would call in by video link, sparking unease in some European capitals",
+     "url": "https://www.thehindu.com/news/international/us-president-donald-trump-urges-respect-for-vladimir-putin-as-uk-vows-to-call-out-russia-at-g20/article71812611.ece",
+     "source": "The Hindu",
+     "published": "2026-12-14T01:04:02.000Z"
+    },
+    {
+     "title": "G20 live updates: Putin denies Ukraine invasion in remote remarks as Trump hosts world leaders in Florida",
+     "summary": "Putin says no peace deal can be achieved without a Ukrainian election during his remote speech; Trump says he hopes discussions will be ‘mostly peace’ European leaders at G20 summit confront Vladimir Putin over Ukraine The G20 summit is being hosted at the Trump National Doral resort, one of the president’s golf courses, in Florida. Perhaps one of the more striking aspects of the choice of location is the fact that it is home to a garish 22-foot gold statue of Trump. Continue reading...",
+     "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+     "source": "Guardian",
+     "published": "2026-12-14T21:32:26.000Z"
+    },
+    {
+     "title": "Putin draws sharp rebuke from European leaders after claiming Ukraine was not invaded at G20",
+     "summary": "US President Donald Trump has repeatedly expressed his belief that Putin wants to end the war on Ukraine. European leaders used the G20 summit to call on Moscow to do just that.",
+     "url": "https://www.euronews.com/2026/12/14/putin-hits-out-at-western-sanctions-and-denies-invasion-of-ukraine-at-g20-summit",
+     "source": "Euronews",
+     "published": "2026-12-14T20:27:14.000Z"
+    },
+    {
+     "title": "‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war",
+     "summary": "Australian prime minister also welcomes Christmas ceasefire announcement but says ‘we want this to be permanent’ Get our breaking news email , free app or daily news podcast Anthony Albanese has joined a chorus of G20 leaders demanding Vladimir Putin “end his war”, isolating the absent Russian leader further, as another piecemeal ceasefire was secured. The US president, Donald Trump, announced an additional Christmas ceasefire in the conflict from 24 to 26 December but said he wanted to bring an end to the “ridiculous war”. Continue reading...",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
+     "source": "Guardian",
+     "published": "2026-12-14T21:23:43.000Z"
+    },
+    {
+     "title": "G20 Summit in Miami: Who are the leaders attending, Putin participation, likely agenda, and key disputes",
+     "summary": "G20 Miami summit: Attending leaders, agenda on AI, trade, Ukraine, Putin via Zoom, and security–venue controversies at Trump’s Doral resort",
+     "url": "https://www.thehindu.com/news/international/g20-summit-2026-miami-leaders-attending-putin-participation-likely-agenda-key-disputes/article71812921.ece",
+     "source": "The Hindu",
+     "published": "2026-12-14T10:49:05.000Z"
+    },
+    {
+     "title": "Trump urges respect for Putin as UK vows to 'call out' Russia at G20",
+     "summary": "US President Donald Trump said Sunday he expected world leaders at the G20 summit to be \"respectful\" when Vladimir Putin joins by video link, after British Prime Minister Andy Burnham vowed to \"call out\" the Russian leader over the Ukraine war",
+     "url": "http://www.africanews.com/2026/12/14/trump-urges-respect-for-putin-as-uk-vows-to-call-out-russia-at-g20/",
+     "source": "Africanews",
+     "published": "2026-12-14T11:15:08.000Z"
     }
    ]
   },
   {
    "rank": 2,
-   "score": 111.14,
-   "tier": "significant",
-   "sources": [
-    "BBC",
-    "NPR",
-    "PBS NewsHour",
-    "Sky News",
-    "Euronews"
-   ],
-   "countries": [
-    "UK",
-    "US",
-    "EU"
-   ],
-   "count": 5,
-   "recent12": 2,
-   "newestHoursAgo": 3.1,
-   "keywords": [
-    "spain",
-    "exile",
-    "puigdemon",
-    "return",
-    "catalan",
-    "independe"
-   ],
-   "entities": [
-    "spain",
-    "catalonia",
-    "carles puigdemont",
-    "belgium",
-    "catalan",
-    "puigdemont",
-    "spanish",
-    "waterloo"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-     "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
-     "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-12T13:56:31.000Z"
-    },
-    {
-     "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-     "summary": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional.",
-     "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
-     "source": "NPR",
-     "published": "2026-12-12T14:05:15.000Z"
-    },
-    {
-     "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-     "summary": "Puigdemont, the 63-year-old former president of the northeastern Spanish region, had been a fugitive from Spanish justice until recently. He lived in Waterloo, Belgium, where he described himself as a political exile after Catalonia's 2017 declaration of independence failed.",
-     "url": "https://www.pbs.org/newshour/world/catalan-separatist-puigdemont-returns-to-spain-after-9-years-in-self-imposed-exile",
-     "source": "PBS NewsHour",
-     "published": "2026-12-13T16:32:07.000Z"
-    },
-    {
-     "title": "Former Catalan leader returns to Spain after years in exile",
-     "summary": "Carles Puigdemont, Catalonia's former separatist leader, has returned to Spain after nine years in exile and has renewed calls for the region to break away from the country.",
-     "url": "https://news.sky.com/story/former-catalan-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile-in-belgium-13623285",
-     "source": "Sky News",
-     "published": "2026-12-13T09:45:00.000Z"
-    },
-    {
-     "title": "Spain: Standing ovation for Puigdemont on his return to Catalan parliament",
-     "summary": "Catalan independence leader Carles Puigdemont returned to Barcelona on Saturday 12 December 2026, nine years after fleeing the country following Catalonia's failed bid for independence. The former Catalan president renewed his call for independence during an address to the regional parliament.",
-     "url": "https://www.euronews.com/video/2026/12/12/spain-standing-ovation-for-puigdemont-on-his-return-to-catalan-parliament",
-     "source": "Euronews",
-     "published": "2026-12-12T14:57:34.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 3,
-   "score": 97.08,
+   "score": 220.01,
    "tier": "major",
    "sources": [
     "BBC",
-    "PBS NewsHour",
-    "The Hindu",
-    "Japan Times",
-    "New York Times"
-   ],
-   "countries": [
-    "UK",
-    "US",
-    "India",
-    "Japan"
-   ],
-   "count": 5,
-   "recent12": 1,
-   "newestHoursAgo": 7.1,
-   "keywords": [
-    "carney",
-    "trade",
-    "canada",
-    "deal",
-    "india",
-    "tariff"
-   ],
-   "entities": [
-    "carney",
-    "canada",
-    "india",
-    "modi"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-     "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
-     "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-13T03:36:30.000Z"
-    },
-    {
-     "title": "Canada and India reach free trade deal as Modi echoes Carney's Davos message",
-     "summary": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi head next to President Donald Trump's Group of 20 summit in Florida with a trade deal between their countries as both seek to diversify away from the U.S.",
-     "url": "https://www.pbs.org/newshour/world/canada-and-india-conclude-trade-talks-to-cut-or-eliminate-tariffs-on-over-95-of-trade-carney-says",
-     "source": "PBS NewsHour",
-     "published": "2026-12-12T22:41:32.000Z"
-    },
-    {
-     "title": "Canada and India Reach Sweeping Trade Deal",
-     "summary": "Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.",
-     "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
-     "source": "New York Times",
-     "published": "2026-12-12T23:22:38.000Z"
-    },
-    {
-     "title": "Modi, Carney announce India-Canada trade deal and a new era in ties",
-     "summary": "Commerce Minister Piyush Goyal who led the negotiations for India said the agreement will be operational “within four to five months”",
-     "url": "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece",
-     "source": "The Hindu",
-     "published": "2026-12-13T12:31:35.000Z"
-    },
-    {
-     "title": "Carney and Modi agree to trade and defense pacts in Canada-India reset",
-     "summary": "The agreement will reduce or eliminate tariffs on more than 95% of trade, according to Carney.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/carney-modi-trade-defense-canada-india/",
-     "source": "Japan Times",
-     "published": "2026-12-13T01:49:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 4,
-   "score": 94.68,
-   "tier": "significant",
-   "sources": [
-    "France 24",
-    "RFI",
-    "Financial Times",
-    "Guardian"
-   ],
-   "countries": [
-    "France",
-    "UK"
-   ],
-   "count": 8,
-   "recent12": 8,
-   "newestHoursAgo": 1.2,
-   "keywords": [
-    "lisnard",
-    "david",
-    "campaign",
-    "french",
-    "rally",
-    "pen"
-   ],
-   "entities": [
-    "david lisnard",
-    "french",
-    "marine",
-    "pen",
-    "france",
-    "cannes",
-    "lisnard",
-    "sunday"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "France’s free-market radical taking on Marine Le Pen",
-     "summary": "Cannes mayor David Lisnard presents himself as the voice of ‘common sense’ at rally in Lyon",
-     "url": "https://www.ft.com/content/2604e18c-4fb1-45b5-b458-b74fc6fea305?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-13T17:49:51.000Z"
-    },
-    {
-     "title": "Lisnard slams France's high taxes and blasts \"bureaucratic madness\"",
-     "summary": "David Lisnard, the liberal mayor of Cannes shaking up the 2027 French presidential race, held his first major campaign rally in Lyon on Sunday, calling for a \"spirit of independence\" in front of 15,000 supporters. The right-wing candidate has emerged as a significant contender in an election race marked by bitter division between supporters of far-right frontrunner Marine Le Pen and the hard-left's Jean-Luc Mélenchon. France 24 International Affairs editor Andrew Hilliars tells us more.",
-     "url": "https://www.france24.com/en/lisnard-slams-france-s-high-taxes-and-blasts-bureaucratic-madness",
-     "source": "France 24",
-     "published": "2026-12-13T17:08:39.000Z"
-    },
-    {
-     "title": "French right-wing mayor Lisnard launches presidential campaign",
-     "summary": "David Lisnard, the mayor of Cannes shaking up the 2027 French presidential race, holds his first major campaign rally in Lyon Sunday. The right-wing candidate has emerged as a significant contender in an election race marked by bitter divisions between supporters of far-right frontrunner Marine Le Pen and the hard-left's Jean-Luc Mélenchon. France 24 journalist Antonia Kerrigan tells us more from his meeting.",
-     "url": "https://www.france24.com/en/french-right-wing-mayor-lisnard-launches-presidential-campaign",
-     "source": "France 24",
-     "published": "2026-12-13T15:53:50.000Z"
-    },
-    {
-     "title": "REPLAY: David Lisnard launches presidential campaign",
-     "summary": "REPLAY: David Lisnard officially launches his campaign for the 2027 French presidential election. The mayor of Cannes is seeking to position himself as a candidate on the right, ahead of next year's presidential race.",
-     "url": "https://www.france24.com/en/replay-david-lisnard-launches-presidential-campaign",
-     "source": "France 24",
-     "published": "2026-12-13T17:06:34.000Z"
-    },
-    {
-     "title": "David Lisnard slams political violence and calls for \"spirit of independence\"",
-     "summary": "French right-wing presidential candidate David Lisnard on Sunday drew some 15,000 supporters to his first major campaign rally as he sought to capitalise on a surge in voter support and challenge far-right frontrunner Marine Le Pen in next spring's election. France 24 journalist Antonia Kerrigan recalls the speech.",
-     "url": "https://www.france24.com/en/david-lisnard-slams-political-violence-and-calls-for-spirit-of-independence",
-     "source": "France 24",
-     "published": "2026-12-13T17:07:49.000Z"
-    },
-    {
-     "title": "French rightwing hopeful seeks to cement rise at key rally",
-     "summary": "French right-wing presidential candidate David Lisnard will hold his first major campaign rally on Sunday as he seeks to build on a surge in voter support and challenge far-right frontrunner Marine Le Pen in next spring's election.",
-     "url": "https://www.rfi.fr/en/france/20261213-french-rightwing-hopeful-seeks-to-cement-rise-at-key-rally",
-     "source": "RFI",
-     "published": "2026-12-13T09:27:43.000Z"
-    },
-    {
-     "title": "🔴 Watch live: French presidential hopeful Lisnard kicks off first major campaign rally",
-     "summary": "",
-     "url": "https://www.france24.com/en/france/20261213-french-right-wing-presidential-hopeful-lisnard-holds-key-campaign-rally",
-     "source": "France 24",
-     "published": "2026-12-13T14:46:39.000Z"
-    },
-    {
-     "title": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
-     "summary": "Rightwing mayor of Cannes, who is rising in presidential polls, wants to cut public spending and has been likened to Argentina’s Javier Milei He styles himself as a marathon-running, punk-loving, anti-woke and free-market radical who believes he can hold back the rise of the French far-right leader Marine Le Pen. David Lisnard, the conservative mayor of Cannes, has held his first big presidential election rally as he tries to build on a sudden rise in the polls and his belief that the “French welfare state is dead”. Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
-     "source": "Guardian",
-     "published": "2026-12-13T18:21:36.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 5,
-   "score": 83.43,
-   "tier": "soft",
-   "sources": [
-    "BBC",
-    "Euronews",
-    "Africanews",
-    "France 24",
-    "RFI",
     "Guardian",
-    "Sky News",
-    "New York Times",
-    "The Hindu"
-   ],
-   "countries": [
-    "UK",
-    "EU",
-    "Africa",
-    "France",
-    "US",
-    "India"
-   ],
-   "count": 14,
-   "recent12": 10,
-   "newestHoursAgo": 2.3,
-   "keywords": [
-    "serbia",
-    "blast",
-    "factory",
-    "explosiv",
-    "ris",
-    "mourn"
-   ],
-   "entities": [
-    "serbia",
-    "belgrade",
-    "prva iskra",
-    "sunday",
-    "barič",
-    "december",
-    "smoke",
-    "death"
-   ],
-   "soft": true,
-   "items": [
-    {
-     "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-     "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
-     "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-13T10:38:08.000Z"
-    },
-    {
-     "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-     "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
-     "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-12T19:36:43.000Z"
-    },
-    {
-     "title": "Death Toll Rises to 13 in Serbia Explosions",
-     "summary": "Here’s what to know about the series of blasts at an explosives factory that shook a suburb of Belgrade, Serbia’s capital.",
-     "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
-     "source": "New York Times",
-     "published": "2026-12-13T10:59:29.000Z"
-    },
-    {
-     "title": "Prva Iskra explosives factory plays strategic role in Serbia's defence industry",
-     "summary": "Serbian explosives factory Prva Iskra, the site of a deadly blast, plays a strategic role in the country's defence industry. Prva Iskra translates to \"first spark,\" and the factory has seen several deadly blasts over its nearly 100-year history.",
-     "url": "https://www.france24.com/en/prva-iskra-explosives-factory-plays-strategic-role-in-serbia-s-defence-industry",
-     "source": "France 24",
-     "published": "2026-12-13T06:41:12.000Z"
-    },
-    {
-     "title": "Serbia: Death toll from factory blast rises to 13",
-     "summary": "Three days of national mourning begin in Serbia this Sunday following massive explosions at an explosives factory near Belgrade, which have killed more than a dozen people and injured nearly 1,800. Two more bodies were recovered from the rubble this morning, as rescue operations continue and authorities warn of the risk of further detonations. A state of emergency remains in place, with thousands evacuated from the residential area surrounding the factory. Some residents have returned to assess the damage, but have been warned that it is still unsafe to go back. The cause of the blasts remains",
-     "url": "https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13",
-     "source": "France 24",
-     "published": "2026-12-13T13:43:09.000Z"
-    },
-    {
-     "title": "Serbia holds national mourning for victims of factory blasts",
-     "summary": "Serbia began three days of national mourning on Sunday for the victims of massive blasts at an explosives factory near Belgrade that killed 11 people and injured nearly 1,800.",
-     "url": "https://www.rfi.fr/en/international/20261213-serbia-holds-national-mourning-for-victims-of-factory-blasts",
-     "source": "RFI",
-     "published": "2026-12-13T06:48:52.000Z"
-    },
-    {
-     "title": "Serbia: Smoke still rises over Barič a day after blasts kill 13 and injure 1,800",
-     "summary": "Smoke continued to rise from the remains of the Prva Iskra explosives factory in Barič on Sunday 13 December 2026, a day after devastating explosions killed 13 people and injured nearly 1,800.",
-     "url": "https://www.euronews.com/video/2026/12/13/serbia-smoke-still-rises-over-baric-a-day-after-blasts-kill-13-and-injure-1800",
-     "source": "Euronews",
-     "published": "2026-12-13T14:48:14.000Z"
-    },
-    {
-     "title": "Serbia: Volunteer vets care for dogs rescued after deadly factory blasts",
-     "summary": "Volunteer veterinarians and veterinary students were caring for dogs rescued from the disaster-stricken town of Barič on Sunday 13 December 2026, a day after explosions at the Prva Iskra explosives factory killed 13 people and injured more than 1,700.",
-     "url": "https://www.euronews.com/video/2026/12/13/serbia-volunteer-vets-care-for-dogs-rescued-after-deadly-factory-blasts",
-     "source": "Euronews",
-     "published": "2026-12-13T14:54:32.000Z"
-    },
-    {
-     "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
-     "summary": "Rescue operation continues as death toll rises to 13 and public is urged not to speculate about causes of explosion Death toll from factory blast rises to 13 – latest updates Serbia has begun three days of national mourning after a blast at an explosives factory near Belgrade killed 13 people and injured almost 1,800 others. The ruins of the Prva Iskra defence industry plant were still smouldering on Sunday, after a powerful explosion levelled the factory and the centre of the small town of Barič , with the blast registering as a 2.8-magnitude earthquake. Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
-     "source": "Guardian",
-     "published": "2026-12-13T17:15:15.000Z"
-    },
-    {
-     "title": "Three days of mourning begin after deadly blast at Serbia explosives factory",
-     "summary": "Three days of mourning have begun in Serbia after a deadly blast at a defence facility near the capital Belgrade.",
-     "url": "https://news.sky.com/story/three-days-of-mourning-begin-after-deadly-blast-at-serbia-explosives-factory-13623247",
-     "source": "Sky News",
-     "published": "2026-12-13T04:06:00.000Z"
-    },
-    {
-     "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened",
-     "summary": "Three days of mourning declared after fatal blast at explosives factory near Belgrade injured more than 1,700 Some 240 people remain hospitalised, said Zlatibor Lončar, Serbia’s outgoing health minister. Amid streets and yards filled with debris, buildings and homes stand with windows blown out and roof tiles torn off, resembling an area hit by an earthquake or conflict. Continue reading...",
-     "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
-     "source": "Guardian",
-     "published": "2026-12-13T15:59:39.000Z"
-    },
-    {
-     "title": "Serbia explosives factory blast: Rescuers find more bodies, raising death toll to 13",
-     "summary": "Authorities declared three days of mourning following the massive explosions at the Prva Iskra plant in the town of Baric, some 29 kilometres (18 miles) from the capital, Belgrade",
-     "url": "https://www.thehindu.com/news/international/serbia-explosives-factory-blast-death-toll-rises/article71810491.ece",
-     "source": "The Hindu",
-     "published": "2026-12-13T11:00:41.000Z"
-    },
-    {
-     "title": "Serbia: Smoke still rises over Barič a day after blasts kill 13 and injure 1,800",
-     "summary": "Smoke continued to rise from the remains of the Prva Iskra explosives factory in Barič on Sunday 13 December 2026, a day after devastating explosions killed 13 people and injured nearly 1,800.",
-     "url": "http://www.africanews.com/2026/12/13/serbia-smoke-still-rises-over-baric-a-day-after-blasts-kill-13-and-injure-1800/",
-     "source": "Africanews",
-     "published": "2026-12-13T14:48:22.000Z"
-    },
-    {
-     "title": "Serbia: Volunteer vets care for dogs rescued after deadly factory blasts",
-     "summary": "Volunteer veterinarians and veterinary students were caring for dogs rescued from the disaster-stricken town of Barič on Sunday 13 December 2026, a day after explosions at the Prva Iskra explosives factory killed 13 people and injured more than 1,700.",
-     "url": "http://www.africanews.com/2026/12/13/serbia-volunteer-vets-care-for-dogs-rescued-after-deadly-factory-blasts/",
-     "source": "Africanews",
-     "published": "2026-12-13T14:54:39.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 6,
-   "score": 83.25,
-   "tier": "significant",
-   "sources": [
-    "France 24",
-    "RFI",
-    "New York Times",
-    "The Hindu"
-   ],
-   "countries": [
-    "France",
-    "US",
-    "India"
-   ],
-   "count": 4,
-   "recent12": 4,
-   "newestHoursAgo": 3.5,
-   "keywords": [
-    "cardinal",
-    "leo",
-    "pope",
-    "xiv",
-    "archbisho",
-    "announc"
-   ],
-   "entities": [
-    "pope leo xiv",
-    "sunday",
-    "pope leo",
-    "new york"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
-     "summary": "Archbishop Ronald A. Hicks will be among the first seven cardinals appointed by Leo, the pontiff announced on Sunday.",
-     "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
-     "source": "New York Times",
-     "published": "2026-12-13T16:03:36.000Z"
-    },
-    {
-     "title": "Pope Leo announces his first new cardinals, including Paris archbishop",
-     "summary": "Pope Leo XIV on Sunday announced the first cardinal picks of his papacy, naming seven clerics, including Archbishop of Paris Laurent Ulrich and New York's Archbishop Ronald Hicks, to join ⁠the powerful group of churchmen that will one day choose ​his successor.",
-     "url": "https://www.france24.com/en/europe/20261213-pope-leo-announces-his-first-new-cardinals-including-paris-archbishop",
-     "source": "France 24",
-     "published": "2026-12-13T13:11:05.000Z"
-    },
-    {
-     "title": "Pope Leo XIV names his first 7 cardinals, including the archbishop of Paris",
-     "summary": "Pope Leo XIV on Sunday announced his first new cardinals, saying he would add seven new 'princes' of the church to the group of churchmen who will eventually elect his successor.",
-     "url": "https://www.rfi.fr/en/international/20261213-pope-leo-xiv-names-his-first-7-cardinals-including-the-archbishop-of-paris",
-     "source": "RFI",
-     "published": "2026-12-13T15:18:46.000Z"
-    },
-    {
-     "title": "Pope Leo XIV announces his first new cardinals, adding 7 new 'princes' of the church",
-     "summary": "Pope Leo, who was elected in a conclave on May 8, 2025, had surprised many Vatican watchers by letting more than a year pass before naming new cardinals. In that period, several cardinals have turned 80 and become ineligible to vote in a future conclave.",
-     "url": "https://www.thehindu.com/news/international/pope-leo-xiv-announces-his-first-new-cardinals-adding-7-new-princes-of-the-church/article71810970.ece",
-     "source": "The Hindu",
-     "published": "2026-12-13T14:35:23.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 7,
-   "score": 68.3,
-   "tier": "significant",
-   "sources": [
-    "Sky News",
     "Euronews",
     "Africanews",
-    "The Hindu"
+    "France 24",
+    "Japan Times",
+    "New York Times",
+    "NPR",
+    "PBS NewsHour"
    ],
    "countries": [
     "UK",
     "EU",
     "Africa",
-    "India"
+    "France",
+    "Japan",
+    "US"
    ],
-   "count": 4,
-   "recent12": 2,
-   "newestHoursAgo": 5.8,
+   "count": 12,
+   "recent12": 6,
+   "newestHoursAgo": 5.5,
    "keywords": [
-    "chinese",
-    "subway",
-    "chef",
-    "nationwid",
-    "immigrant",
-    "york"
+    "earthquak",
+    "china",
+    "gansu",
+    "northwest",
+    "province",
+    "kill"
    ],
    "entities": [
-    "chinese",
-    "liang jiecai",
-    "new york",
-    "killing",
-    "across",
-    "united states",
-    "saturday",
+    "china",
+    "gansu",
+    "monday",
+    "gansu province",
+    "dozens",
+    "cctv",
+    "buildings",
     "december"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Family of Chinese chef killed in subway attack arrive in US, Trump confirms",
-     "summary": "The family of a Chinese immigrant who died after being attacked by teenagers on a New York City subway have arrived in the US.",
-     "url": "https://news.sky.com/story/family-of-chinese-chef-killed-in-subway-attack-arrive-in-us-trump-confirms-13623244",
-     "source": "Sky News",
-     "published": "2026-12-13T00:59:00.000Z"
+     "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+     "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+     "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-14T15:03:43.000Z"
     },
     {
-     "title": "US: Killing of Chinese chef sparks nationwide protests",
-     "summary": "Across the United States, thousands of people took part in marches and vigils on Saturday 12 December 2026 to honour Liang Jiecai, a 42-year-old Chinese immigrant who died following an assault in the New York subway.",
-     "url": "https://www.euronews.com/video/2026/12/13/us-killing-of-chinese-chef-sparks-nationwide-protests",
+     "title": "Scores killed as earthquake strikes mountainous Chinese region",
+     "summary": "Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.",
+     "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-14T09:19:52.000Z"
+    },
+    {
+     "title": "Earthquake in Northwest China Kills at Least 62",
+     "summary": "Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, damaging thousands of homes.",
+     "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+     "source": "New York Times",
+     "published": "2026-12-14T13:28:09.000Z"
+    },
+    {
+     "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+     "summary": "State media are reporting that a strong earthquake has struck a rural area of northwestern China, killing at least 62 people and injuring more than 120.",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+     "source": "NPR",
+     "published": "2026-12-14T06:46:24.000Z"
+    },
+    {
+     "title": "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures",
+     "summary": "Rescuers searched for 41 people who are believed to be under debris, according to state broadcaster CCTV, as snow blanketed the area.",
+     "url": "https://www.pbs.org/newshour/world/strong-earthquake-in-northwest-china-kills-at-least-62-as-rescuers-search-in-freezing-temperatures",
+     "source": "PBS NewsHour",
+     "published": "2026-12-14T12:40:15.000Z"
+    },
+    {
+     "title": "Earthquake in northwestern China kills scores",
+     "summary": "An earthquake in China’s northwestern Gansu province on Monday killed at least 61 people. Chinese President Xi Jinping urged an “all-out” effort to rescue any victims trapped under the rubble and minimise casualties, the state news agency Xinhua reported.",
+     "url": "https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores",
+     "source": "France 24",
+     "published": "2026-12-14T16:15:30.000Z"
+    },
+    {
+     "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+     "summary": "Dozens trapped under rubble after 5.4-magnitude quake in Gansu province A strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at least 62 people and trapping dozens more under rubble in freezing temperatures. Footage from the state broadcaster CCTV showed rescue workers searching through collapsed buildings in snowy weather in mountainous rural areas of Gansu province. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+     "source": "Guardian",
+     "published": "2026-12-14T12:09:25.000Z"
+    },
+    {
+     "title": "China earthquake kills at least 62 as hundreds of rescuers search rubble in freezing conditions",
+     "summary": "At least 62 people have been killed and 121 injured after a 5.8-magnitude earthquake struck northwestern China's Gansu province. More than 900 rescuers have been deployed to search collapsed buildings for survivors, working through heavy snow and freezing temperatures.",
+     "url": "https://www.euronews.com/2026/12/14/china-earthquake-kills-at-least-62-as-hundreds-of-rescuers-search-rubble-in-freezing-condi",
      "source": "Euronews",
-     "published": "2026-12-13T13:49:35.000Z"
+     "published": "2026-12-14T15:30:22.000Z"
     },
     {
-     "title": "Nationwide rallies honor Chinese immigrant killed by youths in brutal NYC subway attack",
-     "summary": "More than 100 events are planned in communities from Anchorage, Alaska, to Brooklyn, New York, where Liang Jiecai was beaten the day before Thanksgiving",
-     "url": "https://www.thehindu.com/news/international/nationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack/article71809005.ece",
-     "source": "The Hindu",
-     "published": "2026-12-12T21:55:15.000Z"
+     "title": "China: Buildings shake violently as deadly earthquake strikes Gansu Province",
+     "summary": "At least 39 people have been killed in a magnitude 5.8 earthquake in northwestern province of Gansu early on Monday 14 December 2026. Hundreds of rescuers are searching for survivors beneath collapsed buildings in freezing winter conditions.",
+     "url": "https://www.euronews.com/video/2026/12/14/china-buildings-shake-violently-as-deadly-earthquake-strikes-gansu-province",
+     "source": "Euronews",
+     "published": "2026-12-14T08:05:48.000Z"
     },
     {
-     "title": "US: Killing of Chinese chef sparks nationwide protests",
-     "summary": "Across the United States, thousands of people took part in marches and vigils on Saturday 12 December 2026 to honour Liang Jiecai, a 42-year-old Chinese immigrant who died following an assault in the New York subway.",
-     "url": "http://www.africanews.com/2026/12/13/us-killing-of-chinese-chef-sparks-nationwide-protests/",
+     "title": "Powerful 5.8 magnitude earthquake kills at least 62 people in China's northwestern Gansu province",
+     "summary": "The United States Geological Survey put the magnitude of the quake, which also shook the Ningxia region, at 5.4 and the depth at 10 kilometres. China's Xinhua state news agency reported the magnitude as measuring 5.8.",
+     "url": "https://www.euronews.com/2026/12/14/powerful-58-magnitude-earthquake-kills-at-least-39-people-in-chinas-northwestern-gansu-pro",
+     "source": "Euronews",
+     "published": "2026-12-14T04:03:18.000Z"
+    },
+    {
+     "title": "China: Buildings shake violently as deadly earthquake strikes Gansu Province",
+     "summary": "At least 39 people have been killed in a magnitude 5.8 earthquake in northwestern province of Gansu early on Monday 14 December 2026. Hundreds of rescuers are searching for survivors beneath collapsed buildings in freezing winter conditions.",
+     "url": "http://www.africanews.com/2026/12/14/china-buildings-shake-violently-as-deadly-earthquake-strikes-gansu-province/",
      "source": "Africanews",
-     "published": "2026-12-13T13:49:43.000Z"
+     "published": "2026-12-14T09:04:13.000Z"
+    },
+    {
+     "title": "China’s deadliest earthquake of 2026 kills dozens in Gansu province",
+     "summary": "At least 39 people were killed after the 5.8 magnitude quake struck the northwest province Monday morning.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/earthquake-in-northwest-china/",
+     "source": "Japan Times",
+     "published": "2026-12-14T05:22:00.000Z"
     }
    ]
   },
   {
-   "rank": 8,
-   "score": 62.44,
-   "tier": "significant",
+   "rank": 3,
+   "score": 211.34,
+   "tier": "major",
    "sources": [
-    "DW",
-    "France 24",
-    "The Hindu"
+    "BBC",
+    "Guardian",
+    "Euronews",
+    "The Hindu",
+    "NPR",
+    "PBS NewsHour",
+    "Africanews",
+    "New York Times"
    ],
    "countries": [
-    "Germany",
-    "France",
-    "India"
+    "UK",
+    "EU",
+    "India",
+    "US",
+    "Africa"
    ],
-   "count": 3,
-   "recent12": 2,
-   "newestHoursAgo": 1.7,
+   "count": 12,
+   "recent12": 8,
+   "newestHoursAgo": 2.6,
    "keywords": [
-    "palestini",
+    "inquiry",
     "israel",
-    "vow",
-    "gaza",
-    "relation",
-    "morocco"
+    "governmen",
+    "october",
+    "eisenkot",
+    "failur"
    ],
    "entities": [
     "israel",
-    "palestinians",
+    "october",
+    "benjamin netanyahu",
+    "gadi eisenkot",
+    "eisenkot",
+    "israeli",
     "gaza",
-    "hamas",
-    "new israel",
-    "palestinian"
+    "hamas-led"
    ],
    "soft": false,
    "items": [
     {
-     "title": "In Gaza, Morocco balances ties with Israel and aid for Palestinians",
-     "summary": "Morocco plans to send troops to join the international stabilization force in Gaza. While Rabat has emphasized training and aid for the Palestinians, Israel expects the force to disarm Hamas. How does that fit together?",
-     "url": "https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-12-12T20:46:00.000Z"
+     "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+     "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+     "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-14T16:03:02.000Z"
     },
     {
-     "title": "New Israel FM vows to restore diplomatic relations and address Palestinian suffering",
-     "summary": "Israel's new Foreign Minister Yair Lapid pledged Sunday to address his country's “catastrophic” handling of diplomacy, with the goal of restoring Israel's image abroad. The new top diplomat also denounced attacks against Palestinians in the occupied West Bank and called current living conditions in Gaza \"a tragedy\".",
-     "url": "https://www.france24.com/en/middle-east/20261213-new-israel-fm-vows-to-address-palestinian-suffering-and-restore-diplomatic-relations",
-     "source": "France 24",
-     "published": "2026-12-13T12:47:26.000Z"
+     "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+     "summary": "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures.",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+     "source": "NPR",
+     "published": "2026-12-14T12:42:40.000Z"
     },
     {
-     "title": "New Israel FM vows to end ‘settler terrorism’, says Palestinian state unlikely in coming years",
-     "summary": "He added that Israel would continue fighting Hamas, Hezbollah and Iran but should ultimately seek peaceful relations with its neighbours, including Lebanon, Syria and the Palestinians",
-     "url": "https://www.thehindu.com/news/international/new-israel-fm-vows-to-address-palestinian-suffering-pm-eisenkot-launches-probe-on-october-7-attacks/article71810850.ece",
+     "title": "Israel's new government approves official inquiry into security failures around the Oct. 7 attacks",
+     "summary": "New Prime Minister Gadi Eisenkot campaigned on a vow to hold officials accountable for the attack, in which around 1,200 people were killed and 251 taken hostage.",
+     "url": "https://www.pbs.org/newshour/world/israels-new-government-approves-official-inquiry-into-security-failures-around-the-oct-7-attacks",
+     "source": "PBS NewsHour",
+     "published": "2026-12-14T13:07:37.000Z"
+    },
+    {
+     "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
+     "summary": "Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.",
+     "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+     "source": "New York Times",
+     "published": "2026-12-14T19:07:40.000Z"
+    },
+    {
+     "title": "Israel’s new government approves inquiry into 7 October 2023 attacks",
+     "summary": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny Israel’s new government has approved a state commission of inquiry into the Hamas-led attacks of 7 October 2023, meeting a longstanding demand of survivors and the bereaved that Benjamin Netanyahu fiercely resisted. Launching an independent inquiry into the deadliest day in Israel’s history was a key campaign promise of the prime minister, Gadi Eisenkot, and many of his allies. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
+     "source": "Guardian",
+     "published": "2026-12-14T14:07:45.000Z"
+    },
+    {
+     "title": "Israel's government backs state inquiry into 7 October 2023 security failures",
+     "summary": "The move reverses the position of Benjamin Netanyahu, who had refused to set up such an investigation while he was prime minister.",
+     "url": "https://www.euronews.com/2026/12/14/israels-government-backs-state-inquiry-into-october-7-security-failures",
+     "source": "Euronews",
+     "published": "2026-12-14T10:56:58.000Z"
+    },
+    {
+     "title": "Eisenkot announces Israeli inquiry into October 7 security failures",
+     "summary": "Despite public demand, then Prime Minister Benjamin Netanyahu resisted such an inquiry into the attack, in which Hamas-led militants killed more than 1,200 people, mainly civilians, and took 251 hostages.",
+     "url": "https://www.thehindu.com/news/international/eisenkot-announces-israeli-inquiry-into-october-7-security-failures/article71811643.ece",
      "source": "The Hindu",
-     "published": "2026-12-13T17:54:01.000Z"
+     "published": "2026-12-13T17:14:44.000Z"
+    },
+    {
+     "title": "Israel’s new government launches inquiry into October 7 security lapses",
+     "summary": "The investigation into the security failures that preceded the October 7, 2023 attack by the Palestinian militant ​group Hamas on Israel, in which around 1,200 people were killed and 251 taken hostage to Gaza, could take years",
+     "url": "https://www.thehindu.com/news/international/israel-cabinet-unanimously-approves-state-inquiry-into-october-7-failures/article71813632.ece",
+     "source": "The Hindu",
+     "published": "2026-12-14T13:56:15.000Z"
+    },
+    {
+     "title": "At least seven Palestinians, including one child, killed in Israeli attacks across Gaza, civil defence says",
+     "summary": "The Gaza-based agency says it has recorded at least 24 deaths since Friday in various Israeli attacks across the enclave. The attacks have continued despite an ongoing ceasefire, brokered by the US, and Israel’s newly appointed government led by Gadi Eisenkot.",
+     "url": "https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi",
+     "source": "Euronews",
+     "published": "2026-12-14T05:19:15.000Z"
+    },
+    {
+     "title": "Israel to return ambassador to Spain as Eisenkot government seeks to mend ties",
+     "summary": "The new government of Gadi Eisenkot announces the return of the Israeli ambassador to Madrid and the reopening of its embassy in Dublin after years of tensions over the war in Gaza.",
+     "url": "https://www.euronews.com/2026/12/13/israel-to-return-ambassador-to-spain-as-eisenkot-government-seeks-to-mend-ties",
+     "source": "Euronews",
+     "published": "2026-12-13T19:54:07.000Z"
+    },
+    {
+     "title": "Who are the ministers in Gadi Eisenkot’s new Israel government?",
+     "summary": "Eisenkot, who ousted longest-serving PM Benjamin Netanyahu, leads the 38th Israeli government. Liran Avisar Ben Horin is slated to become Israel’s first female finance minister",
+     "url": "https://www.thehindu.com/news/international/gadi-eisenkotisraelprime-minister-whoare-ministers-in-new-government/article71803014.ece",
+     "source": "The Hindu",
+     "published": "2026-12-14T04:09:40.000Z"
+    },
+    {
+     "title": "New Israeli government takes first step toward October 7 inquiry",
+     "summary": "Israeli Prime Minister Gadi Eisenkot convened his new Cabinet on Sunday in Jerusalem. During the meeting, Eisenkot said the Cabinet would decide to establish a state commission of inquiry.",
+     "url": "http://www.africanews.com/2026/12/14/new-israeli-government-takes-first-step-toward-october-7-inquiry/",
+     "source": "Africanews",
+     "published": "2026-12-14T12:15:08.000Z"
     }
    ]
   },
   {
-   "rank": 9,
-   "score": 62.31,
-   "tier": "significant",
+   "rank": 4,
+   "score": 196.99,
+   "tier": "major",
    "sources": [
+    "NPR",
+    "Euronews",
     "France 24",
-    "RFI",
+    "PBS NewsHour",
+    "DW",
+    "New York Times",
+    "Guardian"
+   ],
+   "countries": [
+    "US",
+    "EU",
+    "France",
+    "Germany",
+    "UK"
+   ],
+   "count": 7,
+   "recent12": 7,
+   "newestHoursAgo": 0.2,
+   "keywords": [
+    "raoni",
+    "indigenou",
+    "di",
+    "brazil",
+    "metuktire",
+    "amazon"
+   ],
+   "entities": [
+    "brazil",
+    "indigenous",
+    "raoni metuktire",
+    "amazon",
+    "kayapó"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+     "summary": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy.",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+     "source": "NPR",
+     "published": "2026-12-14T19:04:49.000Z"
+    },
+    {
+     "title": "Amazonian leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94",
+     "summary": "The chief spent his final days among his people in the region of Peixoto de Azevedo, in Brazil's Mato Grosso state, 1,500 kilometers (930 miles) north of the capital, Brasilia.",
+     "url": "https://www.pbs.org/newshour/world/amazonian-leader-raoni-metuktire-a-fierce-defender-of-indigenous-lands-dies-at-94",
+     "source": "PBS NewsHour",
+     "published": "2026-12-14T20:42:08.000Z"
+    },
+    {
+     "title": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
+     "summary": "The Amazonian leader resisted deforestation and encroachment on indigenous lands, violently at times. Environmentalists, filmmakers and pop stars like Sting were drawn to his cause. He was thought to be 94 years old.",
+     "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "published": "2026-12-14T21:34:00.000Z"
+    },
+    {
+     "title": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
+     "summary": "Born before his Kayapó people had regular contact with Western society, he helped lead the global fight for the protection of Indigenous lands and cultures. He was 94.",
+     "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
+     "source": "New York Times",
+     "published": "2026-12-14T21:13:13.000Z"
+    },
+    {
+     "title": "🔴Brazilian Indigenous leader Raoni, Amazon rainforest defender, dies at 94",
+     "summary": "",
+     "url": "https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94",
+     "source": "France 24",
+     "published": "2026-12-14T18:28:26.000Z"
+    },
+    {
+     "title": "Brazil declares three days of national mourning for Amazon activist chief Raoni",
+     "summary": "Raoni spent decades battling against illegal miners and loggers threatening the Amazon. Brazil's president said his voice had \"transcended Brazil’s borders and resonated with the entire world.\"",
+     "url": "https://www.euronews.com/2026/12/14/brazil-declares-three-days-of-national-mourning-for-amazon-activist-chief-raoni",
+     "source": "Euronews",
+     "published": "2026-12-14T21:36:11.000Z"
+    },
+    {
+     "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+     "summary": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction and protect Indigenous lands, has died. With his trademark lip plate and bright yellow feather headdress, Metuktire was a member of the Mebêngôkre Indigenous people, known to outsiders as the Kayapó. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+     "source": "Guardian",
+     "published": "2026-12-14T20:12:46.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "score": 122.84,
+   "tier": "major",
+   "sources": [
+    "BBC",
+    "France 24",
+    "PBS NewsHour",
+    "Euronews",
     "The Hindu"
    ],
    "countries": [
+    "UK",
     "France",
+    "US",
+    "EU",
     "India"
    ],
    "count": 5,
    "recent12": 5,
    "newestHoursAgo": 2.4,
    "keywords": [
-    "green",
-    "melenchon",
-    "french",
-    "far-left",
-    "member",
-    "president"
+    "ceasefir",
+    "holiday",
+    "confirm",
+    "ukraine",
+    "russia",
+    "christma"
    ],
    "entities": [
-    "jean-luc mélenchon",
-    "sunday",
-    "french",
-    "marine tondelier",
-    "french president emmanuel macron",
-    "france",
-    "caribbean",
-    "saint martin"
+    "ukraine",
+    "russia",
+    "christmas",
+    "new year",
+    "monday",
+    "kyiv",
+    "russian",
+    "friday"
    ],
    "soft": false,
    "items": [
     {
-     "title": "How important is the overseas electorate for French race?",
-     "summary": "French President Emmanuel Macron is continuing his three-day tour of France’s overseas Caribbean territories, which political opponents have dubbed an “apology tour”. He is heading to Saint Martin this Sunday, after visiting Martinique on Friday, where he acknowledged that he had failed to address the region’s problems during his two terms in office. France’s overseas territories are now emerging as a key issue in the run-up to the 2027 presidential election, with far-left candidate Jean-Luc Mélenchon also visiting the French Caribbean this weekend, while far-right leader Marine Le Pen is tour",
-     "url": "https://www.france24.com/en/how-important-is-the-overseas-electorate-for-french-race",
-     "source": "France 24",
-     "published": "2026-12-13T13:45:08.000Z"
+     "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+     "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
+     "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-14T16:23:19.000Z"
     },
     {
-     "title": "Mélenchon and Le Pen focus on overseas territories ahead of 2027",
-     "summary": "French President Emmanuel Macron is continuing his three-day tour of France’s overseas Caribbean territories, which political opponents have dubbed an “apology tour”. He is heading to Saint Martin this Sunday, after visiting Martinique on Friday, where he acknowledged that he had failed to address the region’s problems during his two terms in office. France’s overseas territories are now emerging as a key issue in the run-up to the 2027 presidential election, with far-left candidate Jean-Luc Mélenchon also visiting the French Caribbean this weekend, while far-right leader Marine Le Pen is tour",
-     "url": "https://www.france24.com/en/video/20261213-m%C3%A9lenchon-and-le-pen-focus-on-overseas-territories-ahead-of-2027",
-     "source": "France 24",
-     "published": "2026-12-13T10:02:46.000Z"
+     "title": "Russia announces 3 holiday ceasefires in Ukraine, urges Kyiv to reciprocate",
+     "summary": "Russia's military will pause hostilities with Ukraine during three 48-hour ceasefires covering the Christmas and New Year's holidays, Russia's Defense Ministry announced on Monday.",
+     "url": "https://www.pbs.org/newshour/world/russia-announces-3-holiday-ceasefires-in-ukraine-urges-kyiv-to-reciprocate",
+     "source": "PBS NewsHour",
+     "published": "2026-12-14T19:24:59.000Z"
     },
     {
-     "title": "French Green Party members approve alliance with far-left Mélenchon",
-     "summary": "France's Green Party members voted to back far-left politician Jean-Luc Mélenchon’s candidacy in the 2027 presidential election, the Greens announced Sunday. The result means Greens leader Marine Tondelier withdraws from the 2027 French presidential race.",
-     "url": "https://www.france24.com/en/france/20261213-french-green-party-members-approve-alliance-with-far-left-m%C3%A9lenchon",
+     "title": "Russia confirms three holiday ceasefires in Ukraine",
+     "summary": "Russia's armed forces on Monday pledged to observe ceasefires in Ukraine over Christmas and New Year holidays as the United Nations released figures showing the numbers of civilians killed and injured on Ukraine controlled territory had surged by 76 percent compared to the same period last year.",
+     "url": "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine",
      "source": "France 24",
-     "published": "2026-12-13T10:44:32.000Z"
+     "published": "2026-12-14T15:12:51.000Z"
     },
     {
-     "title": "French Green Party members approve alliance with far-left Mélenchon",
-     "summary": "France's Green Party members voted to back far-left politician Jean-Luc Mélenchon’s candidacy in the 2027 presidential election, the Greens announced Sunday. The result means Greens leader Marine Tondelier withdraws from the 2027 French presidential race.",
-     "url": "https://www.rfi.fr/en/france/20261213-french-green-party-members-approve-alliance-with-far-left-m%C3%A9lenchon",
+     "title": "Russian defence ministry confirms holiday ceasefires",
+     "summary": "US President Donald Trump announced on Friday that he had held a call with Putin and that the Russian leader had agreed to a \"holiday ceasefire.\" Kyiv signalled its support for the proposal.",
+     "url": "https://www.euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires",
+     "source": "Euronews",
+     "published": "2026-12-14T18:11:30.000Z"
+    },
+    {
+     "title": "U.S. President Trump says Vladimir Putin agreed to Ukraine holiday ceasefires, prisoner swap",
+     "summary": "The ceasefire announcement came as Ukrainian President Volodymyr Zelensky condemned insane Russian strikes on two buses in the southern city of Zaporizhzhia on Friday that killed at least 25 people",
+     "url": "https://www.thehindu.com/news/international/us-president-trump-says-vladimir-putin-agreed-to-ukraine-holiday-ceasefires-prisoner-swap/article71815252.ece",
+     "source": "The Hindu",
+     "published": "2026-12-14T16:42:23.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "score": 69.8,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "PBS NewsHour",
+    "The Hindu",
+    "NPR"
+   ],
+   "countries": [
+    "UK",
+    "US",
+    "India"
+   ],
+   "count": 4,
+   "recent12": 1,
+   "newestHoursAgo": 9.7,
+   "keywords": [
+    "florida",
+    "host",
+    "israeli",
+    "talk",
+    "upcom",
+    "trump"
+   ],
+   "entities": [
+    "trump",
+    "florida",
+    "israeli",
+    "eisenkot",
+    "christmas",
+    "mar-a-lago",
+    "palm beach"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Trump to host new Israeli PM in Florida next week",
+     "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
+     "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-14T05:17:58.000Z"
+    },
+    {
+     "title": "AP sources: Trump will host new Israeli PM Eisenkot for upcoming talks in Florida",
+     "summary": "Trump will take a break from his Christmas holiday to host Eisenkot during the week of Dec. 21 at his Mar-a-Lago resort in Palm Beach, Florida.",
+     "url": "https://www.pbs.org/newshour/world/ap-sources-trump-will-host-new-israeli-pm-eisenkot-for-upcoming-talks-in-florida",
+     "source": "PBS NewsHour",
+     "published": "2026-12-13T21:04:29.000Z"
+    },
+    {
+     "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+     "summary": "World leaders are expected to talk about key issues, including artificial intelligence, at the summit. And, today's hearing comes after Trump attempted to fire Cook over mortgage fraud allegations.",
+     "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+     "source": "NPR",
+     "published": "2026-12-14T12:02:02.000Z"
+    },
+    {
+     "title": "Trump will host new Israeli PM Eisenkot for upcoming talks in Florida",
+     "summary": "Donald Trump will take a break from his Christmas holiday to host Gadi Eisenkot for talks at his Mar-a-Lago resort in Palm Beach, Florida",
+     "url": "https://www.thehindu.com/news/international/trump-will-host-new-israeli-pm-eisenkot-for-upcoming-talks-in-florida/article71811827.ece",
+     "source": "The Hindu",
+     "published": "2026-12-13T20:17:49.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "score": 67.41,
+   "tier": "significant",
+   "sources": [
+    "France 24",
+    "New York Times",
+    "Guardian"
+   ],
+   "countries": [
+    "France",
+    "US",
+    "UK"
+   ],
+   "count": 3,
+   "recent12": 3,
+   "newestHoursAgo": 0.1,
+   "keywords": [
+    "meet",
+    "jinp",
+    "g20",
+    "address",
+    "division",
+    "imbalance"
+   ],
+   "entities": [
+    "jinping",
+    "china",
+    "miami",
+    "chinese"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit",
+     "summary": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.",
+     "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
+     "source": "New York Times",
+     "published": "2026-12-14T21:42:14.000Z"
+    },
+    {
+     "title": "Xi arrives in Miami for G20 meeting, discusses trade imbalance with top EU officials",
+     "summary": "President Xi Jinping arrived in Florida on Sunday, Chinese state broadcaster CCTV said, ahead of the G20 leaders' summit and his meeting with his US counterpart Donald Trump. Trade imbalance ​between China and the ​EU is an issue arising in the course of ​development, President ‌Xi ⁠Jinping told European Council President ‌Antonio Costa and European Commission ⁠President Ursula von der Leyen in Miami.",
+     "url": "https://www.france24.com/en/video/20261214-xi-arrives-in-miami-for-g20-meeting-discusses-trade-imbalance-with-top-eu-officials",
+     "source": "France 24",
+     "published": "2026-12-14T14:48:55.000Z"
+    },
+    {
+     "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
+     "summary": "PM hopes to finalise deal on set of international safeguards when UK hosts G20 meeting next year G20 summit – live updates Andy Burnham has begun a charm offensive at the G20 to try to convince world leaders to sign up to global AI safety standards, admitting it will be a “challenge” to get the US and China to reach agreement. He will meet the Chinese president, Xi Jinping, for talks later on Monday, having earlier said it was “crucial” that Beijing was onboard with any international accord. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+     "source": "Guardian",
+     "published": "2026-12-14T19:52:58.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "score": 62.5,
+   "tier": "soft",
+   "sources": [
+    "BBC",
+    "New York Times",
+    "PBS NewsHour",
+    "France 24",
+    "Euronews",
+    "Africanews",
+    "Guardian"
+   ],
+   "countries": [
+    "UK",
+    "US",
+    "France",
+    "EU",
+    "Africa"
+   ],
+   "count": 7,
+   "recent12": 5,
+   "newestHoursAgo": 1.9,
+   "keywords": [
+    "serbia",
+    "baric",
+    "resident",
+    "factory",
+    "explosion",
+    "hom"
+   ],
+   "entities": [
+    "serbia",
+    "belgrade",
+    "barič",
+    "residents",
+    "scenes",
+    "barič residents",
+    "monday",
+    "december"
+   ],
+   "soft": true,
+   "items": [
+    {
+     "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+     "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-13T20:59:41.000Z"
+    },
+    {
+     "title": "Death Toll Rises to 13 in Serbia Explosions",
+     "summary": "Here’s what to know about the series of blasts at an explosives factory that shook a suburb of Belgrade, Serbia’s capital.",
+     "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
+     "source": "New York Times",
+     "published": "2026-12-14T08:35:51.000Z"
+    },
+    {
+     "title": "Residents venture into homes near Serbia factory blast site",
+     "summary": "Residents faced the devastation of their small town ravaged by a series of blasts on weekend at an explosives factory outside Serbia's capital Belgrade.",
+     "url": "https://www.pbs.org/newshour/world/residents-venture-into-homes-near-serbia-factory-blast-site",
+     "source": "PBS NewsHour",
+     "published": "2026-12-14T19:50:17.000Z"
+    },
+    {
+     "title": "Serbia: Barić residents return to homes devastated by factory explosions",
+     "summary": "Locals are beginning to return home to Barić, in the suburbs of Belgrade, after a series of deadly blasts at a nearby explosives factory killed at least 14 people, injured more than 1,700 and displaced thousands. The blasts devastated the surrounding area, damaging homes, shattering windows and forcing thousands of people to flee. FRANCE 24’s team on the ground reports.",
+     "url": "https://www.france24.com/en/video/20261214-serbia-bari%C4%87-residents-return-to-homes-devastated-by-factory-explosions",
+     "source": "France 24",
+     "published": "2026-12-14T15:01:51.000Z"
+    },
+    {
+     "title": "Serbia: Scenes of devastation as residents return to blast-hit Barič",
+     "summary": "Residents of Barič returned to their devastated homes on Monday 14 December 2026 to retrieve belongings and assess the damage caused by explosions at the nearby explosives factory, which killed 14 people and injured more than 1,700. In Belgrade, blood donors rallied to support the victims.",
+     "url": "https://www.euronews.com/video/2026/12/14/serbia-scenes-of-devastation-as-residents-return-to-blast-hit-baric",
+     "source": "Euronews",
+     "published": "2026-12-14T13:11:36.000Z"
+    },
+    {
+     "title": "Serbians return to devastated homes to collect belongings after deadly factory blasts",
+     "summary": "Police escort evacuees wearing protective gear as investigation continues into explosions that killed at least 14 people Residents have attempted to retrieve belongings from devastated homes as Serbian police sealed off a state-owned explosives factory amid an investigation into a series of blasts that killed at least 14 people and injured more than 1,700. The pre-dawn explosions on Saturday at the Prva Iskra-Namenska Proizvodnja complex in the Belgrade suburb of Barič tore roofs, windows and doors off hundreds of buildings, cutting off power and water and forcing nearly 6,000 people to evacua",
+     "url": "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return",
+     "source": "Guardian",
+     "published": "2026-12-14T18:18:03.000Z"
+    },
+    {
+     "title": "Serbia: Scenes of devastation as residents return to blast-hit Barič",
+     "summary": "Residents of Barič returned to their devastated homes on Monday 14 December 2026 to retrieve belongings and assess the damage caused by explosions at the nearby explosives factory, which killed 14 people and injured more than 1,700. In Belgrade, blood donors rallied to support the victims.",
+     "url": "http://www.africanews.com/2026/12/14/serbia-scenes-of-devastation-as-residents-return-to-blast-hit-baric/",
+     "source": "Africanews",
+     "published": "2026-12-14T13:11:42.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "score": 54.18,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "Euronews",
+    "France 24"
+   ],
+   "countries": [
+    "UK",
+    "EU",
+    "France"
+   ],
+   "count": 4,
+   "recent12": 1,
+   "newestHoursAgo": 6.9,
+   "keywords": [
+    "shoot",
+    "bondi",
+    "australia",
+    "remember",
+    "surf",
+    "lifesaver"
+   ],
+   "entities": [
+    "australia",
+    "bondi"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Bondi surf lifesavers reflect on first anniversary of shooting",
+     "summary": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.",
+     "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-14T01:45:17.000Z"
+    },
+    {
+     "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+     "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
+     "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-13T19:02:42.000Z"
+    },
+    {
+     "title": "Australia remembers Bondi shooting, vows to curb anti-Semitism",
+     "summary": "Australia paused Monday to remember victims of the worst attack on Jews in its history, as the interior minister said he was haunted by the government's failure to prevent the shooting. Fifteen people were killed – including a 10-year-old girl and elderly Holocaust survivors – and dozens were wounded when a father and son allegedly opened fire on the bustling community gathering.",
+     "url": "https://www.france24.com/en/video/20261214-australia-remembers-bondi-shooting-vows-to-curb-antisemitism",
+     "source": "France 24",
+     "published": "2026-12-14T14:50:45.000Z"
+    },
+    {
+     "title": "Crowds fall silent on Australia's Bondi Beach to remember mass shooting one year on",
+     "summary": "At dawn on Bondi Beach, hundreds of surf lifesavers, whose members are credited with rescuing dozens of people in the immediate aftermath of the shooting, gathered in a moment of unity.",
+     "url": "https://www.euronews.com/2026/12/14/crowds-fall-silent-on-australias-bondi-beach-to-remember-mass-shooting-one-year-on",
+     "source": "Euronews",
+     "published": "2026-12-14T08:35:35.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "score": 50.47,
+   "tier": "significant",
+   "sources": [
+    "France 24",
+    "The Hindu",
+    "RFI"
+   ],
+   "countries": [
+    "France",
+    "India"
+   ],
+   "count": 3,
+   "recent12": 2,
+   "newestHoursAgo": 5.1,
+   "keywords": [
+    "melenchon",
+    "hard-left",
+    "green",
+    "back",
+    "jean-luc",
+    "caledonia"
+   ],
+   "entities": [
+    "jean-luc mélenchon",
+    "mélenchon",
+    "french greens",
+    "france"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "French Greens back France Unbowed Mélenchon for president",
+     "summary": "France's Greens on Sunday threw their support behind hard-left presidential candidate Jean-Luc Mélenchon, boosting his chances of reaching the run-off in the 2027 election. Mélenchon and his party swiftly welcomed the announcement. \"This decision is a tremendous encouragement to the millions of people already committed to pursuing a different future for France,\" the hard-left politician said on X.",
+     "url": "https://www.france24.com/en/video/20261214-french-greens-back-france-unbowed-m%C3%A9lenchon-for-president",
+     "source": "France 24",
+     "published": "2026-12-14T16:37:59.000Z"
+    },
+    {
+     "title": "New Caledonia's independence movement backs Mélenchon for president",
+     "summary": "New Caledonia's main pro-independence movement has thrown its weight behind hard-left leader Jean-Luc Mélenchon ahead of France's 2027 presidential election, marking a break with its historic ties to the Socialist Party and opening a new chapter in its campaign for sovereignty.",
+     "url": "https://www.rfi.fr/en/france/20261214-new-caledonia-s-independence-movement-backs-m%C3%A9lenchon-for-president-2027",
      "source": "RFI",
-     "published": "2026-12-13T11:48:56.000Z"
+     "published": "2026-12-14T12:11:07.000Z"
     },
     {
      "title": "French Greens back hard-left Mélenchon for President",
@@ -758,528 +904,419 @@
    ]
   },
   {
-   "rank": 10,
-   "score": 62.25,
+   "rank": 11,
+   "score": 50.32,
    "tier": "significant",
    "sources": [
     "BBC",
-    "France 24",
+    "The Hindu",
     "New York Times"
    ],
    "countries": [
     "UK",
-    "France",
+    "India",
     "US"
    ],
-   "count": 3,
-   "recent12": 2,
-   "newestHoursAgo": 4.7,
+   "count": 4,
+   "recent12": 1,
+   "newestHoursAgo": 10.1,
    "keywords": [
-    "tiger",
-    "escap",
-    "search",
-    "elephant",
-    "dron",
-    "captur"
+    "microsoft",
+    "outage",
+    "indigo",
+    "flight",
+    "azure",
+    "servic"
    ],
    "entities": [
-    "india"
+    "india",
+    "microsoft",
+    "indigo",
+    "azure"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Escaped tiger recaptured alive in India after a week on loose",
-     "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
-     "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+     "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+     "summary": "IndiGo said its systems had been restored and operations were returning to normal.",
+     "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "published": "2026-12-13T02:25:54.000Z"
+     "published": "2026-12-14T07:54:07.000Z"
     },
     {
-     "title": "An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search",
-     "summary": "The animal, which also escaped from its zoo enclosure earlier this year, evaded a sprawling search operation that involved drones, elephants and dogs.",
-     "url": "https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html",
+     "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+     "summary": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.",
+     "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
      "source": "New York Times",
-     "published": "2026-12-13T14:56:07.000Z"
+     "published": "2026-12-14T11:40:20.000Z"
     },
     {
-     "title": "Indian officials capture elusive tiger after frustrating eight-day search",
-     "summary": "A 12-year-old male tiger that escaped from a rescue centre in southern India was captured on Sunday after an eight-day search that involved thermal drones, trained elephants and live animal bait, turning the elusive tiger into an internet sensation.",
-     "url": "https://www.france24.com/en/asia-pacific/20261213-indian-officials-capture-elusive-tiger-after-frustrating-eight-day-search",
-     "source": "France 24",
-     "published": "2026-12-13T10:55:14.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 11,
-   "score": 58.51,
-   "tier": "significant",
-   "sources": [
-    "France 24",
-    "Euronews",
-    "The Hindu"
-   ],
-   "countries": [
-    "France",
-    "EU",
-    "India"
-   ],
-   "count": 3,
-   "recent12": 3,
-   "newestHoursAgo": 2.3,
-   "keywords": [
-    "inquiry",
-    "october",
-    "failur",
-    "eisenkot",
-    "israeli",
-    "attack"
-   ],
-   "entities": [
-    "october",
-    "israel",
-    "prime minister benjamin netanyahu",
-    "israeli",
-    "eisenkot",
-    "hamas-led"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Israel to probe October 7 failures",
-     "summary": "Israeli Prime Minister Gadi Eisenkot says his new government will launch an inquiry into the security failures that led to the Hamas attacks of October 7. He plans to put the proposal to a vote at Monday’s cabinet meeting. His coalition partners had pledged to establish a state commission of inquiry within two weeks of Thursday’s swearing-in, following former Prime Minister Benjamin Netanyahu’s refusal to do so and his push for an alternative investigation criticised as politicised. An independent inquiry has been a key demand of hostage families since the attacks and enjoys widespread public ",
-     "url": "https://www.france24.com/en/israel-to-probe-october-7-failures",
-     "source": "France 24",
-     "published": "2026-12-13T13:46:15.000Z"
-    },
-    {
-     "title": "Israeli PM Eisenkot moves to establish state commission of inquiry into 7 October attacks",
-     "summary": "Eisenkot, who has vowed to \"write a new chapter for Israel,\" has said the public \"deserves to know what happened before, during and after\" the Hamas-led attacks.",
-     "url": "https://www.euronews.com/2026/12/13/israeli-pm-eisenkot-moves-to-establish-state-commission-of-inquiry-into-7-october-attacks",
-     "source": "Euronews",
-     "published": "2026-12-13T12:10:03.000Z"
-    },
-    {
-     "title": "Eisenkot announces Israeli inquiry into October 7 security failures",
-     "summary": "Despite public demand, then Prime Minister Benjamin Netanyahu resisted such an inquiry into the attack, in which Hamas-led militants killed more than 1,200 people, mainly civilians, and took 251 hostages.",
-     "url": "https://www.thehindu.com/news/international/eisenkot-announces-israeli-inquiry-into-october-7-security-failures/article71811643.ece",
+     "title": "Microsoft restores services after Azure outage that grounded over 250 IndiGo flights",
+     "summary": "The Microsoft Azure outage that halted IndiGo’s operations led to passengers being stranded in airports across India",
+     "url": "https://www.thehindu.com/sci-tech/technology/microsoft-restores-services-after-azure-outage-that-grounded-over-250-indigo-flights/article71813079.ece",
      "source": "The Hindu",
-     "published": "2026-12-13T17:14:44.000Z"
+     "published": "2026-12-14T08:25:21.000Z"
+    },
+    {
+     "title": "Microsoft Azure outage affects hundreds of IndiGo flights in India | Explained",
+     "summary": "While IndiGo operations are returning to normal after a major Microsoft Azure outage, over 250 flights were cancelled and customers complained about inadequate ground support",
+     "url": "https://www.thehindu.com/sci-tech/technology/microsoft-azure-outage-affects-hundreds-of-indigo-flights-in-india-explained/article71812890.ece",
+     "source": "The Hindu",
+     "published": "2026-12-14T08:23:14.000Z"
     }
    ]
   },
   {
    "rank": 12,
-   "score": 57.59,
+   "score": 46.84,
    "tier": "significant",
    "sources": [
-    "Financial Times",
-    "Euronews",
-    "Africanews"
+    "PBS NewsHour",
+    "Africanews",
+    "New York Times"
    ],
    "countries": [
-    "UK",
-    "EU",
+    "US",
     "Africa"
    ],
    "count": 3,
-   "recent12": 3,
-   "newestHoursAgo": 2.8,
+   "recent12": 1,
+   "newestHoursAgo": 7.7,
    "keywords": [
-    "santa",
-    "christma",
-    "charity",
-    "budapest",
-    "hungary",
-    "half-nak"
+    "cardinal",
+    "leo",
+    "pope",
+    "xiv",
+    "archbisho",
+    "york"
    ],
    "entities": [
-    "christmas",
-    "hungary",
-    "half-naked santas",
-    "budapest santa",
-    "budapest",
-    "sunday",
-    "december",
-    "santa speedo run"
+    "pope leo xiv",
+    "sunday"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Will markets deliver a ‘Santa rally’ this Christmas?",
-     "summary": "Market Questions is the FT’s guide to the week ahead",
-     "url": "https://www.ft.com/content/60e601ab-491f-4203-a3ac-46c48cd3e8c6?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-13T12:00:08.000Z"
+     "title": "Pope Leo XIV names his first 7 cardinals, including the archbishop of New York",
+     "summary": "The pope said that he would create the cardinals at a special ceremony known as a consistory on Feb. 22. He made the announcement \"with joy\" at the end of his weekly Sunday noon blessing.",
+     "url": "https://www.pbs.org/newshour/world/pope-leo-xiv-names-his-first-7-cardinals-including-the-archbishop-of-new-york",
+     "source": "PBS NewsHour",
+     "published": "2026-12-13T19:58:35.000Z"
     },
     {
-     "title": "Hungary: Half-naked Santas brave the cold for charity in Budapest",
-     "summary": "Santa hats, swimming costumes and temperatures of just 6°C: around 100 scantily clad runners took to the streets of Budapest on Sunday 13 December 2026 for the 23rd edition of the Santa Speedo Run, an unconventional Christmas charity event.",
-     "url": "https://www.euronews.com/video/2026/12/13/hungary-half-naked-santas-brave-the-cold-for-charity-in-budapest",
-     "source": "Euronews",
-     "published": "2026-12-13T16:46:07.000Z"
+     "title": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
+     "summary": "Archbishop Ronald A. Hicks will be among the first seven cardinals appointed by Leo, the pontiff announced on Sunday.",
+     "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
+     "source": "New York Times",
+     "published": "2026-12-13T20:17:29.000Z"
     },
     {
-     "title": "Hungary: Half-naked Santas brave the cold for charity in Budapest",
-     "summary": "Santa hats, swimming costumes and temperatures of just 6°C: around 100 scantily clad runners took to the streets of Budapest on Sunday 13 December 2026 for the 23rd edition of the Santa Speedo Run, an unconventional Christmas charity event.",
-     "url": "http://www.africanews.com/2026/12/13/hungary-half-naked-santas-brave-the-cold-for-charity-in-budapest/",
+     "title": "Pope Leo XIV announces seven new cardinals, including two from Africa",
+     "summary": "Pope Leo XIV announced his first new cardinals on Sunday, a group of seven that includes two Archbishops from Africa.",
+     "url": "http://www.africanews.com/2026/12/14/pope-leo-xiv-announces-seven-new-cardinals-including-two-from-africa/",
      "source": "Africanews",
-     "published": "2026-12-13T16:46:13.000Z"
+     "published": "2026-12-14T14:03:50.000Z"
     }
    ]
   },
   {
    "rank": 13,
-   "score": 54.7,
+   "score": 45.35,
    "tier": "significant",
    "sources": [
-    "BBC",
+    "PBS NewsHour",
     "The Hindu",
-    "Guardian"
+    "Guardian",
+    "New York Times"
    ],
    "countries": [
-    "UK",
-    "India"
+    "US",
+    "India",
+    "UK"
    ],
-   "count": 3,
-   "recent12": 1,
-   "newestHoursAgo": 3.1,
+   "count": 4,
+   "recent12": 0,
+   "newestHoursAgo": 19.8,
    "keywords": [
-    "milwaukee",
-    "mosque",
-    "muslim",
-    "community",
-    "attack",
-    "open"
+    "canadian",
+    "martin",
+    "paul",
+    "di",
+    "former",
+    "prime"
    ],
    "entities": [
-    "milwaukee",
-    "muslim"
+    "former canadian prime minister paul martin",
+    "paul martin"
    ],
    "soft": false,
    "items": [
     {
-     "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-     "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-     "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-12T14:21:38.000Z"
+     "title": "Former Canadian Prime Minister Paul Martin dies at 88",
+     "summary": "Former Canadian Prime Minister Paul Martin, who eliminated the country's federal deficit as finance minister and helped create the Group of 20, has died. He was 88.",
+     "url": "https://www.pbs.org/newshour/world/former-canadian-prime-minister-paul-martin-dies-at-88",
+     "source": "PBS NewsHour",
+     "published": "2026-12-13T22:34:29.000Z"
     },
     {
-     "title": "Milwaukee mosque urges members not to give in to fear as it opens doors day after deadly attack",
-     "summary": "Speaking at a news conference at the Milwaukee Islamic Dawah Center, leaders called for law enforcement and elected officials to characterize the attack as an act of terrorism and to create stronger protections for the Muslim community",
-     "url": "https://www.thehindu.com/news/international/milwaukee-mosque-urges-members-not-to-give-in-to-fear-as-it-opens-doors-day-after-deadly-attack/article71809008.ece",
+     "title": "Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88",
+     "summary": "The son of a prominent politician, he legalized gay marriage and worked to raise the living standards of Indigenous people, but his tenure was brief.",
+     "url": "https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html",
+     "source": "New York Times",
+     "published": "2026-12-14T00:39:37.000Z"
+    },
+    {
+     "title": "Former Canadian Prime Minister Paul Martin dies at 88",
+     "summary": "His family confirmed the passing, but the cause of death remains undisclosed",
+     "url": "https://www.thehindu.com/news/international/former-canadian-prime-minister-paul-martin-dies-at-88/article71812609.ece",
      "source": "The Hindu",
-     "published": "2026-12-12T22:15:54.000Z"
+     "published": "2026-12-14T02:00:13.000Z"
     },
     {
-     "title": "Mamdani calls out ‘normalization of bigotry’ in wake of Milwaukee mosque shooting",
-     "summary": "New York City mayor says prominent Republican figures have created a ‘permission structure’ for violence towards Muslims Zohran Mamdani has accused Republican leaders of fomenting the “normalization of bigotry” towards Muslims in America that has in turn created a “permission structure” for violence. The Democratic mayor of New York City made the claim that Republicans were stoking violence with their public remarks two days after a 19-year-old armed with multiple weapons bearing a swastika entered a Milwaukee mosque at Friday prayers and opened fire . Continue reading...",
-     "url": "https://www.theguardian.com/us-news/2026/dec/13/mamdani-milwaukee-mosque-shooting",
+     "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+     "summary": "Martin was driving force behind creation of international leaders’ summit and Canada’s Liberal prime minister from 2003-06 The former Canadian prime minister Paul Martin, one of the key figures in the creation of the G20, has died at the age of 88. Martin, who was a member of the Liberal party, served as Canada’s 21st prime minister from 2003 to 2006. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
      "source": "Guardian",
-     "published": "2026-12-13T16:32:15.000Z"
+     "published": "2026-12-14T01:24:02.000Z"
     }
    ]
   },
   {
    "rank": 14,
-   "score": 53.45,
+   "score": 44.63,
    "tier": "significant",
    "sources": [
-    "RFI",
+    "New York Times",
     "Euronews",
     "Africanews"
    ],
    "countries": [
-    "France",
+    "US",
     "EU",
     "Africa"
    ],
    "count": 3,
    "recent12": 2,
-   "newestHoursAgo": 3.3,
+   "newestHoursAgo": 9.8,
    "keywords": [
-    "musee",
-    "orsay",
-    "anniversa",
-    "celebrat",
-    "disco",
-    "pari"
+    "teddy",
+    "ukrainian",
+    "bear",
+    "children",
+    "symbolise",
+    "russia"
    ],
    "entities": [
-    "musée",
-    "orsay",
-    "paris",
-    "the musée",
-    "paris olympics",
-    "thomas jolly"
+    "ukraine",
+    "russia",
+    "ukrainian",
+    "russia some",
+    "miami"
    ],
    "soft": false,
    "items": [
     {
-     "title": "From train station to art 'utopia': celebrating 40 years of the Musée d'Orsay",
-     "summary": "Forty years ago, a defunct Parisian train station was transformed into the Musée d’Orsay. Since its opening, 140 million visitors from around the world have come to admire the artistic prowess of 19th century Impressionist painters alongside contemporary exhibitions. RFI spoke to its chief curator Sylvie Patry about the success of the museum and the challenges it now faces.",
-     "url": "https://www.rfi.fr/en/culture/20261213-from-train-station-to-art-utopia-celebrating-40-years-of-the-mus%C3%A9e-d-orsay",
-     "source": "RFI",
-     "published": "2026-12-13T06:24:33.000Z"
+     "title": "Serbia’s Arms Industry Sold to Ukraine for Years, Audit Shows",
+     "summary": "Serbia has long been allied with Russia, but its arms makers still sold to the Ukrainian military through intermediaries, the audit showed.",
+     "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
+     "source": "New York Times",
+     "published": "2026-12-13T20:07:05.000Z"
     },
     {
-     "title": "Paris: Musée d'Orsay celebrates 40th anniversary with an 80s disco party",
-     "summary": "The Musée d'Orsay turns back the clock to the 1980s for its 40th anniversary, with a spectacular celebration orchestrated by 2024 Paris Olympics artistic director Thomas Jolly.",
-     "url": "https://www.euronews.com/video/2026/12/13/paris-musee-dorsay-celebrates-40th-anniversary-with-an-80s-disco-party",
+     "title": "US: 20,000 teddy bears symbolise Ukrainian children taken by Russia",
+     "summary": "Some 20,000 teddy bears were displayed outside a Ukrainian church in Miami ahead of the G20 summit, symbolising children reportedly forcibly deported or displaced by Russia since its full-scale invasion of Ukraine.",
+     "url": "https://www.euronews.com/video/2026/12/14/us-20000-teddy-bears-symbolise-ukrainian-children-taken-by-russia",
      "source": "Euronews",
-     "published": "2026-12-13T16:17:10.000Z"
+     "published": "2026-12-14T12:01:00.000Z"
     },
     {
-     "title": "Paris: Musée d'Orsay celebrates 40th anniversary with an 80s disco party",
-     "summary": "The Musée d'Orsay turns back the clock to the 1980s for its 40th anniversary, with a spectacular celebration orchestrated by 2024 Paris Olympics artistic director Thomas Jolly.",
-     "url": "http://www.africanews.com/2026/12/13/paris-musee-dorsay-celebrates-40th-anniversary-with-an-80s-disco-party/",
+     "title": "US: 20,000 teddy bears symbolise Ukrainian children taken by Russia",
+     "summary": "Some 20,000 teddy bears were displayed outside a Ukrainian church in Miami ahead of the G20 summit, symbolising children reportedly forcibly deported or displaced by Russia since its full-scale invasion of Ukraine.",
+     "url": "http://www.africanews.com/2026/12/14/us-20000-teddy-bears-symbolise-ukrainian-children-taken-by-russia/",
      "source": "Africanews",
-     "published": "2026-12-13T16:17:19.000Z"
+     "published": "2026-12-14T12:01:08.000Z"
     }
    ]
   },
   {
    "rank": 15,
-   "score": 46.41,
+   "score": 43.35,
    "tier": "significant",
    "sources": [
-    "PBS NewsHour",
-    "Guardian",
     "Sky News",
+    "Euronews",
     "The Hindu"
    ],
    "countries": [
-    "US",
     "UK",
+    "EU",
     "India"
    ],
-   "count": 4,
-   "recent12": 0,
-   "newestHoursAgo": 17.4,
+   "count": 3,
+   "recent12": 2,
+   "newestHoursAgo": 9.6,
    "keywords": [
-    "mother",
-    "baby",
-    "israeli",
-    "gaza",
-    "c-section",
-    "deliver"
+    "russia",
+    "likely",
+    "intensify",
+    "war",
+    "intellige",
+    "moscow"
    ],
    "entities": [
-    "israeli",
-    "gaza",
-    "c-section",
-    "doctors"
+    "russia",
+    "ukraine",
+    "europe",
+    "west",
+    "moscow"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Baby in Gaza is delivered alive but in critical condition after Israeli strike kills his mother",
-     "summary": "The strike killed the baby's parents, Tawfiq Abu Mousa, 38, and his wife, Rawia Abu Mousa, 35, when their tent was hit in the Muwasi area of Khan Younis.",
-     "url": "https://www.pbs.org/newshour/world/baby-in-gaza-is-delivered-alive-but-in-critical-condition-after-israeli-strike-kills-his-mother",
-     "source": "PBS NewsHour",
-     "published": "2026-12-12T20:34:45.000Z"
-    },
-    {
-     "title": "Gaza baby saved by C-section after Israeli airstrike kills mother",
-     "summary": "Doctors perform emergency surgery after detecting vital signs from baby, whose father was also killed in the attack Doctors in Gaza managed to save a baby from his mother’s womb, delivering him successfully shortly after his mother and father were killed by an Israeli airstrike on their home overnight. Staff performed an emergency surgery to save the baby, who has not yet been given a name, after 37-year-old Rawya Abu Musa succumbed to her injuries from the Israeli strike. Her husband, Tawfiq Abu Musa, was also killed in the attack. Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
-     "source": "Guardian",
-     "published": "2026-12-12T16:35:24.000Z"
-    },
-    {
-     "title": "Doctors save baby in Gaza by C-section after mother killed in Israeli airstrike",
-     "summary": "Doctors delivered a baby by emergency caesarean at a Gaza hospital overnight after his parents were killed in an Israeli airstrike.",
-     "url": "https://news.sky.com/story/doctors-save-baby-in-gaza-by-c-section-after-mother-killed-in-israeli-airstrike-13623246",
+     "title": "UK says 'highly likely' Russia will intensify war in Ukraine and ramp up attacks on Europe",
+     "summary": "Russia is \"highly likely\" to intensify its war in Ukraine next year and will \"probably\" launch increasingly aggressive cyber hacks, sabotage and other attacks against the UK and fellow NATO allies, according to newly declassified British intelligence.",
+     "url": "https://news.sky.com/story/uk-says-highly-likely-russia-will-intensify-war-in-ukraine-and-ramp-up-attacks-on-europe-13623561",
      "source": "Sky News",
-     "published": "2026-12-13T02:13:00.000Z"
+     "published": "2026-12-13T22:20:00.000Z"
     },
     {
-     "title": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say",
-     "summary": "The infant, a ‌boy ⁠who has not yet been given a name, suffered a penetrating wound to his back ⁠from shrapnel that pierced his mother’s abdomen, Abu Gharara said.",
-     "url": "https://www.thehindu.com/news/international/gazan-infant-delivered-by-c-section-after-israeli-strike-kills-mother-medics-say/article71808630.ece",
+     "title": "Russia hits trains, hospitals in Ukraine; Ukraine strikes depots in Taganrog, Voronezh",
+     "summary": "British intelligence chiefs say Russia is likely to escalate its war in Ukraine and step up hybrid attacks across Europe in 2027 while avoiding open war with the West, as London blames Moscow for a cyberattack on its energy sector.",
+     "url": "https://www.euronews.com/2026/12/14/russia-hits-trains-hospitals-in-ukraine-ukraine-strikes-depots-in-taganrog-voronezh",
+     "source": "Euronews",
+     "published": "2026-12-14T12:08:47.000Z"
+    },
+    {
+     "title": "U.K.’s Burnham accuses Russia of cyberattack on energy sector; Moscow denies accusation",
+     "summary": "In a newly declassified assessment, Britain's Joint Intelligence Committee said Russia doesn't want war with the West but is likely to intensify hybrid attacks in Europe in 2027.",
+     "url": "https://www.thehindu.com/news/international/uks-burnham-accuses-russia-of-cyberattack-on-energy-sector-moscow-denies-accusation/article71813324.ece",
      "source": "The Hindu",
-     "published": "2026-12-12T16:54:11.000Z"
+     "published": "2026-12-14T12:11:00.000Z"
     }
    ]
   },
   {
    "rank": 16,
-   "score": 44.53,
-   "tier": "soft",
+   "score": 42.68,
+   "tier": "minor",
    "sources": [
-    "France 24",
-    "Guardian",
-    "Japan Times",
-    "Euronews",
-    "The Hindu",
+    "RFI",
     "Africanews"
    ],
    "countries": [
     "France",
-    "UK",
-    "Japan",
-    "EU",
-    "India",
     "Africa"
    ],
-   "count": 9,
-   "recent12": 6,
-   "newestHoursAgo": 4.9,
+   "count": 5,
+   "recent12": 4,
+   "newestHoursAgo": 1.1,
    "keywords": [
-    "g20",
-    "trump",
-    "summit",
-    "putin",
-    "miami",
-    "host"
+    "sahel",
+    "stat",
+    "ecowa",
+    "niamey",
+    "alliance",
+    "african"
    ],
    "entities": [
-    "trump",
-    "miami",
-    "ukraine",
-    "putin",
-    "florida",
-    "donald trump",
-    "zoom",
-    "monday"
+    "sahel",
+    "ecowas",
+    "burkina faso",
+    "alliance",
+    "sahel states",
+    "west african",
+    "sunday",
+    "mali"
    ],
-   "soft": true,
+   "soft": false,
    "items": [
     {
-     "title": "Trump to host G20 in Florida on Monday",
-     "summary": "US President Donald Trump is hosting this year’s G20 summit at his own golf resort in Florida, with world leaders arriving in Miami this Sunday. Trump says Russian President Vladimir Putin will take part via video link, while Ukraine has not been invited. The summit comes after a major midterm defeat for Trump’s party, with the US president seeking to reaffirm his influence on the international stage. Trade is also high on the agenda: Trump is expected to sign a deal with Vietnam and hold a dinner meeting with Chinese President Xi Jinping, although no major announcements are expected. Ophelie ",
-     "url": "https://www.france24.com/en/trump-to-host-g20-in-florida-on-monday",
-     "source": "France 24",
-     "published": "2026-12-13T13:39:19.000Z"
+     "title": "West African bloc Ecowas looks to renewed cooperation with Sahel states",
+     "summary": "Heads of state gathered at the 70th summit of the Economic Community of West African States (Ecowas) in Abuja on Sunday announced the intention to improve regional cooperation with breakaway Sahel states and the creation of an anti-terrorism brigade, to be based in Nigeria.",
+     "url": "https://www.rfi.fr/en/africa/20261214-west-african-bloc-ecowas-looks-to-renewed-cooperation-with-sahel-states",
+     "source": "RFI",
+     "published": "2026-12-14T14:37:08.000Z"
     },
     {
-     "title": "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit",
-     "summary": "US president says of Ukraine counterpart not being invited: ‘Russia’s a member of the G20, Zelenskyy’s not’ Vladimir Putin will attend the G20 summit by video link, the Kremlin has confirmed, as Donald Trump prepares to host a gathering in Florida overshadowed by a lack of concrete trade deals and the prospect of a Democrat-controlled Congress . Preparatory negotiations began on Friday for the end-of-year economic summit, and leaders or senior officials from about 35 countries will begin to arrive before a summit at Trump National Doral Miami resort on Monday, followed by a dinner at his Mar-a",
-     "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
-     "source": "Guardian",
-     "published": "2026-12-13T12:11:11.000Z"
-    },
-    {
-     "title": "Tokayev praises Trump's Ukraine peace effort ahead of G20",
-     "summary": "Kazakhstan will participate in the G20 Leaders’ Summit for the first time in Miami. Representing it, at the invitation by the US President Donald Trump, will be the head of state, President Kassym-Jomart Tokayev.",
-     "url": "https://www.euronews.com/2026/12/12/tokayev-praises-trumps-ukraine-peace-effort-ahead-of-g20",
-     "source": "Euronews",
-     "published": "2026-12-12T19:08:26.000Z"
-    },
-    {
-     "title": "US gears up to host G20 leaders' summit in Miami as global conflicts loom large",
-     "summary": "Ukrainian President Volodymyr Zelenskyy is a notable absentee from the invite list, with Trump telling reporters on Saturday that the Ukrainian leader \"is not a member of the G20.\"",
-     "url": "https://www.euronews.com/2026/12/13/us-gears-up-to-host-g20-leaders-summit-in-miami-as-global-conflicts-loom-large",
-     "source": "Euronews",
-     "published": "2026-12-13T14:41:47.000Z"
-    },
-    {
-     "title": "Trump confident Putin will 'stop' escalating Ukraine war",
-     "summary": "Trump also announced that Putin would be joining the upcoming G20 leaders’ summit in Miami via Zoom.",
-     "url": "https://www.euronews.com/2026/12/13/trump-confident-putin-will-stop-escalating-ukraine-war",
-     "source": "Euronews",
-     "published": "2026-12-13T09:04:24.000Z"
-    },
-    {
-     "title": "Trump’s G20 to feature Putin on Zoom, dinner with Xi",
-     "summary": "Donald Trump is hosting the G20 at his Doral National club, where visiting leaders will be able to see a supersized golden statue of the 80-year-old that was installed earlier this year",
-     "url": "https://www.thehindu.com/news/international/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi/article71810040.ece",
-     "source": "The Hindu",
-     "published": "2026-12-13T09:53:22.000Z"
-    },
-    {
-     "title": "Trump, on eve of G20 summit, urges Zelenskyy to agree to peace deal",
-     "summary": "The Ukrainian leader expressed frustration that he had not been invited to next week's G20 summit at Trump's golf resort in Miami.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-g20-zelenskyy-peace-deal/",
-     "source": "Japan Times",
-     "published": "2026-12-13T01:40:00.000Z"
-    },
-    {
-     "title": "Trump says Putin will ‘Zoom’ into G20, sidelining Zelenskyy",
-     "summary": "Trump pledged to end the war in Ukraine on his first day in office, but nearly five years after Russia's full-scale invasion, the carnage continues.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-putin-zoom-g20-zelenskyy/",
-     "source": "Japan Times",
-     "published": "2026-12-13T09:34:00.000Z"
-    },
-    {
-     "title": "G20 Summit: Trump excludes South Africa from Florida gathering",
-     "summary": "The decision stems from a major diplomatic falling-out between Washington and Pretoria since Donald Trump's return to office.",
-     "url": "http://www.africanews.com/2026/12/12/g20-summit-trump-excludes-south-africa-from-florida-gathering/",
+     "title": "West African leaders agree to normalize ties with army-led Sahel states",
+     "summary": "West African leaders on Sunday backed moves to reset relations with Burkina Faso, Mali and Niger, as hopes for the junta-ruled nations' return to regional bloc ECOWAS fade",
+     "url": "http://www.africanews.com/2026/12/14/west-african-leaders-agree-to-normalize-ties-with-army-led-sahel-states/",
      "source": "Africanews",
-     "published": "2026-12-12T16:16:34.000Z"
+     "published": "2026-12-14T07:52:39.000Z"
+    },
+    {
+     "title": "ECOWAS reaches out to the Alliance of Sahel States [Africanews Today]",
+     "summary": "On the sidelines of the 70th Ordinary Session of the ECOWAS Summit, a first ministerial meeting was held between the AES countries and the regional bloc.",
+     "url": "http://www.africanews.com/2026/12/14/ecowas-reaches-out-to-the-alliance-of-sahel-states-africanews-today/",
+     "source": "Africanews",
+     "published": "2026-12-14T20:40:27.000Z"
+    },
+    {
+     "title": "Iran and Sahel states pledge to strengthen ties at Niamey meeting",
+     "summary": "Iran’s Foreign Minister Abbas Araghchi held talks in Niamey on Monday with officials from the Alliance of Sahel States. Burkina Faso’s Foreign Minister said the Alliance will build on the relationships already cemented by its member states.",
+     "url": "http://www.africanews.com/2026/12/14/iran-and-sahel-states-pledge-to-strengthen-ties-at-niamey-meeting/",
+     "source": "Africanews",
+     "published": "2026-12-14T19:24:42.000Z"
+    },
+    {
+     "title": "Iranian FM arrives in Niamey for talks with Sahel officials",
+     "summary": "Iran’s foreign minister Abbas Araghchi arrived in Niamey on Monday for talks with officials from the Alliance of Sahel States, made up of Burkina Faso, Mali and Niger.",
+     "url": "http://www.africanews.com/2026/12/14/iranian-fm-arrives-in-niamey-for-talks-with-sahel-officials/",
+     "source": "Africanews",
+     "published": "2026-12-14T12:56:46.000Z"
     }
    ]
   },
   {
    "rank": 17,
-   "score": 42.62,
-   "tier": "significant",
+   "score": 39.57,
+   "tier": "minor",
    "sources": [
-    "BBC",
-    "The Hindu",
-    "RFI",
-    "New York Times"
+    "PBS NewsHour",
+    "The Hindu"
    ],
    "countries": [
-    "UK",
-    "India",
-    "France",
-    "US"
+    "US",
+    "India"
    ],
-   "count": 4,
-   "recent12": 0,
-   "newestHoursAgo": 24.5,
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 0.6,
    "keywords": [
-    "budget",
-    "resign",
-    "fail",
-    "belgium",
-    "bart",
-    "wever"
+    "suspect",
+    "extradite",
+    "plot",
+    "alleg",
+    "colombia",
+    "seek"
    ],
    "entities": [
-    "wever",
-    "belgium",
-    "bart",
-    "royal palace",
-    "saturday"
+    "colombia",
+    "authorities",
+    "farc-emc",
+    "state department"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Belgium's prime minister resigns after failed budget negotiations",
-     "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-     "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-12T19:03:04.000Z"
+     "title": "Colombia seeks to extradite suspects to U.S. over alleged plot to kill president",
+     "summary": "Authorities say the suspects are members of the FARC-EMC, a rebel group that profits from the drug trade and was designated a terrorist organization by the U.S. State Department in 2021.",
+     "url": "https://www.pbs.org/newshour/world/colombia-seeks-to-extradite-suspects-to-u-s-over-alleged-plot-to-kill-president",
+     "source": "PBS NewsHour",
+     "published": "2026-12-14T21:09:09.000Z"
     },
     {
-     "title": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
-     "summary": "The Belgian king accepted Bart De Wever’s resignation on Saturday afternoon, plunging the country into political turmoil.",
-     "url": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html",
-     "source": "New York Times",
-     "published": "2026-12-12T17:38:54.000Z"
-    },
-    {
-     "title": "Belgium government collapses, PM resigns after budget talks fail",
-     "summary": "Belgian Prime Minister Bart De Wever has resigned, the Royal Palace announced Saturday, amid disagreements within his five-party coalition government over next year’s budget. Belgium is one of the most indebted countries in the European Union, along with France and Italy.",
-     "url": "https://www.rfi.fr/en/international/20261212-belgium-government-collapses-pm-resigns-after-budget-talks-fail",
-     "source": "RFI",
-     "published": "2026-12-12T15:40:06.000Z"
-    },
-    {
-     "title": "Belgium’s Prime Minister resigns after failing to break budget deadlock",
-     "summary": "Belgium’s Royal Palace says that Prime Minister Bart De Wever has resigned after failing to break a budget deadlock that has plagued his government for more than a year",
-     "url": "https://www.thehindu.com/news/international/belgiums-prime-minister-resigns-after-failing-to-break-budget-deadlock/article71808231.ece",
+     "title": "Colombia seeks to extradite suspects to U.S. over alleged plot to kill president",
+     "summary": "Authorities say the suspects are members of the FARC-EMC, a rebel group that profits from the drug trade and was designated a terrorist organisation by the US State Department in 2021",
+     "url": "https://www.thehindu.com/news/international/colombia-seeks-to-extradite-suspects-to-us-over-alleged-plot-to-kill-president/article71815548.ece",
      "source": "The Hindu",
-     "published": "2026-12-12T14:34:43.000Z"
+     "published": "2026-12-14T20:00:58.000Z"
     }
    ]
   },
   {
    "rank": 18,
-   "score": 35.69,
+   "score": 38.49,
    "tier": "minor",
    "sources": [
     "New York Times",
@@ -1289,36 +1326,535 @@
     "US",
     "India"
    ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 1.4,
+   "keywords": [
+    "vietnam",
+    "trade",
+    "sign",
+    "deal",
+    "india",
+    "trump"
+   ],
+   "entities": [
+    "vietnam"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs",
+     "summary": "Vietnamese officials have been trying to secure a trade deal that would preserve Vietnam’s edge over other manufacturing hubs in Southeast Asia.",
+     "url": "https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html",
+     "source": "New York Times",
+     "published": "2026-12-14T15:54:59.000Z"
+    },
+    {
+     "title": "Donald Trump says U.S. to sign trade deal with India",
+     "summary": "‘I'm actually signing two trade deals, one with Vietnam, one with India,’ Donald Trump said",
+     "url": "https://www.thehindu.com/news/international/donald-trump-says-us-to-sign-trade-deal-with-india/article71815553.ece",
+     "source": "The Hindu",
+     "published": "2026-12-14T20:19:14.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 19,
+   "score": 37.85,
+   "tier": "significant",
+   "sources": [
+    "Guardian",
+    "The Hindu",
+    "Africanews"
+   ],
+   "countries": [
+    "UK",
+    "India",
+    "Africa"
+   ],
    "count": 3,
    "recent12": 1,
-   "newestHoursAgo": 3.7,
+   "newestHoursAgo": 11.8,
    "keywords": [
+    "somali",
+    "airlin",
+    "again",
+    "fly",
+    "nairobi",
+    "somalia"
+   ],
+   "entities": [
+    "somali airlines",
+    "somalia",
+    "nairobi",
+    "kenya"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+     "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier. After a ceremony at Aden Abdulle international airport in the capital, Mogadishu, an aircraft carrying 164 passengers flew on Sunday to Nairobi in neighbouring Kenya. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+     "source": "Guardian",
+     "published": "2026-12-14T09:57:54.000Z"
+    },
+    {
+     "title": "Somali Airlines takes wing again, 35 years after ceasing operations",
+     "summary": "According to the website for Somali Airlines, flights will go to the Somali cities of Bosaso and Garowe, and also to Nairobi, the capital of neighbouring Kenya",
+     "url": "https://www.thehindu.com/news/international/somali-airlines-takes-wing-again-35-years-after-ceasing-operations/article71813110.ece",
+     "source": "The Hindu",
+     "published": "2026-12-14T07:32:25.000Z"
+    },
+    {
+     "title": "Somali Airlines resumes flying after a 35-year absence",
+     "summary": "Somali Airlines, Somalia's flag carrier, resumes flying 35 years after halting operations following the outbreak of the country's civil war, according to images broadcast on state television.",
+     "url": "http://www.africanews.com/2026/12/14/somali-airlines-resumes-flying-after-a-35-year-absence/",
+     "source": "Africanews",
+     "published": "2026-12-14T08:54:09.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "score": 37.11,
+   "tier": "minor",
+   "sources": [
+    "Financial Times",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 1.4,
+   "keywords": [
+    "turkey",
+    "f-35",
+    "jet",
+    "agree",
+    "deal",
+    "zelenskyy"
+   ],
+   "entities": [
+    "trump",
+    "russia",
+    "ukraine"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Trump says US and Turkey agree a deal on F-35 jets",
+     "summary": "Several world leaders condemn Russia’s war against Ukraine as Putin takes aim at sanctions and Kyiv’s leadership",
+     "url": "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-14T20:21:54.000Z"
+    },
+    {
+     "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to 'make a deal'",
+     "summary": "Ukraine needs American-made Patriot interceptors to stop Russia's fast-moving ballistic missiles, but the Trump administration says that the United States is running short of them as Washington pivots away from Europe",
+     "url": "https://www.thehindu.com/news/international/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/article71811684.ece",
+     "source": "The Hindu",
+     "published": "2026-12-13T17:41:18.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "score": 36.66,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "Guardian"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 1.3,
+   "keywords": [
+    "subway",
+    "plead",
+    "guilty",
+    "york",
+    "court",
+    "murder"
+   ],
+   "entities": [
+    "naizaya gaddist"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
+     "summary": "A judge also rules that Naizaya Gaddist's case will stay in criminal court rather than family court, where sentencing is less severe.",
+     "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-14T17:53:10.000Z"
+    },
+    {
+     "title": "Judge rules that 17-year-old charged in New York City subway killing will be tried in adult court",
+     "summary": "Naizaya Gaddist pleads not guilty to charges arising from deadly attack on Jacky Jie Cai Liang A 17-year-old charged with murder in the fatal beating of a Chinese immigrant in the New York City subway will be tried in adult court after a prosecutor described him on Monday as the “primary antagonist” in the killing, which sparked outrage in Asia and drew protests in major cities across the US and Europe. Naizaya Gaddist, who pleaded not guilty in state court in Brooklyn, is one of two youths accused of chasing Jacky Jie Cai Liang off a train and pummeling him on a subway station platform on 25 ",
+     "url": "https://www.theguardian.com/us-news/2026/dec/14/new-york-subway-killing-17-year-old-tried-adult",
+     "source": "Guardian",
+     "published": "2026-12-14T20:29:22.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 22,
+   "score": 35.33,
+   "tier": "minor",
+   "sources": [
+    "Financial Times",
+    "Guardian"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 0.9,
+   "keywords": [
+    "sea",
+    "oil",
+    "north",
+    "serica",
+    "b-team",
+    "hand"
+   ],
+   "entities": [
+    "north sea"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "North Sea oil is now in the hands of the B-team",
+     "summary": "After BP’s deal with Serica, the second line-up has a chance to outperform the big guns",
+     "url": "https://www.ft.com/content/c8131ed3-b2cf-490b-8a24-a3167e096e0e?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-14T14:45:07.000Z"
+    },
+    {
+     "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+     "summary": "Oil company says it expects to close transaction with UK-based Serica Energy by end of next year Nils Pratley: The question for Burnham after BP’s exit: how many barrels do you want from the North Sea? BP will leave the North Sea oil basin after six decades working in UK waters after striking a multimillion-pound deal to sell off its oil and gas fields. It will sell its North Sea business to a smaller British rival, Serica Energy, for as much as $3.6bn (£2.7bn) as part of a major overhaul of the 117-year-old company. Continue reading...",
+     "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+     "source": "Guardian",
+     "published": "2026-12-14T20:52:48.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 23,
+   "score": 35.14,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "Euronews"
+   ],
+   "countries": [
+    "UK",
+    "EU"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 4.4,
+   "keywords": [
+    "mine",
+    "fear",
+    "trapp",
+    "race",
+    "coal",
+    "worker"
+   ],
+   "entities": [
+    "india"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Race to find survivors as dozens feared trapped in India coal mine",
+     "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+     "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-14T06:57:45.000Z"
+    },
+    {
+     "title": "Rescuers race to reach more than 50 workers feared trapped after India mine blast",
+     "summary": "Agnimitra Paul, a state minister, said \"57 people are still inside,\" describing it as \"a very difficult and grim situation.\"",
+     "url": "https://www.euronews.com/2026/12/14/rescuers-race-to-reach-more-than-50-workers-feared-trapped-after-india-mine-blast",
+     "source": "Euronews",
+     "published": "2026-12-14T17:19:09.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 24,
+   "score": 35.07,
+   "tier": "minor",
+   "sources": [
+    "RFI",
+    "Financial Times"
+   ],
+   "countries": [
+    "France",
+    "UK"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 5.6,
+   "keywords": [
+    "page",
+    "turn",
+    "israel",
+    "netanyahu",
+    "era",
+    "relation"
+   ],
+   "entities": [
+    "israel",
+    "palestinians"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "How Eisenkot can turn the page on Israel’s Netanyahu era",
+     "summary": "Progress on peace with the Palestinians cannot be put into the ‘too difficult’ basket",
+     "url": "https://www.ft.com/content/02fd7bbc-1f9b-44e2-98cb-f05f175e0c90?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-14T12:59:41.000Z"
+    },
+    {
+     "title": "EU ready to turn page on relations with Israel under new leadership",
+     "summary": "The European Union has signalled its readiness to rebuild relations with Israel following the departure of Benjamin Netanyahu, welcoming pledges by the country's new government to tackle settler violence in the occupied West Bank, improve conditions for Palestinians and repair strained diplomatic ties with European partners.",
+     "url": "https://www.rfi.fr/en/international/20261214-eu-ready-to-turn-page-on-relations-with-israel-under-new-leadership",
+     "source": "RFI",
+     "published": "2026-12-14T16:10:29.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 25,
+   "score": 34.04,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "Guardian"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 3.5,
+   "keywords": [
+    "colombia",
+    "wave",
+    "least",
+    "arm",
+    "guerrilla",
+    "kill"
+   ],
+   "entities": [
+    "colombia"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "At least 13 killed in armed attack in Colombia, president says",
+     "summary": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
+     "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-14T18:16:02.000Z"
+    },
+    {
+     "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
+     "summary": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government At least 19 people have been killed in Colombia in an eruption of violence as guerrilla groups retaliated against the attempt by the rightwing president, Abelardo de la Espriella, to clamp down. De la Espriella, in power since August, has launched raids on guerrillas, cartels and groups with paramilitary origins, intensifying the worst wave of violence in a decade. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
+     "source": "Guardian",
+     "published": "2026-12-14T14:34:54.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 26,
+   "score": 32.88,
+   "tier": "minor",
+   "sources": [
+    "PBS NewsHour",
+    "Guardian"
+   ],
+   "countries": [
+    "US",
+    "UK"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 6.2,
+   "keywords": [
+    "energy",
+    "june",
+    "russia",
+    "fsb",
+    "cyber-att",
+    "certain"
+   ],
+   "entities": [
+    "russia",
+    "fsb",
+    "russian"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
+     "summary": "British Prime Minister Andy Burnham said the U.K. is \"almost certain\" the FSB domestic security agency was responsible, calling it \"the first Russian state-inspired attack on U.K. energy infrastructure.\"",
+     "url": "https://www.pbs.org/newshour/world/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june",
+     "source": "PBS NewsHour",
+     "published": "2026-12-14T12:51:30.000Z"
+    },
+    {
+     "title": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+     "summary": "Attributing a cyber-attack is highly complex, and one expert said deciding to do so was about ‘geopolitical posturing’ En route to the G20, Andy Burnham said it was almost certain that Russia’s FSB security agency had attempted a cyber-attack against UK energy infrastructure in the summer – the “first known offensive cyber-attack against Britain” by the Russian state. The revelation comes amid a growing drumbeat of cyber-attacks across Europe carried out by various actors, including Iran and Russia. Continue reading...",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
+     "source": "Guardian",
+     "published": "2026-12-14T15:35:35.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 27,
+   "score": 32.18,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "Africanews"
+   ],
+   "countries": [
+    "UK",
+    "Africa"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 6.8,
+   "keywords": [
+    "pet",
+    "lago",
+    "carnival",
+    "pictur",
+    "guinnes",
+    "bid"
+   ],
+   "entities": [
+    "lagos"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
+     "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
+     "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-14T14:56:59.000Z"
+    },
+    {
+     "title": "Lagos pet carnival spotlights changing attitudes toward animals",
+     "summary": "Hundreds of Nigerians gathered in Lagos on Sunday to show off their dogs, cats, snakes, birds and horses, convening with other pet lovers in a mega-city where many live cheek by jowl, with little room for furry friends.",
+     "url": "http://www.africanews.com/2026/12/14/lagos-pet-carnival-spotlights-changing-attitudes-toward-animals/",
+     "source": "Africanews",
+     "published": "2026-12-14T10:08:17.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 28,
+   "score": 31.52,
+   "tier": "minor",
+   "sources": [
+    "Financial Times",
+    "Guardian"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 4.3,
+   "keywords": [
+    "uae",
+    "candidate",
+    "secretary",
+    "burnham",
+    "refus",
+    "oppos"
+   ],
+   "entities": [
+    "uae"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Burnham refuses to back down in opposing UAE’s UN candidate",
+     "summary": "Race to succeed António Guterres as secretary-general has become embroiled in power politics",
+     "url": "https://www.ft.com/content/74a28695-9352-4999-96d9-6e66970143a9?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-14T17:27:25.000Z"
+    },
+    {
+     "title": "UK to oppose candidacy of UAE’s Lana Nusseibeh for UN secretary general",
+     "summary": "Andy Burnham under pressure over issue as leaders try to reach deal on a candidate during G20 summit in Miami The UK will oppose the appointment of Lana Nusseibeh as UN secretary general, Andy Burnham has said, with a battle looming at the G20 summit over the United Arab Emirates-backed candidate. The leaders of the five permanent members of the security council will try to thrash out a deal on a candidate during the summit in Miami or agree to appoint a caretaker for an indefinite period. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/14/uk-burnham-lana-nusseibeh-uae-united-nations-secretary-general",
+     "source": "Guardian",
+     "published": "2026-12-14T14:00:53.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 29,
+   "score": 30.6,
+   "tier": "minor",
+   "sources": [
+    "Guardian",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "India"
+   ],
+   "count": 3,
+   "recent12": 1,
+   "newestHoursAgo": 5.5,
+   "keywords": [
+    "saudi",
     "houthi",
     "strike",
-    "saudi",
     "yemen",
-    "prison",
+    "airstrike",
     "kill"
    ],
    "entities": [
     "saudi",
+    "yemen",
+    "saada",
     "houthis"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
-     "summary": "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.",
-     "url": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
-     "source": "New York Times",
-     "published": "2026-12-12T16:03:04.000Z"
+     "title": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
+     "summary": "Houthis release video of recovery of remnant experts say is from Paveway IV guidance system made by Raytheon UK A munition produced in the UK by a British subsidiary of a US defence company appears to have been used in a Saudi airstrike on a detention centre in Yemen that killed at least 57 people, analysis of its remnants has revealed. The attack, one of the deadliest since fighting resumed in Yemen this summer, hit the Houthi-run detention centre in Saada, about 100 miles north of the capital, Sana’a, on Friday. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
+     "source": "Guardian",
+     "published": "2026-12-14T05:00:25.000Z"
     },
     {
-     "title": "Yemen's Houthis say 55 killed in prison strike",
-     "summary": "Al-Masirah TV had released footage of the attack in Saada, the birthplace of the group, showing a small, concrete building that had partly collapsed into rubble and twisted metal",
-     "url": "https://www.thehindu.com/news/international/yemens-houthis-say-55-killed-in-prison-strike/article71808696.ece",
+     "title": "Yemen's Houthis say Saudi strike on Hodeidah hospital kills seven people",
+     "summary": "The incident comes ‌two days after the Houthis said Saudi airstrikes killed ‌at ⁠least 55 people at a detention facility ⁠in the northern city of Saada",
+     "url": "https://www.thehindu.com/news/international/yemens-houthis-say-saudistrike-onhodeidah-hospital-kills-seven-people/article71815239.ece",
      "source": "The Hindu",
-     "published": "2026-12-12T16:59:34.000Z"
+     "published": "2026-12-14T16:15:43.000Z"
     },
     {
      "title": "Houthis say Saudi strike killed 6 children",
@@ -1330,723 +1866,479 @@
    ]
   },
   {
-   "rank": 19,
-   "score": 33.26,
+   "rank": 30,
+   "score": 29.93,
    "tier": "minor",
    "sources": [
-    "Financial Times",
-    "The Hindu"
+    "Euronews",
+    "Africanews"
    ],
    "countries": [
-    "UK",
-    "India"
+    "EU",
+    "Africa"
    ],
-   "count": 2,
+   "count": 3,
    "recent12": 1,
    "newestHoursAgo": 4.7,
    "keywords": [
-    "judge",
-    "course",
-    "golf",
-    "block",
-    "attempt",
-    "revamp"
+    "activist",
+    "oxfam",
+    "mock",
+    "inequalit",
+    "caricatur",
+    "ahead"
    ],
    "entities": [
-    "judge",
-    "washington"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Judge blocks Trump’s attempt to redesign historic public golf course",
-     "summary": "Ruling is latest blow to president’s attempt to refashion Washington landmarks",
-     "url": "https://www.ft.com/content/963c4a6e-bb9c-4d2c-9af9-b58dd3d50f71?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-13T14:53:51.000Z"
-    },
-    {
-     "title": "Judge blocks U.S. President Trump's DC golf course redo, in latest setback for his Washington revamp",
-     "summary": "President Trump has been personally involved in plans to revamp the three courses that make up the East Potomac Park Golf Links into a world-class professional site",
-     "url": "https://www.thehindu.com/news/international/judge-blocks-us-president-trumps-dc-golf-course-redo-in-latest-setback-for-his-washington-revamp/article71810150.ece",
-     "source": "The Hindu",
-     "published": "2026-12-13T07:28:24.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 20,
-   "score": 27.89,
-   "tier": "minor",
-   "sources": [
-    "New York Times",
-    "Japan Times"
-   ],
-   "countries": [
-    "US",
-    "Japan"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 8.5,
-   "keywords": [
-    "became",
-    "kaliningr",
-    "exclave",
-    "russian",
-    "europe",
-    "baltic"
-   ],
-   "entities": [
-    "kaliningrad",
-    "russian",
-    "europe"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
-     "summary": "The Kremlin has announced a military buildup in Kaliningrad, a Russian exclave on the Baltic Sea, after accusing Europe of plotting to annex or cut it off. Western officials insist there are no such plans.",
-     "url": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
-     "source": "New York Times",
-     "published": "2026-12-13T11:03:41.000Z"
-    },
-    {
-     "title": "How a quirk of Russian geography suddenly became a flash point with Europe",
-     "summary": "Vladimir Putin of Russia has announced a military buildup in Kaliningrad, as the Kremlin has accused Europe of plotting to cut off or even annex the exclave.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/russian-geography-flash-point-europe/",
-     "source": "Japan Times",
-     "published": "2026-12-13T05:51:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 21,
-   "score": 26.87,
-   "tier": "minor",
-   "sources": [
-    "NPR",
-    "DW"
-   ],
-   "countries": [
-    "US",
-    "Germany"
-   ],
-   "count": 2,
-   "recent12": 0,
-   "newestHoursAgo": 12.8,
-   "keywords": [
-    "russia",
-    "ukrainian",
-    "kyiv",
-    "diplomat",
-    "steel",
-    "dire"
-   ],
-   "entities": [
-    "russia",
-    "ukrainian"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
-     "summary": "Russia's escalating missile and jet-powered drone strikes on central Kyiv have made life dangerously unpredictable for residents of the Ukrainian capital, including diplomats whose embassies were damaged by attacks.",
-     "url": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril",
-     "source": "NPR",
-     "published": "2026-12-12T22:35:46.000Z"
-    },
-    {
-     "title": "Ukrainian steel town in dire straits as Russia's war grinds on",
-     "summary": "Kryvyi Rih was once an industrial powerhouse, but key production sites are shutting down as Russia's attacks continue. What does this mean for the city's residents?",
-     "url": "https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-12-13T06:48:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 22,
-   "score": 22.44,
-   "tier": "minor",
-   "sources": [
-    "New York Times",
-    "Japan Times"
-   ],
-   "countries": [
-    "US",
-    "Japan"
-   ],
-   "count": 2,
-   "recent12": 0,
-   "newestHoursAgo": 13.8,
-   "keywords": [
-    "netanyahu",
-    "vow",
-    "stand",
-    "fight",
-    "israel",
-    "governmen"
-   ],
-   "entities": [
-    "israel"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
-     "summary": "Former Prime Minister Benjamin Netanyahu has been Israel’s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?",
-     "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
-     "source": "New York Times",
-     "published": "2026-12-12T15:46:35.000Z"
-    },
-    {
-     "title": "Netanyahu vows to fight Israel’s new government. It might be his last stand.",
-     "summary": "Now 77, Netanyahu is well known for his tenacity and the formidable political skills that have kept him in power for 16 of the past 17 years.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/netanyahu-israel-new-government/",
-     "source": "Japan Times",
-     "published": "2026-12-13T05:47:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 23,
-   "score": 21.93,
-   "tier": "minor",
-   "sources": [
-    "DW",
-    "The Hindu"
-   ],
-   "countries": [
-    "Germany",
-    "India"
-   ],
-   "count": 4,
-   "recent12": 0,
-   "newestHoursAgo": 18.3,
-   "keywords": [
-    "canada",
-    "modi",
-    "india",
-    "rebuild",
-    "spat",
-    "indo-paci"
-   ],
-   "entities": [
-    "india",
-    "canada",
-    "modi",
-    "canadian"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "India, Canada seek to rebuild ties after 2023 killing, diplomatic spat",
-     "summary": "Indian Prime Minister Narendra Modi's visit to Canada signals an effort to reset ties between the two governments. But tensions remain after the 2023 killing of a Sikh separatist sparked security concerns in Canada.",
-     "url": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-12-12T14:06:00.000Z"
-    },
-    {
-     "title": "Modi says India, Canada to work together against terrorism; backs Ottawa's Indo-Pacific role",
-     "summary": "The remarks assume significance amid New Delhi's continuing concerns over the activities of pro-Khalistani elements on Canadian soil",
-     "url": "https://www.thehindu.com/news/national/modi-says-india-canada-to-work-together-against-terrorism-backs-ottawas-indo-pacific-role/article71809019.ece",
-     "source": "The Hindu",
-     "published": "2026-12-13T01:16:12.000Z"
-    },
-    {
-     "title": "India and Canada share dream and way forward: Modi in Toronto",
-     "summary": "Mr. Modi’s event was preceded by Canadian media criticism questioning the propriety of a public rally being addressed by a foreign PM; Mr. Modi lauds his counterpart: “When PM Carney speaks, the world listens”",
-     "url": "https://www.thehindu.com/news/national/pm-modi-canada-toronto-rally-speech-indian-diaspora-carney-india-ties/article71806775.ece",
-     "source": "The Hindu",
-     "published": "2026-12-12T14:43:03.000Z"
-    },
-    {
-     "title": "Modi says India, Canada to deepen energy partnership; eyes greater nuclear cooperation",
-     "summary": "PM Modi is visiting Canada as part of a four-nation tour that also includes the Czech Republic, the U.S. and Belgium",
-     "url": "https://www.thehindu.com/news/national/modi-says-india-canada-to-deepen-energy-partnership-eyes-greater-nuclear-cooperation/article71809016.ece",
-     "source": "The Hindu",
-     "published": "2026-12-12T23:34:11.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 24,
-   "score": 21.25,
-   "tier": "minor",
-   "sources": [
-    "The Hindu",
-    "Japan Times"
-   ],
-   "countries": [
-    "India",
-    "Japan"
-   ],
-   "count": 2,
-   "recent12": 0,
-   "newestHoursAgo": 12.3,
-   "keywords": [
-    "leav",
-    "nvidia",
-    "again",
-    "rockier",
-    "path",
-    "china"
-   ],
-   "entities": [
-    "nvidia",
-    "china"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Trump, Xi prepare to meet again as Nvidia fallout leaves rockier path for U.S.-China relations",
-     "summary": "A trade truce brokered more than a year ago is set to expire January 10",
-     "url": "https://www.thehindu.com/news/international/trump-xi-prepare-to-meet-again-as-nvidia-fallout-leaves-rockier-path-for-us-china-relations/article71810099.ece",
-     "source": "The Hindu",
-     "published": "2026-12-13T07:17:25.000Z"
-    },
-    {
-     "title": "Alice Huang ran related firm for months after leaving Megaspeed. It didn’t end well.",
-     "summary": "Alice Huang, the Chinese businesswoman at the center of the sprawling Nvidia scandal, left her executive job at cloud-computing firm Megaspeed in August of 2025 — shortly after U.S. investigators interviewed her about allegations of smuggling of advanced Nvidia artificial-intelligence chips into China.",
-     "url": "https://www.japantimes.co.jp/business/2026/12/13/tech/alice-huang-megaspeed-linked-chinese-firm/",
-     "source": "Japan Times",
-     "published": "2026-12-13T01:45:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 25,
-   "score": 19.84,
-   "tier": "minor",
-   "sources": [
-    "Euronews"
-   ],
-   "countries": [
-    "EU"
-   ],
-   "count": 4,
-   "recent12": 2,
-   "newestHoursAgo": 2.6,
-   "keywords": [
-    "bulletin",
-    "december",
-    "catch",
-    "entertain",
-    "stori",
-    "beyond"
-   ],
-   "entities": [
-    "december",
-    "europe",
-    "business",
-    "entertainment",
-    "politics",
-    "culture",
-    "travel",
-    "evening catch"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Latest news bulletin | December 13th, 2026 – Evening",
-     "summary": "Catch up with the most important stories from around Europe and beyond this December 13th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/12/13/latest-news-bulletin-december-13th-2026-evening",
-     "source": "Euronews",
-     "published": "2026-12-13T17:00:26.000Z"
-    },
-    {
-     "title": "Latest news bulletin | December 12th, 2026 – Evening",
-     "summary": "Catch up with the most important stories from around Europe and beyond this December 12th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/12/12/latest-news-bulletin-december-12th-2026-evening",
-     "source": "Euronews",
-     "published": "2026-12-12T17:00:26.000Z"
-    },
-    {
-     "title": "Latest news bulletin | December 13th, 2026 – Morning",
-     "summary": "Catch up with the most important stories from around Europe and beyond this December 13th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/12/13/latest-news-bulletin-december-13th-2026-morning",
-     "source": "Euronews",
-     "published": "2026-12-13T06:00:32.000Z"
-    },
-    {
-     "title": "Latest news bulletin | December 13th, 2026 – Midday",
-     "summary": "Catch up with the most important stories from around Europe and beyond this December 13th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/12/13/latest-news-bulletin-december-13th-2026-midday",
-     "source": "Euronews",
-     "published": "2026-12-13T11:00:15.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 26,
-   "score": 19.76,
-   "tier": "minor",
-   "sources": [
-    "BBC"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 0.2,
-   "keywords": [
-    "slain",
-    "jie",
-    "cai",
-    "unity",
-    "honour",
-    "ralli"
-   ],
-   "entities": [
-    "family",
-    "liang jie cai",
-    "saturday",
-    "jacky"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-     "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
-     "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-13T19:22:18.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 27,
-   "score": 18.91,
-   "tier": "minor",
-   "sources": [
-    "The Hindu",
-    "Japan Times"
-   ],
-   "countries": [
-    "India",
-    "Japan"
-   ],
-   "count": 2,
-   "recent12": 0,
-   "newestHoursAgo": 15.8,
-   "keywords": [
-    "vance",
-    "executiv",
-    "globalism",
-    "era",
-    "tell",
-    "g20"
-   ],
-   "entities": [
-    "vance"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Vance tells U.S. executives at G20 ‘era of globalism is over’",
-     "summary": "J.D. Vance warned corporate leaders that sending jobs and factories oversees was no longer celebrated as \"efficiency\" and was instead a liability",
-     "url": "https://www.thehindu.com/news/international/vance-tells-us-executives-at-g20-era-of-globalism-is-over/article71809900.ece",
-     "source": "The Hindu",
-     "published": "2026-12-13T03:47:23.000Z"
-    },
-    {
-     "title": "Vance tells U.S. executives at G20 ‘era of globalism is over’",
-     "summary": "Vance warned corporate leaders that sending jobs and factories oversees was no longer celebrated as \"efficiency\" and was instead a liability.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/vance-us-executives-g20-globalism/",
-     "source": "Japan Times",
-     "published": "2026-12-13T01:41:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 28,
-   "score": 18.86,
-   "tier": "minor",
-   "sources": [
-    "New York Times"
-   ],
-   "countries": [
-    "US"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 1.6,
-   "keywords": [
-    "here",
-    "britain",
-    "standoff",
-    "scotch",
-    "taste",
-    "india"
-   ],
-   "entities": [
-    "here"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Here’s the latest.",
-     "summary": "",
-     "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest",
-     "source": "New York Times",
-     "published": "2026-12-12T18:34:48.000Z"
-    },
-    {
-     "title": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
-     "summary": "There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.",
-     "url": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
-     "source": "New York Times",
-     "published": "2026-12-13T17:56:46.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 29,
-   "score": 18.58,
-   "tier": "minor",
-   "sources": [
-    "The Hindu"
-   ],
-   "countries": [
-    "India"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 0.1,
-   "keywords": [
-    "modi",
+    "donald trump",
+    "oxfam",
     "miami",
-    "g20",
-    "land",
-    "summit",
-    "tete-a-te"
-   ],
-   "entities": [
-    "modi",
-    "miami"
+    "giant"
    ],
    "soft": false,
    "items": [
     {
-     "title": "PM Modi arrives in Miami for G20 meeting, Trump tete-a-tete also on cards",
-     "summary": "PM Modi is likely to meet Donald Trump on the margins of the two-day G20 Summit",
-     "url": "https://www.thehindu.com/news/international/pm-modi-arrives-in-miami-for-g20-meeting-trump-tete-a-tete-also-on-cards/article71811807.ece",
-     "source": "The Hindu",
-     "published": "2026-12-13T19:30:29.000Z"
+     "title": "US: Oxfam activists mock world leaders ahead of Miami G20 summit",
+     "summary": "Giant caricatures of Donald Trump and other world leaders appeared on a Miami beach as Oxfam staged a satirical protest highlighting rising inequality and the global cost-of-living crisis ahead of the G20 summit.",
+     "url": "https://www.euronews.com/video/2026/12/14/us-oxfam-activists-mock-world-leaders-ahead-of-miami-g20-summit",
+     "source": "Euronews",
+     "published": "2026-12-14T09:21:24.000Z"
     },
     {
-     "title": "PM Modi four-nation tour LIVE: PM Modi lands in Miami for G20 summit",
-     "summary": "PM Modi will spend the next two days in Miami attending the 21st G20 summit",
-     "url": "https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece",
-     "source": "The Hindu",
-     "published": "2026-12-13T19:13:28.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 30,
-   "score": 18.47,
-   "tier": "minor",
-   "sources": [
-    "PBS NewsHour",
-    "New York Times"
-   ],
-   "countries": [
-    "US"
-   ],
-   "count": 2,
-   "recent12": 0,
-   "newestHoursAgo": 21,
-   "keywords": [
-    "caterham",
-    "ethel",
-    "person",
-    "oldest",
-    "di",
-    "born"
-   ],
-   "entities": [
-    "ethel caterham",
-    "caterham"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Ethel Caterham, the world's oldest person, dies at 117",
-     "summary": "Caterham was born Ethel May Collins in Shipton Bellinger in southern England on Aug. 21, 1909, five years before the outbreak of World War I.",
-     "url": "https://www.pbs.org/newshour/world/ethel-caterham-the-worlds-oldest-person-dies-at-117",
-     "source": "PBS NewsHour",
-     "published": "2026-12-12T17:25:37.000Z"
+     "title": "US: Oxfam activists mock world leaders ahead of Miami G20 summit",
+     "summary": "Giant caricatures of Donald Trump and other world leaders appeared on a Miami beach as Oxfam staged a satirical protest highlighting rising inequality and the global cost-of-living crisis ahead of the G20 summit.",
+     "url": "http://www.africanews.com/2026/12/14/us-oxfam-activists-mock-world-leaders-ahead-of-miami-g20-summit/",
+     "source": "Africanews",
+     "published": "2026-12-14T09:21:30.000Z"
     },
     {
-     "title": "Ethel Caterham, World’s Oldest Person, Dies at 117",
-     "summary": "Ms. Caterham was the first British person to reach 117 years old. She was the last person to have lived under King Edward VII, the eldest son of Queen Victoria.",
-     "url": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
-     "source": "New York Times",
-     "published": "2026-12-12T22:37:02.000Z"
+     "title": "Activists call on G20 to tackle global poverty and inequality",
+     "summary": "As world leaders arrived in Florida for the G20 summit, protesters gathered nearby to satirize the event. Wearing oversized caricature heads, they impersonated Donald Trump, Emmanuel Macron, Narendra Modi and others.",
+     "url": "http://www.africanews.com/2026/12/14/activists-call-on-g20-to-tackle-global-poverty-and-inequality/",
+     "source": "Africanews",
+     "published": "2026-12-14T17:03:17.000Z"
     }
    ]
   },
   {
    "rank": 31,
-   "score": 17.3,
+   "score": 29.79,
    "tier": "minor",
    "sources": [
-    "New York Times"
+    "Euronews",
+    "Africanews"
    ],
    "countries": [
-    "US"
+    "EU",
+    "Africa"
    ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 1.9,
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 4.9,
    "keywords": [
-    "erupt",
-    "get",
-    "work",
-    "even",
-    "eisenkot",
-    "repair"
+    "ikea",
+    "croydon",
+    "store",
+    "marathon",
+    "unusual",
+    "indoor"
    ],
    "entities": [
-    "eisenkot gets",
-    "work",
-    "israel even",
-    "protests erupt the"
+    "ikea",
+    "croydon",
+    "sunday",
+    "december",
+    "london",
+    "swedish"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Eisenkot Gets to Work in Israel Even as Protests Erupt",
-     "summary": "The new prime minister has vowed to repair the country’s internal divisions, but thousands turned out overnight to denounce his government.",
-     "url": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
-     "source": "New York Times",
-     "published": "2026-12-13T17:42:11.000Z"
+     "title": "UK: IKEA's Croydon store hosts an unusual indoor marathon for charity",
+     "summary": "A trip to IKEA took on a fresh meaning on Sunday 13 December 2026, as 120 runners contested a full marathon inside its Croydon store in south London, weaving past showroom displays before earning Swedish meatballs and medals they had to assemble themselves.",
+     "url": "https://www.euronews.com/video/2026/12/14/uk-ikeas-croydon-store-hosts-an-unusual-indoor-marathon-for-charity",
+     "source": "Euronews",
+     "published": "2026-12-14T16:54:48.000Z"
+    },
+    {
+     "title": "UK: IKEA's Croydon store hosts an unusual indoor marathon for charity",
+     "summary": "A trip to IKEA took on a fresh meaning on Sunday 13 December 2026, as 120 runners contested a full marathon inside its Croydon store in south London, weaving past showroom displays before earning Swedish meatballs and medals they had to assemble themselves.",
+     "url": "http://www.africanews.com/2026/12/14/uk-ikeas-croydon-store-hosts-an-unusual-indoor-marathon-for-charity/",
+     "source": "Africanews",
+     "published": "2026-12-14T16:54:56.000Z"
     }
    ]
   },
   {
    "rank": 32,
-   "score": 17.18,
+   "score": 29.47,
    "tier": "minor",
    "sources": [
-    "New York Times"
+    "France 24",
+    "The Hindu"
    ],
    "countries": [
-    "US"
+    "France",
+    "India"
    ],
-   "count": 1,
+   "count": 2,
    "recent12": 1,
-   "newestHoursAgo": 2.1,
+   "newestHoursAgo": 6.9,
    "keywords": [
-    "maduro",
-    "reward",
-    "venezuela",
-    "topple",
-    "giant",
-    "oil"
+    "arrive",
+    "trump-hos",
+    "zoom",
+    "join",
+    "weaken",
+    "republica"
    ],
    "entities": [
-    "helped topple maduro",
-    "giant oil deal was his reward",
-    "alejandro betancourt",
-    "venezuela",
-    "now"
+    "trump-hosted",
+    "putin",
+    "democratic",
+    "republican",
+    "president trump"
    ],
    "soft": false,
    "items": [
     {
-     "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
-     "summary": "Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.",
-     "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
-     "source": "New York Times",
-     "published": "2026-12-13T17:28:49.000Z"
+     "title": "World leaders arrive for Trump-hosted G20, Putin to join on Zoom",
+     "summary": "China's Xi Jinping and other world leaders began arriving in Florida Sunday for the G20 summit hosted by Donald Trump, with simmering trade tensions and the intractable Ukraine conflict likely to top the agenda. Weakened at home by the Democratic rout of his Republican party in the US midterms, President Trump is seeking to show he is still a force to be reckoned with on the global stage.",
+     "url": "https://www.france24.com/en/video/20261214-world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom",
+     "source": "France 24",
+     "published": "2026-12-14T14:53:17.000Z"
+    },
+    {
+     "title": "World leaders arrive for Trump-hosted G20, Putin to join on Zoom",
+     "summary": "Weakened at home by the Democratic rout of his Republican party in the U.S. midterms, President Trump is seeking to show he is still a force to be reckoned with on the global stage",
+     "url": "https://www.thehindu.com/news/international/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom/article71811961.ece",
+     "source": "The Hindu",
+     "published": "2026-12-14T03:39:26.000Z"
     }
    ]
   },
   {
    "rank": 33,
-   "score": 16.39,
+   "score": 28.96,
    "tier": "minor",
    "sources": [
-    "France 24"
+    "Euronews",
+    "The Hindu"
    ],
    "countries": [
-    "France"
+    "EU",
+    "India"
    ],
-   "count": 1,
+   "count": 2,
    "recent12": 1,
-   "newestHoursAgo": 1.1,
+   "newestHoursAgo": 5.9,
    "keywords": [
-    "william",
-    "conqueror",
-    "leg-acy",
-    "digg",
-    "famou",
-    "date"
+    "kuwait",
+    "escalatio",
+    "drone",
+    "dangerou",
+    "iranian",
+    "slam"
    ],
    "entities": [
-    "digging",
-    "william",
-    "conqueror name",
-    "british",
-    "battle",
-    "hastings",
-    "conqueror",
-    "guillaume"
+    "kuwait",
+    "iranian",
+    "iran"
    ],
    "soft": false,
    "items": [
     {
-     "title": "A leg-acy: Digging up William the Conqueror",
-     "summary": "Name a famous date in British history and chances are you might say 1066: the Battle of Hastings. William the Conqueror, Guillaume le Conquérant! A story taught in classrooms for generations in the UK: the king who changed England forever.",
-     "url": "https://www.france24.com/en/tv-shows/spotlight/20261213-a-leg-acy-digging-up-william-the-conqueror",
-     "source": "France 24",
-     "published": "2026-12-13T18:29:13.000Z"
+     "title": "Kuwait slams 'dangerous escalation' after Iranian drone attack",
+     "summary": "Iran ratcheted up attacks on Kuwait and Gulf neighbour Bahrain in November as it continued to assert control over the Strait of Hormuz during its war with the United States.",
+     "url": "https://www.euronews.com/2026/12/14/kuwaiti-authorities-report-drone-interceptions-early-on-monday-amid-suspicions-of-renewed-",
+     "source": "Euronews",
+     "published": "2026-12-14T04:48:24.000Z"
+    },
+    {
+     "title": "Kuwait condemns ‘dangerous escalation’ after Iranian drone attack",
+     "summary": "Iran’s Revolutionary Guards say they targeted a communications centre used to guide U.S. drones at an air base in Kuwait, while Kuwait’s air defences responded to hostile drone threats",
+     "url": "https://www.thehindu.com/news/international/irans-irgc-says-it-targeted-us-drone-communication-centre-in-kuwait/article71812954.ece",
+     "source": "The Hindu",
+     "published": "2026-12-14T15:51:16.000Z"
     }
    ]
   },
   {
    "rank": 34,
-   "score": 16.35,
+   "score": 28.85,
    "tier": "minor",
    "sources": [
-    "Financial Times"
+    "DW",
+    "Africanews"
    ],
    "countries": [
-    "UK"
+    "Germany",
+    "Africa"
    ],
-   "count": 1,
+   "count": 2,
    "recent12": 1,
-   "newestHoursAgo": 3.6,
+   "newestHoursAgo": 7.5,
    "keywords": [
-    "goalpost",
-    "transitio",
-    "mov",
-    "stop",
-    "green",
-    "sustainab"
+    "italy",
+    "organ",
+    "donation",
+    "germany",
+    "senegal",
+    "third-pla"
    ],
    "entities": [
-    "stop",
-    "unpredictable"
+    "italy",
+    "france",
+    "spain"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Stop moving the goalposts on the green transition",
-     "summary": "Unpredictable government decisions on targets for sustainable fuels and vehicles threaten investment",
-     "url": "https://www.ft.com/content/215f85be-d653-436d-be01-cc5ba560d325",
-     "source": "Financial Times",
-     "published": "2026-12-13T16:00:07.000Z"
+     "title": "How Germany's strict organ donation rules leave patients waiting",
+     "summary": "Why does Germany prohibit organ donation after circulatory death? Countries like the UK, Italy, France and Spain allow it, resulting in higher organ donation rates.",
+     "url": "https://www.dw.com/en/how-germany-s-strict-organ-donation-rules-leave-patients-waiting/a-80210147?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "published": "2026-12-14T05:25:00.000Z"
+    },
+    {
+     "title": "Senegal take third-place in U-17 FIFA World Cup, Italy crowned champions",
+     "summary": "Senegal took the bronze medal in the Under-17 World Cup in Qatar, after beating France 1-0 in the third-place play-off on Sunday. Italy were crowned world champions after a 3-1 win over Spain.",
+     "url": "http://www.africanews.com/2026/12/14/senegal-take-third-place-in-u-17-fifa-world-cup-italy-crowned-champions/",
+     "source": "Africanews",
+     "published": "2026-12-14T14:15:11.000Z"
     }
    ]
   },
   {
    "rank": 35,
-   "score": 16.08,
+   "score": 25.7,
+   "tier": "minor",
+   "sources": [
+    "NPR",
+    "RFI"
+   ],
+   "countries": [
+    "US",
+    "France"
+   ],
+   "count": 2,
+   "recent12": 0,
+   "newestHoursAgo": 12.7,
+   "keywords": [
+    "africa",
+    "barr",
+    "absenc",
+    "summit",
+    "notable",
+    "trump"
+   ],
+   "entities": [
+    "trump",
+    "south africa"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Trump's Florida G20 summit begins Monday with some notable absences",
+     "summary": "The Saudi Crown Prince is missing this year's summit. Russian President Vladimir Putin will only attend virtually, while Trump has barred South Africa's President Cyril Ramaphosa.",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
+     "source": "NPR",
+     "published": "2026-12-14T09:03:21.000Z"
+    },
+    {
+     "title": "What is at stake for Africa at Trump’s controversial G20 summit?",
+     "summary": "With United States President Donald Trump having barred last year's host South Africa from the G20 summit in Miami, all eyes will be on the African Union and resource-rich Kenya and Nigeria – invited as guest participants to defend the continent's interests, including investment, energy and technology.",
+     "url": "https://www.rfi.fr/en/international/20261214-what-is-at-stake-for-africa-at-trump-s-controversial-g20-summit",
+     "source": "RFI",
+     "published": "2026-12-14T06:48:32.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 36,
+   "score": 25.66,
+   "tier": "minor",
+   "sources": [
+    "Guardian",
+    "Japan Times"
+   ],
+   "countries": [
+    "UK",
+    "Japan"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 8,
+   "keywords": [
+    "ringleade",
+    "death",
+    "crime",
+    "luffy",
+    "penalty",
+    "yuki"
+   ],
+   "entities": [
+    "yuki watanabe"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Japan sentences remote ringleader of tokuryū crime gang to death",
+     "summary": "Yuki Watanabe hired ‘pawns’ on social media to carry out a series of violent robberies in which one person was killed A Japanese court has sentenced the ringleader of a criminal gang to death for remotely orchestrating a series of violent robberies in which one person was killed, calling his crimes “extremely despicable”. The public broadcaster NHK said it was the first time the death sentence had been imposed for robberies resulting in one rather than a number of deaths. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death",
+     "source": "Guardian",
+     "published": "2026-12-14T13:45:09.000Z"
+    },
+    {
+     "title": "‘Luffy’ crime group ringleader gets death penalty",
+     "summary": "Yuki Watanabe, 42, orchestrated seven burglary cases from the Philippines in 2022 and 2023, one of which led to the death of a 90-year-old woman.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/14/japan/crime-legal/luffy-ringleader-ruling/",
+     "source": "Japan Times",
+     "published": "2026-12-14T09:19:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 37,
+   "score": 25.37,
+   "tier": "minor",
+   "sources": [
+    "Euronews",
+    "The Hindu"
+   ],
+   "countries": [
+    "EU",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 9.9,
+   "keywords": [
+    "ecuador",
+    "emergency",
+    "nino",
+    "declar",
+    "national",
+    "strongest"
+   ],
+   "entities": [
+    "ecuador"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Ecuador declares 90-day national emergency over El Niño-related storm damage",
+     "summary": "This year's El Niño climate phenomenon is the strongest since modern records began in 1950, according to the UN's World Meteorological Organisation.",
+     "url": "https://www.euronews.com/2026/12/14/ecuador-declares-90-day-national-emergency-over-el-nino-related-storm-damage",
+     "source": "Euronews",
+     "published": "2026-12-14T06:08:46.000Z"
+    },
+    {
+     "title": "Ecuador declares 90-day national emergency over El Nino",
+     "summary": "This year's El Nino is the strongest since modern records began in 1950, according to the UN's World Meteorological Organization",
+     "url": "https://www.thehindu.com/news/international/ecuador-declares-90-day-national-emergency-over-el-nino/article71812965.ece",
+     "source": "The Hindu",
+     "published": "2026-12-14T11:52:57.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 38,
+   "score": 24.02,
+   "tier": "minor",
+   "sources": [
+    "Euronews",
+    "Africanews"
+   ],
+   "countries": [
+    "EU",
+    "Africa"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 11.3,
+   "keywords": [
+    "light",
+    "saint",
+    "lucia",
+    "celebrate",
+    "choir",
+    "denmark"
+   ],
+   "entities": [
+    "denmark",
+    "floating",
+    "saint lucia day hundreds",
+    "copenhagen",
+    "saint lucia day",
+    "nordic"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Denmark: Floating lights and choirs celebrate Saint Lucia Day",
+     "summary": "Hundreds of kayaks adorned with festive lights illuminated Copenhagen's canals as thousands of spectators gathered to celebrate Saint Lucia Day, a Nordic tradition honouring light in the depths of winter.",
+     "url": "https://www.euronews.com/video/2026/12/14/denmark-floating-lights-and-choirs-celebrate-saint-lucia-day",
+     "source": "Euronews",
+     "published": "2026-12-14T10:27:20.000Z"
+    },
+    {
+     "title": "Denmark: Floating lights and choirs celebrate Saint Lucia Day",
+     "summary": "Hundreds of kayaks adorned with festive lights illuminated Copenhagen's canals as thousands of spectators gathered to celebrate Saint Lucia Day, a Nordic tradition honouring light in the depths of winter.",
+     "url": "http://www.africanews.com/2026/12/14/denmark-floating-lights-and-choirs-celebrate-saint-lucia-day/",
+     "source": "Africanews",
+     "published": "2026-12-14T10:27:26.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 39,
+   "score": 22.45,
+   "tier": "minor",
+   "sources": [
+    "Euronews",
+    "The Hindu"
+   ],
+   "countries": [
+    "EU",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 0,
+   "newestHoursAgo": 12.3,
+   "keywords": [
+    "vow",
+    "hama",
+    "palestini",
+    "disarm",
+    "settler",
+    "terrorism"
+   ],
+   "entities": [
+    "hamas",
+    "israel",
+    "palestinian"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Eisenkot vows to destroy or disarm Hamas within 18 months as group dismisses collapse",
+     "summary": "Israel's new Prime Minister Gadi Eisenkot has vowed to destroy or disarm Hamas within 18 months, reiterating a key campaign promise after taking office and replacing Benjamin Netanyahu. Hamas leader Khalil al-Hayya has rejected claims that the Palestinian group is nearing defeat.",
+     "url": "https://www.euronews.com/2026/12/14/eisenkot-vows-to-destroy-or-disarm-hamas-within-18-months-as-group-dismisses-collapse",
+     "source": "Euronews",
+     "published": "2026-12-14T09:30:59.000Z"
+    },
+    {
+     "title": "New Israel FM vows to end ‘settler terrorism’, says Palestinian state unlikely in coming years",
+     "summary": "He added that Israel would continue fighting Hamas, Hezbollah and Iran but should ultimately seek peaceful relations with its neighbours, including Lebanon, Syria and the Palestinians",
+     "url": "https://www.thehindu.com/news/international/new-israel-fm-vows-to-address-palestinian-suffering-pm-eisenkot-launches-probe-on-october-7-attacks/article71810850.ece",
+     "source": "The Hindu",
+     "published": "2026-12-13T17:54:01.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 40,
+   "score": 21.23,
    "tier": "minor",
    "sources": [
     "The Hindu"
@@ -2054,237 +2346,60 @@
    "countries": [
     "India"
    ],
-   "count": 2,
+   "count": 5,
    "recent12": 1,
-   "newestHoursAgo": 1.9,
+   "newestHoursAgo": 0.6,
    "keywords": [
-    "zelenskyy",
+    "modi",
+    "meet",
+    "bilateral",
     "trump",
-    "holiday",
-    "ceasefir",
-    "welcom",
-    "press"
+    "g20",
+    "hold"
    ],
    "entities": [
-    "zelenskyy",
+    "modi",
     "trump",
-    "ukraine"
+    "miami",
+    "summit",
+    "donald trump"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to 'make a deal'",
-     "summary": "Ukraine needs American-made Patriot interceptors to stop Russia's fast-moving ballistic missiles, but the Trump administration says that the United States is running short of them as Washington pivots away from Europe",
-     "url": "https://www.thehindu.com/news/international/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/article71811684.ece",
+     "title": "G20 summit LIVE: Trump holds bilateral meeting with PM Modi",
+     "summary": "Trump earlier signed a trade deal with Vietnamese President To Lam",
+     "url": "https://www.thehindu.com/news/international/pm-modi-donald-trump-g20-leaders-summit-meet-miami/article71815376.ece",
      "source": "The Hindu",
-     "published": "2026-12-13T17:41:18.000Z"
+     "published": "2026-12-14T21:12:51.000Z"
     },
     {
-     "title": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set",
-     "summary": "In a social media post in the early hours of December 12, Volodymyr Zelenskyy said he wanted Donald Trump to ‘see and hear for himself what Ukrainians really think’",
-     "url": "https://www.thehindu.com/news/international/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/article71810009.ece",
+     "title": "PM Modi four-nation tour highlights: PM Modi holds bilateral meeting with U.K. Prime Minister Andy Burnham",
+     "summary": "PM Modi will spend the next two days in Miami attending the 21st G20 summit",
+     "url": "https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece",
      "source": "The Hindu",
-     "published": "2026-12-13T06:24:30.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 36,
-   "score": 15.58,
-   "tier": "minor",
-   "sources": [
-    "DW"
-   ],
-   "countries": [
-    "Germany"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 5,
-   "keywords": [
-    "rare",
-    "earth",
-    "dominance",
-    "china",
-    "industry",
-    "challenge"
-   ],
-   "entities": [
-    "can india",
-    "china",
-    "india",
-    "new delhi"
-   ],
-   "soft": false,
-   "items": [
+     "published": "2026-12-14T02:13:04.000Z"
+    },
     {
-     "title": "Can India's rare earth industry challenge China's dominance?",
-     "summary": "India has the mineral resources but lacks China's processing capacity. New Delhi is looking abroad to form partnerships while developing rare earths at home.",
-     "url": "https://www.dw.com/en/can-india-s-rare-earth-industry-challenge-china-s-dominance/a-80191198?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-12-13T14:33:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 37,
-   "score": 15.5,
-   "tier": "minor",
-   "sources": [
-    "Guardian"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 0.3,
-   "keywords": [
-    "bondi",
-    "surf",
-    "lifesav",
-    "alone",
-    "flag",
-    "lower"
-   ],
-   "entities": [
-    "bondi",
-    "surf",
-    "bondi events",
-    "sydney",
-    "follow",
-    "hanukah",
-    "jewish",
-    "december"
-   ],
-   "soft": false,
-   "items": [
+     "title": "Getting very close with India: Donald Trump on trade deal",
+     "summary": "PM Modi is likely to meet Mr. Trump on the margins of the two-day G20 Summit held at the Trump National Doral golf resort from Monday",
+     "url": "https://www.thehindu.com/news/international/getting-very-close-with-india-donald-trump-on-trade-deal/article71812616.ece",
+     "source": "The Hindu",
+     "published": "2026-12-14T07:19:01.000Z"
+    },
     {
-     "title": "Bondi anniversary latest updates: Surf lifesaving club president says ‘no one died alone that night’ as flags lowered around Bondi",
-     "summary": "Events will be held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates This year’s Hanukah has been a combination of sorrow and joy for the Jewish community, as the nation continues to come to terms with last December’s terrorist attack at Bondi beach, which claimed 15 lives when two gunmen opened fire at Chanukah by the Sea. A 90-year-old Holocaust survivor who was injured in the attack also died last month. A number of community events are planned for today’s anniversary. Here are some ways Australians can collectively mourn and come together. Continu",
-     "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
-     "source": "Guardian",
-     "published": "2026-12-13T19:20:16.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 38,
-   "score": 15.48,
-   "tier": "minor",
-   "sources": [
-    "Guardian"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 0.3,
-   "keywords": [
-    "off-duty",
-    "quinn",
-    "paraeduca",
-    "olivia",
-    "francisco",
-    "school"
-   ],
-   "entities": [
-    "woman",
-    "olivia kim quinn",
-    "san francisco",
-    "customs",
-    "border protection",
-    "cbp",
-    "friday",
-    "lowell"
-   ],
-   "soft": false,
-   "items": [
+     "title": "PM Modi arrives in Miami for G20 meeting, Trump tete-a-tete also on cards",
+     "summary": "PM Modi is likely to meet Donald Trump on the margins of the two-day G20 Summit",
+     "url": "https://www.thehindu.com/news/international/pm-modi-arrives-in-miami-for-g20-meeting-trump-tete-a-tete-also-on-cards/article71811807.ece",
+     "source": "The Hindu",
+     "published": "2026-12-14T03:29:51.000Z"
+    },
     {
-     "title": "Woman killed by off-duty US border patrol officer was a paraeducator and mother",
-     "summary": "Olivia Kim Quinn remembered as ‘valued member’ of San Francisco schools after reported road-rage shooting by off-duty agent The woman fatally shot by an off-duty Customs and Border Protection (CBP) officer in San Francisco on Friday was Olivia Kim Quinn, 50, a paraeducator at Lowell high school and mother of two teenagers. “Olivia was a valued member of our [San Francisco United school district] family who dedicated her work to supporting students,” the district said in a statement, adding that Quinn supported students in the special education program and that her husband, Fred Quinn, worked a",
-     "url": "https://www.theguardian.com/us-news/2026/dec/13/woman-killed-off-duty-border-patrol-officer-san-francisco",
-     "source": "Guardian",
-     "published": "2026-12-13T19:17:55.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 39,
-   "score": 15.3,
-   "tier": "minor",
-   "sources": [
-    "Financial Times"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 5.6,
-   "keywords": [
-    "us-china",
-    "dialogue",
-    "stall",
-    "xi-trump",
-    "ahead",
-    "meet"
-   ],
-   "entities": [
-    "us-china",
-    "xi-trump",
-    "miami rules",
-    "washington",
-    "nvidia"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
-     "summary": "Rules from Washington on access to chips and Nvidia scandal are complicating talks",
-     "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-13T14:00:07.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 40,
-   "score": 15.23,
-   "tier": "minor",
-   "sources": [
-    "BBC"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 8,
-   "keywords": [
-    "midterm",
-    "seat",
-    "louisiana",
-    "runoff",
-    "republica",
-    "win"
-   ],
-   "entities": [
-    "republicans",
-    "house",
-    "louisiana",
-    "saturday",
-    "november"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-     "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
-     "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-13T11:33:40.000Z"
+     "title": "PM Modi meets German Chancellor Merz in Miami",
+     "summary": "PM Modi and Friedrich Merz met on the sidelines of the G20 Leaders' Summit",
+     "url": "https://www.thehindu.com/news/international/pm-modi-meets-german-chancellor-merz-in-miami/article71811969.ece",
+     "source": "The Hindu",
+     "published": "2026-12-14T03:08:37.000Z"
     }
    ]
   }
