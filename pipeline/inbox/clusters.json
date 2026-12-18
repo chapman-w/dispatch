@@ -1,162 +1,142 @@
 {
- "fetchedAt": "2026-12-17T11:18:37.225Z",
+ "fetchedAt": "2026-12-18T10:51:00.257Z",
  "clusters": [
   {
    "rank": 1,
-   "score": 157.1,
+   "score": 234.72,
    "tier": "major",
    "sources": [
     "BBC",
-    "Guardian",
     "Euronews",
     "France 24",
-    "New York Times",
-    "The Hindu"
+    "DW",
+    "The Hindu",
+    "Japan Times",
+    "Guardian",
+    "NPR"
    ],
    "countries": [
     "UK",
     "EU",
     "France",
-    "US",
-    "India"
-   ],
-   "count": 7,
-   "recent12": 4,
-   "newestHoursAgo": 0.4,
-   "keywords": [
-    "syria",
-    "israeli",
-    "peacekeep",
-    "strike",
-    "kill",
-    "nepalese"
-   ],
-   "entities": [
-    "syria",
-    "israel",
-    "nepalese",
-    "israeli",
-    "the israeli",
-    "wednesday"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-     "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-17T04:43:02.000Z"
-    },
-    {
-     "title": "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says",
-     "summary": "The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation.",
-     "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
-     "source": "New York Times",
-     "published": "2026-12-16T21:15:51.000Z"
-    },
-    {
-     "title": "Israeli strike kills 4 Nepalese peacekeepers at UN facility in Syria",
-     "summary": "Israeli forces killed four UN peacekeepers from Nepal on Wednesday in what it called an accidental strike inside Syria, posing an early challenge for Prime Minister Gadi Eisenkot as he tries to rehabilitate his country's global standing. The killings, which took place in an area of southern Syria occupied by Israel, drew condemnation, including from Nepali Prime Minister Balendra Shah.",
-     "url": "https://www.france24.com/en/video/20261217-israeli-strike-kills-4-nepalese-peacekeepers-at-un-facility-in-syria",
-     "source": "France 24",
-     "published": "2026-12-17T10:52:52.000Z"
-    },
-    {
-     "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
-     "summary": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed four Nepalese peacekeepers and wounded 10 other UN staff after it “inadvertently” struck a UN post with artillery in southern Syria. The Israeli military said it was carrying out military operations in Israeli-occupied southern Syria on Wednesday when an artillery shell struck a post belonging to the UN disengagement observer force (Undof) – UN peacekeepers stationed in a buffer zone between Syria and Israel since the 1970s to maintain a ceasefire between the two countr",
-     "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
-     "source": "Guardian",
-     "published": "2026-12-16T20:19:39.000Z"
-    },
-    {
-     "title": "Israeli strike on UN site in Syria kills three Nepalese peacekeepers and injures a dozen others",
-     "summary": "The attack comes amid a wider dispute over Israel's military presence in a UN-monitored buffer zone, established under a 1974 agreement with Syria.",
-     "url": "https://www.euronews.com/2026/12/16/israeli-strike-on-un-site-in-syria-kills-two-nepalese-peacekeepers-and-injures-a-dozen-oth",
-     "source": "Euronews",
-     "published": "2026-12-16T18:54:54.000Z"
-    },
-    {
-     "title": "India condemns ‘accidental’ Israeli strike on UN post in Syria; three Nepalese personnel killed",
-     "summary": "Respecting the sanctity and inviolability of UN promises and personnel is fundamental for international peace and security, the MEA's statement said without mentioning Israel",
-     "url": "https://www.thehindu.com/news/national/india-condemns-accidental-israeli-strike-on-un-post-in-syria-three-nepalese-personnel-killed/article71825420.ece",
-     "source": "The Hindu",
-     "published": "2026-12-17T02:27:17.000Z"
-    },
-    {
-     "title": "Death toll from Israel's 'accidental strike' on UN outpost in Syria rises to four, UN says",
-     "summary": "The European Union welcomed PM Eisenkot’s investigation into the incident and expressed sadness over the loss of lives. Eisenkot, who recently replaced hardline predecessor Benjamin Netanyahu, campaigned on a ticket to reform Israel’s image to the world.",
-     "url": "https://www.euronews.com/2026/12/17/death-toll-from-israels-accidental-strike-on-un-outpost-in-syria-rises-to-four-un-says",
-     "source": "Euronews",
-     "published": "2026-12-17T04:20:58.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 2,
-   "score": 156.02,
-   "tier": "major",
-   "sources": [
-    "BBC",
-    "France 24",
-    "The Hindu",
-    "Financial Times",
-    "Euronews",
-    "Guardian"
-   ],
-   "countries": [
-    "UK",
-    "France",
+    "Germany",
     "India",
-    "EU"
+    "Japan",
+    "US"
    ],
-   "count": 7,
-   "recent12": 7,
-   "newestHoursAgo": 0.4,
+   "count": 15,
+   "recent12": 8,
+   "newestHoursAgo": 0.1,
    "keywords": [
-    "epstein",
     "veto",
-    "bill",
-    "fil",
-    "release",
-    "trump"
+    "epstein",
+    "congres",
+    "trump",
+    "overrid",
+    "bill"
    ],
    "entities": [
     "trump",
     "epstein",
     "congress",
+    "senate",
+    "house",
     "president donald trump",
-    "jeffrey epstein"
+    "jeffrey epstein",
+    "france"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Trump vetoes Epstein files bill minutes before deadline",
-     "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
-     "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+     "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+     "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+     "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "published": "2026-12-17T09:31:08.000Z"
+     "published": "2026-12-18T10:44:25.000Z"
     },
     {
-     "title": "FirstFT: Trump vetoes bill to release more Epstein files",
-     "summary": "Also in today’s newsletter: China confirms trade truce and Burnham’s 10-year plan for Britain",
-     "url": "https://www.ft.com/content/a1fa2f3b-dd2b-4669-ba9f-aa8534237dc4?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-17T10:51:44.000Z"
+     "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
+     "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
+     "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-18T02:38:57.000Z"
     },
     {
-     "title": "Trump vetoes bill to release more Epstein files",
-     "summary": "US president says legislation would not ‘result in additional public transparency’",
-     "url": "https://www.ft.com/content/ff204306-3043-48f3-b521-2dbd0bdcd169?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-17T06:41:55.000Z"
+     "title": "US Congress overrides Trump's veto of Epstein files bill",
+     "summary": "The vote in the Senate completes the bipartisan Congressional rebuke of President Donald Trump, after the House voted to override his veto. The votes are a clear sign of Trump's diminished influence in Washington.",
+     "url": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "published": "2026-12-17T19:15:00.000Z"
     },
     {
-     "title": "Trump vetoes Epstein files bill minutes before deadline",
-     "summary": "The Epstein Files Transparency Act II was set to automatically pass into law early Thursday before US President Donald Trump vetoed the bill that was overwhelmingly approved by Congress. The bill calls for the release of more files on the late convicted sex offender Jeffrey Epstein.",
-     "url": "https://www.france24.com/en/americas/20261217-trump-vetoes-epstein-files-bill-minutes-before-deadline",
+     "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+     "summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
+     "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+     "source": "NPR",
+     "published": "2026-12-17T12:13:24.000Z"
+    },
+    {
+     "title": "Trump claims will veto Epstein bill 'again and again'",
+     "summary": "US President Donald Trump claimed he would veto a bill forcing the release of more Jeffrey Epstein files \"again and again\" if Congress overrides his veto Thursday, despite not having the constitutional power to do so. Lawmakers have said they will vote on overriding Trump's announcement minutes before a midnight deadline that he was using his presidential powers to veto the Epstein Files Transparency Act II. FRANCE 24's International Affairs Commentator Douglas Herbert tells us more.",
+     "url": "https://www.france24.com/en/video/20261217-trump-claims-will-veto-epstein-bill-again-and-again",
      "source": "France 24",
-     "published": "2026-12-17T05:45:15.000Z"
+     "published": "2026-12-17T15:54:53.000Z"
+    },
+    {
+     "title": "US Congress overrides veto of Epstein bill",
+     "summary": "It's a stunning rebuke of President Donald Trump by the US Congress, which is currently controlled by his own party. Both the House of Representatives and the Senate voted to override Trump's veto of a bill requiring the release of the remaining Epstein files.",
+     "url": "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill",
+     "source": "France 24",
+     "published": "2026-12-17T21:59:01.000Z"
+    },
+    {
+     "title": "🔴 US Senate and House defy Trump with vote to override veto of Epstein transparency bill",
+     "summary": "",
+     "url": "https://www.france24.com/en/americas/20261217-us-house-has-enough-votes-to-override-trump-veto-of-epstein-bill",
+     "source": "France 24",
+     "published": "2026-12-17T18:49:19.000Z"
+    },
+    {
+     "title": "Trump gets a triple whammy in Congress and loses a whip-grip on Republican party",
+     "summary": "US Congress overrides a presidential veto in the Epstein files case, the Senate Banking Committee holds a pugnacious hearing in the Nvidea scandal, and the Senate block a Trump nominee to head the Government Accountability Office (GAO). FRANCE 24’s Leela Jacinto explains why the December 17 triple whammy marks a political turning point.",
+     "url": "https://www.france24.com/en/trump-gets-a-triple-whammy-in-congress-and-loses-a-whip-grip-on-republican-party",
+     "source": "France 24",
+     "published": "2026-12-18T09:30:54.000Z"
+    },
+    {
+     "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+     "summary": "US President Donald Trump has defended his decision to veto legislation requiring the release of additional files related to Jeffrey Epstein, saying he has \"nothing to hide\".",
+     "url": "https://www.euronews.com/2026/12/18/trump-says-he-has-nothing-to-hide-after-congress-overrides-epstein-files-veto",
+     "source": "Euronews",
+     "published": "2026-12-18T05:01:08.000Z"
+    },
+    {
+     "title": "US Congress almost unanimously overrides Trump's presidential veto to block release of remaining Epstein files",
+     "summary": "Democrats hailed the almost unanimous vote to override Trump’s presidential veto in both Congressional chambers as a major victory. Top house Democrat Hakeem Jeffries celebrated the moment as the triumph of the American people.",
+     "url": "https://www.euronews.com/2026/12/18/us-congress-almost-unanimously-overrides-trumps-presidential-veto-to-block-release-of-rema",
+     "source": "Euronews",
+     "published": "2026-12-18T04:51:53.000Z"
+    },
+    {
+     "title": "US Congress overrides Trump veto to force release of more files on Jeffrey Epstein",
+     "summary": "Republicans and Democrats united in both houses of US Congress against Trump, who used his presidential veto at the last minute on Wednesday.",
+     "url": "https://www.euronews.com/2026/12/17/trump-vetoes-bill-forcing-release-of-more-epstein-files",
+     "source": "Euronews",
+     "published": "2026-12-17T07:27:09.000Z"
+    },
+    {
+     "title": "Epstein records Bill becomes law as united U.S. Congress swiftly overrides Trump's veto",
+     "summary": "The Bill that Trump vetoed had passed the Senate without opposition this month and the House nearly unanimously.",
+     "url": "https://www.thehindu.com/news/international/epstein-records-bill-becomes-law-as-united-us-congress-swiftly-overrides-trumps-veto/article71828616.ece",
+     "source": "The Hindu",
+     "published": "2026-12-18T04:22:59.000Z"
+    },
+    {
+     "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – as it happened",
+     "summary": "This live blog is now closed. Full report: US House and Senate override Trump’s veto of Epstein bill to make it law without his approval Sign up for the Breaking News US email The House debate on overriding Donald Trump ’s 11th-hour veto of a bill that would have accelerated the release of additional files held by his administration related to Jeffrey Epstein will kick off at 9am ET . That will be followed by the vote which is scheduled for 10.15am . Under Article 1, Section 7 of the US constitution, Congress can override the president’s veto with a two-thirds vote in both chambers. For 4 year",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+     "source": "Guardian",
+     "published": "2026-12-18T02:51:37.000Z"
     },
     {
      "title": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override",
@@ -166,60 +146,277 @@
      "published": "2026-12-17T07:25:26.000Z"
     },
     {
-     "title": "Trump vetoes bill forcing release of more Epstein files",
-     "summary": "Lawmakers from the president's own party are lining up to overturn his decision, which would be his first such defeat since he returned to the White House.",
-     "url": "https://www.euronews.com/2026/12/17/trump-vetoes-bill-forcing-release-of-more-epstein-files",
-     "source": "Euronews",
-     "published": "2026-12-17T07:27:09.000Z"
+     "title": "Defying Trump, Republican Congress quickly overrides his Epstein veto",
+     "summary": "The rapid-fire action by the House of Representatives and the Senate was an extraordinary act of defiance.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/18/world/politics/congress-overrides-epstein-veto/",
+     "source": "Japan Times",
+     "published": "2026-12-18T01:29:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "score": 225.62,
+   "tier": "major",
+   "sources": [
+    "NPR",
+    "PBS NewsHour",
+    "The Hindu",
+    "New York Times",
+    "France 24",
+    "Japan Times",
+    "Financial Times",
+    "Guardian"
+   ],
+   "countries": [
+    "US",
+    "India",
+    "France",
+    "Japan",
+    "UK"
+   ],
+   "count": 10,
+   "recent12": 5,
+   "newestHoursAgo": 0.1,
+   "keywords": [
+    "lord",
+    "burnham",
+    "house",
+    "abolish",
+    "andy",
+    "unelect"
+   ],
+   "entities": [
+    "house",
+    "lords",
+    "parliament",
+    "andy burnham",
+    "prime minister andy burnham",
+    "britain",
+    "burnham",
+    "thursday"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "British Prime Minister proposes abolishing the unelected House of Lords",
+     "summary": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of parliament with an elected \"Senate of the Nations and Regions.\"",
+     "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+     "source": "NPR",
+     "published": "2026-12-18T09:06:24.000Z"
     },
     {
-     "title": "Trump faces congressional showdown as House moves to override veto on Epstein bill – US politics live",
-     "summary": "The US president vetoed the bill minutes before it was set to pass into law Sign up for the Breaking News US email to get newsletter alerts in your inbox Good morning and welcome to our US politics live blog. Washington is waking up to another political charged day, with the battle over the Jeffrey Epstein files threatening to overshadow an already crowded congressional agenda. Donald Trump vetoed the Epstein Files Transparency Act II, legislation designed to compel the justice department to disclose additional records relating to Epstein and the investigation into his criminal network. Contin",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+     "title": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
+     "summary": "The U.K. will sweep away 700 years of tradition by abolishing Parliament's unelected House of Lords as part of a major package of economic and political reforms, Prime Minister Andy Burnham said Thursday.",
+     "url": "https://www.pbs.org/newshour/world/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords-before-2030",
+     "source": "PBS NewsHour",
+     "published": "2026-12-17T15:28:56.000Z"
+    },
+    {
+     "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+     "summary": "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.",
+     "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+     "source": "New York Times",
+     "published": "2026-12-17T22:44:53.000Z"
+    },
+    {
+     "title": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
+     "summary": "Prime Minister Andy Burnham’s plan to abolish the Lords and replace it with an elected British senate would represent a profound shift, likely to face robust opposition.",
+     "url": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
+     "source": "New York Times",
+     "published": "2026-12-17T20:57:09.000Z"
+    },
+    {
+     "title": "Burnham defends plan to scrap House of Lords",
+     "summary": "Prime minister says new senate would be ‘halfway house’ before a fully elected upper chamber",
+     "url": "https://www.ft.com/content/82152eaf-9cab-48fd-8941-088f99742fec?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-18T09:59:51.000Z"
+    },
+    {
+     "title": "UK's Burnham wants to scrap 700-year old House of Lords. Here's what that means",
+     "summary": "UK Prime Minister Andy Burnham on Thursday unveiled a 10-year plan \"to reset\" Britain, including plans to replace the House of Lords – whose members are appointed for life by outgoing prime ministers – with an elected body. If the plan becomes law, it will end the 700-year history of a controversial institution.",
+     "url": "https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords",
+     "source": "France 24",
+     "published": "2026-12-17T20:51:33.000Z"
+    },
+    {
+     "title": "Andy Burnham says U.K. will abolish Parliament's unelected House of Lords",
+     "summary": "The move was announced as part of a 10-year government plan that includes changes to Britain's democracy and economy",
+     "url": "https://www.thehindu.com/news/international/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords/article71827156.ece",
+     "source": "The Hindu",
+     "published": "2026-12-17T13:34:03.000Z"
+    },
+    {
+     "title": "Burnham says he will ‘work closely’ with the king over Lords reform – UK politics live",
+     "summary": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan Zack Polanksi said the king made a “huge mistake” in responding to Burnhham’s plans for reform to the House of Lords. Polanski said earlier that he supported the plan but that he also wanted to see electoral reform in the Commons. To have an unelected monarch wade into this conversation in the way that he has, I think, demonstrates why we need more democracy in this country. We need to make sure that the people who speak for us are representative and are elected. I th",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
      "source": "Guardian",
-     "published": "2026-12-17T10:51:48.000Z"
+     "published": "2026-12-18T10:45:41.000Z"
+    },
+    {
+     "title": "UK senate would have 400 members, says PM as he vows to consult King Charles",
+     "summary": "PM says new upper chamber will retain ‘expertise’ of Lords as Tory leader claims plans are ‘half-baked’ UK politics live – latest updates Parliament’s new upper chamber will have about 400 members, the prime minister has said, as he vowed to work with Buckingham Palace to allay King Charles’s concerns over its formation. A day after announcing his intention to take on one of the greatest constitutional changes in a generation – and the monarch’s extraordinary intervention on a political issue – Andy Burnham said his senate of the nations and regions could retain many of the current House of Lo",
+     "url": "https://www.theguardian.com/politics/2026/dec/18/burnham-proposes-400-member-uk-senate-consult-king-charles-lords",
+     "source": "Guardian",
+     "published": "2026-12-18T08:52:43.000Z"
+    },
+    {
+     "title": "Five things to know about Britain’s House of Lords",
+     "summary": "British Prime Minister Andy Burnham wants to scrap the body, the upper chamber in Parliament, whose members are not elected.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/18/world/politics/uk-house-of-lords/",
+     "source": "Japan Times",
+     "published": "2026-12-18T02:56:00.000Z"
     }
    ]
   },
   {
    "rank": 3,
-   "score": 153.52,
+   "score": 219.79,
    "tier": "major",
    "sources": [
-    "NPR",
+    "BBC",
+    "PBS NewsHour",
+    "Euronews",
+    "France 24",
+    "Sky News",
+    "The Hindu",
     "Japan Times",
-    "Guardian",
-    "Financial Times",
-    "New York Times",
-    "The Hindu"
+    "New York Times"
    ],
    "countries": [
-    "US",
-    "Japan",
     "UK",
-    "India"
+    "US",
+    "EU",
+    "France",
+    "India",
+    "Japan"
    ],
    "count": 8,
    "recent12": 8,
-   "newestHoursAgo": 0.7,
+   "newestHoursAgo": 0.8,
    "keywords": [
-    "duterte",
-    "sara",
-    "philippin",
-    "senate",
-    "impeachme",
-    "trial"
+    "bondi",
+    "inquiry",
+    "australia",
+    "find",
+    "intellige",
+    "antisemit"
    ],
    "entities": [
-    "sara duterte",
-    "philippine senate",
-    "philippine",
-    "vice president sara duterte",
-    "senate",
-    "duterte"
+    "bondi beach",
+    "bondi",
+    "australia",
+    "december",
+    "australian",
+    "jewish",
+    "jewish australians"
    ],
    "soft": false,
    "items": [
+    {
+     "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+     "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+     "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-18T08:22:27.000Z"
+    },
+    {
+     "title": "Australian antisemitism inquiry finds no intelligence failures before Bondi Beach shooting",
+     "summary": "A major independent inquiry into antisemitism in Australia has said in its final report that there was no intelligence failure among the country's security and law enforcement agencies that could have prevented the deadly 2025 shooting at a Hanukkah celebration at Sydney's Bondi Beach.",
+     "url": "https://www.pbs.org/newshour/world/australian-antisemitism-inquiry-finds-no-intelligence-failures-before-bondi-beach-shooting",
+     "source": "PBS NewsHour",
+     "published": "2026-12-18T00:20:15.000Z"
+    },
+    {
+     "title": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
+     "summary": "The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.",
+     "url": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
+     "source": "New York Times",
+     "published": "2026-12-18T06:16:22.000Z"
+    },
+    {
+     "title": "Australia inquiry finds no intelligence failure before Bondi attack",
+     "summary": "Australia’s royal commission has recommended sweeping measures to combat antisemitism, including reforms to gun licensing, hate-crime reporting and education, while finding no intelligence failure that could have prevented the December 2025 Bondi Beach massacre.",
+     "url": "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack",
+     "source": "France 24",
+     "published": "2026-12-18T04:16:03.000Z"
+    },
+    {
+     "title": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
+     "summary": "A royal commission into antisemitism in Australia found \"no reasonable basis\" to say intelligence failures led to the Bondi Beach attack, but warned there was an enduring threat to Jewish Australians.",
+     "url": "https://www.euronews.com/2026/12/18/australian-inquiry-on-antisemitism-finds-no-intelligence-failures-before-bondi-hanukkah-sh",
+     "source": "Euronews",
+     "published": "2026-12-18T10:04:08.000Z"
+    },
+    {
+     "title": "Bondi inquiry finds no intelligence failure before deadly attack on Jewish event",
+     "summary": "An inquiry into the mass shooting at Bondi Beach has found \"no reasonable basis\" that intelligence agencies or more police could have prevented it.",
+     "url": "https://news.sky.com/story/bondi-beach-shooting-inquiry-finds-no-intelligence-failure-before-attack-on-jewish-hanukkah-event-13625223",
+     "source": "Sky News",
+     "published": "2026-12-18T08:56:00.000Z"
+    },
+    {
+     "title": "Australian inquiry into Bondi Beach mass shooting submits final report",
+     "summary": "Sixteen people were killed in the nation’s deadliest mass shooting in three decades on December ‌14 last year",
+     "url": "https://www.thehindu.com/news/international/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report/article71828811.ece",
+     "source": "The Hindu",
+     "published": "2026-12-18T05:00:30.000Z"
+    },
+    {
+     "title": "Jewish Australians still at risk after Bondi attacks, inquiry finds",
+     "summary": "The killings stirred widespread anger over the failure to shield Jewish Australians from harm.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/18/world/crime-legal/bondi-attacks-inquiry/",
+     "source": "Japan Times",
+     "published": "2026-12-18T03:14:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "score": 195.66,
+   "tier": "major",
+   "sources": [
+    "BBC",
+    "NPR",
+    "PBS NewsHour",
+    "Guardian",
+    "New York Times",
+    "Japan Times",
+    "Sky News",
+    "Financial Times"
+   ],
+   "countries": [
+    "UK",
+    "US",
+    "Japan"
+   ],
+   "count": 9,
+   "recent12": 4,
+   "newestHoursAgo": 3.8,
+   "keywords": [
+    "duterte",
+    "philippin",
+    "sara",
+    "vice",
+    "impeachme",
+    "president"
+   ],
+   "entities": [
+    "sara duterte",
+    "philippine",
+    "duterte",
+    "vice president sara duterte"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+     "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+     "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-18T07:05:36.000Z"
+    },
     {
      "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
      "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
@@ -228,18 +425,18 @@
      "published": "2026-12-17T10:22:33.000Z"
     },
     {
-     "title": "Philippines’ Sara Duterte removed from vice-presidency after Senate trial",
-     "summary": "Frontrunner for next presidential election barred from public office",
-     "url": "https://www.ft.com/content/a0dec830-1937-40f0-8519-c58402c6bdfd?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-17T09:32:30.000Z"
+     "title": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
+     "summary": "The verdict dealt a crushing blow to Duterte's presidential ambitions. She has been regarded as a front-runner to replace President Ferdinand Marcos Jr., her running mate in the 2022 election before their alliance fell apart.",
+     "url": "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth",
+     "source": "PBS NewsHour",
+     "published": "2026-12-17T17:32:13.000Z"
     },
     {
      "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
-     "summary": "Ms. Duterte, a scion of a powerful political family, is likely to be ousted after the Philippine Senate convicted her of amassing unexplained wealth.",
+     "summary": "Ms. Duterte, a scion of a powerful political family, was removed from office after Philippine senators convicted her of amassing unexplained wealth.",
      "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
      "source": "New York Times",
-     "published": "2026-12-17T09:59:35.000Z"
+     "published": "2026-12-18T02:06:54.000Z"
     },
     {
      "title": "Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial",
@@ -249,93 +446,375 @@
      "published": "2026-12-17T05:01:57.000Z"
     },
     {
+     "title": "The twin trials dragging down a political dynasty",
+     "summary": "Sara Duterte has been ousted as Philippine vice-president and barred from office while her father faces charges of crimes against humanity",
+     "url": "https://www.ft.com/content/65975ddb-d1e3-4793-b190-9b1b9c5dfd93?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-18T06:30:55.000Z"
+    },
+    {
      "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
-     "summary": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte Philippine senators have found vice-president Sara Duterte guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualify her from running to become the country’s next leader. After a drama-filled ​23-week trial, 15 of 20 senators present at the verdict voted against Duterte, whom prosecutors accused of having clear discrepancies in her financial records and asset declarations. Continue reading...",
+     "summary": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte Philippine senators have found the country’s vice-president, Sara Duterte, guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualify her from running to become the country’s next leader. After a drama-filled ​23-week trial, 15 of 20 senators present at the verdict voted against Duterte, whom prosecutors accused of having clear discrepancies in her financial records and asset declarations. Continue reading...",
      "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
      "source": "Guardian",
-     "published": "2026-12-17T10:38:15.000Z"
+     "published": "2026-12-17T15:09:39.000Z"
     },
     {
-     "title": "Philippine Senate convicts V-P Sara Duterte, disqualifies her from future office",
-     "summary": "The verdict is a major setback for the 48-year-old former city Mayor and daughter of former President Rodrigo Duterte who has declared that she would seek the presidency in 2028",
-     "url": "https://www.thehindu.com/news/international/philippine-senators-find-sara-duterte-guilty-of-having-unexplained-wealth-after-impeachment-trial/article71826541.ece",
-     "source": "The Hindu",
-     "published": "2026-12-17T09:49:20.000Z"
+     "title": "Philippines' vice president removed from post",
+     "summary": "The vice president of the Philippines has been removed from office after she was found guilty of amassing unexplained wealth.",
+     "url": "https://news.sky.com/story/philippines-vice-president-sara-duterte-removed-from-post-over-unexplained-wealth-13624830",
+     "source": "Sky News",
+     "published": "2026-12-17T11:08:00.000Z"
     },
     {
-     "title": "Senate votes to oust Philippine VP Sara Duterte from office",
-     "summary": "The Senate impeachment court reached the threshold of 14 guilty votes against her on a charge of holding unexplained wealth.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/philippines-sara-duterte-ousted/",
+     "title": "Key takeaways from Philippine VP Sara Duterte’s impeachment trial",
+     "summary": "She is the first vice president in Philippine history to be impeached, convicted and removed from office.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/duterte-impeachment-trial-takeaways/",
      "source": "Japan Times",
-     "published": "2026-12-17T09:43:00.000Z"
-    },
-    {
-     "title": "Philippine Senate convenes for ruling in Sara Duterte impeachment trial",
-     "summary": "Vice President Sara Duterte could be removed from her post and barred from running for future public office.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/politics/philippine-senate-vp-duterte-impeachment/",
-     "source": "Japan Times",
-     "published": "2026-12-17T06:17:00.000Z"
+     "published": "2026-12-18T02:45:00.000Z"
     }
    ]
   },
   {
-   "rank": 4,
-   "score": 121.49,
-   "tier": "major",
+   "rank": 5,
+   "score": 82.74,
+   "tier": "significant",
+   "sources": [
+    "NPR",
+    "Africanews",
+    "The Hindu",
+    "PBS NewsHour"
+   ],
+   "countries": [
+    "US",
+    "Africa",
+    "India"
+   ],
+   "count": 5,
+   "recent12": 2,
+   "newestHoursAgo": 2.4,
+   "keywords": [
+    "tiktok",
+    "design",
+    "addictive",
+    "fine",
+    "fin",
+    "billion"
+   ],
+   "entities": [
+    "tiktok",
+    "brussels"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+     "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
+     "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+     "source": "NPR",
+     "published": "2026-12-17T22:09:22.000Z"
+    },
+    {
+     "title": "EU fines TikTok $2 billion as regulators target features that keep users scrolling",
+     "summary": "The EU's executive arm said its investigation found that TikTok neglected to assess the \"serious risks\" that the video-sharing platform's design posed to its 189 million users in the 27-nation bloc, especially teens and vulnerable adults.",
+     "url": "https://www.pbs.org/newshour/world/eu-fines-tiktok-2-billion-as-regulators-target-features-that-keep-users-scrolling",
+     "source": "PBS NewsHour",
+     "published": "2026-12-17T17:39:38.000Z"
+    },
+    {
+     "title": "EU’s record fine on TikTok over its ‘addictive design’ | Explained",
+     "summary": "The European Commission, the main executive arm of the EU, launched a sweeping investigation into the platform in 2024",
+     "url": "https://www.thehindu.com/sci-tech/technology/eus-record-fine-on-tik-tok-over-its-addictive-design-explained/article71830380.ece",
+     "source": "The Hindu",
+     "published": "2026-12-18T08:25:12.000Z"
+    },
+    {
+     "title": "EU fines TikTok 1.9 bn euros over 'harmful' design",
+     "summary": "Brussels also ordered changes to the Chinese-owned platform's design, including disabling addictive features such as endless scrolling and preventing minors from using the platform at night, or face further fines",
+     "url": "https://www.thehindu.com/business/eu-fines-tiktok-19-bn-euros-over-harmful-design/article71830137.ece",
+     "source": "The Hindu",
+     "published": "2026-12-18T06:59:28.000Z"
+    },
+    {
+     "title": "EU hits TikTok with record €1.9 billion fine over 'addictive design'",
+     "summary": "Brussels has hit Chinese social media giant TikTok with a record 1.9 billion euro fine over what it called it’s “addictive design.”",
+     "url": "http://www.africanews.com/2026/12/17/eu-hits-tiktok-with-record-19-billion-fine-over-addictive-design/",
+     "source": "Africanews",
+     "published": "2026-12-17T20:48:44.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "score": 76.23,
+   "tier": "significant",
+   "sources": [
+    "France 24",
+    "Euronews",
+    "Sky News",
+    "Guardian"
+   ],
+   "countries": [
+    "France",
+    "EU",
+    "UK"
+   ],
+   "count": 4,
+   "recent12": 3,
+   "newestHoursAgo": 3.2,
+   "keywords": [
+    "mine",
+    "explosion",
+    "india",
+    "coal",
+    "rescuer",
+    "survivor"
+   ],
+   "entities": [
+    "india"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Dozens dead in India coal mine explosion, rescuers still searching for survivors",
+     "summary": "At least 42 people have been confirmed dead after an explosion in a coal mine in West Bengal almost a week ago, authorities said. In all, 58 people were trapped in the mine following the blast and rescue workers are still searching for survivors.",
+     "url": "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors",
+     "source": "France 24",
+     "published": "2026-12-18T07:36:07.000Z"
+    },
+    {
+     "title": "India coal mine explosion kills at least 33 as rescuers hunt for missing workers",
+     "summary": "The blast at the state-run mine has prompted fresh questions over safety standards and the role of a private operator, as police make a third arrest in connection with the disaster.",
+     "url": "https://www.euronews.com/2026/12/17/india-coal-mine-explosion-kills-at-least-33-as-rescuers-hunt-for-missing-workers",
+     "source": "Euronews",
+     "published": "2026-12-17T15:43:34.000Z"
+    },
+    {
+     "title": "India mine explosion deaths rise as hopes fade of finding survivors",
+     "summary": "The number of people killed in an explosion at an underground coal mine in India has risen to 42 as hopes fade of finding survivors.",
+     "url": "https://news.sky.com/story/india-mine-explosion-deaths-rise-to-42-as-hopes-fade-of-finding-survivors-13625199",
+     "source": "Sky News",
+     "published": "2026-12-18T07:09:00.000Z"
+    },
+    {
+     "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+     "summary": "Reaching the far end of the mine could take ‌up to five more days with hopes of finding any survivors fading Rescuers battled toxic gases on the sixth day of operations ⁠at an underground coalmine in eastern India on Friday where dozens of workers are trapped after an explosion that has killed 42 people, the government said. A ​1.2km (nearly 1 mile) stretch of a passage in the mine is proving difficult for the rescue teams to cross because of ⁠the presence of carbon monoxide and methane and the risk of further explosions, authorities said. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
+     "source": "Guardian",
+     "published": "2026-12-18T05:33:27.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "score": 64.05,
+   "tier": "significant",
+   "sources": [
+    "France 24",
+    "Africanews",
+    "New York Times",
+    "The Hindu"
+   ],
+   "countries": [
+    "France",
+    "Africa",
+    "US",
+    "India"
+   ],
+   "count": 4,
+   "recent12": 1,
+   "newestHoursAgo": 9.6,
+   "keywords": [
+    "zelensky",
+    "russia",
+    "sid",
+    "trump",
+    "side",
+    "ukrainian"
+   ],
+   "entities": [
+    "zelensky",
+    "trump",
+    "russia",
+    "president donald trump",
+    "ukrainian",
+    "ukraine"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
+     "summary": "President Trump said Ukraine did not want to end the war. “Nonsense,” the Ukrainian president, Volodymyr Zelensky, replied.",
+     "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
+     "source": "New York Times",
+     "published": "2026-12-17T17:33:46.000Z"
+    },
+    {
+     "title": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs",
+     "summary": "Ukrainian President Volodymyr Zelensky said on Thursday he hoped to end Russia's war next year, as European leaders rallied behind Kyiv following a public clash with US President Donald Trump. The US leader questioned Zelensky's commitment to a deal, prompting the Ukrainian leader to accuse Washington of siding with Moscow.",
+     "url": "https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs",
+     "source": "France 24",
+     "published": "2026-12-18T01:12:50.000Z"
+    },
+    {
+     "title": "Trump ‘taking Russia’s side’: Zelenskyy",
+     "summary": "The statement came after Trump said at the G20 in Miami that he did not believe the Ukrainian President wanted to make a deal to end the conflict, which began with Russia’s full-scale invasion in 2022",
+     "url": "https://www.thehindu.com/news/international/trump-taking-russias-side-zelenskyy/article71826213.ece",
+     "source": "The Hindu",
+     "published": "2026-12-17T08:02:24.000Z"
+    },
+    {
+     "title": "Ukraine: Zelensky accuses Trump of siding with Russia",
+     "summary": "Ukrainian President Volodymyr Zelensky says US President Donald Trump \"is taking President Putin’s side\", after Trump suggested Putin wanted to reach a deal to end the war in Ukraine but Zelensky did not",
+     "url": "http://www.africanews.com/2026/12/17/ukraine-zelensky-accuses-trump-of-siding-with-russia/",
+     "source": "Africanews",
+     "published": "2026-12-17T11:07:46.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "score": 60.59,
+   "tier": "significant",
+   "sources": [
+    "France 24",
+    "The Hindu",
+    "Japan Times"
+   ],
+   "countries": [
+    "France",
+    "India",
+    "Japan"
+   ],
+   "count": 3,
+   "recent12": 3,
+   "newestHoursAgo": 0.3,
+   "keywords": [
+    "right-w",
+    "protest",
+    "israel",
+    "protect",
+    "vow",
+    "attack"
+   ],
+   "entities": [
+    "israel"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Israel’s new government vows to protect journalists after attacks during right-wing protests",
+     "summary": "Israel’s new government on Friday vowed to protect journalists after several of them reported being attacked while covering right-wing protests called for by ousted prime minister Benjamin Netanyahu.",
+     "url": "https://www.france24.com/en/middle-east/20261218-israel-s-new-govt-vows-to-protect-journalists-after-attacks-during-right-wing-protests",
+     "source": "France 24",
+     "published": "2026-12-18T10:11:35.000Z"
+    },
+    {
+     "title": "Israel vows to protect media after attacks in right-wing protests",
+     "summary": "",
+     "url": "https://www.thehindu.com/news/international/israel-vows-to-protect-media-after-attacks-in-right-wing-protests/article71830682.ece",
+     "source": "The Hindu",
+     "published": "2026-12-18T10:33:59.000Z"
+    },
+    {
+     "title": "Israel’s Arab citizens targeted as right-wing protests turn violent",
+     "summary": "Right-wing protesters, including members of Israel's ousted government, have clashed with police, shut down a highway and blocked entry to Jerusalem.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/18/world/politics/israel-protests-turn-violent/",
+     "source": "Japan Times",
+     "published": "2026-12-18T02:31:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "score": 57.8,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "Guardian",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "India"
+   ],
+   "count": 3,
+   "recent12": 3,
+   "newestHoursAgo": 2.8,
+   "keywords": [
+    "mangione",
+    "luigi",
+    "sentenc",
+    "life",
+    "federal",
+    "unitedhea"
+   ],
+   "entities": [
+    "luigi mangione",
+    "friday"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+     "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+     "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-18T03:13:59.000Z"
+    },
+    {
+     "title": "Luigi Mangione to appear in Manhattan federal court for sentencing",
+     "summary": "Prosecutors ask for life sentence after Mangione pleaded guilty to fatally shooting UnitedHealthcare CEO in 2024 Luigi Mangione is scheduled to appear at Manhattan federal court on Friday for his sentencing in the killing of UnitedHealthcare CEO Brian Thompson. Prosecutors had asked judge Margaret Garnett to impose a life sentence, while Mangione’s defense requested a prison term of no more than 25 years. Continue reading...",
+     "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+     "source": "Guardian",
+     "published": "2026-12-18T08:00:03.000Z"
+    },
+    {
+     "title": "Luigi Mangione set to be sentenced on federal charges in killing of UnitedHealthcare CEO",
+     "summary": "Federal prosecutors are seeking a life sentence for what they called “a heinous act of violence\" and a crime akin to terrorism",
+     "url": "https://www.thehindu.com/news/international/luigi-mangione-set-to-be-sentenced-on-federal-charges-in-killing-of-unitedhealthcare-ceo/article71830078.ece",
+     "source": "The Hindu",
+     "published": "2026-12-18T07:18:22.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "score": 57.66,
+   "tier": "significant",
    "sources": [
     "DW",
-    "France 24",
-    "Sky News",
     "Euronews",
     "The Hindu"
    ],
    "countries": [
     "Germany",
-    "France",
-    "UK",
     "EU",
     "India"
    ],
-   "count": 5,
-   "recent12": 4,
-   "newestHoursAgo": 0.5,
+   "count": 3,
+   "recent12": 1,
+   "newestHoursAgo": 2.4,
    "keywords": [
-    "guterr",
-    "council",
     "antonio",
+    "guterr",
+    "successor",
     "agree",
-    "fail",
-    "security"
+    "council",
+    "fail"
    ],
    "entities": [
     "security council",
-    "antonio guterres",
-    "united nations",
-    "secretary-general antonio guterres",
-    "december"
+    "antonio guterres"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Security Council continues to be in deadlock over next UN chief",
-     "summary": "The UN Security Council could not agree on a candidate to lead the United Nations for an 11th time. The clock is ticking for Council members to prevent a vacuum as Secretary-General Antonio Guterres leaves in two weeks.",
-     "url": "https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-world-4025-rdf",
+     "title": "Why UN's search for a new leader has proven to be so difficult",
+     "summary": "UN Secretary-General Antonio Guterres's term ends in two weeks. Despite having a year to decide, the Security Council still can't agree on a successor. How did we get here, and what happens next?",
+     "url": "https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026?maca=en-rss-en-world-4025-rdf",
      "source": "DW",
-     "published": "2026-12-17T03:41:00.000Z"
-    },
-    {
-     "title": "With time running out, UN Security Council fails to break deadlock over UN chief",
-     "summary": "The UN Security Council failed on Wednesday to agree a candidate to lead the UN, with the result of an 11th informal poll showing no agreement between major powers just two weeks before Secretary-General Antonio Guterres steps down after a decade in office. The 15-member Security Council has until December 31 to avoid ​becoming leaderless, which ‌has happened only once in its 81-year history, when Sweden's Dag Hammarskjold died in a plane crash in 1961.",
-     "url": "https://www.france24.com/en/video/20261217-with-time-running-out-un-security-council-fails-to-break-deadlock-over-un-chief",
-     "source": "France 24",
-     "published": "2026-12-17T10:50:36.000Z"
-    },
-    {
-     "title": "No deal on next UN leader - as Guterres prepares to step down",
-     "summary": "The UN's Security Council has failed to agree ​on the next leader of the United Nations, just two weeks before current secretary-general Antonio Guterres steps down after a decade in office.",
-     "url": "https://news.sky.com/story/no-agreement-on-next-un-leader-as-guterres-prepares-to-step-down-13624607",
-     "source": "Sky News",
-     "published": "2026-12-16T20:49:00.000Z"
+     "published": "2026-12-18T08:29:00.000Z"
     },
     {
      "title": "UN Security Council fails to agree on successor to Antonio Guterres after 11th straw poll vote",
@@ -354,869 +833,109 @@
    ]
   },
   {
-   "rank": 5,
-   "score": 108.7,
-   "tier": "major",
-   "sources": [
-    "France 24",
-    "Euronews",
-    "Africanews",
-    "The Hindu",
-    "RFI"
-   ],
-   "countries": [
-    "France",
-    "EU",
-    "Africa",
-    "India"
-   ],
-   "count": 5,
-   "recent12": 1,
-   "newestHoursAgo": 0.3,
-   "keywords": [
-    "kyiv",
-    "ukraine",
-    "stop",
-    "bu",
-    "missile",
-    "russia"
-   ],
-   "entities": [
-    "ukraine",
-    "kyiv",
-    "russia",
-    "russian",
-    "december"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Under Russian attack: Inside Ukraine’s race to repair its power stations",
-     "summary": "Russia continues to pound Ukraine’s energy infrastructure. In parts of the capital, Kyiv, and other cities, power cuts have become so frequent that, this winter, the lights are off more often than they’re on. FRANCE 24’s correspondent Gulliver Cragg has been granted rare access to one of Ukraine’s coal-fired power stations, where workers are racing to repair the damage – all too aware that, under continued Russian bombardment, their fixes may only be temporary.",
-     "url": "https://www.france24.com/en/video/20261217-under-russian-attack-inside-ukraine-s-race-to-repair-its-power-stations",
-     "source": "France 24",
-     "published": "2026-12-17T11:02:12.000Z"
-    },
-    {
-     "title": "Macron pushes back at Trump, calling on partners to help Ukraine 'hold ground'",
-     "summary": "Following talks in Paris on Wednesday with Ukrainian President Volodymyr Zelensky, French President Emmanuel Macron touted the development of a European missile defence system to protect Ukrainian cities from Russian attacks, and refuted United States President Donald Trump's claim that Moscow was more interested in securing peace than Kyiv.",
-     "url": "https://www.rfi.fr/en/international/20261216-macron-pushes-back-at-trump-calling-on-partners-to-help-ukraine-hold-ground",
-     "source": "RFI",
-     "published": "2026-12-16T15:40:23.000Z"
-    },
-    {
-     "title": "Ukraine: A shattered bus stop bears witness to Russia's latest attack on Kyiv",
-     "summary": "A devastated bus stop has become one of the most striking scenes of destruction following a Russian ballistic missile strike on Kyiv on 15 December 2026. Four people were killed at the public transport stop, among at least 13 fatalities reported.",
-     "url": "https://www.euronews.com/video/2026/12/16/ukraine-a-shattered-bus-stop-bears-witness-to-russias-latest-attack-on-kyiv",
-     "source": "Euronews",
-     "published": "2026-12-16T07:27:31.000Z"
-    },
-    {
-     "title": "Russia hits Ukraine with deadly strikes despite start of prisoner swap",
-     "summary": "The ballistic missile barrage on Tuesday (December 15, 2026) night also wounded 12 people and disrupted heating supplies in parts of Kyiv, the city’s mayor said, as temperatures fell below zero",
-     "url": "https://www.thehindu.com/news/international/russia-hits-ukraine-with-deadly-strikes-despite-start-of-prisoner-swap/article71824250.ece",
-     "source": "The Hindu",
-     "published": "2026-12-16T17:54:01.000Z"
-    },
-    {
-     "title": "Ukraine: A shattered bus stop bears witness to Russia's latest attack on Kyiv",
-     "summary": "A devastated bus stop has become one of the most striking scenes of destruction following a Russian ballistic missile strike on Kyiv on 15 December 2026. Four people were killed at the public transport stop, among at least 13 fatalities reported.",
-     "url": "http://www.africanews.com/2026/12/16/ukraine-a-shattered-bus-stop-bears-witness-to-russias-latest-attack-on-kyiv/",
-     "source": "Africanews",
-     "published": "2026-12-16T07:27:36.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 6,
-   "score": 101.27,
+   "rank": 11,
+   "score": 49.54,
    "tier": "significant",
    "sources": [
     "BBC",
-    "France 24",
-    "RFI",
+    "Guardian",
     "New York Times"
    ],
    "countries": [
     "UK",
-    "France",
     "US"
    ],
-   "count": 5,
-   "recent12": 4,
-   "newestHoursAgo": 0.4,
+   "count": 4,
+   "recent12": 1,
+   "newestHoursAgo": 8.8,
    "keywords": [
-    "survivor",
-    "tribute",
-    "holocaust",
-    "kolinka",
-    "france",
-    "ginette"
+    "gaza",
+    "board",
+    "hama",
+    "peace",
+    "egypt",
+    "force"
    ],
    "entities": [
-    "france",
-    "ginette kolinka",
-    "national rally",
-    "holocaust",
-    "auschwitz",
-    "thursday"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-     "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
-     "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-16T14:21:56.000Z"
-    },
-    {
-     "title": "France’s Far Right Joins Memorial to Holocaust Survivor, Spurring Furor",
-     "summary": "The family of Ginette Kolinka, who died last week, asked the far-right National Rally not to attend. But the party refused, igniting a painful debate over antisemitism.",
-     "url": "https://www.nytimes.com/2026/12/17/world/europe/france-holocaust-kolinka-far-right.html",
-     "source": "New York Times",
-     "published": "2026-12-17T10:54:09.000Z"
-    },
-    {
-     "title": "France’s far-right to attend Auschwitz survivor tribute despite family’s objection",
-     "summary": "France's far-right National Rally party said Wednesday it would still take part in a national tribute to Holocaust survivor Ginette Kolinka, who died last week, despite opposition from her family and a call for \"decency\" from President Emmanuel Macron. A ceremony is to take place in Paris on Thursday honouring Kolinka, who was one of the last survivors of the Auschwitz-Birkenau death camp living in France and died on December 9 aged 101.",
-     "url": "https://www.france24.com/en/video/20261217-france-s-far-right-to-attend-auschwitz-survivor-tribute-despite-family-s-objection",
-     "source": "France 24",
-     "published": "2026-12-17T10:55:41.000Z"
-    },
-    {
-     "title": "Holocaust survivor's grandson boycotts national tribute over far-right presence",
-     "summary": "A grandson of Holocaust survivor Ginette Kolinka, who died last week, is boycotting France’s national tribute to her on Thursday because representatives of the far-right National Rally party will be attending – despite objections from her family.",
-     "url": "https://www.rfi.fr/en/france/20261217-holocaust-survivor-s-grandson-boycotts-national-tribute-over-far-right-presence-ginette-kolinka-le-pen",
-     "source": "RFI",
-     "published": "2026-12-17T10:14:05.000Z"
-    },
-    {
-     "title": "🔴 Watch live: France pays tribute to Holocaust survivor Ginette Kolinka",
-     "summary": "",
-     "url": "https://www.france24.com/en/france/20261217-holocaust-survivor-ginette-kolinka-s-grandson-to-skip-tribute-over-le-pen-party-attendance",
-     "source": "France 24",
-     "published": "2026-12-17T10:27:34.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 7,
-   "score": 95.06,
-   "tier": "significant",
-   "sources": [
-    "BBC",
-    "The Hindu",
-    "PBS NewsHour",
-    "Africanews"
-   ],
-   "countries": [
-    "UK",
-    "India",
-    "US",
-    "Africa"
-   ],
-   "count": 5,
-   "recent12": 2,
-   "newestHoursAgo": 0.3,
-   "keywords": [
-    "want",
-    "zelenskyy",
-    "doesn",
-    "deal",
+    "board",
+    "peace",
+    "gaza",
+    "hamas",
     "trump",
-    "remark"
-   ],
-   "entities": [
-    "trump",
-    "ukraine",
-    "miami",
-    "zelenskyy",
-    "russia",
-    "ukrainian president volodymyr zelenskyy",
-    "russian",
-    "vladimir putin"
+    "palestinian"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-     "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-     "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+     "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+     "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+     "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "published": "2026-12-17T10:58:14.000Z"
+     "published": "2026-12-18T02:02:10.000Z"
     },
     {
-     "title": "Macron rebukes Trump over his Ukraine remarks as Zelenskyy seeks missile defense help in Paris",
-     "summary": "The visit comes after Ukrainian President Volodymyr Zelenskyy was left out of the Group of 20 summit in Miami, Florida, hosted by Trump, who has drawn closer to Russian leader Vladimir Putin. Trump said he believes Putin, whom he calls a \"friend,\" wants to end the war but that Zelenskyy does not.",
-     "url": "https://www.pbs.org/newshour/world/macron-rebukes-trump-over-his-ukraine-remarks-as-zelenskyy-seeks-missile-defense-help-in-paris",
-     "source": "PBS NewsHour",
-     "published": "2026-12-16T16:47:25.000Z"
-    },
-    {
-     "title": "Trump ‘taking Russia’s side’: Zelenskyy",
-     "summary": "The statement came after Trump said at the G20 in Miami that he did not believe the Ukrainian President wanted to make a deal to end the conflict, which began with Russia’s full-scale invasion in 2022",
-     "url": "https://www.thehindu.com/news/international/trump-taking-russias-side-zelenskyy/article71826213.ece",
-     "source": "The Hindu",
-     "published": "2026-12-17T08:02:24.000Z"
-    },
-    {
-     "title": "Ukraine: Trump says Zelenskyy doesn't want deal to end war with Russia",
-     "summary": "President Donald Trump said Tuesday that his “gut” tells him that Ukrainian President Volodymyr Zelenskyy does not want a deal to end the nearly 5-year-long war with Moscow while he believes Russian leader Vladimir Putin does",
-     "url": "http://www.africanews.com/2026/12/16/ukraine-trump-says-zelenskyy-doesnt-want-deal-to-end-war-with-russia/",
-     "source": "Africanews",
-     "published": "2026-12-16T10:31:59.000Z"
-    },
-    {
-     "title": "Pix of the Day; 16 December, 2026- Trump: Zelenskyy doesn’t want peace deal",
-     "summary": "Pix of the Day; 16 December, 2026- Trump: Zelenskyy doesn’t want peace deal",
-     "url": "http://www.africanews.com/2026/12/16/pix-of-the-day-16-december-2026-trump-zelenskyy-doesnt-want-peace-deal/",
-     "source": "Africanews",
-     "published": "2026-12-16T13:41:03.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 8,
-   "score": 70.92,
-   "tier": "significant",
-   "sources": [
-    "NPR",
-    "Financial Times",
-    "DW"
-   ],
-   "countries": [
-    "US",
-    "UK",
-    "Germany"
-   ],
-   "count": 4,
-   "recent12": 3,
-   "newestHoursAgo": 2,
-   "keywords": [
-    "cuba",
-    "pressure",
-    "military",
-    "prisoner",
-    "action",
-    "trump"
-   ],
-   "entities": [
-    "cuba",
-    "trump"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
-     "summary": "As U.S. pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.",
-     "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners",
-     "source": "NPR",
-     "published": "2026-12-17T09:21:11.000Z"
-    },
-    {
-     "title": "Cuba frees 700 prisoners as Trump turns up pressure",
-     "summary": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
-     "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
-     "source": "NPR",
-     "published": "2026-12-16T23:35:16.000Z"
-    },
-    {
-     "title": "Trump steps up pressure campaign on Cuba",
-     "summary": "The US president has suggested there could be military action in Cuba, but there are no signs of a military build-up",
-     "url": "https://www.ft.com/content/33eb6ca4-d230-4c15-bc47-e25d391b43e2?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-17T05:00:17.000Z"
-    },
-    {
-     "title": "Could US President Trump push for military intervention in Cuba?",
-     "summary": "The US has allegedly put pressure on Cuban leaders to go into exile or face military action. Is the president hoping for a repeat of what happened in Venezuela?",
-     "url": "https://www.dw.com/en/could-us-president-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-12-16T17:22:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 9,
-   "score": 66.12,
-   "tier": "significant",
-   "sources": [
-    "NPR",
-    "Africanews",
-    "PBS NewsHour",
-    "New York Times"
-   ],
-   "countries": [
-    "US",
-    "Africa"
-   ],
-   "count": 4,
-   "recent12": 1,
-   "newestHoursAgo": 8.4,
-   "keywords": [
-    "swap",
-    "prisoner",
-    "russia",
-    "ukraine",
-    "exchang",
-    "each"
-   ],
-   "entities": [
-    "russia",
-    "ukraine"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
-     "summary": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
-     "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
-     "source": "NPR",
-     "published": "2026-12-16T06:48:18.000Z"
-    },
-    {
-     "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as U.S. envoys watch",
-     "summary": "Russia and Ukraine exchanged 502 prisoners from each side Wednesday in a deal overseen by U.S. envoys, officials said, bringing the total released in two days to just over 2,000 — the biggest such swap of the nearly 5-year-old war.",
-     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch",
-     "source": "PBS NewsHour",
-     "published": "2026-12-16T22:19:44.000Z"
-    },
-    {
-     "title": "Russia and Ukraine Swap Record Number of POWs",
-     "summary": "The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.",
-     "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+     "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
+     "summary": "Board of Peace officials are optimistic about working with Prime Minister Gadi Eisenkot of Israel on their plans for the Palestinian enclave after he ousted Benjamin Netanyahu from office.",
+     "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
      "source": "New York Times",
-     "published": "2026-12-17T02:52:25.000Z"
+     "published": "2026-12-17T15:03:20.000Z"
     },
     {
-     "title": "Russia and Ukraine exchange 1,000 prisoners in largest swap of nearly five-year war",
-     "summary": "Russia and Ukraine have exchanged 500 prisoners of war each, in the first stage of what both sides have described as the largest prisoner swap of the nearly five-year war.",
-     "url": "http://www.africanews.com/2026/12/16/russia-and-ukraine-exchange-1000-prisoners-in-largest-swap-of-nearly-five-year-war/",
-     "source": "Africanews",
-     "published": "2026-12-16T18:15:53.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 10,
-   "score": 65.32,
-   "tier": "significant",
-   "sources": [
-    "New York Times",
-    "The Hindu",
-    "Euronews",
-    "Africanews"
-   ],
-   "countries": [
-    "US",
-    "India",
-    "EU",
-    "Africa"
-   ],
-   "count": 4,
-   "recent12": 1,
-   "newestHoursAgo": 8.2,
-   "keywords": [
-    "russia-uk",
-    "prisoner",
-    "belaru",
-    "exchange",
-    "plann",
-    "soldier"
-   ],
-   "entities": [
-    "belarus",
-    "russia-ukraine",
-    "freed russian",
-    "moscow",
-    "ukrainian"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Witnessing a Russia-Ukraine Prisoner Swap",
-     "summary": "Anton Troianovski, our global affairs correspondent, flew to Gomel, Belarus, to witness the biggest prisoner-of-war exchange in the Russia-Ukraine war. The exchange began on Tuesday and is expected to continue later this month. Each side is set to release 1,702 soldiers.",
-     "url": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
+     "title": "The Resurgence of Hamas",
+     "summary": "Despite suffering immense losses over more than three years of war, Hamas is intent on proving it remains the most powerful Palestinian group in Gaza.",
+     "url": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
      "source": "New York Times",
-     "published": "2026-12-17T03:04:41.000Z"
+     "published": "2026-12-17T05:41:12.000Z"
     },
     {
-     "title": "Trump envoys to travel to Belarus on December 16 for Russia-Ukraine prisoner swap",
-     "summary": "A total of 1,002 prisoners from each side will be exchanged",
-     "url": "https://www.thehindu.com/news/international/trump-envoys-to-travel-to-belarus-on-december-16-for-russia-ukraine-prisoner-swap/article71819905.ece",
-     "source": "The Hindu",
-     "published": "2026-12-16T08:34:08.000Z"
-    },
-    {
-     "title": "Russia-Ukraine prisoner exchange continues with 3,404 releases planned",
-     "summary": "Freed Russian soldiers celebrated their return to Moscow as Ukrainian prisoners of war arrived in Belarus. The operation is expected to secure the release of 3,404 servicemen from both sides.",
-     "url": "https://www.euronews.com/video/2026/12/16/russia-ukraine-prisoner-exchange-continues-with-3404-releases-planned",
-     "source": "Euronews",
-     "published": "2026-12-16T11:18:54.000Z"
-    },
-    {
-     "title": "Russia-Ukraine prisoner exchange continues with 3,404 releases planned",
-     "summary": "Freed Russian soldiers celebrated their return to Moscow as Ukrainian prisoners of war arrived in Belarus. The operation is expected to secure the release of 3,404 servicemen from both sides.",
-     "url": "http://www.africanews.com/2026/12/16/russia-ukraine-prisoner-exchange-continues-with-3404-releases-planned/",
-     "source": "Africanews",
-     "published": "2026-12-16T11:19:09.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 11,
-   "score": 61.46,
-   "tier": "significant",
-   "sources": [
-    "France 24",
-    "New York Times",
-    "Guardian",
-    "The Hindu"
-   ],
-   "countries": [
-    "France",
-    "US",
-    "UK",
-    "India"
-   ],
-   "count": 4,
-   "recent12": 1,
-   "newestHoursAgo": 11.7,
-   "keywords": [
-    "canada",
-    "spy",
-    "iran",
-    "consulate",
-    "roger",
-    "dan"
-   ],
-   "entities": [
-    "canada",
-    "iran",
-    "canadian security intelligence service",
-    "jewish",
-    "wednesday",
-    "toronto",
-    "dan rogers",
-    "iranian"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Canada’s Spy Chief Sees Signs of Iran in Toronto Shootings",
-     "summary": "Dan Rogers, director of the Canadian Security Intelligence Service, pointed to Tehran for attacks on synagogues, Jewish businesses and the U.S. Consulate, saying investigations were continuing.",
-     "url": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
-     "source": "New York Times",
-     "published": "2026-12-16T22:23:28.000Z"
-    },
-    {
-     "title": "Canada accuses Iran of involvement in attacks on US consulate and Jewish sites",
-     "summary": "Canada's intelligence chief on Wednesday accused Iran of involvement in attacks targeting the US consulate in Toronto, Jewish businesses and synagogues. Dan Rogers, head of the Canadian Security Intelligence Service, said authorities were investigating the incidents and had thwarted suspected plans for lethal attacks by an individual working for Iranian intelligence.",
-     "url": "https://www.france24.com/en/americas/20261216-canada-iran-attacks-us-consulate-jewish-sites",
-     "source": "France 24",
-     "published": "2026-12-16T23:03:40.000Z"
-    },
-    {
-     "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
-     "summary": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia US politics live – latest updates The head of Canada ’s spy agency says a gun-for-hire network that targeted synagogues and the US consulate in Toronto is probably linked to the Iranian government. On Wednesday, the director of the Canadian Security Intelligence Service (CSIS), Dan Rogers, said a spate of drive-by shootings of synagogues, Jewish businesses and the consulate “bear the hallmarks of Iranian tradecraft, and we continue to investigate accordingly”. Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+     "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+     "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory. The US-backed National Committee for the Administration of Gaza (NCAG), established ⁠to take over the territory’s administration from Hamas, opened recruitment for the new police force in February, drawi",
+     "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
      "source": "Guardian",
-     "published": "2026-12-16T20:48:09.000Z"
-    },
-    {
-     "title": "Canada spy chief says threats rising from Russia, Iran and China; does not list India",
-     "summary": "Dan Rogers, director of the Canadian Security Intelligence Service, in an ‌annual speech said while Canada has been less directly affected by hybrid ‌attacks ⁠Russia has conducted in Europe",
-     "url": "https://www.thehindu.com/news/international/canada-spy-chief-says-threats-rising-from-russia-iran-and-china-does-not-list-india/article71824684.ece",
-     "source": "The Hindu",
-     "published": "2026-12-16T23:37:44.000Z"
+     "published": "2026-12-17T21:58:47.000Z"
     }
    ]
   },
   {
    "rank": 12,
-   "score": 60.61,
+   "score": 48.54,
    "tier": "significant",
    "sources": [
-    "Financial Times",
     "Guardian",
+    "Japan Times",
     "The Hindu"
    ],
    "countries": [
     "UK",
+    "Japan",
     "India"
-   ],
-   "count": 3,
-   "recent12": 3,
-   "newestHoursAgo": 0.4,
-   "keywords": [
-    "zelenskyy",
-    "meet",
-    "brussel",
-    "modi",
-    "ukraine",
-    "accession"
-   ],
-   "entities": [
-    "ukraine",
-    "zelenskyy",
-    "brussels"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Accession progress for Ukraine as Zelenskyy meets EU leaders in Brussels",
-     "summary": "Also in this newsletter: political uncertainty in Belgium",
-     "url": "https://www.ft.com/content/3bcedc95-8710-4d4c-9ae0-a1534aee889b?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-17T06:00:06.000Z"
-    },
-    {
-     "title": "Zelenskyy says peace is his wish for 2027 as he meets EU leaders in Brussels – Europe live",
-     "summary": "Ukrainian president to sign memo on ‘strategic industrial partnership’ as he looks for support as relationship with US falters Ukraine’s Zelenskyy also just posted a short readout from his talks with EU leaders this morning. On his Telegram , he welcomed the “important” decision to open the remaining negotiation clusters. Continue reading...",
-     "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
-     "source": "Guardian",
-     "published": "2026-12-17T10:39:53.000Z"
-    },
-    {
-     "title": "PM Modi meets Ukrainian President Zelenskyy",
-     "summary": "PM Modi's meeting with Volodymyr Zelenskyy in Brussels took place amid renewed efforts to end the conflict between Russia and Ukraine",
-     "url": "https://www.thehindu.com/news/national/pm-modi-ukrainian-president-zelenskyy-meet-in-brussels-updates/article71826799.ece",
-     "source": "The Hindu",
-     "published": "2026-12-17T10:55:26.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 13,
-   "score": 59.89,
-   "tier": "significant",
-   "sources": [
-    "BBC",
-    "Sky News",
-    "Guardian"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 4,
-   "recent12": 4,
-   "newestHoursAgo": 1.3,
-   "keywords": [
-    "blair",
-    "reveal",
-    "putin",
-    "keen",
-    "newly",
-    "fil"
-   ],
-   "entities": [
-    "blair",
-    "tony blair",
-    "putin",
-    "cabinet office",
-    "vladimir putin"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-     "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
-     "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-17T00:59:09.000Z"
-    },
-    {
-     "title": "Blair was keen to build strong relationship with Putin - newly released files reveal",
-     "summary": "Tony Blair was keen to build a strong relationship with Vladimir Putin when he became Russian president and wanted to create a \"firm basis for doing business\", newly released documents reveal.",
-     "url": "https://news.sky.com/story/blair-was-keen-to-build-strong-relationship-with-putin-newly-released-files-reveal-13624701",
-     "source": "Sky News",
-     "published": "2026-12-17T08:05:00.000Z"
-    },
-    {
-     "title": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
-     "summary": "Two leaders first spoke in December 1999 when concerns over civilian victims of Russia’s war in Chechnya were growing Tony Blair wished to “create a firm basis for doing business” with Vladimir Putin despite international concerns over civilian casualties in Russia’s war against Chechnya at the time, newly released files show. The two men first spoke on the telephone in December 1999, four months after Putin, then a relative unknown, was appointed prime minister, and shortly before he became acting president of the Russian Federation upon Boris Yeltsin’s surprise New Year’s Eve resignation. Co",
-     "url": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives",
-     "source": "Guardian",
-     "published": "2026-12-17T00:01:58.000Z"
-    },
-    {
-     "title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
-     "summary": "UK and US leaders learned of military action only after bombing began, newly declassified papers show The leaders of the UK and the US only learned their forces were involved in strikes against targets in Iraq in 2001 after the bombs had already begun to fall, it has emerged. Tony Blair, then the UK’s prime minister, and the newly inaugurated US president, George W Bush, were caught on the hop by the airstrikes involving their planes that February, newly released Cabinet Office papers show. Blair saw them on CNN, and Bush had to be briefed while he was on a call with his Mexican counterpart. C",
-     "url": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives",
-     "source": "Guardian",
-     "published": "2026-12-17T10:00:10.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 14,
-   "score": 58.34,
-   "tier": "significant",
-   "sources": [
-    "Financial Times",
-    "Guardian",
-    "Japan Times"
-   ],
-   "countries": [
-    "UK",
-    "Japan"
-   ],
-   "count": 4,
-   "recent12": 4,
-   "newestHoursAgo": 2,
-   "keywords": [
-    "imperial",
-    "brand",
-    "tobacco",
-    "altria",
-    "bid",
-    "reject"
-   ],
-   "entities": [
-    "imperial brands",
-    "altria",
-    "japan tobacco"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Imperial Brands rejects £28.8bn bid from rivals",
-     "summary": "London-listed cigarette maker says approach from Altria and Japan Tobacco ‘significantly undervalues’ the company",
-     "url": "https://www.ft.com/content/37b6cf99-d475-418b-acdf-57400f3a30b0?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-17T08:09:28.000Z"
-    },
-    {
-     "title": "The biggest London takeover in a decade?",
-     "summary": "Altria and Japan Tobacco have submitted a third bid for Imperial Brands as part of a takeover dance",
-     "url": "https://www.ft.com/content/b0c4b9a6-fd5a-45d7-9542-1eed9b113e85?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-17T05:00:26.000Z"
-    },
-    {
-     "title": "Tobacco group Imperial Brands rejects £28.8bn offer from US and Japanese rivals",
-     "summary": "FTSE 100 firm tells investors that bid from Altria and Japan Tobacco ‘significantly undervalues’ company Imperial Brands has rejected a £28.8bn cash takeover offer from its rivals Altria and Japan Tobacco , telling its investors that the bid “significantly undervalues” the cigarette maker. The FTSE 100 company, which owns Davidoff cigarettes and Blu vapes, said it was “willing to consider any further proposal”, as it confirmed that it had already rejected two prior offers from its rivals. Continue reading...",
-     "url": "https://www.theguardian.com/business/2026/dec/17/tobacco-group-imperial-brands-rejects-offer-from-us-and-japanese-rivals",
-     "source": "Guardian",
-     "published": "2026-12-17T09:21:13.000Z"
-    },
-    {
-     "title": "Imperial Brands rejects third bid from Altria and Japan Tobacco",
-     "summary": "The U.K.-based maker of Winston and Kool cigarettes said Thursday its board is \"willing to consider any further proposal.\"",
-     "url": "https://www.japantimes.co.jp/business/2026/12/17/companies/imperial-brands-rejects-third-bid/",
-     "source": "Japan Times",
-     "published": "2026-12-17T08:53:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 15,
-   "score": 57.58,
-   "tier": "significant",
-   "sources": [
-    "PBS NewsHour",
-    "The Hindu",
-    "Euronews",
-    "DW"
-   ],
-   "countries": [
-    "US",
-    "India",
-    "EU",
-    "Germany"
-   ],
-   "count": 4,
-   "recent12": 0,
-   "newestHoursAgo": 13.9,
-   "keywords": [
-    "meat",
-    "hippo",
-    "kenya",
-    "anthrax-i",
-    "hospital",
-    "send"
-   ],
-   "entities": [
-    "anthrax-infected"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
-     "summary": "The World Health Organization describes anthrax as a disease that primarily affects herbivorous animals, including cows, but said it can also spread from infected animals to humans.",
-     "url": "https://www.pbs.org/newshour/health/anthrax-infected-hippo-meat-kills-5-people-and-sends-23-others-to-hospital-in-kenya",
-     "source": "PBS NewsHour",
-     "published": "2026-12-16T21:22:10.000Z"
-    },
-    {
-     "title": "Kenya: Anthrax-infected hippo meat kills 5, infects dozens",
-     "summary": "At least five people have been killed and 23 hospitalized after eating contaminated meat from the carcass of a hippo found dead on a river bank. Officials in Kenya say the animal was infected with anthrax bacteria.",
-     "url": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-12-16T11:11:00.000Z"
-    },
-    {
-     "title": "Anthrax-infected hippo meat kills 5 people, sends 23 others to hospital in Kenya",
-     "summary": "Although Kenyans primarily consume meat from livestock, some people occasionally turn to wild animal carcasses discovered in remote areas for food",
-     "url": "https://www.thehindu.com/news/international/anthrax-infected-hippo-meat-kills-5-people-sends-23-others-to-hospital-in-kenya/article71821922.ece",
-     "source": "The Hindu",
-     "published": "2026-12-16T09:41:49.000Z"
-    },
-    {
-     "title": "Anthrax-infected hippo meat kills five people and sends 23 to hospital in Kenya",
-     "summary": "Anthrax, which spreads through bacteria in soil, commonly infects grazing livestock and wild animals but can kill humans with symptoms including skin lesions, blisters and swollen lymph nodes.",
-     "url": "https://www.euronews.com/2026/12/16/anthrax-infected-hippo-meat-kills-five-people-and-sends-23-to-hospital-in-kenya",
-     "source": "Euronews",
-     "published": "2026-12-16T09:26:46.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 16,
-   "score": 52.81,
-   "tier": "significant",
-   "sources": [
-    "BBC",
-    "New York Times",
-    "The Hindu"
-   ],
-   "countries": [
-    "UK",
-    "US",
-    "India"
-   ],
-   "count": 3,
-   "recent12": 1,
-   "newestHoursAgo": 8,
-   "keywords": [
-    "envoy",
-    "kushner",
-    "witkoff",
-    "prisoner",
-    "swap",
-    "observe"
-   ],
-   "entities": [
-    "kushner",
-    "witkoff",
-    "russia"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-     "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-     "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-16T14:22:58.000Z"
-    },
-    {
-     "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
-     "summary": "The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.",
-     "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
-     "source": "New York Times",
-     "published": "2026-12-16T23:18:04.000Z"
-    },
-    {
-     "title": "U.S. envoys Kushner, Witkoff confront limits of diplomacy in Ukraine",
-     "summary": "Donald Trump's envoys briefly boarded a Russian bus carrying Ukrainian prisoners, and then hopped onto a Ukrainian vehicle carrying Russian prisoners",
-     "url": "https://www.thehindu.com/news/international/us-envoys-kushner-witkoff-confront-limits-of-diplomacy-in-ukraine/article71825473.ece",
-     "source": "The Hindu",
-     "published": "2026-12-17T03:18:28.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 17,
-   "score": 51.36,
-   "tier": "significant",
-   "sources": [
-    "France 24",
-    "RFI",
-    "Africanews"
-   ],
-   "countries": [
-    "France",
-    "Africa"
    ],
    "count": 3,
    "recent12": 2,
-   "newestHoursAgo": 3.5,
+   "newestHoursAgo": 5.1,
    "keywords": [
-    "psg",
-    "beat",
-    "mamelodi",
-    "sundown",
-    "intercont",
-    "cup"
-   ],
-   "entities": [
-    "psg",
-    "mamelodi sundowns",
-    "intercontinental cup",
-    "paris saint-germain",
-    "wednesday"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Luis Enrique claims 14th PSG trophy: 'We have to perform at the highest level'",
-     "summary": "Paris Saint-Germain beat South African club Mamelodi Sundowns (2-0) to retain their Intercontinental Cup title. Overwhelmed by PSG's dominant performance, the \"Brazilians\" were forced to defend against their relentless attacks. Luis Enrique ends 2026 with a fifth title, his 14th with the French club.",
-     "url": "https://www.france24.com/en/tv-shows/sports/20261217-luis-enrique-claims-14th-psg-trophy-we-have-to-perform-at-the-highest-level",
-     "source": "France 24",
-     "published": "2026-12-17T06:18:44.000Z"
-    },
-    {
-     "title": "History men: PSG beat Mamelodi Sundowns to retain Intercontinental Cup",
-     "summary": "Paris Saint-Germain beat Mamelodi Sundowns 2-0 in Qatar on Wednesday night to become the first side to retain the Intercontinental Cup since Fifa revamped the competition in 2024.",
-     "url": "https://www.rfi.fr/en/sports/20261216-history-men-psg-beat-mamelodi-sundowns-to-retain-intercontinental-cup",
-     "source": "RFI",
-     "published": "2026-12-16T18:46:59.000Z"
-    },
-    {
-     "title": "PSG beat Mamelodi Sundowns to win Intercontinental Cup",
-     "summary": "Ferran Torres and Quentin Ndjantou both scored and Paris Saint-Germain beat South Africa’s Mamelodi Sundowns 2–0 to retain the Intercontinental Cup crown Wednesday",
-     "url": "http://www.africanews.com/2026/12/17/psg-beat-mamelodi-sundowns-to-win-intercontinental-cup/",
-     "source": "Africanews",
-     "published": "2026-12-17T07:47:06.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 18,
-   "score": 39.89,
-   "tier": "minor",
-   "sources": [
-    "Financial Times",
-    "The Hindu"
-   ],
-   "countries": [
-    "UK",
-    "India"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 0.4,
-   "keywords": [
-    "truce",
-    "extend",
-    "trade",
-    "extension",
+    "taiwan",
+    "inaccurat",
     "china",
-    "signal"
+    "quot",
+    "ministry",
+    "chinese"
    ],
    "entities": [
-    "china"
+    "china",
+    "trump",
+    "taiwan",
+    "jinping",
+    "miami"
    ],
    "soft": false,
    "items": [
     {
-     "title": "China signals extension of US trade war truce",
-     "summary": "Donald Trump had said détente would be extended past January 10 deadline ahead of G20 summit",
-     "url": "https://www.ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-17T10:04:44.000Z"
+     "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
+     "summary": "Chinese foreign ministry claimed Trump told Xi the US ‘does not support the views and actions’ of Taiwan’s leader The US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to irritate Beijing. After a dinner between the US and Chinese presidents in Miami on Tuesday, China’s ministry of foreign affairs described Trump as saying: “The United States does not support the views and actions of the leader of the Taiwan region.” Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
+     "source": "Guardian",
+     "published": "2026-12-18T03:33:59.000Z"
     },
     {
      "title": "China, U.S. will work to extend trade truce: Chinese Ministry",
@@ -1224,12 +943,420 @@
      "url": "https://www.thehindu.com/news/international/china-us-will-work-to-extend-trade-truce-chinese-ministry/article71826772.ece",
      "source": "The Hindu",
      "published": "2026-12-17T10:56:04.000Z"
+    },
+    {
+     "title": "U.S. says China inaccurately quoted Trump on Taiwan",
+     "summary": "The U.S. State Department added that Washington's policy toward Taiwan had not changed.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/us-china-trump-taiwan-lai/",
+     "source": "Japan Times",
+     "published": "2026-12-18T05:43:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "score": 38.42,
+   "tier": "minor",
+   "sources": [
+    "New York Times",
+    "The Hindu"
+   ],
+   "countries": [
+    "US",
+    "India"
+   ],
+   "count": 3,
+   "recent12": 2,
+   "newestHoursAgo": 2.6,
+   "keywords": [
+    "peacekeep",
+    "strike",
+    "nepal",
+    "israeli",
+    "nepali",
+    "kill"
+   ],
+   "entities": [
+    "israel",
+    "syria",
+    "nepalis"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
+     "summary": "Nepal’s foreign minister was planning a trip to Israel and then to Syria, where the Nepalis killed had been part of a United Nations peacekeeping force.",
+     "url": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
+     "source": "New York Times",
+     "published": "2026-12-17T20:35:57.000Z"
+    },
+    {
+     "title": "Nepal Foreign Minister to visit Syria, Israel after four peacekeepers killed in strike",
+     "summary": "United Nations Disengagement Observer Force monitors the ceasefire between Israel and Syria in the Golan Heights; its peacekeeping personnel come from several countries, including Nepal, India, Fiji and Uruguay",
+     "url": "https://www.thehindu.com/news/international/nepal-foreign-minister-to-visit-syria-israel-after-four-peacekeepers-killed-in-strike/article71830257.ece",
+     "source": "The Hindu",
+     "published": "2026-12-18T08:15:24.000Z"
+    },
+    {
+     "title": "Nepalis protest at Israeli embassy against strike that killed peacekeepers",
+     "summary": "Israel has ordered an investigation and its military ⁠has expressed regret over a strike it said was unintended",
+     "url": "https://www.thehindu.com/news/international/nepalis-protest-at-israeli-embassy-against-strike-that-killed-peacekeepers/article71830081.ece",
+     "source": "The Hindu",
+     "published": "2026-12-18T08:15:17.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "score": 37.9,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "Guardian"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 0.3,
+   "keywords": [
+    "crimea",
+    "bridge",
+    "ukraine",
+    "traffic",
+    "moscow-in",
+    "strik"
+   ],
+   "entities": [
+    "ukraine",
+    "russian",
+    "crimea"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+     "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-18T09:30:56.000Z"
+    },
+    {
+     "title": "Ukraine launches fresh strike on Kerch bridge linking annexed Crimea to Russia",
+     "summary": "Train traffic on railway section of the bridge suspended as Russian transport ministry describes ‘overnight attack’ Ukrainian drones on Friday attacked the bridge linking the annexed Crimean peninsula to Russia, Moscow said, after similar strikes last month caused severe damage and halted road traffic. The multibillion-dollar 19km (12 mile) bridge is seen as a symbol of Vladimir Putin’s rule over the region which was seized from Ukraine in 2014. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+     "source": "Guardian",
+     "published": "2026-12-18T10:34:15.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "score": 36.34,
+   "tier": "significant",
+   "sources": [
+    "New York Times",
+    "Guardian",
+    "Euronews"
+   ],
+   "countries": [
+    "US",
+    "UK",
+    "EU"
+   ],
+   "count": 3,
+   "recent12": 0,
+   "newestHoursAgo": 15.5,
+   "keywords": [
+    "venezuela",
+    "icc",
+    "warrant",
+    "unseal",
+    "arrest",
+    "humanity"
+   ],
+   "entities": [
+    "icc",
+    "venezuelan"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials",
+     "summary": "The International Criminal Court’s first public charges in Venezuela accuse two men of overseeing torture, rape and persecution. Both remain in government roles.",
+     "url": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html",
+     "source": "New York Times",
+     "published": "2026-12-17T17:34:05.000Z"
+    },
+    {
+     "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+     "summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against humanity allegedly committed as part of a plan to “eradicate opposition” under the regime of the dictator Nicolás Maduro . Maj Gen Iván Rafael Hernández Dala and Col Alexander Enrique Granko Arteaga are accused of committing the crimes of imprisonment, torture, persecution, rape and other forms of sexual violence between March 2017 and May 20",
+     "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+     "source": "Guardian",
+     "published": "2026-12-17T19:21:42.000Z"
+    },
+    {
+     "title": "ICC unseals arrest warrants for Venezuelan officials over alleged crimes against humanity",
+     "summary": "The two officials are accused of alleged crimes against humanity including torture, rape and political persecution.",
+     "url": "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity",
+     "source": "Euronews",
+     "published": "2026-12-17T18:46:39.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 16,
+   "score": 35.65,
+   "tier": "significant",
+   "sources": [
+    "RFI",
+    "Guardian",
+    "New York Times"
+   ],
+   "countries": [
+    "France",
+    "UK",
+    "US"
+   ],
+   "count": 4,
+   "recent12": 0,
+   "newestHoursAgo": 17.8,
+   "keywords": [
+    "holocaust",
+    "kolinka",
+    "ginette",
+    "survivor",
+    "di",
+    "tribute"
+   ],
+   "entities": [
+    "ginette kolinka",
+    "holocaust",
+    "thursday",
+    "france",
+    "nazi",
+    "paris",
+    "jean-marie",
+    "pen"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "France’s Far Right Joins Memorial to Holocaust Survivor, Spurring Furor",
+     "summary": "The family of Ginette Kolinka, who died last week, asked the far-right National Rally not to attend. But the party refused, igniting a painful debate over antisemitism.",
+     "url": "https://www.nytimes.com/2026/12/17/world/europe/france-holocaust-kolinka-far-right.html",
+     "source": "New York Times",
+     "published": "2026-12-17T11:37:15.000Z"
+    },
+    {
+     "title": "'It's my turn' to keep Holocaust memory alive, says Ginette Kolinka's grandson",
+     "summary": "Holocaust survivor Ginette Kolinka, who died last week, spent decades telling schoolchildren about what she endured at Nazi concentration camps. Ahead of Thursday's national tribute to her in Paris, her grandson Mathis told RFI how she had entrusted him with keeping the memory of the Holocaust alive.",
+     "url": "https://www.rfi.fr/en/france/20261217-it-s-my-turn-to-keep-holocaust-memory-alive-says-ginette-kolinka-s-grandson",
+     "source": "RFI",
+     "published": "2026-12-17T17:02:12.000Z"
+    },
+    {
+     "title": "France honours Holocaust survivor Kolinka with call to fight anti-Semitism",
+     "summary": "France on Thursday paid tribute to Holocaust survivor Ginette Kolinka, who died last week, with President Emmanuel Macron calling for a fight against the “scourge” of anti-Semitism and condemning Holocaust denial in a pointed reference to remarks made by the late Jean-Marie Le Pen, founder of the far-right party now known as the National Rally.",
+     "url": "https://www.rfi.fr/en/france/20261217-france-honours-holocaust-survivor-kolinka-with-call-to-fight-anti-semitism",
+     "source": "RFI",
+     "published": "2026-12-17T11:47:04.000Z"
+    },
+    {
+     "title": "Macron condemns Le Pen’s father at ceremony for Holocaust survivor",
+     "summary": "President references Jean-Marie Le Pen’s remarks about gas chambers, as far-right politicians attend tribute to Ginette Kolinka against her family’s wishes Emmanuel Macron has condemned as “murderers of memory” those who seek to minimise the role of Nazi gas chambers, during a state tribute to one of France’s last Holocaust survivors that was attended, against her family’s wishes, by two far-right lawmakers. Presiding over the ceremony in Paris on Thursday, the French president praised Ginette Kolinka, who died last week aged 101, as a “voice against oblivion” who “spoke out to ensure nothing ",
+     "url": "https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally",
+     "source": "Guardian",
+     "published": "2026-12-17T16:09:50.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "score": 35.01,
+   "tier": "minor",
+   "sources": [
+    "Financial Times",
+    "Guardian"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 1.2,
+   "keywords": [
+    "sal",
+    "theft",
+    "auto",
+    "grand",
+    "retail",
+    "rise"
+   ],
+   "entities": [
+    "grand theft auto",
+    "ons",
+    "november"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "‘Grand Theft Auto VI’ release helps drive unexpected rise in British retail sales",
+     "summary": "ONS says 0.3% increase in November driven in part by strong video game sales",
+     "url": "https://www.ft.com/content/d1f5b15b-8c13-4bec-b45e-6bd25a439330?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-18T07:49:42.000Z"
+    },
+    {
+     "title": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
+     "summary": "Volume of goods rose 0.3% in November, despite food sales falling 1.1% as rush from stockpiling campaign petered out Business live – latest updates Retail sales unexpectedly rose again last month as a rush to get hold of Grand Theft Auto VI replaced a spike in food sales from the government’s Be Ready campaign. The Office for National Statistics (ONS) said the volume of goods sold in Great Britain increased 0.3% month on month in November, defying economists’ expectations of a 0.2% fall. Continue reading...",
+     "url": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
+     "source": "Guardian",
+     "published": "2026-12-18T09:41:21.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "score": 34.56,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "Guardian"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 3,
+   "keywords": [
+    "holm",
+    "evidence",
+    "elizabeth",
+    "conceal",
+    "convictio",
+    "fraud"
+   ],
+   "entities": [
+    "elizabeth holmes",
+    "holmes"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+     "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+     "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-18T07:48:21.000Z"
+    },
+    {
+     "title": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
+     "summary": "Theranos founder was sentenced to more than 11 years in prison for defrauding investors of her blood-testing firm Elizabeth Holmes, the disgraced Theranos founder, is seeking to vacate her fraud conviction, alleging that prosecutors concealed evidence favorable to her defense, according to a Thursday court filing. In 2022, Holmes was sentenced to more than 11 years in prison for defrauding investors of her blood testing start-up. Theranos falsely claimed to have technology that could use drops of finger-pricked blood to detect diseases, such as cancer. Continue reading...",
+     "url": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction",
+     "source": "Guardian",
+     "published": "2026-12-18T03:04:26.000Z"
     }
    ]
   },
   {
    "rank": 19,
-   "score": 36.61,
+   "score": 34.54,
+   "tier": "minor",
+   "sources": [
+    "Sky News",
+    "Euronews"
+   ],
+   "countries": [
+    "UK",
+    "EU"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 1.9,
+   "keywords": [
+    "meal",
+    "inmate",
+    "row",
+    "free",
+    "walk",
+    "execution"
+   ],
+   "entities": [],
+   "soft": false,
+   "items": [
+    {
+     "title": "Ex-death row inmate who was served three last meals leaves court a free man",
+     "summary": "A former death row prisoner who faced nine execution dates and was served three last meals is walking free - and won't return to prison.",
+     "url": "https://news.sky.com/story/richard-glossip-death-row-inmate-served-three-last-meals-is-a-free-man-13625172",
+     "source": "Sky News",
+     "published": "2026-12-18T03:00:00.000Z"
+    },
+    {
+     "title": "US death row inmate who had three 'last meals' walks free after plea deal",
+     "summary": "During his nearly 30 years in prison, Richard Glossip had nine execution dates set for him and was once spared only because of a mix-up with a lethal injection drug.",
+     "url": "https://www.euronews.com/2026/12/18/us-death-row-inmate-who-had-three-last-meals-walks-free-after-plea-deal",
+     "source": "Euronews",
+     "published": "2026-12-18T08:58:26.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "score": 33.65,
+   "tier": "minor",
+   "sources": [
+    "France 24",
+    "RFI"
+   ],
+   "countries": [
+    "France"
+   ],
+   "count": 3,
+   "recent12": 1,
+   "newestHoursAgo": 2.3,
+   "keywords": [
+    "sex",
+    "marri",
+    "coupl",
+    "obligatio",
+    "legal",
+    "france"
+   ],
+   "entities": [
+    "france",
+    "french"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "France scraps legal obligation for married couples to have sex",
+     "summary": "France on Thursday changed its law to explicitly state that married couples are not obilged to have sex with each other. The move follows pressure from human rights organisations after some French courts have granted divorces on the basis of a spouse refusing to have sex.",
+     "url": "https://www.france24.com/en/france/20261217-france-scraps-legal-obligation-for-married-couples-to-have-sex",
+     "source": "France 24",
+     "published": "2026-12-17T16:37:33.000Z"
+    },
+    {
+     "title": "France abolishes legal obligation for married couples to have sex",
+     "summary": "French lawmakers have passed legislation explicitly stating that marriage does not include a 'duty' for spouses to have sex with each other, ending a legal ambiguity that has allowed courts to treat refusal as grounds for divorce.",
+     "url": "https://www.rfi.fr/en/france/20261218-france-abolishes-legal-obligation-for-married-couples-to-have-sex-marital-duty",
+     "source": "RFI",
+     "published": "2026-12-18T08:30:01.000Z"
+    },
+    {
+     "title": "France ends legal obligation for married couples to have sex",
+     "summary": "France has voted to abolish the centuries-old legal doctrine of \"conjugal duty\", amending its Civil Code to explicitly state that marriage does not create an obligation for spouses to engage in sexual relations. The legislative change follows a ruling by the European Court of Human Rights, which found France in violation of fundamental rights by recognising a marital duty to have sex.",
+     "url": "https://www.france24.com/en/video/20261217-france-ends-legal-obligation-for-married-couples-to-have-sex",
+     "source": "France 24",
+     "published": "2026-12-17T15:56:53.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "score": 32.34,
    "tier": "minor",
    "sources": [
     "Euronews",
@@ -1241,39 +1368,271 @@
    ],
    "count": 2,
    "recent12": 2,
-   "newestHoursAgo": 0.1,
+   "newestHoursAgo": 3.9,
    "keywords": [
-    "stolen",
-    "chip",
-    "million",
-    "nvidia",
-    "worth",
-    "truck"
+    "occupi",
+    "territory",
+    "ukrainian",
+    "strike",
+    "target",
+    "pro-russi"
    ],
    "entities": [
-    "nvidia"
+    "ukrainian"
    ],
    "soft": false,
    "items": [
     {
-     "title": "California police chase uncovers $200 million of stolen Nvidia chips",
-     "summary": "Police in Southern California have recovered stolen Nvidia computing chips worth an estimated $200 million after stopping a stolen tractor-trailer.",
-     "url": "https://www.euronews.com/2026/12/17/california-police-chase-uncovers-200-million-of-stolen-nvidia-chips",
+     "title": "Three killed in Ukrainian strike on occupied territory as Crimean Bridge targeted again",
+     "summary": "Ukrainian forces carried out major strikes against the Crimean Bridge in November, hitting both the road and rail sections and causing part of the structure to collapse.",
+     "url": "https://www.euronews.com/2026/12/18/three-killed-in-ukrainian-strike-on-occupied-territory-as-explosions-heard-near-crimean-br",
      "source": "Euronews",
-     "published": "2026-12-17T11:10:53.000Z"
+     "published": "2026-12-18T06:59:58.000Z"
     },
     {
-     "title": "Two Indians arrested with Nvidia chips worth over $200 million in stolen trucks",
-     "summary": "Fox News reported that the FBI is investigating the case from the national security perspective",
-     "url": "https://www.thehindu.com/news/international/two-indians-arrested-with-nvidia-chips-worth-over-200-million-in-stolen-trucks/article71824488.ece",
+     "title": "Ukrainian strike kills three in occupied territory, says pro-Russian authorities",
+     "summary": "The attack targeted a minibus in the city of Luhansk “during rush hour”, Leonid Pasechnik, the regional leader installed by Moscow, said on Telegram",
+     "url": "https://www.thehindu.com/news/international/ukrainian-strike-kills-3-in-occupied-territory-pro-russian-authorities/article71830108.ece",
      "source": "The Hindu",
-     "published": "2026-12-17T04:35:07.000Z"
+     "published": "2026-12-18T06:44:16.000Z"
     }
    ]
   },
   {
-   "rank": 20,
-   "score": 36.18,
+   "rank": 22,
+   "score": 31.01,
+   "tier": "minor",
+   "sources": [
+    "France 24",
+    "The Hindu"
+   ],
+   "countries": [
+    "France",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 5.3,
+   "keywords": [
+    "lutnick",
+    "grill",
+    "deni",
+    "commerce",
+    "nvidia",
+    "scandal"
+   ],
+   "entities": [
+    "commerce secretary howard lutnick"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Lutnick grilled in US Senate over Nvidia scandal",
+     "summary": "US Commerce Secretary Howard Lutnick has faced a bipartisan grilling in the Senate over how Nvidia’s advanced AI chips ended up in China. He defended his agency's delayed export restrictions, shifted blame to other Trump officials and denied conflicts of interest involving his family’s business. Plus, the European Union has hit TikTok with a €1.9 billion fine over its addictive design and asked the platform to remove features such as endless scrolling and autoplay.",
+     "url": "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal",
+     "source": "France 24",
+     "published": "2026-12-17T22:15:35.000Z"
+    },
+    {
+     "title": "Defiant U.S. Commerce chief denies being soft on national security",
+     "summary": "U.S. Commerce Secretary Howard Lutnick's three-hour appearance before lawmakers comes weeks after Nvidia CEO Huang, who sits at the centre of the scandal, faced a similar grilling",
+     "url": "https://www.thehindu.com/news/international/defiant-us-commerce-chief-denies-being-soft-on-national-security/article71829842.ece",
+     "source": "The Hindu",
+     "published": "2026-12-18T05:30:01.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 23,
+   "score": 30.83,
+   "tier": "minor",
+   "sources": [
+    "France 24",
+    "The Hindu"
+   ],
+   "countries": [
+    "France",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 5.5,
+   "keywords": [
+    "vance",
+    "rubio",
+    "run",
+    "ticket",
+    "together",
+    "white"
+   ],
+   "entities": [
+    "trump",
+    "vance"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Trump backs hypothetical Vance-Rubio joint ticket for 2028 presidential election",
+     "summary": "US President Donald Trump on Thursday floated Vice President JD Vance and Secretary of State Marco Rubio as a potential Republican ticket for 2028, praising the pair as a formidable combination while declining to say which man should lead the race to succeed him.",
+     "url": "https://www.france24.com/en/americas/20261217-trump-backs-hypothetical-vance-rubio-joint-ticket-for-2028-presidential-election",
+     "source": "France 24",
+     "published": "2026-12-17T22:35:22.000Z"
+    },
+    {
+     "title": "Trump says would be 'great' if Rubio and Vance run together for White House",
+     "summary": "Marco Rubio has publicly said he will not run if J.D. Vance does",
+     "url": "https://www.thehindu.com/news/international/trump-says-would-be-great-if-rubio-and-vance-run-together-for-white-house/article71829909.ece",
+     "source": "The Hindu",
+     "published": "2026-12-18T05:19:40.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 24,
+   "score": 30.58,
+   "tier": "minor",
+   "sources": [
+    "Euronews",
+    "Africanews"
+   ],
+   "countries": [
+    "EU",
+    "Africa"
+   ],
+   "count": 3,
+   "recent12": 1,
+   "newestHoursAgo": 4.1,
+   "keywords": [
+    "tanzania",
+    "salaam",
+    "dar",
+    "submerg",
+    "toll",
+    "neighbour"
+   ],
+   "entities": [
+    "tanzania",
+    "dar",
+    "salaam",
+    "heavy",
+    "authorities"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Tanzania: Dar es Salaam neighbourhoods submerged as flood death toll reaches five",
+     "summary": "Heavy rains have submerged residential neighbourhoods in Dar es Salaam, the country's largest city, leaving hundreds of people homeless and disrupting major transport routes. Authorities have confirmed fatalities but have yet to release a death toll.",
+     "url": "https://www.euronews.com/video/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five",
+     "source": "Euronews",
+     "published": "2026-12-17T18:35:37.000Z"
+    },
+    {
+     "title": "Tanzania: Dar es Salaam neighbourhoods submerged as flood death toll reaches five",
+     "summary": "Heavy rains have submerged residential neighbourhoods in Dar es Salaam, the country's largest city, leaving hundreds of people homeless and disrupting major transport routes. Authorities have confirmed fatalities but have yet to release a death toll.",
+     "url": "http://www.africanews.com/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five/",
+     "source": "Africanews",
+     "published": "2026-12-17T18:36:17.000Z"
+    },
+    {
+     "title": "Heavy rains kill people in Tanzania’s largest city and force highway closure",
+     "summary": "Heavy rains killed people and damaged property in Tanzania’s largest city, Dar es Salaam, authorities said Wednesday, a day after floodwaters forced the temporary closure of a highway linking the city to Morogoro",
+     "url": "http://www.africanews.com/2026/12/18/heavy-rains-kill-people-in-tanzanias-largest-city-and-force-highway-closure/",
+     "source": "Africanews",
+     "published": "2026-12-18T06:47:12.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 25,
+   "score": 29.84,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 9.3,
+   "keywords": [
+    "subway",
+    "girl",
+    "liang",
+    "judge",
+    "york",
+    "arrest"
+   ],
+   "entities": [
+    "judge",
+    "chinese",
+    "new york city"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+     "summary": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
+     "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-18T01:30:09.000Z"
+    },
+    {
+     "title": "Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai",
+     "summary": "A judge has ordered the release of a 15-year-old girl arrested after the New York City subway beating that led to the death of Chinese cook Liang Jiecai",
+     "url": "https://www.thehindu.com/news/international/judge-releases-the-15-year-old-girl-arrested-after-the-nyc-subway-beating-that-killed-liang-jiecai/article71828799.ece",
+     "source": "The Hindu",
+     "published": "2026-12-17T21:54:58.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 26,
+   "score": 27.27,
+   "tier": "minor",
+   "sources": [
+    "New York Times",
+    "Africanews"
+   ],
+   "countries": [
+    "US",
+    "Africa"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 9.2,
+   "keywords": [
+    "second",
+    "hour",
+    "nigeria",
+    "collaps",
+    "grip",
+    "blackout"
+   ],
+   "entities": [],
+   "soft": false,
+   "items": [
+    {
+     "title": "Nigeria Faces Second Widespread Blackout in 24 Hours",
+     "summary": "Aging infrastructure and low electricity output have hit lower-income areas the hardest, but outages are a daily reality for many in the country.",
+     "url": "https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html",
+     "source": "New York Times",
+     "published": "2026-12-18T01:38:31.000Z"
+    },
+    {
+     "title": "Nigeria power grip collapses for second time in 24 hours",
+     "summary": "Nigeria’s power grid collapsed again on Thursday - the second time in just over 24 hours.",
+     "url": "http://www.africanews.com/2026/12/17/nigeria-power-grip-collapses-for-second-time-in-24-hours/",
+     "source": "Africanews",
+     "published": "2026-12-17T17:51:10.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 27,
+   "score": 27.18,
    "tier": "minor",
    "sources": [
     "BBC",
@@ -1284,520 +1643,427 @@
     "France"
    ],
    "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 4.9,
+   "recent12": 0,
+   "newestHoursAgo": 12.4,
    "keywords": [
-    "mother",
-    "all",
-    "reshap",
-    "sign",
-    "deal",
-    "trade"
+    "vox",
+    "fraud",
+    "police",
+    "party",
+    "far-right",
+    "headquart"
    ],
    "entities": [
-    "india"
+    "vox"
    ],
    "soft": false,
    "items": [
     {
-     "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-     "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-     "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+     "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+     "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "published": "2026-12-17T06:22:05.000Z"
+     "published": "2026-12-17T22:13:02.000Z"
     },
     {
-     "title": "EU, India sign 'mother of all trade deals'",
-     "summary": "The EU and India have signed what they've dubbed the \"mother of all trade deals\". The pact has been two decades in the making, but took on new urgency as both sides try to reduce their dependence on the US and China. The trade deal opens new opportunities for electrical equipment, autos, textiles, and the agrifood industry. Also in the show: The UK unveils a funding overhaul for public broadcaster the BBC, and New York City could crack down on Amazon's delivery practices.",
-     "url": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals",
+     "title": "Spanish police raid Vox headquarters in EU fraud investigation",
+     "summary": "Spanish police searched the Madrid headquarters of far-right party Vox on Thursday as part of an EU investigation into suspected misuse of European funds, on the same day the party joined talks on the transfer of power following last month's election.",
+     "url": "https://www.france24.com/en/europe/20261217-spanish-police-raid-vox-headquarters-in-eu-fraud-investigation",
      "source": "France 24",
-     "published": "2026-12-16T21:56:57.000Z"
+     "published": "2026-12-17T22:24:15.000Z"
     }
    ]
   },
   {
-   "rank": 21,
-   "score": 36.13,
+   "rank": 28,
+   "score": 26.32,
    "tier": "minor",
    "sources": [
-    "PBS NewsHour",
+    "RFI",
+    "The Hindu"
+   ],
+   "countries": [
+    "France",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 11.5,
+   "keywords": [
+    "cup",
+    "broadcast",
+    "netflix",
+    "right",
+    "confirm",
+    "deal"
+   ],
+   "entities": [
+    "netflix",
+    "world cup"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Netflix confirms deal for World Cup US broadcasting rights",
+     "summary": "Netflix confirmed on Thursday it had won the US broadcasting rights for the next two FIFA World Cup tournaments in a deal reportedly worth up to $4 billion, marking the first time all matches will be behind a paywall in the United States.",
+     "url": "https://www.rfi.fr/en/international/20261217-netflix-confirms-deal-for-world-cup-us-broadcasting-rights",
+     "source": "RFI",
+     "published": "2026-12-17T23:05:53.000Z"
+    },
+    {
+     "title": "Netflix confirms deal for World Cup U.S. broadcasting rights",
+     "summary": "The streaming giant said the deal covered English and Spanish-language U.S. rights to both the 2030 and 2034 World Cups, with all 104 matches from each tournament broadcast live",
+     "url": "https://www.thehindu.com/news/international/netflix-confirms-deal-for-world-cup-us-broadcasting-rights/article71828808.ece",
+     "source": "The Hindu",
+     "published": "2026-12-17T23:23:35.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 29,
+   "score": 24.43,
+   "tier": "minor",
+   "sources": [
+    "New York Times",
     "The Hindu"
    ],
    "countries": [
     "US",
     "India"
    ],
-   "count": 4,
-   "recent12": 2,
-   "newestHoursAgo": 5.5,
-   "keywords": [
-    "china",
-    "jinp",
-    "talk",
-    "chip",
-    "cooperate",
-    "signal"
-   ],
-   "entities": [
-    "china",
-    "jinping",
-    "trump",
-    "chinese",
-    "president trump"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Trump signals openness to AI cooperation with China after dinner with Xi",
-     "summary": "Following his dinner with Chinese leader Xi Jinping, President Trump said he would \"love\" to sell more relatively low-level semiconductors to China. The president's willingness to collaborate and cooperate with America's chief rival comes ahead of a key congressional hearing where the administration is expected to receive bipartisan criticism. Nick Schifrin discussed more with Dan Blumenthal.",
-     "url": "https://www.pbs.org/newshour/show/trump-signals-openness-to-ai-cooperation-with-china-after-dinner-with-xi",
-     "source": "PBS NewsHour",
-     "published": "2026-12-16T23:45:00.000Z"
-    },
-    {
-     "title": "China's Xi Jinping says Trump told him the U.S. could export more computing chips to China",
-     "summary": "That possibility comes as Congress continues an aggressive and skeptical view of how the Trump administration and the U.S firm Nvidia have handled its trade of the proprietary technology, with lawmakers raising national security concerns.",
-     "url": "https://www.pbs.org/newshour/world/chinas-xi-jinping-says-trump-told-him-the-u-s-could-export-more-computing-chips-to-china",
-     "source": "PBS NewsHour",
-     "published": "2026-12-16T15:23:42.000Z"
-    },
-    {
-     "title": "China hails U.S. ties after G20 talks, despite tensions",
-     "summary": "The fourth face-to-face talk this year between U.S. President Trump and Chinese counterpart Xi Jinping “sent a positive signal” about bilateral ties, said China’s Foreign Minister Wang Yi",
-     "url": "https://www.thehindu.com/news/international/china-hails-us-ties-after-g20-talks-despite-tensions/article71825749.ece",
-     "source": "The Hindu",
-     "published": "2026-12-17T05:48:53.000Z"
-    },
-    {
-     "title": "China, U.S. agree to cooperate on chips in Xi-Trump talks",
-     "summary": "The two countries should respect each other’s core interests and major concerns, and “remain committed to their constructive relationship of strategic stability”, Xinhua quoted Chinese President Xi Jinping as saying",
-     "url": "https://www.thehindu.com/news/international/china-us-agree-to-cooperate-on-chips-in-xi-trump-talks/article71824229.ece",
-     "source": "The Hindu",
-     "published": "2026-12-16T17:00:13.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 22,
-   "score": 34.55,
-   "tier": "minor",
-   "sources": [
-    "Financial Times",
-    "Guardian"
-   ],
-   "countries": [
-    "UK"
-   ],
    "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 1.6,
+   "recent12": 0,
+   "newestHoursAgo": 12.8,
    "keywords": [
-    "democrat",
-    "failure",
-    "house",
-    "doj",
-    "defense",
-    "jensen"
+    "meet",
+    "gadi",
+    "eisenkot",
+    "mar-a-lag",
+    "prime",
+    "office"
    ],
    "entities": [
-    "democrats",
-    "house"
+    "gadi eisenkot"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Democrats probe Trump DoJ’s ‘failure’ to investigate Jensen Huang case",
-     "summary": "Jamie Raskin, who is set to lead the House judiciary committee, demands interviews with FBI and justice department officials",
-     "url": "https://www.ft.com/content/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-17T09:45:06.000Z"
-    },
-    {
-     "title": "US House rejects defense policy bill, raising prospect of its first-ever failure",
-     "summary": "NDAA that has passed every year since 1961 could fall foul of opposition to Iran war spending from Democrats and some Republicans US lawmakers are scrambling to find a way to pass a $1.15tn defense policy bill after opposition by Democrats and conservative Republicans stalled it in the House of Representatives. The Republican-controlled House voted 216 to ⁠205 against the National Defense Authorization ⁠Act (NDAA), raising concerns that ​Congress might fail to pass the massive bill for the first time since its inception in 1961. Continue reading...",
-     "url": "https://www.theguardian.com/us-news/2026/dec/17/us-house-rejects-defense-policy-bill-raising-prospect-of-its-first-ever-failure",
-     "source": "Guardian",
-     "published": "2026-12-17T05:24:42.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 23,
-   "score": 33.97,
-   "tier": "minor",
-   "sources": [
-    "RFI",
-    "Japan Times"
-   ],
-   "countries": [
-    "France",
-    "Japan"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 2.4,
-   "keywords": [
-    "impossibl",
-    "congo",
-    "arm",
-    "ebola",
-    "violence",
-    "nearly"
-   ],
-   "entities": [
-    "congo",
-    "ebola"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "DR Congo armed violence makes Ebola fight 'nearly impossible'",
-     "summary": "Neighbourhoods have emptied out on the road to Oicha, one of the worst Ebola hotspots in the DR Congo where violence by armed groups impedes the public health response.",
-     "url": "https://www.rfi.fr/en/africa/20261217-dr-congo-armed-violence-makes-ebola-fight-nearly-impossible",
-     "source": "RFI",
-     "published": "2026-12-17T07:23:56.000Z"
-    },
-    {
-     "title": "Congo armed violence makes Ebola fight ‘nearly impossible’",
-     "summary": "The World Health Organization has recorded more than 80 attacks and incidents against health facilities in Ebola-hit regions in six months.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/17/world/congo-violence-ebola/",
-     "source": "Japan Times",
-     "published": "2026-12-17T08:56:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 24,
-   "score": 33.57,
-   "tier": "minor",
-   "sources": [
-    "Euronews",
-    "Africanews"
-   ],
-   "countries": [
-    "EU",
-    "Africa"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 1.3,
-   "keywords": [
-    "doodle",
-    "shanghai",
-    "dog",
-    "outdoor",
-    "unveil",
-    "artwork"
-   ],
-   "entities": [
-    "china",
-    "doodle",
-    "shanghai british",
-    "sam cox",
-    "shanghai",
-    "installed",
-    "cloud nine",
-    "pudong"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "China: Mr Doodle unveils his largest outdoor artwork in Shanghai",
-     "summary": "British artist Sam Cox, better known as Mr Doodle, has transformed a six-metre-tall dog sculpture in Shanghai with his signature black-and-white drawings. Installed outside the new Cloud Nine shopping centre in Pudong, the giant 'Doodle Dog' took six days of live painting to complete.",
-     "url": "https://www.euronews.com/video/2026/12/17/china-mr-doodle-unveils-his-largest-outdoor-artwork-in-shanghai",
-     "source": "Euronews",
-     "published": "2026-12-17T09:43:15.000Z"
-    },
-    {
-     "title": "China: Mr Doodle unveils his largest outdoor artwork in Shanghai",
-     "summary": "British artist Sam Cox, better known as Mr Doodle, has transformed a six-metre-tall dog sculpture in Shanghai with his signature black-and-white drawings. Installed outside the new Cloud Nine shopping centre in Pudong, the giant 'Doodle Dog' took six days of live painting to complete.",
-     "url": "http://www.africanews.com/2026/12/17/china-mr-doodle-unveils-his-largest-outdoor-artwork-in-shanghai/",
-     "source": "Africanews",
-     "published": "2026-12-17T10:02:41.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 25,
-   "score": 33.29,
-   "tier": "minor",
-   "sources": [
-    "PBS NewsHour",
-    "New York Times"
-   ],
-   "countries": [
-    "US"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 5.6,
-   "keywords": [
-    "hama",
-    "gaza",
-    "resurgenc",
-    "documenta",
-    "naza",
-    "examin"
-   ],
-   "entities": [
-    "gaza",
-    "hamas"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Documentary 'NAZA' examines the civilian casualties of Israel's war in Gaza",
-     "summary": "\"Naza\" is Hebrew shorthand for collateral damage. It's also the title of a documentary examining how the Israeli military has carried out its campaign in Gaza since the Hamas terrorist attack of Oct. 7, 2023. It has been shortlisted for an Oscar for Best Documentary Feature. William Brangham has a look at the film and speaks with its directors, Yuval Abraham and Rachel Szor.",
-     "url": "https://www.pbs.org/newshour/show/documentary-naza-examines-the-civilian-casualties-of-israels-war-in-gaza",
-     "source": "PBS NewsHour",
-     "published": "2026-12-16T23:35:00.000Z"
-    },
-    {
-     "title": "The Resurgence of Hamas",
-     "summary": "Despite suffering immense losses over more than three years of war, Hamas is intent on proving it remains the most powerful Palestinian group in Gaza.",
-     "url": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
+     "title": "Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says",
+     "summary": "The meeting, which is expected to take place on Tuesday, would be Gadi Eisenkot’s first face-to-face with the president.",
+     "url": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html",
      "source": "New York Times",
-     "published": "2026-12-17T05:41:12.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 26,
-   "score": 33.14,
-   "tier": "minor",
-   "sources": [
-    "France 24",
-    "Guardian"
-   ],
-   "countries": [
-    "France",
-    "UK"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 4.5,
-   "keywords": [
-    "coral",
-    "bleach",
-    "reef",
-    "ocean",
-    "event",
-    "forecast"
-   ],
-   "entities": [
-    "australia"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Fragile coral reefs face mass bleaching as El Nino fuels ocean warming",
-     "summary": "More than 90% of tropical coral reefs off Australia and across Asia and Africa could suffer bleaching over the next six months as climate change and El Nino drive ocean temperatures higher, scientists warned on Thursday. Researchers said it was the first time a global bleaching event had been forecast.",
-     "url": "https://www.france24.com/en/environment/20261217-coral-reefs-mass-bleaching-el-nino-ocean-warming",
-     "source": "France 24",
-     "published": "2026-12-17T02:00:14.000Z"
+     "published": "2026-12-17T22:05:02.000Z"
     },
     {
-     "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
-     "summary": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our breaking news email , free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as reefs around the world face a fifth global heat stress event driven by the climate crisis, according to new forecasts. Less than two years after a fourth planet-wide event stressed and killed corals around the world, there are signs ocean temperatures are again putting corals unde",
-     "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
-     "source": "Guardian",
-     "published": "2026-12-17T06:45:48.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 27,
-   "score": 32.76,
-   "tier": "minor",
-   "sources": [
-    "France 24",
-    "RFI"
-   ],
-   "countries": [
-    "France"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 3.2,
-   "keywords": [
-    "panda",
-    "zoo",
-    "china",
-    "giant",
-    "farewell",
-    "twin"
-   ],
-   "entities": [
-    "china",
-    "french",
-    "beauval zoo",
-    "france",
-    "thursday"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "China to send two new pandas, Ziyu and Xingyun, to French zoo",
-     "summary": "A four-year-old male panda named Ziyu and a three-year-old female, Xingyun, are due to arrive at the Beauval Zoo in central France in China's latest shot at panda diplomacy. The pair will replace Yuandudu and Huanlili, who left the zoo Thursday for the the Chengdu Research Base of Giant Panda Breeding in southwestern China.",
-     "url": "https://www.france24.com/en/france/20261217-china-to-send-two-new-pandas-ziyu-and-xingyun-to-french-zoo",
-     "source": "France 24",
-     "published": "2026-12-17T07:56:35.000Z"
-    },
-    {
-     "title": "Fans bid farewell to giant panda twins leaving France for China",
-     "summary": "After five years at Beauval Zoo in central France, two giant pandas on Thursday departed for China, marking the first time there have been no pandas on French soil since 2012.",
-     "url": "https://www.rfi.fr/en/france/20261217-panda-twins-leave-france-for-china",
-     "source": "RFI",
-     "published": "2026-12-17T08:09:23.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 28,
-   "score": 32.15,
-   "tier": "minor",
-   "sources": [
-    "Euronews",
-    "Africanews"
-   ],
-   "countries": [
-    "EU",
-    "Africa"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 2.6,
-   "keywords": [
-    "zaporizhz",
-    "injur",
-    "dead",
-    "leav",
-    "russian",
-    "attack"
-   ],
-   "entities": [
-    "russian",
-    "zaporizhzhia",
-    "thursday",
-    "december"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Russian attack on Zaporizhzhia leaves one dead and 23 injured",
-     "summary": "Russian strikes on Zaporizhzhia killed one person and injured 23 others, including two children, one aged three, local authorities said on Thursday 17 December 2026. The attacks affected three districts, damaging a five-storey residential building, houses, vehicles and other civilian infrastructure.",
-     "url": "https://www.euronews.com/video/2026/12/17/russian-attack-on-zaporizhzhia-leaves-one-dead-and-23-injured",
-     "source": "Euronews",
-     "published": "2026-12-17T08:44:23.000Z"
-    },
-    {
-     "title": "Russian attack on Zaporizhzhia leaves one dead and 23 injured",
-     "summary": "Russian strikes on Zaporizhzhia killed one person and injured 23 others, including two children, one aged three, local authorities said on Thursday 17 December 2026. The attacks affected three districts, damaging a five-storey residential building, houses, vehicles and other civilian infrastructure.",
-     "url": "http://www.africanews.com/2026/12/17/russian-attack-on-zaporizhzhia-leaves-one-dead-and-23-injured/",
-     "source": "Africanews",
-     "published": "2026-12-17T08:44:30.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 29,
-   "score": 31.63,
-   "tier": "minor",
-   "sources": [
-    "Euronews",
-    "Africanews"
-   ],
-   "countries": [
-    "EU",
-    "Africa"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 3,
-   "keywords": [
-    "harry",
-    "potter",
-    "london",
-    "cast",
-    "generatio",
-    "debut"
-   ],
-   "entities": [
-    "harry potter",
-    "london the",
-    "hogwarts",
-    "london",
-    "leicester square",
-    "wednesday",
-    "december",
-    "hbo max"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "UK: A new generation of Harry Potter stars makes its debut in London",
-     "summary": "The magic of Hogwarts returned to London's Leicester Square on Wednesday 16 December 2026 as the cast of HBO Max's highly anticipated Harry Potter television series gathered for its world premiere. Fans braved the rain to catch a glimpse of the new cast.",
-     "url": "https://www.euronews.com/video/2026/12/17/uk-a-new-generation-of-harry-potter-stars-makes-its-debut-in-london",
-     "source": "Euronews",
-     "published": "2026-12-17T08:15:32.000Z"
-    },
-    {
-     "title": "UK: A new generation of Harry Potter stars makes its debut in London",
-     "summary": "The magic of Hogwarts returned to London's Leicester Square on Wednesday 16 December 2026 as the cast of HBO Max's highly anticipated Harry Potter television series gathered for its world premiere. Fans braved the rain to catch a glimpse of the new cast.",
-     "url": "http://www.africanews.com/2026/12/17/uk-a-new-generation-of-harry-potter-stars-makes-its-debut-in-london/",
-     "source": "Africanews",
-     "published": "2026-12-17T08:15:38.000Z"
+     "title": "Israeli PM Gadi Eisenkot to hold first meeting with Donald Trump on December 22",
+     "summary": "“This is a brief visit for the purpose of an introductory and working meeting,” the Prime Minister’s Office said in a statement",
+     "url": "https://www.thehindu.com/news/international/israeli-pm-gadi-eisenkot-to-hold-first-meeting-with-donald-trump-on-december-22/article71826716.ece",
+     "source": "The Hindu",
+     "published": "2026-12-17T10:23:21.000Z"
     }
    ]
   },
   {
    "rank": 30,
-   "score": 31.32,
+   "score": 21.15,
    "tier": "minor",
    "sources": [
-    "France 24",
     "New York Times"
    ],
    "countries": [
-    "France",
     "US"
    ],
    "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 7.9,
+   "recent12": 2,
+   "newestHoursAgo": 0.4,
    "keywords": [
-    "indigenou",
-    "raoni",
-    "metuktire",
-    "chief",
-    "amazonian",
-    "di"
+    "hezbollah",
+    "beirut",
+    "lebanon",
+    "nightly",
+    "whether",
+    "shot"
    ],
    "entities": [
-    "indigenous",
-    "raoni metuktire"
+    "beirut"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
-     "summary": "Born before his Kayapó people had regular contact with Western society, he helped lead the global fight for the protection of Indigenous lands and cultures. He was 94.",
-     "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
+     "title": "Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots",
+     "summary": "Although the militant group is at its weakest position in a generation, its forces and supporters have still brought the capital, Beirut, to a halt as the government takes a harder line.",
+     "url": "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
      "source": "New York Times",
-     "published": "2026-12-17T03:24:22.000Z"
+     "published": "2026-12-18T10:27:39.000Z"
     },
     {
-     "title": "Brazil’s Indigenous leader Chief Raoni laid to rest in Amazon rainforest",
-     "summary": "Brazilian Indigenous leader Raoni Metuktire, who spent five decades campaigning to protect the Amazon rainforest from illegal logging and mining, was buried on Wednesday in his ancestral village of Piaracu. The Kayapo chief, who died on Monday aged 94, was mourned by members of his community and Brazilian government officials.",
-     "url": "https://www.france24.com/en/americas/20261216-brazil-chief-raoni-amazon-funeral",
-     "source": "France 24",
-     "published": "2026-12-16T22:45:20.000Z"
+     "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
+     "summary": "Hezbollah members have blocked streets and staged protests across Lebanon since early December. Christina Goldbaum, our Beirut bureau chief, breaks down what sparked the unrest.",
+     "url": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
+     "source": "New York Times",
+     "published": "2026-12-18T10:02:05.000Z"
     }
    ]
   },
   {
    "rank": 31,
-   "score": 30.29,
+   "score": 20.84,
+   "tier": "minor",
+   "sources": [
+    "New York Times"
+   ],
+   "countries": [
+    "US"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 0.8,
+   "keywords": [
+    "colossal",
+    "bioscienc",
+    "extinct",
+    "solve",
+    "revive",
+    "speci"
+   ],
+   "entities": [
+    "colossal biosciences"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Inside Colossal Biosciences’ Push to Revive Extinct Species",
+     "summary": "Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.",
+     "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
+     "source": "New York Times",
+     "published": "2026-12-18T10:01:04.000Z"
+    },
+    {
+     "title": "Colossal Biosciences Said Recreated Extinct Dire Wolves. Here’s What Really Happened.",
+     "summary": "Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.",
+     "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+     "source": "New York Times",
+     "published": "2026-12-18T10:00:16.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 32,
+   "score": 20.32,
+   "tier": "soft",
+   "sources": [
+    "Financial Times",
+    "Japan Times",
+    "Guardian"
+   ],
+   "countries": [
+    "UK",
+    "Japan"
+   ],
+   "count": 3,
+   "recent12": 3,
+   "newestHoursAgo": 0.6,
+   "keywords": [
+    "overhaul",
+    "japan",
+    "approv",
+    "sweep",
+    "defence",
+    "security"
+   ],
+   "entities": [
+    "japan"
+   ],
+   "soft": true,
+   "items": [
+    {
+     "title": "Japan approves sweeping defence overhaul to combat rising threats",
+     "summary": "Prime Minister Sanae Takaichi has already sought large increase in security spending",
+     "url": "https://www.ft.com/content/6692743e-56d1-4f27-9b7e-f1ea9cd19da5?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-18T08:25:55.000Z"
+    },
+    {
+     "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
+     "summary": "New security plan cites China as ‘greatest strategic challenge’ amid rising tensions over Taiwan Strait Japan must be prepared to endure a long conflict in an increasingly unstable world, its government has said in a new security and defence plan, with the war in Ukraine and renewed Chinese pressure on Taiwan fuelling the country’s biggest military buildup since the end of the second world war. The government said it had conducted the first big overhaul of the national security strategy since 2022 to address a state of “crisis”, as concern grows over instability in the Asia-Pacific and the str",
+     "url": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
+     "source": "Guardian",
+     "published": "2026-12-18T10:14:12.000Z"
+    },
+    {
+     "title": "Japan approves sweeping overhaul of its security policy",
+     "summary": "The policy revisions cited a \"strong sense of crisis\" over Japan's ability to safeguard its interests in a rapidly changing world.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
+     "source": "Japan Times",
+     "published": "2026-12-18T08:36:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 33,
+   "score": 18.27,
+   "tier": "minor",
+   "sources": [
+    "New York Times"
+   ],
+   "countries": [
+    "US"
+   ],
+   "count": 1,
+   "recent12": 1,
+   "newestHoursAgo": 0.3,
+   "keywords": [
+    "spend",
+    "wary",
+    "eye",
+    "increas",
+    "military",
+    "billion"
+   ],
+   "entities": [
+    "with wary eye",
+    "china",
+    "japan increases military spending",
+    "record",
+    "billion prime minister sanae takaichi",
+    "beijing"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
+     "summary": "Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.",
+     "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
+     "source": "New York Times",
+     "published": "2026-12-18T10:35:22.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 34,
+   "score": 18.23,
+   "tier": "minor",
+   "sources": [
+    "BBC"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "count": 1,
+   "recent12": 1,
+   "newestHoursAgo": 2.6,
+   "keywords": [
+    "lift",
+    "hik",
+    "rate",
+    "interest",
+    "again",
+    "since"
+   ],
+   "entities": [
+    "japan",
+    "boj"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+     "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-18T08:12:12.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 35,
+   "score": 18.18,
+   "tier": "minor",
+   "sources": [
+    "Financial Times"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "count": 1,
+   "recent12": 1,
+   "newestHoursAgo": 0.4,
+   "keywords": [
+    "firstft",
+    "alli",
+    "each",
+    "turn",
+    "today",
+    "other"
+   ],
+   "entities": [
+    "firstft",
+    "trump",
+    "also"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "FirstFT: Trump’s allies turn on each other",
+     "summary": "Also in today’s newsletter: cyber insurance claims surge, and positive signs for young people’s mental health",
+     "url": "https://www.ft.com/content/e1ec8814-a5fd-4137-a4f8-8ed94122995c?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-18T10:27:09.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 36,
+   "score": 18.04,
+   "tier": "minor",
+   "sources": [
+    "Euronews",
+    "Africanews"
+   ],
+   "countries": [
+    "EU",
+    "Africa"
+   ],
+   "count": 2,
+   "recent12": 0,
+   "newestHoursAgo": 17.2,
+   "keywords": [
+    "belong",
+    "famili",
+    "displac",
+    "struggle",
+    "dry",
+    "gaza"
+   ],
+   "entities": [
+    "gaza",
+    "displaced",
+    "heavy",
+    "thursday",
+    "december",
+    "damaged"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Gaza: Displaced families struggle to keep their belongings dry",
+     "summary": "Heavy rains continued to flood displacement camps on Thursday 17 December 2026, leaving families struggling to salvage their belongings. Damaged sanitation infrastructure is raising fears of infectious diseases.",
+     "url": "https://www.euronews.com/video/2026/12/17/gaza-displaced-families-struggle-to-keep-their-belongings-dry",
+     "source": "Euronews",
+     "published": "2026-12-17T16:27:39.000Z"
+    },
+    {
+     "title": "Gaza: Displaced families struggle to keep their belongings dry",
+     "summary": "Heavy rains continued to flood displacement camps on Thursday 17 December 2026, leaving families struggling to salvage their belongings. Damaged sanitation infrastructure is raising fears of infectious diseases.",
+     "url": "http://www.africanews.com/2026/12/17/gaza-displaced-families-struggle-to-keep-their-belongings-dry/",
+     "source": "Africanews",
+     "published": "2026-12-17T17:38:29.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 37,
+   "score": 17.95,
    "tier": "minor",
    "sources": [
     "France 24",
@@ -1808,27 +2074,28 @@
     "Africa"
    ],
    "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 4.6,
+   "recent12": 0,
+   "newestHoursAgo": 19,
    "keywords": [
-    "subversio",
     "uganda",
-    "arrest",
     "army",
-    "charg",
-    "opponent"
+    "muntu",
+    "subversio",
+    "arrest",
+    "commander"
    ],
    "entities": [
-    "uganda"
+    "uganda",
+    "president yoweri museveni"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Uganda arrests former army chief on subversion charges",
-     "summary": "In tonight's edition: Uganda arrests a former army chief-turned-opposition figure on subversion charges. Also, in DR Congo, rebels from the FRN group, formerly known as the M23, have advanced to within a few kilometres of the town of Uvira. Plus it's a gloomy outcome for South Africa's Mamelodi Sundowns after the squad loses 2-0 to France's PSG in the final for the FIFA Intercontinental Cup.",
-     "url": "https://www.france24.com/en/uganda-arrests-former-army-chief-on-subversion-charges",
+     "title": "Uganda arrests ex-army chief and opposition leader Muntu, army says",
+     "summary": "A former Ugandan army commander was arrested on Tuesday on charges of subversion and other crimes against the state, the military said, in the latest crackdown on opposition figures. Prominent opposition leader Gregory Mugisha Muntu challenged long-serving President Yoweri Museveni in the 2021 and 2026 elections. He served as army commander from 1989 to 1998.",
+     "url": "https://www.france24.com/en/video/20261217-uganda-arrests-ex-army-chief-and-opposition-leader-muntu-army-says",
      "source": "France 24",
-     "published": "2026-12-16T21:33:18.000Z"
+     "published": "2026-12-17T15:53:31.000Z"
     },
     {
      "title": "Uganda arrests another opponent of the president on subversion charges",
@@ -1840,445 +2107,114 @@
    ]
   },
   {
-   "rank": 32,
-   "score": 29.31,
+   "rank": 38,
+   "score": 17.93,
    "tier": "minor",
    "sources": [
-    "The Hindu",
-    "Africanews"
+    "New York Times"
    ],
    "countries": [
-    "India",
-    "Africa"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 4,
-   "keywords": [
-    "declarati",
-    "change",
-    "refus",
-    "climate",
-    "brazil",
-    "doral"
-   ],
-   "entities": [
-    "brazil"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "What is Doral Declaration announced at G-20 Miami summit? | Explained",
-     "summary": "G20 summit in Miami announces Doral Declaration minus consensus as Brazil refuses to endorse. The document prioritises energy and market forces, but skips critical areas like peace, conflict resolution and climate change and AI",
-     "url": "https://www.thehindu.com/news/international/doral-declaration-g20-leaders-summit-in-miami/article71826113.ece",
-     "source": "The Hindu",
-     "published": "2026-12-17T07:16:52.000Z"
-    },
-    {
-     "title": "Brazil refuses to sign G20 declaration that fails to mention climate change",
-     "summary": "It did not sign the joint statement which it said remained silent on important topics, including climate change, energy transitions, and sustainable development.",
-     "url": "http://www.africanews.com/2026/12/16/brazil-refuses-to-sign-g20-declaration-that-fails-to-mention-climate-change/",
-     "source": "Africanews",
-     "published": "2026-12-16T15:03:24.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 33,
-   "score": 28.24,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "The Hindu"
-   ],
-   "countries": [
-    "UK",
-    "India"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 11,
-   "keywords": [
-    "huang",
-    "foreigner",
-    "nvidia",
-    "admitt",
-    "affair",
-    "bos"
-   ],
-   "entities": [
-    "huang"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-     "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-     "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-17T00:18:13.000Z"
-    },
-    {
-     "title": "Nvidia CEO Jensen Huang acknowledged more affairs with foreigners: report",
-     "summary": "People briefed ‌on ⁠his classified testimony to the House Intelligence Committee did not offer a ⁠time frame for when those affairs occurred but said Mr. Huang left the impression that they were not ​long-term, the report said, ‌adding that he offered few details",
-     "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-acknowledged-more-affairs-with-foreigners-report/article71820750.ece",
-     "source": "The Hindu",
-     "published": "2026-12-16T09:02:14.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 34,
-   "score": 27.81,
-   "tier": "minor",
-   "sources": [
-    "France 24",
-    "Japan Times"
-   ],
-   "countries": [
-    "France",
-    "Japan"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 7.1,
-   "keywords": [
-    "google",
-    "search",
-    "school",
-    "billion",
-    "pay",
-    "let"
-   ],
-   "entities": [
-    "google"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Google agrees to $1 billion children's privacy settlement over AI search",
-     "summary": "Google agreed to pay $1 billion and allow schools to disable artificial intelligence features in its search engine to settle allegations of children's privacy violations, the US Federal Trade Commission said on Wednesday. Google said schools and parents worldwide would be able to choose which search features children could access.",
-     "url": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search",
-     "source": "France 24",
-     "published": "2026-12-16T22:37:13.000Z"
-    },
-    {
-     "title": "Google to pay $1 billion and let U.S. schools limit AI in searches",
-     "summary": "The Federal Trade Commission said Google had failed to provide adequate notice to parents and schools before rolling out its AI tools last year.",
-     "url": "https://www.japantimes.co.jp/business/2026/12/17/tech/google-1-billion-schools-ai-search/",
-     "source": "Japan Times",
-     "published": "2026-12-17T04:11:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 35,
-   "score": 27.7,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "Guardian"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 8.5,
-   "keywords": [
-    "jean",
-    "carroll",
-    "court",
-    "supreme",
-    "judgement",
-    "writer"
-   ],
-   "entities": [
-    "jean carroll"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-     "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-     "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-16T21:50:42.000Z"
-    },
-    {
-     "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
-     "summary": "This live blog is now closed. Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trump ’s administration to throw out an $83.3m jury verdict ⁠against him for defaming New York-based writer E Jean Carroll in 2019 when he denied her rape allegation and said she made up the claim to boost sales of her book. The ⁠high court took up the ⁠justice department’s appeal of ​a lower court’s decision rejecting its attempt to substitute the US government in place of Trump as the defendant in the case. Continue reading...",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-     "source": "Guardian",
-     "published": "2026-12-17T02:49:36.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 36,
-   "score": 26.64,
-   "tier": "minor",
-   "sources": [
-    "Sky News",
-    "Japan Times"
-   ],
-   "countries": [
-    "UK",
-    "Japan"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 6.9,
-   "keywords": [
-    "fifa",
-    "prize",
-    "revamp",
-    "award",
-    "peace",
-    "football"
-   ],
-   "entities": [
-    "fifa",
-    "peace prize"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "FIFA to 'revamp' Peace Prize after Trump controversy",
-     "summary": "FIFA will rework its Peace Prize to focus more on football impact - a year after its inaugural award to Donald Trump.",
-     "url": "https://news.sky.com/story/fifa-to-revamp-peace-prize-after-trump-controversy-13624644",
-     "source": "Sky News",
-     "published": "2026-12-16T22:28:00.000Z"
-    },
-    {
-     "title": "FIFA to revamp Peace Prize after criticism of award going to Donald Trump",
-     "summary": "The FIFA Council was told on Wednesday that its Football Social Responsibility Committee had recommended relaunching the honor under a new framework.",
-     "url": "https://www.japantimes.co.jp/sports/2026/12/17/soccer/fifa-peace-prize-rework/",
-     "source": "Japan Times",
-     "published": "2026-12-17T04:25:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 37,
-   "score": 25.39,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "NPR"
-   ],
-   "countries": [
-    "UK",
     "US"
    ],
-   "count": 2,
-   "recent12": 0,
-   "newestHoursAgo": 15.9,
+   "count": 1,
+   "recent12": 1,
+   "newestHoursAgo": 0.8,
    "keywords": [
-    "alex",
-    "pretti",
-    "charg",
-    "murder",
-    "agent",
-    "death"
+    "chile",
+    "firefight",
+    "fire",
+    "start",
+    "ask",
+    "deadly"
    ],
    "entities": [
-    "alex pretti"
+    "firefighters",
+    "chile started",
+    "deadly fire",
+    "police still ask why",
+    "chile",
+    "investigators"
    ],
    "soft": false,
    "items": [
     {
-     "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-     "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
-     "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-16T19:26:16.000Z"
-    },
-    {
-     "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
-     "summary": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president.",
-     "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
-     "source": "NPR",
-     "published": "2026-12-16T12:21:39.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 38,
-   "score": 22.89,
-   "tier": "minor",
-   "sources": [
-    "Euronews"
-   ],
-   "countries": [
-    "EU"
-   ],
-   "count": 5,
-   "recent12": 2,
-   "newestHoursAgo": 0.3,
-   "keywords": [
-    "bulletin",
-    "december",
-    "stori",
-    "entertain",
-    "culture",
-    "important"
-   ],
-   "entities": [
-    "december",
-    "europe",
-    "business",
-    "entertainment",
-    "politics",
-    "culture",
-    "travel",
-    "midday catch"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Latest news bulletin | December 17th, 2026 – Midday",
-     "summary": "Catch up with the most important stories from around Europe and beyond this December 17th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/12/17/latest-news-bulletin-december-17th-2026-midday",
-     "source": "Euronews",
-     "published": "2026-12-17T11:00:15.000Z"
-    },
-    {
-     "title": "Latest news bulletin | December 16th, 2026 – Midday",
-     "summary": "Catch up with the most important stories from around Europe and beyond this December 16th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/12/16/latest-news-bulletin-december-16th-2026-midday",
-     "source": "Euronews",
-     "published": "2026-12-16T11:00:15.000Z"
-    },
-    {
-     "title": "Latest news bulletin | December 17th, 2026 – Morning",
-     "summary": "Catch up with the most important stories from around Europe and beyond this December 17th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/12/17/latest-news-bulletin-december-17th-2026-morning",
-     "source": "Euronews",
-     "published": "2026-12-17T06:00:32.000Z"
-    },
-    {
-     "title": "Latest news bulletin | December 16th, 2026 – Morning",
-     "summary": "Catch up with the most important stories from around Europe and beyond this December 16th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/12/16/latest-news-bulletin-december-16th-2026-morning",
-     "source": "Euronews",
-     "published": "2026-12-16T06:00:32.000Z"
-    },
-    {
-     "title": "Latest news bulletin | December 16th, 2026 – Evening",
-     "summary": "Catch up with the most important stories from around Europe and beyond this December 16th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/12/16/latest-news-bulletin-december-16th-2026-evening",
-     "source": "Euronews",
-     "published": "2026-12-16T17:00:26.000Z"
+     "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
+     "summary": "A wildfire killed 138 people two years ago in Chile. Investigators discovered that those whose job was to fight fires had actually started it.",
+     "url": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
+     "source": "New York Times",
+     "published": "2026-12-18T10:02:05.000Z"
     }
    ]
   },
   {
    "rank": 39,
-   "score": 20.54,
+   "score": 17.91,
    "tier": "minor",
    "sources": [
-    "Guardian"
+    "NPR"
    ],
    "countries": [
-    "UK"
+    "US"
    ],
-   "count": 4,
-   "recent12": 4,
-   "newestHoursAgo": 5.4,
+   "count": 1,
+   "recent12": 1,
+   "newestHoursAgo": 0.9,
    "keywords": [
-    "cyber-att",
-    "australia",
-    "woolworth",
-    "know",
-    "daily",
-    "app"
+    "data",
+    "worry",
+    "center",
+    "brazil",
+    "brazilian",
+    "boom"
    ],
    "entities": [
-    "australia",
-    "get",
-    "reader",
-    "woolworths",
-    "australians",
-    "continue"
+    "brazil",
+    "brazilians"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages – as it happened",
-     "summary": "This blog is now closed Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair of a parliamentary inquiry into the nation’s civil preparedness and resilience, said diversity of supply was important. In Australia, we do have a relatively concentrated market structure, particularly in areas like supermarkets, telecommuni",
-     "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-     "source": "Guardian",
-     "published": "2026-12-17T05:51:47.000Z"
-    },
-    {
-     "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
-     "summary": "Who and what has been hacked, and how many companies have been affected? Everything we know so far as businesses including Woolworths and Bunnings targeted, along with multiple government agencies LIVE: Australia cyber-attack –latest news and updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Continue reading...",
-     "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
-     "source": "Guardian",
-     "published": "2026-12-17T05:43:29.000Z"
-    },
-    {
-     "title": "Australians should ‘only buy what they require’ to avoid shortages after cyber-attacks, Tony Burke says",
-     "summary": "Woolworths sheds more than $7bn after cyber security breaches as government warns ‘supply lines are stretched’ LIVE: Australia cyber-attack –latest news and updates Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Australians should “only buy what they require” to avoid shortages in the lead-up to Christmas, the cybersecurity minister, Tony Burke, has warned the nation. Addressing reporters in Canberra on Thursday afternoon, Burke said he ha",
-     "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
-     "source": "Guardian",
-     "published": "2026-12-17T05:32:49.000Z"
-    },
-    {
-     "title": "Australian net migration figures fall to lowest point in four years",
-     "summary": "Net overseas migration could fall ‘even lower’ than Labor’s target of 245,000 this financial year, economists say Get our daily political email , free app or daily news podcast Net migration to Australia has fallen to its lowest level in four years, putting the Albanese government on track to deliver a promised cut of almost 50,000 people. Labor in September pledged to bring Nom down to 245,000 this financial year, and 225,000 in 2027-2028 . Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/17/australian-net-migration-falls-lowest-in-four-years",
-     "source": "Guardian",
-     "published": "2026-12-17T05:18:05.000Z"
+     "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+     "summary": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards.",
+     "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
+     "source": "NPR",
+     "published": "2026-12-18T10:00:00.000Z"
     }
    ]
   },
   {
    "rank": 40,
-   "score": 20.22,
+   "score": 17.91,
    "tier": "minor",
    "sources": [
-    "Euronews",
-    "Africanews"
+    "Financial Times"
    ],
    "countries": [
-    "EU",
-    "Africa"
+    "UK"
    ],
-   "count": 2,
-   "recent12": 0,
-   "newestHoursAgo": 13.8,
+   "count": 1,
+   "recent12": 1,
+   "newestHoursAgo": 0.8,
    "keywords": [
-    "banksy",
-    "mural",
-    "shop",
-    "wal",
-    "side",
-    "confirm"
+    "multiyear",
+    "slump",
+    "bundesban",
+    "emerg",
+    "germany",
+    "forecast"
    ],
    "entities": [
-    "banksy",
-    "wales",
-    "the office party",
-    "welsh",
-    "newport"
+    "germany",
+    "bundesbank europe"
    ],
    "soft": false,
    "items": [
     {
-     "title": "UK: Banksy confirms new mural on the side of a shop in Wales",
-     "summary": "A smiling yellow hot air balloon crashing into electricity pylons is the subject of Banksy's latest artwork. The mural, entitled 'The Office Party', appeared overnight on the side of a shop in the Welsh city of Newport, Wales.",
-     "url": "https://www.euronews.com/video/2026/12/16/uk-banksy-confirms-new-mural-on-the-side-of-a-shop-in-wales",
-     "source": "Euronews",
-     "published": "2026-12-16T21:31:15.000Z"
-    },
-    {
-     "title": "UK: Banksy confirms new mural on the side of a shop in Wales",
-     "summary": "A smiling yellow hot air balloon crashing into electricity pylons is the subject of Banksy's latest artwork. The mural, entitled 'The Office Party', appeared overnight on the side of a shop in the Welsh city of Newport, Wales.",
-     "url": "http://www.africanews.com/2026/12/16/uk-banksy-confirms-new-mural-on-the-side-of-a-shop-in-wales/",
-     "source": "Africanews",
-     "published": "2026-12-16T21:31:22.000Z"
+     "title": "Germany is emerging from a multiyear slump, says Bundesbank",
+     "summary": "Europe’s largest economy set to grow by 1% for four years in a row, says new forecast",
+     "url": "https://www.ft.com/content/372abac8-5cb2-4814-a9b8-ae8981321689?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-18T10:00:07.000Z"
     }
    ]
   }
