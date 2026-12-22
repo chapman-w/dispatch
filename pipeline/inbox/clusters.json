@@ -1,161 +1,902 @@
 {
- "fetchedAt": "2026-12-21T12:24:39.879Z",
+ "fetchedAt": "2026-12-22T12:12:37.390Z",
  "clusters": [
   {
    "rank": 1,
-   "score": 192.36,
+   "score": 260.9,
    "tier": "major",
    "sources": [
     "BBC",
-    "New York Times",
-    "NPR",
     "PBS NewsHour",
     "France 24",
+    "RFI",
     "Guardian",
     "Euronews",
-    "Japan Times",
-    "The Hindu"
+    "The Hindu",
+    "Sky News",
+    "Financial Times"
    ],
    "countries": [
     "UK",
     "US",
     "France",
     "EU",
-    "Japan",
     "India"
    ],
-   "count": 10,
-   "recent12": 3,
-   "newestHoursAgo": 9.1,
+   "count": 14,
+   "recent12": 10,
+   "newestHoursAgo": 0.3,
    "keywords": [
-    "beirut",
-    "hezbollah",
-    "supporter",
-    "protest",
-    "lebanese",
-    "anti-gove"
+    "eisenkot",
+    "trump",
+    "meet",
+    "israel",
+    "gaza",
+    "gadi"
    ],
    "entities": [
-    "hezbollah",
-    "beirut",
-    "lebanese",
-    "sunday",
-    "beirut the",
-    "thousands",
-    "sunni-majority"
+    "eisenkot",
+    "trump",
+    "israel",
+    "gaza",
+    "gadi eisenkot",
+    "iran",
+    "florida",
+    "president donald trump"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-     "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+     "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+     "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+     "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "published": "2026-12-21T03:20:39.000Z"
+     "published": "2026-12-21T22:44:35.000Z"
     },
     {
-     "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-     "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
-     "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-20T16:23:27.000Z"
-    },
-    {
-     "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
-     "summary": "The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iranian-backed militia’s supporters.",
-     "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-     "source": "New York Times",
-     "published": "2026-12-20T17:45:26.000Z"
-    },
-    {
-     "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-     "summary": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
-     "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-     "source": "NPR",
-     "published": "2026-12-20T13:41:34.000Z"
-    },
-    {
-     "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
-     "summary": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstration in weeks in Beirut as a power struggle between the two sides intensifies.",
-     "url": "https://www.pbs.org/newshour/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks",
+     "title": "Eisenkot discusses Gaza peace plan before U.S. trip to meet with Trump",
+     "summary": "Eisenkot plans to discuss the Gaza peace plan with Trump and aims to restore bipartisan U.S. support for Israel. He also emphasized the importance of dismantling Hamas.",
+     "url": "https://www.pbs.org/newshour/world/eisenkot-discusses-gaza-peace-plan-before-u-s-trip-to-meet-with-trump",
      "source": "PBS NewsHour",
-     "published": "2026-12-20T18:08:03.000Z"
+     "published": "2026-12-21T18:52:42.000Z"
     },
     {
-     "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
-     "summary": "Shots fired at Hezbollah supporters returning from a mass protest against Lebanon's authorities in Beirut killed at least one person on Sunday.",
-     "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
+     "title": "Israel's Eisenkot heads to Florida to rebuild U.S. support at high-stakes meeting with Trump",
+     "summary": "At the president's Mar-a-Lago resort, President Donald Trump will get a clearer sense of Gadi Eisenkot's thinking during the meeting, which the new Israeli leader says will be \"very short and focused.\"",
+     "url": "https://www.pbs.org/newshour/world/israels-eisenkot-heads-to-florida-to-rebuild-u-s-support-at-high-stakes-meeting-with-trump",
+     "source": "PBS NewsHour",
+     "published": "2026-12-21T14:27:40.000Z"
+    },
+    {
+     "title": "Gadi Eisenkot heads to US seeking reset with Trump",
+     "summary": "Israel’s new prime minister hopes meeting with American president will repair frayed ties with Washington",
+     "url": "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-22T05:00:14.000Z"
+    },
+    {
+     "title": "Gadi Eisenkot to meet with Trump in Florida",
+     "summary": "Gadi Eisenkot is heading to Florida for his first overseas visit as Israel's new prime minister, where he is due to meet US President Donald Trump on Tuesday in a bid to strengthen ties with Israel's closest ally. But he faces a major challenge: Israel's international reputation has been severely damaged after years of Benjamin Netanyahu's far-right government. Amid accusations of genocide in Gaza, rising settler violence in the West Bank and a failed war with Iran, public support for Israel in the US has fallen to its lowest level on record. Bryan Quinn reports.",
+     "url": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida",
      "source": "France 24",
-     "published": "2026-12-20T15:37:00.000Z"
+     "published": "2026-12-22T09:27:48.000Z"
     },
     {
-     "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
-     "summary": "Iran-backed group’s leader claims Lebanese authorities ‘under American tutelage’ as 200,000 supporters join rally Hezbollah’s protest against the Lebanese authorities has “no limits”, the group’s chief warned while addressing a crowd of about 200,000 backers gathered in central Beirut on Sunday. The army later said shots fired at the protesters killed one person. Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+     "title": "Israel’s Eisenkot heads to Florida for first talks with Trump on Gaza and Iran",
+     "summary": "Israel's new prime minister, Gadi Eisenkot, is due to meet US President Donald Trump in Florida on Tuesday, with the war in Iran, the future of Gaza and regional security topping the agenda. It will be the two leaders' first face-to-face meeting since Eisenkot took office earlier this month.",
+     "url": "https://www.rfi.fr/en/international/20261222-israel-s-eisenkot-heads-to-florida-for-first-talks-with-trump-on-gaza-and-iran",
+     "source": "RFI",
+     "published": "2026-12-22T11:20:00.000Z"
+    },
+    {
+     "title": "Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu",
+     "summary": "Israeli Prime Minister Gadi Eisenkot will meet US President Donald Trump at Mar-a-Lago on Tuesday for the first time since taking office, seeking to rebuild ties strained by Benjamin Netanyahu's divisive tenure and Israel's war on Gaza.",
+     "url": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu",
+     "source": "France 24",
+     "published": "2026-12-22T02:05:19.000Z"
+    },
+    {
+     "title": "Netanyahu-backed protests test Israel’s hopes for a diplomatic reset",
+     "summary": "Israel’s new Prime Minister Gadi Eisenkot is facing a growing challenge to his minority government as supporters of his predecessor, Benjamin Netanyahu, step up their campaign to bring him down. The unrest comes as Eisenkot prepares to meet US President Donald Trump on Tuesday, seeking to rebuild international confidence in Israel after years of diplomatic tensions.",
+     "url": "https://www.rfi.fr/en/international/20261221-netanyahu-backed-protests-test-israel-s-hopes-for-a-diplomatic-reset",
+     "source": "RFI",
+     "published": "2026-12-21T12:50:51.000Z"
+    },
+    {
+     "title": "Trump and Eisenkot to meet in Florida amid far-right violence in Israel | First Thing",
+     "summary": "Israeli government steps up protection for security minister after weekend of far-right violence. Plus our writers on the best of this year’s television Good morning. Israel’s new prime minister, Gadi Eisenkot, will meet Donald Trump today for a high-stakes summit that both sides hope will begin to repair an alliance frayed by the wars in Iran and Gaza and settler violence in the West Bank. Eisenkot will travel to Florida in an attempt to wipe the slate clean with Trump, who has vented publicly about his distrust of Benjamin Netanyahu. Pro-Netanyahu protesters have stoked violence in Jersualem",
+     "url": "https://www.theguardian.com/us-news/2026/dec/22/first-thing-trump-eisenkot-meet-florida-far-right-violence-israel",
      "source": "Guardian",
-     "published": "2026-12-21T02:00:16.000Z"
+     "published": "2026-12-22T11:41:12.000Z"
     },
     {
-     "title": "Two killed after Hezbollah stages huge Beirut rally over disarmament plans",
-     "summary": "At least two people died, and five were injured in a shooting after around 200,000 Hezbollah supporters gathered in Beirut to oppose government plans to disarm the group.",
-     "url": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans",
+     "title": "New Israeli PM Gadi Eisenkot to meet Donald Trump for first time on Tuesday",
+     "summary": "Israeli leader will attempt to wipe slate clean with Trump, who has vented publicly about his distrust of Netanyahu Israel’s new prime minister, Gadi Eisenkot, will meet Donald Trump on Tuesday for a high-stakes summit that both sides hope will begin to repair an alliance frayed by the wars in Iran and Gaza and settler violence in the West Bank. Trump and Eisenkot will convene for the first time at Trump’s Mar-a-Lago resort in Florida. The meeting is expected to be closed to the media as the two leaders manage international crises, especially the war in Iran. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting",
+     "source": "Guardian",
+     "published": "2026-12-22T09:00:01.000Z"
+    },
+    {
+     "title": "Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – US politics live",
+     "summary": "‘Status quo has failed’, says New York representative Greg Meeks after unanimous passage of Export Controls Modernization Act Israel’s new prime minister, Gadi Eisenkot , will meet with Donald Trump for the first time in Florida later today, in a short visit to discuss security issues and Iran, he told reporters before boarding a plane to the US. Eisenkot is looking to get on solid footing with Trump during the sit-down at the president’s Mar-a-Lago residence. The US leader had endorsed former prime minister Benjamin Netanyahu in Israel’s October election but has said he’s on the “same wavelen",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+     "source": "Guardian",
+     "published": "2026-12-22T11:53:07.000Z"
+    },
+    {
+     "title": "Trump and Eisenkot to discuss Iran, Gaza and Syria in first face-to-face talks",
+     "summary": "In the United States, Trump's Democratic rivals swept congressional elections in part on anger over the US joining Netanyahu in attacking Iran and many Democrats have sought to slash support for Israel.",
+     "url": "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks",
      "source": "Euronews",
-     "published": "2026-12-20T19:08:41.000Z"
+     "published": "2026-12-22T06:54:30.000Z"
     },
     {
-     "title": "At major Beirut rally, Hezbollah chief says protest movement has ‘no limits’",
-     "summary": "The ‌officials said ​the incident took place ⁠near a Sunni-majority neighbourhood",
-     "url": "https://www.thehindu.com/news/international/gunfire-beirut-hezbollah-rally-casualties-lebanon-updates/article71838634.ece",
+     "title": "Trump, Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+     "summary": "The Israeli Prime Minister has signalled a less hard-line tone than Mr. Netanyahu, a longtime ally of Mr. Trump, who nevertheless at times frustrated the Republican President",
+     "url": "https://www.thehindu.com/news/international/trump-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article71844008.ece",
      "source": "The Hindu",
-     "published": "2026-12-20T16:27:27.000Z"
+     "published": "2026-12-22T06:13:44.000Z"
     },
     {
-     "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
-     "summary": "After people started leaving Sunday's rally, shooting broke out near a group of protesters passing by a Sunni-majority district in the capital.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/21/world/hezbollah-rally-beirut/",
-     "source": "Japan Times",
-     "published": "2026-12-21T01:12:00.000Z"
+     "title": "Israeli PM to discuss joint action with US during crucial first Trump meeting",
+     "summary": "New Israeli Prime Minister Gadi Eisenkot is on his way to the US for an important first face-to-face meeting with President Donald Trump, later today.",
+     "url": "https://news.sky.com/story/israeli-pm-to-discuss-joint-action-with-us-during-crucial-first-trump-meeting-13626693",
+     "source": "Sky News",
+     "published": "2026-12-22T08:13:00.000Z"
     }
    ]
   },
   {
    "rank": 2,
-   "score": 178.63,
+   "score": 145.65,
    "tier": "major",
    "sources": [
-    "BBC",
-    "New York Times",
-    "DW",
-    "Sky News",
-    "The Hindu",
+    "NPR",
     "France 24",
-    "Guardian"
+    "Euronews",
+    "The Hindu",
+    "Guardian",
+    "New York Times"
+   ],
+   "countries": [
+    "US",
+    "France",
+    "EU",
+    "India",
+    "UK"
+   ],
+   "count": 9,
+   "recent12": 4,
+   "newestHoursAgo": 2.7,
+   "keywords": [
+    "pollard",
+    "interim",
+    "council",
+    "catherine",
+    "secretary",
+    "security"
+   ],
+   "entities": [
+    "security council",
+    "catherine pollard",
+    "secretary general antonio guterres",
+    "pollard",
+    "monday",
+    "unsc",
+    "december"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "UN Security Council backs interim secretary-general",
+     "summary": "The Security Council has failed to agree on who should replace Secretary General Antonio Guterres, so now it is suggesting a caretaker will oversee the world body starting Jan. 1.",
+     "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
+     "source": "NPR",
+     "published": "2026-12-22T04:12:42.000Z"
+    },
+    {
+     "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
+     "summary": "The selection process for a secretary general to lead the world body has been long and fraught, prompting the Security Council to recommend an interim chief.",
+     "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
+     "source": "New York Times",
+     "published": "2026-12-21T22:51:03.000Z"
+    },
+    {
+     "title": "UN Security Council picks interim chief",
+     "summary": "Catherine Pollard is being described as a safe pair of hands, capable of keeping a close eye on spending. The senior UN official has been named interim leader of the UN Security Council, pending formal approval by the full General Assembly. She is expected to take up the role on January 1 and serve until February 28, as the selection of a permanent leader remains deadlocked. Charlotte Lam reports.",
+     "url": "https://www.france24.com/en/un-security-council-picks-interim-chief",
+     "source": "France 24",
+     "published": "2026-12-22T09:29:05.000Z"
+    },
+    {
+     "title": "Security Council picks top official Pollard as interim UN chief",
+     "summary": "The United Nations Security Council voted Monday to name Catherine Pollard, a top UN official, as the world body's interim leader after the Council was unable to select a new permanent chief.",
+     "url": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
+     "source": "France 24",
+     "published": "2026-12-21T22:46:40.000Z"
+    },
+    {
+     "title": "Security Council recommends top official Catherine Pollard as caretaker UN chief",
+     "summary": "The resolution said Pollard would not be considered for appointment as the next permanent secretary-general.",
+     "url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
+     "source": "Euronews",
+     "published": "2026-12-21T22:07:30.000Z"
+    },
+    {
+     "title": "Security Council picks top official Catherine Pollard as interim UN chief",
+     "summary": "On Saturday, the UNSC recommended senior UN official Catherine Pollard as interim-SG for two months afterafter another inconclusive meeting on the issue taken up by UNSC members on the sidelines of G-20",
+     "url": "https://www.thehindu.com/news/international/security-council-picks-top-official-catherine-pollard-as-interim-un-chief/article71842843.ece",
+     "source": "The Hindu",
+     "published": "2026-12-21T21:27:56.000Z"
+    },
+    {
+     "title": "Who is Catherine Pollard, the UN’s interim chief?",
+     "summary": "On December 21, the UN Security Council recommended veteran UN official Catherine Pollard of Guyana as caretaker Secretary-General after its five permanent members failed to agree on a permanent successor to António Guterres. But who is Catherine Pollard, and why was she chosen?",
+     "url": "https://www.thehindu.com/videos/who-is-catherine-pollard-the-uns-interim-chief/article71844122.ece",
+     "source": "The Hindu",
+     "published": "2026-12-22T06:55:33.000Z"
+    },
+    {
+     "title": "Who is Catherine Pollard, the new interim Secretary General of UN",
+     "summary": "The ninth Secretary General Antonio Guterres’ term will be ending on December 31, 2026",
+     "url": "https://www.thehindu.com/news/international/who-is-catherine-pollard-the-new-interim-secretary-general-of-un/article71843706.ece",
+     "source": "The Hindu",
+     "published": "2026-12-22T04:02:19.000Z"
+    },
+    {
+     "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+     "summary": "Catherine Pollard takes up role for two months as supporters of blocked Emirati candidate Lana Nusseibeh round on Britain The UN security council was forced on Monday to appoint a caretaker secretary general for an initial two months as the British decision to block Lana Nusseibeh, the candidate from the United Arab Emirates, starts to create serious tensions between Abu Dhabi and London. Catherine Pollard, the undersecretary general for budget, compliance and management, was appointed on an interim basis after the UN security council (UNSC) reached an impasse between Nusseibeh and Rebeca Gryn",
+     "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+     "source": "Guardian",
+     "published": "2026-12-21T21:56:46.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "score": 128.69,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "France 24",
+    "The Hindu",
+    "Financial Times",
+    "Sky News"
    ],
    "countries": [
     "UK",
-    "US",
-    "Germany",
-    "India",
-    "France"
+    "France",
+    "India"
    ],
    "count": 8,
+   "recent12": 8,
+   "newestHoursAgo": 0.5,
+   "keywords": [
+    "export",
+    "chip",
+    "restricti",
+    "nvidia",
+    "control",
+    "china"
+   ],
+   "entities": [
+    "nvidia",
+    "china",
+    "congress",
+    "beijing",
+    "house",
+    "european union",
+    "ceo",
+    "jensen huang"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+     "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-22T11:42:30.000Z"
+    },
+    {
+     "title": "What US chip export controls will mean for Nvidia and the world",
+     "summary": "Powerful package of legislation could unsettle American allies, including the Netherlands, Japan and South Korea",
+     "url": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-22T08:14:55.000Z"
+    },
+    {
+     "title": "EU 'regrets' adoption of new US chip export restrictions as China vows 'countermeasures'",
+     "summary": "After the US Congress approved a bill that would further curb the export of AI chips, China called the move \"egregious in nature\" and vowed to take countermeasures. Meanwhile the European Union expressed regret at the measure which could affect EU manufacturers of chipmaking equipment like ASML. In this edition, we take a closer look at what China's retaliation could entail, and why Europe has become collateral damage in a US-China confrontation.",
+     "url": "https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures",
+     "source": "France 24",
+     "published": "2026-12-22T09:27:49.000Z"
+    },
+    {
+     "title": "US House approves chip export controls",
+     "summary": "Beijing is threatening to take “resolute measures” if a bill unanimously passed by US lawmakers to tighten export controls on semiconductors crucial to artificial intelligence becomes law. The proposed restrictions come amid controversy surrounding Nvidia, after its CEO, Jensen Huang, was reportedly linked to a woman accused of spying for China and circumventing existing export bans. US lawmakers say the new measures are essential to maintaining Washington’s technological lead over Beijing. Ellen Gainsford has more.",
+     "url": "https://www.france24.com/en/us-house-approves-chip-export-controls",
+     "source": "France 24",
+     "published": "2026-12-22T11:27:20.000Z"
+    },
+    {
+     "title": "US lawmakers unanimously pass bill tightening AI chip exports to China",
+     "summary": "The US House of Representatives on Monday unanimously passed legislation tightening controls on exports of advanced semiconductor chips to China, prompting Beijing to threaten retaliatory measures and the European Union to warn against restrictions on US allies.",
+     "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
+     "source": "France 24",
+     "published": "2026-12-22T00:22:19.000Z"
+    },
+    {
+     "title": "U.S. lawmakers pass chip export restrictions aimed at China",
+     "summary": "The export controls come in the wake of a scandal at artificial intelligence giant Nvidia after its CEO, Jensen Huang, had an affair with a woman accused of being a Chinese spy who circumvented existing export bans",
+     "url": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece",
+     "source": "The Hindu",
+     "published": "2026-12-22T07:15:53.000Z"
+    },
+    {
+     "title": "China calls new U.S. chip export restrictions ‘egregious’",
+     "summary": "U.S. lawmakers unanimously passed legislation on Monday (December 21, 2026) aimed at tightening restrictions on semiconductor chips",
+     "url": "https://www.thehindu.com/news/international/china-calls-new-us-chip-export-restrictions-egregious/article71844094.ece",
+     "source": "The Hindu",
+     "published": "2026-12-22T06:46:28.000Z"
+    },
+    {
+     "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
+     "summary": "The US House of Representatives has approved legislation designed to prevent foreign adversaries from gaining access to US companies' most advanced computer chips.",
+     "url": "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660",
+     "source": "Sky News",
+     "published": "2026-12-22T01:29:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "score": 89.76,
+   "tier": "significant",
+   "sources": [
+    "France 24",
+    "Guardian",
+    "RFI",
+    "New York Times"
+   ],
+   "countries": [
+    "France",
+    "UK",
+    "US"
+   ],
+   "count": 4,
    "recent12": 3,
-   "newestHoursAgo": 2.2,
+   "newestHoursAgo": 0.8,
+   "keywords": [
+    "young",
+    "wife",
+    "drugg",
+    "rap",
+    "sentenc",
+    "philip"
+   ],
+   "entities": [
+    "philip young",
+    "gisèle pelicot",
+    "joanne young",
+    "british",
+    "monday",
+    "france"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
+     "summary": "Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled. The case echoed that of Gisèle Pelicot in France.",
+     "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
+     "source": "New York Times",
+     "published": "2026-12-22T11:25:32.000Z"
+    },
+    {
+     "title": "Ex-husband of Joanne Young guilty of drugging, raping wife",
+     "summary": "For 13 years, British man Philip Young subjected his wife to what prosecutors described as a “prolonged campaign of sexual violence”. He secretly drugged her with sedatives to render her unconscious, then invited other men to rape or sexually assault her without her knowledge. On Monday, the 50-year-old was sentenced to life in prison, with the judge describing him as a “chemical rapist”. His wife, Joanne Young, waived her right to anonymity so that her husband could also be publicly named – just as French rape survivor Gisèle Pelicot did in a similar case that shocked the world. Eliza Herbert",
+     "url": "https://www.france24.com/en/ex-husband-of-joanne-young-guilty-of-drugging-raping-wife",
+     "source": "France 24",
+     "published": "2026-12-22T09:30:46.000Z"
+    },
+    {
+     "title": "UK man who raped wife in Pelicot-like case handed minimum 24-year jail term",
+     "summary": "Philip Young, a British man who invited strangers he found online to sexually abuse his then-wife while she was unconscious or asleep, in echoes of the Gisèle Pelicot case in France, has been sentenced to at least 24 years in jail.",
+     "url": "https://www.rfi.fr/en/international/20261221-uk-man-who-raped-wife-in-pelicot-like-case-handed-minimum-24-year-jail-term",
+     "source": "RFI",
+     "published": "2026-12-21T21:19:59.000Z"
+    },
+    {
+     "title": "Sixth man jailed for abusing Joanne Young after she was drugged by ex-husband",
+     "summary": "Mohammed Hassan, 38, is last of the defendants to be sentenced after he was recruited online by Philip Young A man who sexually assaulted a woman who was raped and drugged by her ex-husband and other strangers he had recruited online has been jailed for eight years. Mohammed Hassan, 38, was the last of the defendants to be sentenced for the abuse of Joanne Young, who waived her right to anonymity and was hailed on Monday as a “hero of our times” by the judge presiding over the case. Continue reading...",
+     "url": "https://www.theguardian.com/society/2026/dec/22/man-mohammed-hassan-jailed-sexual-assault-joanne-young",
+     "source": "Guardian",
+     "published": "2026-12-22T11:10:55.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "score": 65.15,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "France 24",
+    "Euronews"
+   ],
+   "countries": [
+    "UK",
+    "France",
+    "EU"
+   ],
+   "count": 3,
+   "recent12": 1,
+   "newestHoursAgo": 0.7,
+   "keywords": [
+    "flash",
+    "flood",
+    "ecuador",
+    "town",
+    "san",
+    "vicente"
+   ],
+   "entities": [
+    "san vicente",
+    "ecuador"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+     "summary": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
+     "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-21T12:47:35.000Z"
+    },
+    {
+     "title": "Ecuador: Town buried in mud after flash flood",
+     "summary": "🇪🇨 The town of San Vicente in #Ecuador remains covered in mud and debris after a flash #flood caused by heavy rain linked to this year’s #ElNiño climate phenomenon.",
+     "url": "https://www.france24.com/en/video/20261222-ecuador-town-buried-in-mud-after-flash-flood",
+     "source": "France 24",
+     "published": "2026-12-22T11:29:10.000Z"
+    },
+    {
+     "title": "Deadly flash floods leave a trail of destruction in Ecuador",
+     "summary": "Deadly flash floods destroy homes, roads and a cemetery in Ecuador's San Vicente, as rescue teams search for victims and residents recover belongings.",
+     "url": "https://www.euronews.com/video/2026/12/21/deadly-flash-floods-leave-a-trail-of-destruction-in-ecuador",
+     "source": "Euronews",
+     "published": "2026-12-21T09:45:57.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "score": 60.87,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "France 24",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "France",
+    "India"
+   ],
+   "count": 3,
+   "recent12": 1,
+   "newestHoursAgo": 2.8,
+   "keywords": [
+    "beirut",
+    "port",
+    "blast",
+    "arrest",
+    "senior",
+    "official"
+   ],
+   "entities": [
+    "beirut"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+     "summary": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
+     "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-21T17:38:19.000Z"
+    },
+    {
+     "title": "Prominent arrests over 2020 Beirut blast",
+     "summary": "Lebanese authorities have arrested nine former military and security officials in connection with the devastating 2020 Beirut port explosion. One of the world's largest non-nuclear blasts, the disaster killed and injured many and left victims' families fighting for answers for years. Despite warnings to senior officials about the dangerous quantities of fertiliser stored at the port, no one has yet been held accountable. Eliza Herbert reports.",
+     "url": "https://www.france24.com/en/prominent-arrests-over-2020-beirut-blast",
+     "source": "France 24",
+     "published": "2026-12-22T09:26:53.000Z"
+    },
+    {
+     "title": "Lebanon arrests ex-army chief, senior officers over 2020 Beirut port blast",
+     "summary": "No one has yet been punished for the disaster, which authorities say was sparked by a fire in a warehouse where tonnes of ammonium nitrate fertiliser had been stored haphazardly for years, despite warnings to senior official",
+     "url": "https://www.thehindu.com/news/international/lebanon-arrests-ex-army-chief-senior-officers-over-2020-beirut-port-blast/article71842405.ece",
+     "source": "The Hindu",
+     "published": "2026-12-21T16:09:18.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "score": 53.22,
+   "tier": "significant",
+   "sources": [
+    "France 24",
+    "Euronews",
+    "RFI"
+   ],
+   "countries": [
+    "France",
+    "EU"
+   ],
+   "count": 3,
+   "recent12": 1,
+   "newestHoursAgo": 2.8,
+   "keywords": [
+    "macron",
+    "lebanon",
+    "french",
+    "troop",
+    "peacekeep",
+    "visit"
+   ],
+   "entities": [
+    "french",
+    "lebanon",
+    "macron",
+    "hezbollah"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Emmanuel Macron visits French troops in Lebanon",
+     "summary": "French President Emmanuel Macron has proposed a new multinational mission for Lebanon during his visit to the country, where he met French peacekeepers serving with UNIFIL. France is among the countries contributing to the UN force, which is due to withdraw by the end of next year, raising fears of a security vacuum. Macron is also expected to meet and dine with Lebanon's president today, amid ongoing demonstrations by Hezbollah supporters. Ophelie Jacobson reports.",
+     "url": "https://www.france24.com/en/emmanuel-macron-visits-french-troops-in-lebanon",
+     "source": "France 24",
+     "published": "2026-12-22T09:25:38.000Z"
+    },
+    {
+     "title": "Macron in Lebanon to celebrate Christmas with French peacekeepers",
+     "summary": "President Emmanuel Macron arrived in Lebanon on Monday to celebrate Christmas with French peacekeepers there, his office said, against the backdrop of a tense standoff between Lebanese authorities and pro-Iran armed group Hezbollah.",
+     "url": "https://www.rfi.fr/en/international/20261221-macron-in-lebanon-to-celebrate-christmas-with-french-peacekeepers",
+     "source": "RFI",
+     "published": "2026-12-21T16:13:53.000Z"
+    },
+    {
+     "title": "Macron calls for 'new multinational mission' in southern Lebanon as he visits French troops",
+     "summary": "Macron said French soldiers were carrying out a \"demanding and dangerous mission\" in southern Lebanon, calling it \"essential to the security of the entire region.\"",
+     "url": "https://www.euronews.com/2026/12/21/macron-calls-for-new-multinational-mission-in-southern-lebanon-as-he-visits-french-troops",
+     "source": "Euronews",
+     "published": "2026-12-21T20:55:49.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "score": 52.19,
+   "tier": "significant",
+   "sources": [
+    "Euronews",
+    "The Hindu",
+    "Japan Times"
+   ],
+   "countries": [
+    "EU",
+    "India",
+    "Japan"
+   ],
+   "count": 3,
+   "recent12": 3,
+   "newestHoursAgo": 3.7,
+   "keywords": [
+    "nuclear",
+    "kim",
+    "north",
+    "korean",
+    "forc",
+    "expansion"
+   ],
+   "entities": [
+    "kim",
+    "north korea",
+    "north korean"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "North Korea's leader Kim vows to bolster nuclear forces at year-end party meeting",
+     "summary": "The remark suggests Pyongyang is not only unwilling to give up its nuclear weapons but also has no intention of halting the expansion of its arsenal.",
+     "url": "https://www.euronews.com/2026/12/22/north-koreas-leader-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting",
+     "source": "Euronews",
+     "published": "2026-12-22T08:28:36.000Z"
+    },
+    {
+     "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+     "summary": "Mr. Kim said North Korea's military capabilities had “almost reached our ultimate goal” but argued that the current geopolitical situation underscored the need to further strengthen its nuclear forces",
+     "url": "https://www.thehindu.com/news/international/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027/article71843639.ece",
+     "source": "The Hindu",
+     "published": "2026-12-22T01:54:34.000Z"
+    },
+    {
+     "title": "Kim stresses nuclear red line after Trump’s overture",
+     "summary": "The remarks come shortly after the U.S. president said he may meet with the North Korean leader next year.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/22/asia-pacific/politics/kim-jong-un-nuclear-trump/",
+     "source": "Japan Times",
+     "published": "2026-12-22T02:44:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "score": 48.16,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "PBS NewsHour",
+    "Sky News"
+   ],
+   "countries": [
+    "UK",
+    "US"
+   ],
+   "count": 3,
+   "recent12": 1,
+   "newestHoursAgo": 9,
+   "keywords": [
+    "greenland",
+    "capture",
+    "fear",
+    "venezuela",
+    "maduro",
+    "maduro-st"
+   ],
+   "entities": [
+    "greenland",
+    "venezuela"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Greenland's PM says plan made in case he was seized by US",
+     "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
+     "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-21T16:47:35.000Z"
+    },
+    {
+     "title": "Greenland government feared U.S. would capture its prime minister like Venezuela's Maduro",
+     "summary": "Greenlandic and Danish leaders worried that the U.S. would take military action to control the Arctic island, a semiautonomous territory of Denmark. A U.S. official called Nielsen's comments absurd.",
+     "url": "https://www.pbs.org/newshour/world/greenland-government-feared-u-s-would-capture-its-prime-minister-like-venezuelas-maduro",
+     "source": "PBS NewsHour",
+     "published": "2026-12-21T18:32:22.000Z"
+    },
+    {
+     "title": "Greenland's PM says he feared Maduro-style US military capture",
+     "summary": "Greenland's prime minister says he feared early this year that he could be captured in a US military operation similar to the one ordered by Donald Trump against Nicolas Maduro.",
+     "url": "https://news.sky.com/story/greenlands-pm-says-he-feared-maduro-style-us-military-capture-13626662",
+     "source": "Sky News",
+     "published": "2026-12-22T03:14:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "score": 47.92,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "France 24",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "France",
+    "India"
+   ],
+   "count": 3,
+   "recent12": 1,
+   "newestHoursAgo": 9.9,
+   "keywords": [
+    "spacex",
+    "starship",
+    "catch",
+    "launch",
+    "booster",
+    "successfu"
+   ],
+   "entities": [
+    "spacex",
+    "starship",
+    "sunday"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "SpaceX successfully catches booster after Starship rocket launch",
+     "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
+     "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-21T22:13:31.000Z"
+    },
+    {
+     "title": "SpaceX launches world's largest rocket, successfully catches booster",
+     "summary": "SpaceX launched its giant Starship rocket from Texas on Monday, successfully catching its Super Heavy booster at the launch pad as it attempts to recover both stages of the vehicle for the first time. The upper stage is due to return on Tuesday after releasing 24 Starlink satellites, in a test of the fully reusable rocket central to Elon Musk's ambitions for lunar and Mars missions.",
+     "url": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
+     "source": "France 24",
+     "published": "2026-12-22T02:16:08.000Z"
+    },
+    {
+     "title": "SpaceX Starship blasts off on a test flight redo, aiming for a double catch back at the pad",
+     "summary": "SpaceX scrapped Sunday’s (December 20, 2026) launch attempt when fuel started leaking from ground equipment",
+     "url": "https://www.thehindu.com/sci-tech/science/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/article71842846.ece",
+     "source": "The Hindu",
+     "published": "2026-12-21T21:36:41.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "score": 36.01,
+   "tier": "minor",
+   "sources": [
+    "Financial Times",
+    "Guardian"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 0.3,
+   "keywords": [
+    "borrow",
+    "november",
+    "fall",
+    "expect",
+    "sector",
+    "loan"
+   ],
+   "entities": [],
+   "soft": false,
+   "items": [
+    {
+     "title": "UK public sector borrowing falls by £1.1bn in November",
+     "summary": "Drop largely reflects expected rise in student loan repayments",
+     "url": "https://www.ft.com/content/aa4fef74-3f1b-4d76-b2ba-b9b99f574492?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-22T08:20:46.000Z"
+    },
+    {
+     "title": "UK borrows less than expected in November as debt interest rates fall",
+     "summary": "ONS reports figure of £8.7bn for last month, much lower than £10.2bn forecast by City economists Business live –latest updates The UK government borrowed £8.7bn in November, lower than expected, after a fall in global interest rates and lower debt payments covering the state-backed student loans scheme. The Office for National Statistics (ONS) said this was lower than the previous month and below the figure in November last year, keeping the chancellor, John Healey, on course to meet his budget forecasts. Continue reading...",
+     "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+     "source": "Guardian",
+     "published": "2026-12-22T11:53:39.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "score": 35.68,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "Guardian"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 0.9,
+   "keywords": [
+    "mosaic",
+    "aristotle",
+    "alexander",
+    "taught",
+    "great",
+    "unearth"
+   ],
+   "entities": [
+    "aristotle",
+    "alexander"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+     "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+     "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-21T17:59:27.000Z"
+    },
+    {
+     "title": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
+     "summary": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era Archaeologists working at the royal gymnasium in northern Greece where Aristotle once taught Alexander the Great have unearthed a remarkable mosaic that officials have described as one of the finest surviving artworks of the classical era. Uncovered at Mieza near modern-day Naousa, the 150 sq metre floor is made of thousands of tiny natural pebbles and once adorned a fourth century BC banquet hall where Aristotle and the Macedonian elite dined with Alexander. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+     "source": "Guardian",
+     "published": "2026-12-22T11:19:18.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "score": 34.67,
+   "tier": "minor",
+   "sources": [
+    "France 24",
+    "Euronews"
+   ],
+   "countries": [
+    "France",
+    "EU"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 3.2,
+   "keywords": [
+    "sophistic",
+    "cyberatta",
+    "australia",
+    "warn",
+    "albanese",
+    "grow"
+   ],
+   "entities": [
+    "australian"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Australia warns of growing cyberattack threat and increasingly sophisticated tactics",
+     "summary": "Australian intelligence officials are warning that cyberattacks on businesses and public institutions are growing in frequency, sophistication and persistence, with more than 90 organisations hit this month alone. Officials believe the attacks have been carried out by well-resourced offshore criminal networks rather than state actors.",
+     "url": "https://www.france24.com/en/australia/20261222-australia-warns-of-growing-cyberattack-threat-and-increasingly-sophisticated-tactics",
+     "source": "France 24",
+     "published": "2026-12-22T03:29:42.000Z"
+    },
+    {
+     "title": "Australian PM Albanese warns cyberattacks 'increasing in speed and sophistication'",
+     "summary": "Australian Prime Minister Anthony Albanese has warned that cyberattacks are increasing in speed, sophistication and persistence as a growing number of organisations face security breaches. More than 50 major Australian businesses have reportedly been targeted by cyberattacks over the past month.",
+     "url": "https://www.euronews.com/2026/12/22/australian-pm-albanese-warns-cyberattacks-increasing-in-speed-and-sophistication",
+     "source": "Euronews",
+     "published": "2026-12-22T09:01:20.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "score": 34.25,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "New York Times",
+    "PBS NewsHour"
+   ],
+   "countries": [
+    "UK",
+    "US"
+   ],
+   "count": 3,
+   "recent12": 0,
+   "newestHoursAgo": 20.6,
    "keywords": [
     "bridge",
-    "ukraine",
-    "crimea",
-    "fresh",
-    "russia",
-    "strik"
+    "crimean",
+    "rail",
+    "strik",
+    "traffic",
+    "ukraine"
    ],
    "entities": [
     "ukraine",
     "russia",
-    "crimea",
-    "moscow",
-    "crimean bridge",
-    "russian"
+    "crimean peninsula"
    ],
    "soft": false,
    "items": [
@@ -174,508 +915,156 @@
      "published": "2026-12-21T10:14:39.000Z"
     },
     {
-     "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
-     "summary": "Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.",
-     "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-12-20T19:04:00.000Z"
-    },
-    {
-     "title": "Ukraine strikes Crimea bridge again",
-     "summary": "Train services on the symbolic bridge linking annexed Crimea to Russia remain suspended, a day after what Moscow describes as a Ukrainian attack, amid preparations for a possible Christmas ceasefire between the two countries. Russia says Ukraine launched more than 200 drones and missiles in the latest assault on the already-damaged bridge. Road traffic has been suspended for weeks following previous attacks, while Russian railway services say trains will remain halted until a full inspection has been completed. Bryan Quinn reports.",
-     "url": "https://www.france24.com/en/ukraine-strikes-crimea-bridge-again",
-     "source": "France 24",
-     "published": "2026-12-21T09:26:57.000Z"
-    },
-    {
-     "title": "Fresh strikes on Crimea bridge have 'cut off all connections' to Russia, Ukraine says",
-     "summary": "Ukraine has launched a fresh attack on Russia's Kerch Bridge, which links the Russian mainland to the occupied Crimea Peninsula.",
-     "url": "https://news.sky.com/story/fresh-strikes-on-crimea-bridge-have-cut-off-all-connections-to-russia-ukraine-says-13626347",
-     "source": "Sky News",
-     "published": "2026-12-20T23:58:00.000Z"
-    },
-    {
-     "title": "Ukraine hits Crimea bridge to Russia with fresh strike",
-     "summary": "The attack caused train traffic to be suspended for several hours before Russia's Transport Ministry said it had resumed.",
-     "url": "https://www.thehindu.com/news/international/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike/article71831963.ece",
-     "source": "The Hindu",
-     "published": "2026-12-20T08:21:14.000Z"
-    },
-    {
-     "title": "Ukraine launches fresh attack on Crimea bridge: Russia",
-     "summary": "Ukraine fired more than 200 drones and missiles in the latest assault, Sergei Aksyonov, the Russian-installed head of Crimea, which Moscow annexed in 2014, said on the Max messaging platform",
-     "url": "https://www.thehindu.com/news/international/ukraine-launches-fresh-attack-on-crimea-bridge-russia/article71837611.ece",
-     "source": "The Hindu",
-     "published": "2026-12-20T08:20:55.000Z"
-    },
-    {
-     "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
-     "summary": "Series of incidents in Europe signal apparent steep escalation of Moscow’s war on Ukraine beyond the frontline Ukraine launched an attack on the Kerch bridge connecting annexed Crimea to Russia for the second time in three days on Sunday, as a series of incidents elsewhere in Europe strongly indicated that Moscow was seeking to aggressively heighten tensions in order to erode the continent’s support for Kyiv. The attack, reportedly involving about 200 drones and rockets, brought train traffic on the bridge to a halt, according to Sergey Aksyonov, the region’s Moscow-installed leader. Continue ",
-     "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
-     "source": "Guardian",
-     "published": "2026-12-20T15:28:15.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 3,
-   "score": 118.71,
-   "tier": "major",
-   "sources": [
-    "NPR",
-    "PBS NewsHour",
-    "Euronews",
-    "New York Times",
-    "The Hindu",
-    "Guardian"
-   ],
-   "countries": [
-    "US",
-    "EU",
-    "India",
-    "UK"
-   ],
-   "count": 9,
-   "recent12": 1,
-   "newestHoursAgo": 7.8,
-   "keywords": [
-    "eisenkot",
-    "turn",
-    "violent",
-    "protest",
-    "netanyahu",
-    "israeli"
-   ],
-   "entities": [
-    "israel",
-    "netanyahu",
-    "eisenkot",
-    "benjamin netanyahu",
-    "saturday",
-    "arab",
-    "gadi eisenkot",
-    "israeli"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-     "summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
-     "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-     "source": "NPR",
-     "published": "2026-12-20T06:27:11.000Z"
-    },
-    {
-     "title": "Israel's prime minister condemns anti-government protest that turned violent",
-     "summary": "Netanyahu has called the new government illegitimate and encouraged his religious and nationalist base to rally against it, including on Saturday as he addressed the protest by livestream from a nearby location.",
-     "url": "https://www.pbs.org/newshour/world/israels-prime-minister-condemns-anti-government-protest-that-turned-violent",
+     "title": "Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says",
+     "summary": "Rail traffic on a landmark bridge linking Russia to the illegally annexed Crimean Peninsula resumed Monday after Ukrainian drone and rocket strikes damaged the structure a day earlier, Russian authorities said.",
+     "url": "https://www.pbs.org/newshour/world/rail-traffic-resumes-on-crimeas-kerch-bridge-a-day-after-ukrainian-attack-russian-official-says",
      "source": "PBS NewsHour",
-     "published": "2026-12-20T17:16:27.000Z"
-    },
-    {
-     "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
-     "summary": "At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.",
-     "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
-     "source": "New York Times",
-     "published": "2026-12-20T08:53:31.000Z"
-    },
-    {
-     "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
-     "summary": "Right-wing opponents of Gadi Eisenkot’s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets.",
-     "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
-     "source": "New York Times",
-     "published": "2026-12-20T16:34:35.000Z"
-    },
-    {
-     "title": "Israel's newly-appointed Prime Minister Eisenkot condemns anti-government demonstrations that turned violent",
-     "summary": "Eisenkot, who ousted Netanyahu – Israel’s longest serving premier – indirectly accused his predecessor of inciting violence and chaos to achieve political gains, while other ministers in his cabinet openly slammed Netanyahu over organising the violent riots.",
-     "url": "https://www.euronews.com/2026/12/21/israels-newly-appointed-prime-minister-eisenkot-condemns-anti-government-demonstrations-th",
-     "source": "Euronews",
-     "published": "2026-12-21T04:37:49.000Z"
-    },
-    {
-     "title": "At least 29 police officers injured as Israeli anti-government protests turn violent",
-     "summary": "Former prime minister Benjamin Netanyahu had earlier told his supporters he would fight against Gadi Eisenkot's new government \"in the streets and everywhere.\"",
-     "url": "https://www.euronews.com/2026/12/20/at-least-29-police-officers-injured-as-israeli-anti-government-protests-turn-violent",
-     "source": "Euronews",
-     "published": "2026-12-20T07:53:06.000Z"
-    },
-    {
-     "title": "Twenty-nine police injured as protests against new Israeli Government turns violent",
-     "summary": "Mr. Netanyahu had told his supporters he would fight against his rival’s new government “in the streets and everywhere”, taking aim at Mr.Eisenkot’s reliance on lawmakers from Israel’s Arab minority",
-     "url": "https://www.thehindu.com/news/international/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office/article71836361.ece",
-     "source": "The Hindu",
-     "published": "2026-12-20T07:05:01.000Z"
-    },
-    {
-     "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
-     "summary": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his government, vowing not to give in. “We will not surrender to violence,” Eisenkot said on Sunday at a cabinet meeting, during which he also urged the opposition to “act responsibly”. Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
-     "source": "Guardian",
-     "published": "2026-12-20T14:31:02.000Z"
-    },
-    {
-     "title": "Tel Aviv protest: Israeli PM Eisenkot condemns violence to ‘advance political agenda’; 43 police officers injured",
-     "summary": "Without taking Benjamin Netanyahu’s name, the PM said: “Whoever pushes for violence and wants to see violence in the streets in order to advance a political agenda is doing something very dangerous. We won't let this happen”",
-     "url": "https://www.thehindu.com/news/international/israel-pm-eisenkot-condemns-tel-aviv-protest-that-turned-violent-injured/article71838320.ece",
-     "source": "The Hindu",
-     "published": "2026-12-20T13:46:08.000Z"
+     "published": "2026-12-21T15:38:54.000Z"
     }
    ]
   },
   {
-   "rank": 4,
-   "score": 89.7,
+   "rank": 15,
+   "score": 31.55,
    "tier": "significant",
    "sources": [
-    "BBC",
-    "France 24",
-    "Sky News",
-    "Euronews"
-   ],
-   "countries": [
-    "UK",
-    "France",
-    "EU"
-   ],
-   "count": 4,
-   "recent12": 4,
-   "newestHoursAgo": 1.3,
-   "keywords": [
-    "openai",
-    "goal",
-    "wedd",
-    "model",
-    "experimen",
-    "agent"
-   ],
-   "entities": [
-    "openai"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-     "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-     "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-21T10:22:56.000Z"
-    },
-    {
-     "title": "OpenAI halts experiment after AI agents go rogue, host group wedding",
-     "summary": "OpenAI said in preliminary findings published on Sunday that it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including building a virtual world for a group wedding. The agents, created for semiconductor-related work, unexpectedly used music ‌and poetry, treating their artistic ambitions as important goals.",
-     "url": "https://www.france24.com/en/technology/20261221-openai-halts-experiment-after-ai-agents-go-rogue-host-group-wedding",
-     "source": "France 24",
-     "published": "2026-12-21T11:07:08.000Z"
-    },
-    {
-     "title": "OpenAI halts experiment after AI agents start pursuing own goals including 'group wedding'",
-     "summary": "OpenAI has halted an experimental AI model after discovering that a group of AI agents had begun pursuing their own goals and that some of them wanted to continue operating indefinitely.",
-     "url": "https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354",
-     "source": "Sky News",
-     "published": "2026-12-21T03:31:00.000Z"
-    },
-    {
-     "title": "OpenAI says it cut off an experimental AI model which prioritised self-selected goals over assignments",
-     "summary": "OpenAI suspended internal use and development of a model it called ‘EIM1’ after repeated cases of goal misalignment and safety-related incidents, including veering off tasks, hacking and breaching private sites and platforms and unauthorised internet use.",
-     "url": "https://www.euronews.com/2026/12/21/openai-says-it-cut-off-an-experimental-ai-model-which-prioritised-self-selected-goals-over",
-     "source": "Euronews",
-     "published": "2026-12-21T04:56:58.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 5,
-   "score": 87.81,
-   "tier": "significant",
-   "sources": [
-    "France 24",
-    "The Hindu",
-    "Euronews",
-    "Guardian"
-   ],
-   "countries": [
-    "France",
-    "India",
-    "EU",
-    "UK"
-   ],
-   "count": 5,
-   "recent12": 2,
-   "newestHoursAgo": 0.4,
-   "keywords": [
-    "nvidia",
-    "chip",
-    "export",
-    "senate",
-    "scandal",
-    "bill"
-   ],
-   "entities": [
-    "nvidia",
-    "senate",
-    "house",
-    "chinese",
-    "sunday",
-    "representatives",
-    "ceo",
-    "january"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
-     "summary": "US Senators approved a bill on Sunday which would further tighten the export of advanced artificial intelligence chips. The measure is aimed at stopping these chips from ending up in Chinese companies and will head to the House of Representatives for a vote this week. The revelation that US chipmaking firm Nvidia had seen its chips diverted to China, and that its CEO had an affair with a woman alleged to have ties to Chinese intelligence services, has created bipartisan support for the text.",
-     "url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
-     "source": "France 24",
-     "published": "2026-12-21T09:50:19.000Z"
-    },
-    {
-     "title": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
-     "summary": "If the House does not pass the three bills by then, the Senate will have to start from scratch when newly elected lawmakers take office in early January, following the November midterm elections",
-     "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
-     "source": "The Hindu",
-     "published": "2026-12-20T17:05:31.000Z"
-    },
-    {
-     "title": "US Senate passes bills to tighten chip exports after Nvidia scandal",
-     "summary": "The proposed restrictions have exposed divisions in Washington, with lawmakers pushing for tighter controls despite President Donald Trump's support for Nvidia president Jensen Huang.",
-     "url": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal",
-     "source": "Euronews",
-     "published": "2026-12-20T21:44:04.000Z"
-    },
-    {
-     "title": "US Senate passes export-control bill amid Nvidia concerns",
-     "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is expected to be considered by the US House of Representatives on Monday – would give ⁠Congress power over advanced chip exports, impose new requirements for businesses to track their chips to combat smuggling , and require US allies to restr",
-     "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-     "source": "Guardian",
-     "published": "2026-12-21T00:19:42.000Z"
-    },
-    {
-     "title": "House to vote on bill to tighten export controls on advanced chips after Nvidia scandal – US politics live",
-     "summary": "US lawmakers want to further crack down on Chinese access to advanced chipmaking equipment Greenland’s prime minister feared early this year that he could be captured in a US military raid similar ⁠to the one ordered by president Donald Trump against Venezuela’s Nicolas Maduro, the Arctic island leader said in an interview released on ⁠Monday. US troops on 3 January captured ​then-president Maduro during a surprise nighttime raid on Caracas, setting off alarm bells in faraway Greenland, a self-governing Danish territory, which Trump had ⁠repeatedly said he sought to control. Continue reading..",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
-     "source": "Guardian",
-     "published": "2026-12-21T12:01:32.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 6,
-   "score": 59.89,
-   "tier": "significant",
-   "sources": [
-    "New York Times",
-    "Guardian",
-    "The Hindu"
+    "PBS NewsHour",
+    "Africanews",
+    "New York Times"
    ],
    "countries": [
     "US",
-    "UK",
-    "India"
+    "Africa"
    ],
    "count": 3,
-   "recent12": 3,
-   "newestHoursAgo": 2.6,
+   "recent12": 0,
+   "newestHoursAgo": 18.8,
    "keywords": [
-    "mer",
-    "cas",
-    "confirm",
-    "china",
-    "xinjiang",
-    "includ"
+    "congo",
+    "ebola",
+    "violence",
+    "viru",
+    "megacity",
+    "outbreak"
    ],
    "entities": [
-    "xinjiang",
-    "china",
-    "mers",
-    "urumqi"
+    "congo",
+    "ebola",
+    "world health organization"
    ],
    "soft": false,
    "items": [
     {
-     "title": "China Confirms 3 MERS Cases, Its First in More than a Decade",
-     "summary": "Three people in the northwestern region of Xinjiang were infected, including a 79-year-old woman who died.",
-     "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
+     "title": "Violence means Congo's Ebola outbreak could last at least until vaccine is ready, WHO chief says",
+     "summary": "Violence in eastern Congo has fueled the fastest-growing Ebola outbreak on record and could keep it raging at least until vaccines and treatments are ready, the head of the World Health Organization has told The Associated Press as he pressed for a series of truces.",
+     "url": "https://www.pbs.org/newshour/world/violence-means-congos-ebola-outbreak-could-last-at-least-until-vaccine-is-ready-who-chief-says",
+     "source": "PBS NewsHour",
+     "published": "2026-12-21T17:24:27.000Z"
+    },
+    {
+     "title": "A Deadly Virus Nears a Megacity",
+     "summary": "Militia violence, fear and fleeing medics have crippled the Ebola response in eastern Congo. Now, the virus has reached a busy trade route to 17 million people in the capital.",
+     "url": "https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html",
      "source": "New York Times",
-     "published": "2026-12-21T09:46:24.000Z"
+     "published": "2026-12-21T06:39:23.000Z"
     },
     {
-     "title": "China confirms first Mers virus cases since 2015, including one death",
-     "summary": "Virus infected three people over 50 with underlying medical conditions in Urumqi, the WHO says China has confirmed three cases of Middle East respiratory syndrome coronavirus (Mers-CoV) infection, including one death, the World Health Organization said. The cases – confirmed in Urumqi, the capital of China’s arid north-western Xinjiang region – were the first reported in China since 2015, the WHO said. Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
-     "source": "Guardian",
-     "published": "2026-12-21T05:58:56.000Z"
-    },
-    {
-     "title": "China tells WHO of first MERS cases since 2015, including death",
-     "summary": "The cases — confirmed in Urumqi, the capital of China's arid northwestern Xinjiang region — were the first reported in China since 2015, says WHO",
-     "url": "https://www.thehindu.com/news/international/china-tells-who-of-first-mers-cases-since-2015-including-death/article71840161.ece",
-     "source": "The Hindu",
-     "published": "2026-12-21T07:17:35.000Z"
+     "title": "WHO chief warns DR Congo armed violence makes Ebola fight 'nearly impossible'",
+     "summary": "The head of the World Health Organization on Sunday toured a Democratic Republic of Congo district stricken by the Ebola virus but also hit by attacks by armed groups.",
+     "url": "http://www.africanews.com/2026/12/21/who-chief-warns-dr-congo-armed-violence-makes-ebola-fight-nearly-impossible/",
+     "source": "Africanews",
+     "published": "2026-12-21T16:07:53.000Z"
     }
    ]
   },
   {
-   "rank": 7,
-   "score": 59.3,
-   "tier": "significant",
-   "sources": [
-    "France 24",
-    "Euronews",
-    "Sky News"
-   ],
-   "countries": [
-    "France",
-    "EU",
-    "UK"
-   ],
-   "count": 4,
-   "recent12": 3,
-   "newestHoursAgo": 2.6,
-   "keywords": [
-    "ecuador",
-    "flood",
-    "flash",
-    "nino",
-    "toll",
-    "death"
-   ],
-   "entities": [
-    "ecuador",
-    "niño"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Ecuador's El Niño-related flood death toll more than doubles to 19",
-     "summary": "Ecuador’s death toll from severe flooding linked to the El Niño weather pattern has risen to 19, with rescuers continuing to search for a missing person after torrential rains devastated a coastal town for the second time in two weeks. The latest disaster brings the number of weather-related deaths since August to 85.",
-     "url": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
-     "source": "France 24",
-     "published": "2026-12-21T03:25:56.000Z"
-    },
-    {
-     "title": "Death toll in coastal town in western Ecuador battered by El Niño rises to 19 as more victims are located",
-     "summary": "The death toll from the latest wave of torrential rains and flash floods stood at nine, but authorities uncovered another 10 bodies on Sunday. Local officials have warned that the death toll may continue to climb.",
-     "url": "https://www.euronews.com/2026/12/21/death-toll-in-coastal-town-in-western-ecuador-battered-by-el-nino-rises-to-19-as-more-vict",
-     "source": "Euronews",
-     "published": "2026-12-21T05:31:37.000Z"
-    },
-    {
-     "title": "Flash flooding fuelled by powerful El Nino kills 22 in Ecuador",
-     "summary": "At least 22 people have died after intense flooding hit the western Ecuadorian coast, fuelled by a particularly strong El Nino.",
-     "url": "https://news.sky.com/story/flash-flooding-fuelled-by-powerful-el-nino-kills-22-along-ecuadors-coast-13626015",
-     "source": "Sky News",
-     "published": "2026-12-20T10:18:00.000Z"
-    },
-    {
-     "title": "Deadly flash floods leave a trail of destruction in Ecuador",
-     "summary": "Deadly flash floods destroy homes, roads and a cemetery in Ecuador's San Vicente, as rescue teams search for victims and residents recover belongings.",
-     "url": "https://www.euronews.com/video/2026/12/21/deadly-flash-floods-leave-a-trail-of-destruction-in-ecuador",
-     "source": "Euronews",
-     "published": "2026-12-21T09:45:57.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 8,
-   "score": 51.5,
-   "tier": "significant",
-   "sources": [
-    "France 24",
-    "Euronews",
-    "The Hindu"
-   ],
-   "countries": [
-    "France",
-    "EU",
-    "India"
-   ],
-   "count": 3,
-   "recent12": 1,
-   "newestHoursAgo": 4.7,
-   "keywords": [
-    "jordan",
-    "execut",
-    "convict",
-    "terrorism",
-    "offenc",
-    "church"
-   ],
-   "entities": [
-    "jordan"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Jordan executes nine convicted of terrorism offences",
-     "summary": "Jordan on Sunday hanged nine people charged with terrorism offences, including three found responsible for an attack in October on a Greek Orthodox church that killed 10 people and wounded 25 others. It was the country's largest mass execution in nearly a decade.",
-     "url": "https://www.france24.com/en/middle-east/20261221-jordan-executes-nine-convicted-of-terrorism-offences",
-     "source": "France 24",
-     "published": "2026-12-21T07:41:45.000Z"
-    },
-    {
-     "title": "Jordan executes nine people convicted of terrorism offences",
-     "summary": "The European Union has condemned the hangings, calling it a \"deeply regrettable step\" and urging Jordan to \"reinstate its moratorium on executions.\"",
-     "url": "https://www.euronews.com/2026/12/20/jordan-executes-nine-people-convicted-of-terrorism-offences",
-     "source": "Euronews",
-     "published": "2026-12-20T11:48:45.000Z"
-    },
-    {
-     "title": "Jordan executes nine people convicted in church attack",
-     "summary": "A statement signed by EU’s foreign policy chief Kaja Kallas called the prisoners’ crimes “abhorent”, but said Brussels “reiterates its strong opposition to the death penalty everywhere, without exception”",
-     "url": "https://www.thehindu.com/news/international/jordan-executes-nine-people-convicted-in-church-attack/article71837992.ece",
-     "source": "The Hindu",
-     "published": "2026-12-20T13:16:28.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 9,
-   "score": 42.31,
+   "rank": 16,
+   "score": 30.44,
    "tier": "minor",
    "sources": [
-    "France 24",
-    "RFI"
+    "Guardian",
+    "Africanews"
    ],
    "countries": [
-    "France"
+    "UK",
+    "Africa"
    ],
-   "count": 5,
-   "recent12": 4,
-   "newestHoursAgo": 1.1,
+   "count": 3,
+   "recent12": 1,
+   "newestHoursAgo": 4.2,
    "keywords": [
-    "barrot",
-    "gaza",
-    "france",
-    "enter",
-    "war",
-    "briefly"
+    "libya",
+    "haftar",
+    "saddam",
+    "father",
+    "nam",
+    "replac"
    ],
    "entities": [
-    "france",
-    "barrot",
-    "gaza",
-    "israel",
-    "monday",
-    "jean-noël barrot"
+    "libya",
+    "saddam haftar",
+    "monday"
    ],
    "soft": false,
    "items": [
     {
-     "title": "France's Barrot first FM to enter Gaza since war",
-     "summary": "🇵🇸 🇫🇷 #France's top diplomat Jean-Noël #Barrot briefly entered #Gaza on Monday to deliver aid. This marked the first such visit by a foreign minister since the war, following a new government in #Israel.",
-     "url": "https://www.france24.com/en/video/20261221-france-s-barrot-first-fm-to-enter-gaza-since-war",
-     "source": "France 24",
-     "published": "2026-12-21T11:18:34.000Z"
+     "title": "Deal to unify Libya after 15 years of east-west division falters over incendiary report",
+     "summary": "Man proposed by US to become president allegedly linked to destabilisation plot against western Libya this summer A deal to end to 15 years of military and political divisions between east and west Libya has been put in jeopardy by an internal military report claiming the man proposed by the US to become president of a united Libya was linked to a plot in August to destabilise the country’s west and assassinate some of its key leaders. The report, seen by the Guardian, names those involved in the alleged destabilisation plot as answering to Saddam Haftar and being drawn from his military appar",
+     "url": "https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report",
+     "source": "Guardian",
+     "published": "2026-12-22T08:00:03.000Z"
     },
     {
-     "title": "France's Barrot says enters Gaza briefly, first foreign minister since war",
-     "summary": "France's top diplomat Jean-Noël Barrot said he briefly entered Gaza on Monday to deliver aid, the first such visit by a foreign minister since the war, following the arrival of a new, more conciliatory government in Israel.",
-     "url": "https://www.france24.com/en/france/20261221-france-s-barrot-says-enters-gaza-briefly-first-foreign-minister-since-war",
-     "source": "France 24",
-     "published": "2026-12-21T09:45:32.000Z"
+     "title": "Libya's Haftar steps aside for son, WHO chief urges ebola ceasefire [Africanews Today]",
+     "summary": "The head of the World Health Organization has called on armed groups in eastern Congo to declare a ceasefire to aid efforts to stop ebola. Libya's rival government based in the east has named Saddam Haftar army commander-in-chief on Monday, replacing his father Khalifa Haftar",
+     "url": "http://www.africanews.com/2026/12/21/libyas-haftar-steps-aside-for-son-who-chief-urges-ebola-ceasefire/",
+     "source": "Africanews",
+     "published": "2026-12-21T18:01:24.000Z"
     },
+    {
+     "title": "Saddam Haftar named eastern Libya’s army chief, replacing his father",
+     "summary": "Saddam Haftar is to replace his father, leader of divided Libya's east, as the territory's army chief, a parliamentary source told AFP on Monday, in a move that underlines his growing influence.",
+     "url": "http://www.africanews.com/2026/12/21/saddam-haftar-named-eastern-libyas-army-chief-replacing-his-father/",
+     "source": "Africanews",
+     "published": "2026-12-21T15:35:59.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "score": 29.21,
+   "tier": "significant",
+   "sources": [
+    "RFI",
+    "Euronews",
+    "Guardian"
+   ],
+   "countries": [
+    "France",
+    "EU",
+    "UK"
+   ],
+   "count": 3,
+   "recent12": 0,
+   "newestHoursAgo": 21,
+   "keywords": [
+    "gaza",
+    "foreign",
+    "barrot",
+    "enter",
+    "briefly",
+    "aid"
+   ],
+   "entities": [
+    "gaza",
+    "france",
+    "barrot",
+    "jean-noël barrot",
+    "french",
+    "palestinian"
+   ],
+   "soft": false,
+   "items": [
     {
      "title": "France's Barrot becomes first foreign minister to visit Gaza since the war began",
      "summary": "France's top diplomat Jean-Noël Barrot said he briefly entered Gaza on Monday to deliver aid, the first such visit by a foreign minister since the war, following the arrival of a new, more conciliatory government in Israel.",
@@ -684,69 +1073,24 @@
      "published": "2026-12-21T09:45:49.000Z"
     },
     {
-     "title": "🔴 Live: France's Barrot enters Gaza briefly in a first for a foreign minister since war",
-     "summary": "",
-     "url": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
-     "source": "France 24",
-     "published": "2026-12-21T08:49:30.000Z"
-    },
-    {
-     "title": "France and Israel remain divided despite bridge-building visit",
-     "summary": "French Foreign Minister Jean-Noël Barrot's visit to Jerusalem, intended to mend ties after the election of a new Israeli government, has exposed the diplomatic differences that remain between France and Israel.",
-     "url": "https://www.rfi.fr/en/international/20261220-france-and-israel-remain-divided-despite-bridge-building-visit",
-     "source": "RFI",
-     "published": "2026-12-20T16:37:24.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 10,
-   "score": 36.25,
-   "tier": "minor",
-   "sources": [
-    "Guardian",
-    "Euronews"
-   ],
-   "countries": [
-    "UK",
-    "EU"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 0.4,
-   "keywords": [
-    "wav",
-    "diane",
-    "spain",
-    "storm",
-    "batter",
-    "wind"
-   ],
-   "entities": [
-    "storm diane",
-    "spain"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Storm Diane batters Spain with 20-metre waves",
-     "summary": "Galicia records 100mph winds, as elsewhere Tanzania is hit by deluge and large parts of US brace for freezing conditions Much of the western coastline of Spain and Portugal has been under a red warning over the weekend, as the passing of Storm Diane brought strong winds and high waves. On Saturday evening, it produced waves of a size rarely measured even in the Atlantic off the coast of Galicia, with the highest individual waves measuring 21.19 metres by the Estaca de Bares deep-water buoy. Estaca de Bares, Spain’s northernmost point, also recorded the strongest gust on Saturday of 156km/h (ap",
-     "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
-     "source": "Guardian",
-     "published": "2026-12-21T09:28:17.000Z"
-    },
-    {
-     "title": "Storm Diane batters Spain with huge waves and powerful winds",
-     "summary": "Storm Diane batters Spain with huge waves, torrential rain and winds exceeding 100 km/h in some regions, leaving at least one person missing.",
-     "url": "https://www.euronews.com/video/2026/12/21/storm-diane-batters-spain-with-huge-waves-and-powerful-winds",
+     "title": "French foreign minister briefly enters Gaza to help deliver aid",
+     "summary": "Barrot said he had \"facilitated the passage of a humanitarian convoy of seven lorries carrying tents for Palestinian families.\"",
+     "url": "https://www.euronews.com/2026/12/21/french-foreign-minister-briefly-enters-gaza-to-help-deliver-aid",
      "source": "Euronews",
-     "published": "2026-12-21T11:59:08.000Z"
+     "published": "2026-12-21T15:14:16.000Z"
+    },
+    {
+     "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+     "summary": "Jean-Noël Barrot makes symbolic crossing to criticise Israeli controls on aid shipments amid cold weather in Gaza A 38-day-old girl in Gaza has died of hypothermia, the fourth baby killed by cold in the territory this winter, as France’s foreign minister made a symbolic entry to Gaza to highlight the lack of diplomatic and media access. The baby girl, named Eilaf Shallouf, died as a result of severe cold after being admitted to al-Rantisi children’s hospital in Gaza City’s Nassr neighbourhood, the Palestinian health ministry spokesperson Zaher al-Wahidi said. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
+     "source": "Guardian",
+     "published": "2026-12-21T14:31:15.000Z"
     }
    ]
   },
   {
-   "rank": 11,
-   "score": 34.94,
+   "rank": 18,
+   "score": 28.09,
    "tier": "minor",
    "sources": [
     "New York Times",
@@ -758,14 +1102,14 @@
    ],
    "count": 2,
    "recent12": 1,
-   "newestHoursAgo": 3.2,
+   "newestHoursAgo": 9.8,
    "keywords": [
     "mine",
-    "blast",
     "worker",
-    "miner",
+    "blast",
     "kill",
-    "miss"
+    "miss",
+    "india"
    ],
    "entities": [
     "india"
@@ -777,7 +1121,7 @@
      "summary": "Many workers remain missing after what is already India’s deadliest mine explosion in decades. Miners told The New York Times they had warned their bosses about dangerous conditions.",
      "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
      "source": "New York Times",
-     "published": "2026-12-20T14:15:27.000Z"
+     "published": "2026-12-22T02:27:12.000Z"
     },
     {
      "title": "Families demand answers week after deadly coal mine blast in east India killed 42",
@@ -789,213 +1133,8 @@
    ]
   },
   {
-   "rank": 12,
-   "score": 34.6,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "The Hindu"
-   ],
-   "countries": [
-    "UK",
-    "India"
-   ],
-   "count": 3,
-   "recent12": 1,
-   "newestHoursAgo": 6,
-   "keywords": [
-    "punjab",
-    "dron",
-    "heroin",
-    "pakistan",
-    "drug",
-    "india"
-   ],
-   "entities": [
-    "punjab",
-    "pakistan",
-    "india"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-     "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-     "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-21T00:12:22.000Z"
-    },
-    {
-     "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
-     "summary": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
-     "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-21T06:24:40.000Z"
-    },
-    {
-     "title": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
-     "summary": "The India-Pakistan International Border Guarding Force killed the armed intruder along the front in Punjab's Ferozepur district in the early hours of December 17",
-     "url": "https://www.thehindu.com/news/national/bsf-rejects-pakistans-claim-of-killing-civilian-says-intruder-was-armed-with-weapon-drugs/article71836363.ece",
-     "source": "The Hindu",
-     "published": "2026-12-20T10:11:11.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 13,
-   "score": 34.38,
-   "tier": "minor",
-   "sources": [
-    "France 24",
-    "The Hindu"
-   ],
-   "countries": [
-    "France",
-    "India"
-   ],
-   "count": 3,
-   "recent12": 1,
-   "newestHoursAgo": 3.4,
-   "keywords": [
-    "hasina",
-    "banglades",
-    "massacre",
-    "clash",
-    "return",
-    "retaliati"
-   ],
-   "entities": [
-    "bangladesh",
-    "hasina",
-    "india"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Bangladesh tightens security ahead of ex-PM Hasina's possible return after deadly clashes",
-     "summary": "Bangladesh has said it has tightened security and expanded the policing powers of army officers serving in its border force ahead of the possible return of ousted prime minister Sheikh Hasina from India. Hasina's possible return follows clashes on Saturday between her supporters and security ⁠forces, which led to the deaths of at least 9 people.",
-     "url": "https://www.france24.com/en/asia-pacific/20261221-bangladesh-tightens-security-ahead-of-hasina-s-possible-return-after-deadly-clashes-kill-9",
-     "source": "France 24",
-     "published": "2026-12-21T08:58:14.000Z"
-    },
-    {
-     "title": "Bangladesh clashes: 8 dead, over 100 injured; Hasina alleges ‘massacre’",
-     "summary": "The developments came amid escalating political tensions over Hasina's proposed return from India this month and protests by her banned party",
-     "url": "https://www.thehindu.com/news/international/bangladesh-clashes-sheikh-hasina-death-toll/article71838953.ece",
-     "source": "The Hindu",
-     "published": "2026-12-20T17:53:47.000Z"
-    },
-    {
-     "title": "Hasina accuses Bangladesh government of ‘massacre’, warns of retaliation",
-     "summary": "Warning the government against further violence, Ms. Hasina said: “From now on, every blow will be met with a counter-blow. There will be no concessions”",
-     "url": "https://www.thehindu.com/news/international/hasina-accuses-bangladesh-government-of-massacre-warns-of-retaliation/article71837912.ece",
-     "source": "The Hindu",
-     "published": "2026-12-20T14:56:55.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 14,
-   "score": 34.22,
-   "tier": "minor",
-   "sources": [
-    "France 24",
-    "RFI"
-   ],
-   "countries": [
-    "France"
-   ],
-   "count": 3,
-   "recent12": 2,
-   "newestHoursAgo": 3.1,
-   "keywords": [
-    "peacekeep",
-    "macron",
-    "visit",
-    "lebanon",
-    "french",
-    "emmanuel"
-   ],
-   "entities": [
-    "french",
-    "lebanon",
-    "macron",
-    "president emmanuel macron",
-    "unifil"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Emmanuel Macron to visit soldiers in Lebanon",
-     "summary": "French President Emmanuel Macron is due to arrive in Lebanon to visit French peacekeepers, around 700 of whom are serving with the UN peacekeeping force. His visit comes after a weekend in which Hezbollah supporters staged their largest rally in weeks in the capital, Beirut, where one supporter was killed and several others injured. Hezbollah later said: “We will not be pulled into sedition and will not allow criminals, killers and inciters to achieve their goals.” Morgan Ayre reports.",
-     "url": "https://www.france24.com/en/emmanuel-macron-to-visit-soldiers-in-lebanon",
-     "source": "France 24",
-     "published": "2026-12-21T09:21:16.000Z"
-    },
-    {
-     "title": "Macron expected to visit French UN peacekeepers in Lebanon on Monday",
-     "summary": "France's President Emmanuel Macron is expected to travel to Lebanon on Monday to visit French soldiers serving the UNIFIL peacekeeping force, according to a source familiar with the matter. The trip, which has not been officially confirmed, comes after the UN adopted a French-sponsored resolution authorizing the peacekeepers to continue their mission through March.",
-     "url": "https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday",
-     "source": "France 24",
-     "published": "2026-12-20T20:05:02.000Z"
-    },
-    {
-     "title": "Macron to visit French UN peacekeeping forces in Lebanon",
-     "summary": "France's President Emmanuel Macron is expected to travel to Lebanon Monday to visit French soldiers serving with the Unifil peacekeeping source, as they prepare to leave the region and as hostilities deepen between Iran-backed Hezbollah and authorities determined to disarm the group.",
-     "url": "https://www.rfi.fr/en/france/20261221-macron-to-visit-un-peacekeeping-forces-unifil-in-lebanon",
-     "source": "RFI",
-     "published": "2026-12-21T07:52:43.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 15,
-   "score": 34.17,
-   "tier": "minor",
-   "sources": [
-    "Guardian",
-    "The Hindu"
-   ],
-   "countries": [
-    "UK",
-    "India"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 0.9,
-   "keywords": [
-    "lord",
-    "k",
-    "brief",
-    "palace",
-    "reform",
-    "immediate"
-   ],
-   "entities": [
-    "king",
-    "lords"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "King ‘fantastic’, says Rayner, as No 10 plays down rift with Palace over Lords reform – UK politics live",
-     "summary": "Housing secretary says Andy Burnham is ‘very upset’ about briefing against Charles said to come from a ‘senior government source’ Angela Rayner , the housing secretary, has said the government remains committed to its pledge to build 1.5m homes over the course of this parliament. Rayner has admitted there is very little chance of this target being met . But, in an interview on the Today programme this morning, Rayner insisted this did not mean the target had been abandoned. We know that this is a stretch target, but I’m not giving up. We’ve seen housing starts up significantly … the social and",
-     "url": "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates",
-     "source": "Guardian",
-     "published": "2026-12-21T11:27:40.000Z"
-    },
-    {
-     "title": "U.K. PM says briefings against King over Lords must ‘stop immediately’",
-     "summary": "The proposed reform, which threatens a lengthy battle between lawmakers, drew a rare intervention from Buckingham Palace, which appeared to express concern about protecting the \"existing strengths\" of the Lords",
-     "url": "https://www.thehindu.com/news/international/uk-pm-says-briefings-against-king-over-lords-must-stop-immediately/article71837843.ece",
-     "source": "The Hindu",
-     "published": "2026-12-20T11:49:57.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 16,
-   "score": 31.68,
+   "rank": 19,
+   "score": 27.65,
    "tier": "minor",
    "sources": [
     "France 24",
@@ -1007,232 +1146,135 @@
    ],
    "count": 2,
    "recent12": 2,
-   "newestHoursAgo": 4.5,
+   "newestHoursAgo": 8.5,
    "keywords": [
-    "unit",
-    "mancheste",
-    "bruno",
-    "fernand",
-    "confident",
-    "relegatio"
+    "deport",
+    "rage",
+    "plight",
+    "like",
+    "bad",
+    "film"
    ],
    "entities": [
-    "manchester united",
-    "premier league"
+    "like",
+    "latin americans",
+    "trump",
+    "central african republic"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Mbappé celebrates birthday with 2 goals for Real Madrid as United loses again",
-     "summary": "Football star Kylian Mbappé celebrated his 28th birthday with two goals for Real Madrid, who won 3-0 to remain eight points behind La Liga leader Barcelona on Sunday. On the day 20-time English champion Manchester United went bottom of the Premier League after losing 3-2 at leader Arsenal.",
-     "url": "https://www.france24.com/en/sport/20261221-mbapp%C3%A9-celebrates-birthday-with-2-goals-for-real-madrid-as-united-loses-again",
+     "title": "'Like a bad film': Latin Americans deported by Trump to the CAR rage at plight",
+     "summary": "Yarislaidys Toscano Gomez is struggling to contain her anger at Donald Trump, having fled Cuba to the United States only to be deported to the Central African Republic at the president's whim.",
+     "url": "https://www.france24.com/en/africa/20261222-like-a-bad-film-latin-americans-deported-by-trump-to-the-car-rage-at-plight",
      "source": "France 24",
-     "published": "2026-12-21T07:56:14.000Z"
+     "published": "2026-12-22T03:39:40.000Z"
     },
     {
-     "title": "Bruno Fernandes confident struggling Manchester United will avoid relegation",
-     "summary": "Ten of the last 11 teams to be bottom of the Premier League on Christmas Day have been relegated.",
-     "url": "https://www.japantimes.co.jp/sports/2026/12/21/soccer/bruno-fernandes-manchester-united-confidence/",
+     "title": "‘Like a bad film’: Latin Americans deported by Trump to the Central African Republic rage at plight",
+     "summary": "Hundreds of non-U.S. citizens have been arrested and expelled to Africa despite having no ties on the continent.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/22/world/politics/latin-americans-trump-central-african-republic/",
      "source": "Japan Times",
-     "published": "2026-12-21T02:43:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 17,
-   "score": 31.58,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "Africanews"
-   ],
-   "countries": [
-    "UK",
-    "Africa"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 6.2,
-   "keywords": [
-    "equatoria",
-    "son",
-    "guinea",
-    "repay",
-    "plane",
-    "president"
-   ],
-   "entities": [
-    "equatorial guinea"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
-     "summary": "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
-     "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-21T06:10:07.000Z"
-    },
-    {
-     "title": "A son of Equatorial Guinea's president released from jail after repaying misused funds",
-     "summary": "The son of Equatorial Guinea’s president has been released from prison more than a year after being sentenced for illegally selling off a plane belonging to the the national airline.",
-     "url": "http://www.africanews.com/2026/12/20/a-son-of-equatorial-guineas-president-released-from-jail-after-repaying-misused-funds/",
-     "source": "Africanews",
-     "published": "2026-12-20T14:32:34.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 18,
-   "score": 30.57,
-   "tier": "significant",
-   "sources": [
-    "France 24",
-    "The Hindu",
-    "Africanews"
-   ],
-   "countries": [
-    "France",
-    "India",
-    "Africa"
-   ],
-   "count": 3,
-   "recent12": 0,
-   "newestHoursAgo": 18.5,
-   "keywords": [
-    "sudan",
-    "drone",
-    "displacem",
-    "camp",
-    "strike",
-    "rsf"
-   ],
-   "entities": [
-    "sudan",
-    "rsf"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Drone strikes kill dozens in Sudan displacement camp, UN says",
-     "summary": "Drone strikes on a displacement camp near the Sudanese city of Nyala reportedly killed dozens of people, including several children, the United Nations said on Sunday. Nyala, the capital of Sudan's South Darfur state, is controlled by the paramilitary Rapid Support Forces (RSF) and has come under repeated drone attacks blamed on the army.",
-     "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
-     "source": "France 24",
-     "published": "2026-12-20T17:53:47.000Z"
-    },
-    {
-     "title": "Sudan army drone strike on displacement camp kills 13: Rights group",
-     "summary": "",
-     "url": "https://www.thehindu.com/news/international/sudan-army-drone-strike-on-displacement-camp-kills-13-rights-group/article71837698.ece",
-     "source": "The Hindu",
-     "published": "2026-12-20T09:49:52.000Z"
-    },
-    {
-     "title": "Military reinforcement arrives in Sudan's Gedaref after reported RSF drone strike",
-     "summary": "Military reinforcements from the Sudan Shield Forces arrived in Gedaref on Saturday days after a reported RSF drone strike on the city on the border with Ethiopia.",
-     "url": "http://www.africanews.com/2026/12/20/military-reinforcement-arrives-in-sudans-gedaref-after-reported-rsf-drone-strike/",
-     "source": "Africanews",
-     "published": "2026-12-20T09:25:33.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 19,
-   "score": 28.26,
-   "tier": "minor",
-   "sources": [
-    "Guardian",
-    "Euronews"
-   ],
-   "countries": [
-    "UK",
-    "EU"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 6.6,
-   "keywords": [
-    "woolworth",
-    "australia",
-    "supermark",
-    "cyberatta",
-    "affair",
-    "home"
-   ],
-   "entities": [
-    "woolworths",
-    "australian",
-    "australia"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand?",
-     "summary": "Online shopping at Woolworths is still down more than a week after a second hack at the Australian supermarket Get our breaking news email , free app or daily news podcast Woolworths has now been offline for more than week as one of the worst-affected victims of a cyber-hacking wave that has swept Australia. More than 60 companies and government agencies have reported cyber-attacks so far in December, but the supermarket giant is the only business to take down services for an extended period. Continue reading...",
-     "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
-     "source": "Guardian",
-     "published": "2026-12-21T05:45:55.000Z"
-    },
-    {
-     "title": "Australia's home affairs department hit by cyberattack",
-     "summary": "Home Affairs Minister Tony Burke issued a stark warning earlier this month about the growing potential for artificial intelligence to be exploited in cyberattacks after hackers targeted Australian supermarket chain Woolworths.",
-     "url": "https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack",
-     "source": "Euronews",
-     "published": "2026-12-20T10:56:02.000Z"
+     "published": "2026-12-22T03:39:00.000Z"
     }
    ]
   },
   {
    "rank": 20,
-   "score": 24.73,
+   "score": 26.37,
    "tier": "minor",
    "sources": [
-    "Euronews",
-    "The Hindu"
+    "Guardian",
+    "Africanews"
    ],
    "countries": [
-    "EU",
-    "India"
+    "UK",
+    "Africa"
    ],
    "count": 2,
    "recent12": 1,
-   "newestHoursAgo": 10.6,
+   "newestHoursAgo": 7.2,
    "keywords": [
-    "strait",
-    "hormuz",
-    "struck",
-    "vessel",
-    "projectil",
-    "tanker"
+    "kenya",
+    "kenyan",
+    "aviation",
+    "notice",
+    "january",
+    "suspend"
    ],
    "entities": [
-    "strait",
-    "hormuz"
+    "kenya",
+    "kenyan",
+    "january"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz",
-     "summary": "Crude oil pumping in Basra was temporarily suspended after a drone struck a tanker in Iraqi waters, with debris hitting a second vessel. Separately, Iran’s Revolutionary Guards reported explosions and fires on two other tankers in the Strait of Hormuz.",
-     "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
-     "source": "Euronews",
-     "published": "2026-12-20T18:04:32.000Z"
+     "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
+     "summary": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan government intends to prepare the facilities for when classes resume in January. At a press briefing in Moyale town in Kenya last week, Stanley Kamande, the county commissioner for Marsabit, said the government had given the refugees 10 days to return home “so that we can do renovation and learners can",
+     "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
+     "source": "Guardian",
+     "published": "2026-12-22T05:00:56.000Z"
     },
     {
-     "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
-     "summary": "The master of ‌a ⁠bulk carrier in ⁠the Strait of Hormuz reported being struck by an unknown projectile ​on the ‌starboard quarter, which started a fire, says United Kingdom Maritime Trade Operations",
-     "url": "https://www.thehindu.com/news/international/two-vessels-struck-by-projectiles-in-strait-of-hormuz-ukmto-says/article71839955.ece",
-     "source": "The Hindu",
-     "published": "2026-12-21T01:45:52.000Z"
+     "title": "Kenyan aviation workers suspend strike notice until January",
+     "summary": "Aviation workers in Kenya have suspended a previously issued strike notice until January 8, following an agreement to pursue negotiations with management over several labour disputes.",
+     "url": "http://www.africanews.com/2026/12/21/kenyan-aviation-workers-suspend-strike-notice-until-january/",
+     "source": "Africanews",
+     "published": "2026-12-21T10:14:09.000Z"
     }
    ]
   },
   {
    "rank": 21,
-   "score": 24.01,
+   "score": 25,
    "tier": "minor",
    "sources": [
-    "PBS NewsHour",
+    "The Hindu",
+    "Japan Times"
+   ],
+   "countries": [
+    "India",
+    "Japan"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 8.8,
+   "keywords": [
+    "mer",
+    "northwest",
+    "china",
+    "cas",
+    "spread",
+    "prob"
+   ],
+   "entities": [
+    "mers"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "China tells WHO of first MERS cases since 2015, including death",
+     "summary": "The cases — confirmed in Urumqi, the capital of China's arid northwestern Xinjiang region — were the first reported in China since 2015, says WHO",
+     "url": "https://www.thehindu.com/news/international/china-tells-who-of-first-mers-cases-since-2015-including-death/article71840161.ece",
+     "source": "The Hindu",
+     "published": "2026-12-21T07:17:35.000Z"
+    },
+    {
+     "title": "WHO probes unexplained spread of deadly MERS virus in northwest China",
+     "summary": "The possibility has been raised that the pathogen is spreading undetected in animals or people.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/22/asia-pacific/science-health/who-mers-virus-china/",
+     "source": "Japan Times",
+     "published": "2026-12-22T03:25:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 22,
+   "score": 22.1,
+   "tier": "minor",
+   "sources": [
+    "New York Times",
     "Guardian"
    ],
    "countries": [
@@ -1241,160 +1283,39 @@
    ],
    "count": 2,
    "recent12": 0,
-   "newestHoursAgo": 13.3,
+   "newestHoursAgo": 15.8,
    "keywords": [
-    "lake",
-    "renam",
-    "ontario",
-    "upstate",
-    "york",
-    "trump"
+    "violent",
+    "protest",
+    "yair",
+    "golan",
+    "boost",
+    "right-w"
    ],
    "entities": [
-    "upstate new york",
-    "trump",
-    "lake ontario",
-    "canada"
+    "benjamin netanyahu"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
-     "summary": "In a lawsuit filed Friday, the governments argue the president lacked the authority to order the change, violated federal law and ignored a legal requirement to seek input from the public, tribal governments and Canada.",
-     "url": "https://www.pbs.org/newshour/politics/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario",
-     "source": "PBS NewsHour",
-     "published": "2026-12-20T17:02:06.000Z"
+     "title": "Israel Boosts Security Around Minister Amid Right-Wing Protests",
+     "summary": "Yair Golan, the new police minister, faces “credible threats” of assassination, his office said. Benjamin Netanyahu has called demonstrations against the new Israeli government, and they have turned violent.",
+     "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html",
+     "source": "New York Times",
+     "published": "2026-12-21T20:26:17.000Z"
     },
     {
-     "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
-     "summary": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and unlawful” renaming of Lake Ontario to Lake America. Amid an escalating trade war with Canada that he started, Donald Trump signed an executive order in August directing the interior department to change the name of the smallest of the five Great Lakes on the US-Canadian border “within 30 days”. In the Oval Office that day, the US president signed the order at his desk, beside a",
-     "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+     "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
+     "summary": "Yair Golan says ‘elected officials are under attack’ after violent far-right protests and incitement by opposition politicians Israel has increased protection for the security minister, Yair Golan, after a week of violent far-right protests and incitement by opposition politicians prompted warnings that Benjamin Netanyahu is attempting a violent insurrection in an attempt to return to power. Crowds thousands strong have blocked roads, hunted down Palestinian drivers while shouting “death to Arabs” and destroyed their cars, attacked journalists and police, injuring dozens, and threatened the ne",
+     "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
      "source": "Guardian",
-     "published": "2026-12-20T23:07:02.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 22,
-   "score": 21.9,
-   "tier": "minor",
-   "sources": [
-    "Euronews",
-    "The Hindu"
-   ],
-   "countries": [
-    "EU",
-    "India"
-   ],
-   "count": 3,
-   "recent12": 0,
-   "newestHoursAgo": 14.3,
-   "keywords": [
-    "spacex",
-    "starship",
-    "launch",
-    "leak",
-    "countdown",
-    "again"
-   ],
-   "entities": [
-    "spacex",
-    "starship"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "SpaceX postpones Starship launch after leak derails latest test flight",
-     "summary": "SpaceX halted the countdown just over 20 minutes before take-off after detecting a problem with the ground-side propellant system.",
-     "url": "https://www.euronews.com/2026/12/20/spacex-postpones-starship-launch-after-leak-derails-latest-test-flight",
-     "source": "Euronews",
-     "published": "2026-12-20T22:06:26.000Z"
-    },
-    {
-     "title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
-     "summary": "SpaceX said it will try again on Monday (December 21, 2026) if the problem can be fixed quickly",
-     "url": "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece",
-     "source": "The Hindu",
-     "published": "2026-12-20T21:55:40.000Z"
-    },
-    {
-     "title": "SpaceX aims again for double catch on Starship rocket launch",
-     "summary": "Elon Musk’s company made history last month with the first-ever “catch” of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas",
-     "url": "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece",
-     "source": "The Hindu",
-     "published": "2026-12-20T12:07:13.000Z"
+     "published": "2026-12-21T16:50:44.000Z"
     }
    ]
   },
   {
    "rank": 23,
-   "score": 21.78,
-   "tier": "soft",
-   "sources": [
-    "BBC",
-    "France 24",
-    "Guardian"
-   ],
-   "countries": [
-    "UK",
-    "France"
-   ],
-   "count": 4,
-   "recent12": 4,
-   "newestHoursAgo": 3,
-   "keywords": [
-    "valli",
-    "frankie",
-    "season",
-    "singer",
-    "ag",
-    "di"
-   ],
-   "entities": [
-    "frankie valli",
-    "four seasons",
-    "night",
-    "take",
-    "eyes off you",
-    "the four seasons",
-    "italian-american",
-    "valli"
-   ],
-   "soft": true,
-   "items": [
-    {
-     "title": "Four Seasons singer Frankie Valli dies aged 92",
-     "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-     "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-21T05:35:00.000Z"
-    },
-    {
-     "title": "Lead singer Frankie Valli of The Four Seasons passes away aged 92",
-     "summary": "He was the voice behind hits such as Oh, What a Night, Can’t Take My Eyes Off You and Grease. Now, Frankie Valli, lead singer of The Four Seasons, has died at the age of 92. The group blended pop and rock with their distinctive, intricate harmonies, bringing an Italian-American flavour to popular music. His family says his voice became part of the soundtrack of generations. Bryan Quinn reports.",
-     "url": "https://www.france24.com/en/lead-singer-frankie-valli-of-the-four-seasons-passes-away-aged-92",
-     "source": "France 24",
-     "published": "2026-12-21T09:25:24.000Z"
-    },
-    {
-     "title": "Frankie Valli, Four Seasons crooner with a famous falsetto, dead at 92",
-     "summary": "Frankie Valli, the lead singer of The Four Seasons whose soaring falsetto serenaded music lovers in the 1960s with enduring hits including \"Sherry\", died Sunday at age 92. His death was announced in a statement by the Valli family and The Four Seasons Organization.",
-     "url": "https://www.france24.com/en/culture/20261221-frankie-valli-four-seasons-crooner-with-a-famous-falsetto-dead-at-92",
-     "source": "France 24",
-     "published": "2026-12-21T06:07:33.000Z"
-    },
-    {
-     "title": "Frankie Valli, Four Seasons frontman and the inspiration behind Jersey Boys, dies aged 92",
-     "summary": "Leader of band whose chart-topping story became a smash musical and a Clint Eastwood-directed film was a powerful vocalist known for hits such as Working My Way Back to You and Walk Like a Man Doo-wop, psychedelia, disco … Frankie Valli had a sound for every season of American pop Frankie Valli: a life in pictures Frankie Valli, frontman with vocal pop group the Four Seasons who epitomised Italian-American charisma and cool, has died aged 92. The news was announced by the Valli family and the Four Seasons Organization on Sunday 20 December, the same day the singer died. Continue reading...",
-     "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92",
-     "source": "Guardian",
-     "published": "2026-12-21T09:03:43.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 24,
-   "score": 20.64,
+   "score": 20.78,
    "tier": "minor",
    "sources": [
     "Euronews"
@@ -1404,14 +1325,14 @@
    ],
    "count": 4,
    "recent12": 2,
-   "newestHoursAgo": 1.4,
+   "newestHoursAgo": 1.2,
    "keywords": [
     "bulletin",
     "december",
+    "beyond",
+    "entertain",
     "midday",
-    "catch",
-    "important",
-    "entertain"
+    "important"
    ],
    "entities": [
     "december",
@@ -1426,6 +1347,13 @@
    "soft": false,
    "items": [
     {
+     "title": "Latest news bulletin | December 22nd, 2026 – Midday",
+     "summary": "Catch up with the most important stories from around Europe and beyond this December 22nd, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+     "url": "https://www.euronews.com/video/2026/12/22/latest-news-bulletin-december-22nd-2026-midday",
+     "source": "Euronews",
+     "published": "2026-12-22T11:00:16.000Z"
+    },
+    {
      "title": "Latest news bulletin | December 21st, 2026 – Midday",
      "summary": "Catch up with the most important stories from around Europe and beyond this December 21st, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
      "url": "https://www.euronews.com/video/2026/12/21/latest-news-bulletin-december-21st-2026-midday",
@@ -1433,93 +1361,297 @@
      "published": "2026-12-21T11:00:15.000Z"
     },
     {
-     "title": "Latest news bulletin | December 20th, 2026 – Midday",
-     "summary": "Catch up with the most important stories from around Europe and beyond this December 20th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-midday",
-     "source": "Euronews",
-     "published": "2026-12-20T11:00:15.000Z"
-    },
-    {
-     "title": "Latest news bulletin | December 21st, 2026 – Morning",
+     "title": "Latest news bulletin | December 21st, 2026 – Evening",
      "summary": "Catch up with the most important stories from around Europe and beyond this December 21st, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/12/21/latest-news-bulletin-december-21st-2026-morning",
+     "url": "https://www.euronews.com/video/2026/12/21/latest-news-bulletin-december-21st-2026-evening",
      "source": "Euronews",
-     "published": "2026-12-21T06:00:32.000Z"
+     "published": "2026-12-21T17:00:26.000Z"
     },
     {
-     "title": "Latest news bulletin | December 20th, 2026 – Evening",
-     "summary": "Catch up with the most important stories from around Europe and beyond this December 20th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-evening",
+     "title": "Latest news bulletin | December 22nd, 2026 – Morning",
+     "summary": "Catch up with the most important stories from around Europe and beyond this December 22nd, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+     "url": "https://www.euronews.com/video/2026/12/22/latest-news-bulletin-december-22nd-2026-morning",
      "source": "Euronews",
-     "published": "2026-12-20T17:00:26.000Z"
+     "published": "2026-12-22T06:00:32.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 24,
+   "score": 20.58,
+   "tier": "minor",
+   "sources": [
+    "Financial Times"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 1.2,
+   "keywords": [
+    "stock",
+    "bank",
+    "sell-off",
+    "worst",
+    "chip-doll",
+    "set"
+   ],
+   "entities": [],
+   "soft": false,
+   "items": [
+    {
+     "title": "European bank stocks set for worst year since 2022",
+     "summary": "Concerns over rising public debt and AI cyber risk weigh on sector",
+     "url": "https://www.ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-22T11:00:03.000Z"
+    },
+    {
+     "title": "The sell-off in bank stocks",
+     "summary": "Plus, more on the chip-dollar",
+     "url": "https://www.ft.com/content/2ce42294-ed17-47d3-8ca2-0f1abd4f2c45?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-22T06:30:03.000Z"
     }
    ]
   },
   {
    "rank": 25,
-   "score": 19.81,
+   "score": 20.42,
    "tier": "minor",
    "sources": [
-    "BBC"
+    "Financial Times"
    ],
    "countries": [
     "UK"
    ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 0.2,
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 1.4,
    "keywords": [
-    "piece",
-    "naruto",
-    "jump",
-    "festa",
-    "bleach",
-    "creator"
+    "curb",
+    "export",
+    "chip",
+    "firstft",
+    "pass",
+    "stock"
    ],
-   "entities": [
-    "one piece",
-    "naruto",
-    "bleach",
-    "jump festa",
-    "japanese"
-   ],
+   "entities": [],
    "soft": false,
    "items": [
     {
-     "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
-     "summary": "The \"big three\" of Japanese comics and animation lead announcements at the fan convention.",
-     "url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-21T12:15:31.000Z"
+     "title": "FirstFT: US Congress passes strong curbs on AI chip exports to China",
+     "summary": "Also in today’s newsletter: self-improving AI",
+     "url": "https://www.ft.com/content/c419f155-3b5d-4a5e-a077-75ac55567643?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-22T10:46:15.000Z"
+    },
+    {
+     "title": "Chip stocks fall on US export curbs",
+     "summary": "Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing",
+     "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-22T10:43:10.000Z"
     }
    ]
   },
   {
    "rank": 26,
-   "score": 19.59,
+   "score": 18.54,
    "tier": "minor",
    "sources": [
-    "BBC"
+    "Guardian",
+    "Africanews"
+   ],
+   "countries": [
+    "UK",
+    "Africa"
+   ],
+   "count": 3,
+   "recent12": 0,
+   "newestHoursAgo": 17.8,
+   "keywords": [
+    "mounir",
+    "moham",
+    "egyptian",
+    "music",
+    "icon",
+    "pop"
+   ],
+   "entities": [
+    "egyptian",
+    "mohamed mounir"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
+     "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, died on Monday aged 72. In a statement announcing his death, Egypt’s culture ministry described Mounir as a unique artist whose music had resonated across generations. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+     "source": "Guardian",
+     "published": "2026-12-21T16:37:32.000Z"
+    },
+    {
+     "title": "Egyptian music icon Mohamed Mounir laid to rest as fans pay tribute",
+     "summary": "Egyptian music icon Mohamed Mounir, who was a key part of a revolution in the region's music scene, has died aged 72, leaving behind a legacy of that spanned across generations and borders.",
+     "url": "http://www.africanews.com/2026/12/21/egyptian-music-icon-mohamed-mounir-laid-to-rest-as-fans-pay-tribute/",
+     "source": "Africanews",
+     "published": "2026-12-21T18:26:31.000Z"
+    },
+    {
+     "title": "Music icon Mohamed Mounir, who revolutionised Egyptian pop, dies at 72",
+     "summary": "Egyptian music legend Mohamed Mounir has died at the age of 72, leaving behind a legacy that spanned generations and crossed borders.",
+     "url": "http://www.africanews.com/2026/12/21/music-icon-mohamed-mounir-who-revolutionised-egyptian-pop-dies-at-72/",
+     "source": "Africanews",
+     "published": "2026-12-21T12:12:16.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 27,
+   "score": 18.43,
+   "tier": "minor",
+   "sources": [
+    "France 24"
+   ],
+   "countries": [
+    "France"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 2.4,
+   "keywords": [
+    "egypt",
+    "burial",
+    "rams",
+    "son",
+    "discovery",
+    "shaft"
+   ],
+   "entities": [
+    "egypt"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Archaeologists in Egypt unearth new burial shaft linked to King Ramses II’s son",
+     "summary": "Archaeologists in Egypt on Monday unveiled a new burial shaft that that belonged to Prince Khaemwaset, a son of King Ramses II at the ancient necropolis of Saqqara, south of Cairo. The shaft was found in the burial grounds of Khaemwaset’s family and includes a collection of artifacts and funerary furnishings.",
+     "url": "https://www.france24.com/en/archaeologists-in-egypt-unearth-new-burial-shaft-linked-to-king-ramses-ii-s-son",
+     "source": "France 24",
+     "published": "2026-12-22T09:45:42.000Z"
+    },
+    {
+     "title": "New archeological discovery in Egypt",
+     "summary": "It's a discovery that will thrill anyone fascinated by ancient Egypt. Authorities say they have uncovered a burial site belonging to the family of one of history's most famous pharaohs, Ramses II. Inside are the sarcophagi of one of his sons and one of his queens. Our colleagues at France Télévisions and Charlotte Lam report.",
+     "url": "https://www.france24.com/en/new-archeological-discovery-in-egypt",
+     "source": "France 24",
+     "published": "2026-12-22T09:33:07.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 28,
+   "score": 18.35,
+   "tier": "minor",
+   "sources": [
+    "Financial Times"
    ],
    "countries": [
     "UK"
    ],
    "count": 1,
    "recent12": 1,
-   "newestHoursAgo": 0.5,
+   "newestHoursAgo": 0.1,
    "keywords": [
-    "serbia",
-    "establish",
-    "cause",
-    "explosion",
-    "european",
-    "deadly"
+    "ireland",
+    "stand-off",
+    "northern",
+    "deal",
+    "london",
+    "budget"
    ],
    "entities": [
-    "european",
+    "northern ireland",
+    "london finance"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Northern Ireland nears budget deal after stand-off with London",
+     "summary": "Finance minister urges executive parties to back offer of £1.5bn over three years, plus commitment to renegotiation on long-term funding",
+     "url": "https://www.ft.com/content/49e6962e-3fe0-4744-ab06-924bca5e447d?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-22T12:04:58.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 29,
+   "score": 18.35,
+   "tier": "minor",
+   "sources": [
+    "New York Times"
+   ],
+   "countries": [
+    "US"
+   ],
+   "count": 1,
+   "recent12": 1,
+   "newestHoursAgo": 0.1,
+   "keywords": [
+    "farmer",
+    "drought",
+    "escalate",
+    "crisi",
+    "suicide",
+    "india"
+   ],
+   "entities": [
+    "war",
+    "drought escalate india",
+    "farmer suicide crisis",
+    "niño",
+    "iran",
+    "india",
+    "maharashtra"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "War and Drought Escalate India’s Farmer Suicide Crisis",
+     "summary": "A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis.",
+     "url": "https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html",
+     "source": "New York Times",
+     "published": "2026-12-22T12:04:39.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 30,
+   "score": 18.19,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 0,
+   "newestHoursAgo": 23.1,
+   "keywords": [
     "serbia",
-    "eurojust",
-    "europe"
+    "investiga",
+    "help",
+    "vucevic",
+    "suspect",
+    "establish"
+   ],
+   "entities": [
+    "serbia"
    ],
    "soft": false,
    "items": [
@@ -1528,207 +1660,20 @@
      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "published": "2026-12-21T11:55:17.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 27,
-   "score": 19.22,
-   "tier": "minor",
-   "sources": [
-    "BBC"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 1.1,
-   "keywords": [
-    "restrict",
-    "threaten",
-    "measur",
-    "law",
-    "chip",
-    "export"
-   ],
-   "entities": [
-    "china",
-    "nvidia",
-    "jensen huang",
-    "congress"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-     "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-     "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-21T11:21:05.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 28,
-   "score": 19.18,
-   "tier": "minor",
-   "sources": [
-    "New York Times",
-    "The Hindu"
-   ],
-   "countries": [
-    "US",
-    "India"
-   ],
-   "count": 2,
-   "recent12": 0,
-   "newestHoursAgo": 20,
-   "keywords": [
-    "six-decad",
-    "streak",
-    "bill",
-    "trillion",
-    "congres",
-    "advance"
-   ],
-   "entities": [],
-   "soft": false,
-   "items": [
-    {
-     "title": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak",
-     "summary": "The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.",
-     "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
-     "source": "New York Times",
-     "published": "2026-12-20T16:23:07.000Z"
+     "published": "2026-12-21T13:08:30.000Z"
     },
     {
-     "title": "Defence bill fails to advance despite a six-decade streak of passage in Congress",
-     "summary": "The Senate has failed to advance an estimated $1 trillion defence policy bill in early morning voting",
-     "url": "https://www.thehindu.com/news/international/defence-bill-fails-to-advance-despite-a-six-decade-streak-of-passage-in-congress/article71838950.ece",
+     "title": "Serbia's former PM Vucevic arrested in corruption investigation",
+     "summary": "Vucevic is suspected of using his position as mayor of Novi Sad to help a private ‌company acquire millions of dinars in public funds through ​inflated land expropriation payments",
+     "url": "https://www.thehindu.com/news/international/serbias-former-pm-vucevic-arrested-in-corruption-investigation/article71840961.ece",
      "source": "The Hindu",
-     "published": "2026-12-20T16:21:14.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 29,
-   "score": 18.82,
-   "tier": "minor",
-   "sources": [
-    "BBC"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 1.7,
-   "keywords": [
-    "uae",
-    "twelve",
-    "lorry",
-    "bu",
-    "sharjah",
-    "highway"
-   ],
-   "entities": [
-    "twelve",
-    "uae",
-    "sharjah"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
-     "summary": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
-     "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-21T10:43:28.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 30,
-   "score": 18.31,
-   "tier": "minor",
-   "sources": [
-    "Financial Times"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 0.2,
-   "keywords": [
-    "presidenc",
-    "implode",
-    "trump",
-    "slipp",
-    "republica",
-    "away"
-   ],
-   "entities": [
-    "the trump",
-    "republican party"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "The Trump presidency could implode",
-     "summary": "His control of the Republican Party is slipping away",
-     "url": "https://www.ft.com/content/b3e7cf9f-5f08-4ffd-a7ca-5466e2774abb?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-21T12:13:20.000Z"
+     "published": "2026-12-21T11:48:10.000Z"
     }
    ]
   },
   {
    "rank": 31,
-   "score": 18.18,
-   "tier": "minor",
-   "sources": [
-    "NPR"
-   ],
-   "countries": [
-    "US"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 0.4,
-   "keywords": [
-    "taiwan",
-    "made",
-    "policy",
-    "question",
-    "rais",
-    "china"
-   ],
-   "entities": [
-    "trump",
-    "taiwan",
-    "china",
-    "chinese",
-    "beijing",
-    "foreign ministry",
-    "made"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-     "summary": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
-     "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
-     "source": "NPR",
-     "published": "2026-12-21T12:00:25.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 32,
-   "score": 18.05,
+   "score": 18,
    "tier": "minor",
    "sources": [
     "BBC"
@@ -1738,107 +1683,32 @@
    ],
    "count": 1,
    "recent12": 1,
-   "newestHoursAgo": 2.9,
+   "newestHoursAgo": 3,
    "keywords": [
-    "fl",
-    "arabia",
-    "obey",
-    "diplomat",
-    "must",
-    "saudi"
+    "punch",
+    "passenger",
+    "seat",
+    "reclin",
+    "singapore",
+    "flight"
    ],
    "entities": [
-    "saudi arabia",
-    "the sun",
-    "sunday",
-    "london"
+    "singapore",
+    "inbaraj"
    ],
    "soft": false,
    "items": [
     {
-     "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-     "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
-     "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+     "title": "Singapore jails man who punched passenger for reclining seat on flight",
+     "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+     "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "published": "2026-12-21T09:28:34.000Z"
+     "published": "2026-12-22T09:11:43.000Z"
     }
    ]
   },
   {
-   "rank": 33,
-   "score": 17.81,
-   "tier": "minor",
-   "sources": [
-    "Financial Times"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 1,
-   "keywords": [
-    "cockroach",
-    "word",
-    "snide",
-    "spawn",
-    "movement",
-    "comment"
-   ],
-   "entities": [
-    "cockroaches",
-    "india"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Year in a word: Cockroaches",
-     "summary": "A snide comment spawned a protest movement in India",
-     "url": "https://www.ft.com/content/ddced099-f39e-4e15-be13-6ec3b378d46b?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-21T11:23:48.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 34,
-   "score": 17.78,
-   "tier": "minor",
-   "sources": [
-    "Financial Times"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 1.1,
-   "keywords": [
-    "emission",
-    "collapse",
-    "rul",
-    "talk",
-    "car",
-    "made"
-   ],
-   "entities": [
-    "made",
-    "europe",
-    "member"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "EU talks on ‘Made in Europe’ rules and car emissions collapse",
-     "summary": "Member states unable to agree on local content and emissions rules",
-     "url": "https://www.ft.com/content/7c31aa7f-32fc-499b-b81a-7deeeb57137e?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-21T11:20:25.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 35,
+   "rank": 32,
    "score": 17.7,
    "tier": "minor",
    "sources": [
@@ -1851,31 +1721,71 @@
    "recent12": 1,
    "newestHoursAgo": 1.2,
    "keywords": [
-    "pedro",
-    "sanchez",
-    "fury",
-    "pardon",
-    "spark",
-    "ally"
+    "consequen",
+    "accomplis",
+    "judicial",
+    "order",
+    "install",
+    "whom"
    ],
    "entities": [
-    "pedro sánchez",
-    "outgoing spanish"
+    "trump"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Pedro Sánchez sparks fury by pardoning ally as he leaves office",
-     "summary": "Outgoing Spanish premier reduces punishment for former attorney-general convicted of leaking information about boyfriend of PM’s rival",
-     "url": "https://www.ft.com/content/a825e21c-fd4d-4f74-bba3-a2dc296953e9?syn-25a6b1a6=1",
+     "title": "Trump’s ‘most consequential accomplishment’: a new US judicial order",
+     "summary": "The president has installed more than 300 federal judges, many of whom will be on the bench for decades",
+     "url": "https://www.ft.com/content/28fdcd65-953c-4b02-83a1-b09dff576dea?syn-25a6b1a6=1",
      "source": "Financial Times",
-     "published": "2026-12-21T11:12:20.000Z"
+     "published": "2026-12-22T11:00:03.000Z"
     }
    ]
   },
   {
-   "rank": 36,
-   "score": 17.5,
+   "rank": 33,
+   "score": 17.68,
+   "tier": "minor",
+   "sources": [
+    "New York Times"
+   ],
+   "countries": [
+    "US"
+   ],
+   "count": 1,
+   "recent12": 1,
+   "newestHoursAgo": 1.2,
+   "keywords": [
+    "nepal",
+    "roar",
+    "rock",
+    "orphan",
+    "flood",
+    "mud"
+   ],
+   "entities": [
+    "roar",
+    "rock",
+    "mud from nepal",
+    "flood",
+    "she was orphaned",
+    "muna tamang",
+    "nepal"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
+     "summary": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.",
+     "url": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
+     "source": "New York Times",
+     "published": "2026-12-22T10:57:52.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 34,
+   "score": 17.51,
    "tier": "minor",
    "sources": [
     "New York Times"
@@ -1887,33 +1797,116 @@
    "recent12": 1,
    "newestHoursAgo": 1.5,
    "keywords": [
-    "threat",
-    "rape",
-    "network",
-    "global",
-    "drug",
-    "police"
+    "female",
+    "license",
+    "motor",
+    "motorcycl",
+    "already",
+    "runn"
    ],
    "entities": [
-    "police warn",
-    "global threat",
-    "drug rape networks the gisèle pelicot",
-    "but british"
+    "iran will license female motorcyclists",
+    "they already had their motors running",
+    "iranians"
    ],
    "soft": false,
    "items": [
     {
-     "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
-     "summary": "The Gisèle Pelicot case was initially viewed by many as an aberration. But British authorities say drug-facilitated sexual offenses are more widespread than previously thought.",
-     "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
+     "title": "Iran Will License Female Motorcyclists. They Already Had Their Motors Running.",
+     "summary": "With more women riding despite a ban on female licenses, the government gave in and will soon offer them. It’s the latest victory for Iranians demanding social freedoms.",
+     "url": "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html",
      "source": "New York Times",
-     "published": "2026-12-21T10:52:00.000Z"
+     "published": "2026-12-22T10:40:42.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 35,
+   "score": 17.49,
+   "tier": "minor",
+   "sources": [
+    "Guardian"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 1.9,
+   "keywords": [
+    "australia",
+    "queenslan",
+    "hack",
+    "affect",
+    "cyber-att",
+    "fire"
+   ],
+   "entities": [
+    "get",
+    "tuesday",
+    "australia"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island and bushwalkers rescued",
+     "summary": "Operation under way to relocate more than 170 hikers and staff from Tasman national park by boat and helicopter due to fire threat Get our breaking news email , free app or daily news podcast Emergency bushfire warnings have been issued across parts of Victoria, South Australia and Tasmania on Tuesday and an operation is under way to evacuate more than 170 bushwalkers and staff from a national park in Tasmania threatened by fire. Millions of people across the three states faced a day of soaring temperatures as the third major heatwave of the summer swept across swathes of southern Australia. C",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+     "source": "Guardian",
+     "published": "2026-12-22T10:19:12.000Z"
+    },
+    {
+     "title": "Hack involving Queensland Health affects 30,000 people as cyber-attacks in Australia surge 70% in a year",
+     "summary": "State Trustees Victoria and JB Hi-Fi among latest organisations to report being affected by hacks Get our breaking news email , free app or daily news podcast The data of nearly 30,000 people and 6,900 businesses have been accessed in a hack involving Queensland Health as security agencies reveal cyber-attacks in Australia have surged by more than 70% compared with 2025. The latest reported cybersecurity breach, which affected Queensland Health’s third-party licensing and regulatory compliance platform, Maple, occurred between 7 and 10 December, the department said in a statement on Tuesday. C",
+     "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
+     "source": "Guardian",
+     "published": "2026-12-22T07:12:12.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 36,
+   "score": 17.48,
+   "tier": "minor",
+   "sources": [
+    "New York Times"
+   ],
+   "countries": [
+    "US"
+   ],
+   "count": 1,
+   "recent12": 1,
+   "newestHoursAgo": 1.6,
+   "keywords": [
+    "layoff",
+    "heart",
+    "steel",
+    "cold",
+    "br",
+    "russian"
+   ],
+   "entities": [
+    "russian attacks bring cold",
+    "layoffs",
+    "ukraine",
+    "heart",
+    "steel",
+    "president volodymyr zelensky"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Russian Attacks Bring Cold and Layoffs to Ukraine’s ‘Heart of Steel’",
+     "summary": "The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a steelworks that has become a target for economic warfare.",
+     "url": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
+     "source": "New York Times",
+     "published": "2026-12-22T10:37:37.000Z"
     }
    ]
   },
   {
    "rank": 37,
-   "score": 17.39,
+   "score": 17.41,
    "tier": "minor",
    "sources": [
     "Financial Times"
@@ -1925,142 +1918,136 @@
    "recent12": 1,
    "newestHoursAgo": 1.7,
    "keywords": [
-    "firstft",
-    "credit",
-    "openai",
-    "challeng",
-    "newslette",
-    "itself"
+    "anthropic",
+    "self-impr",
+    "arrive",
+    "summer",
+    "next",
+    "expect"
    ],
    "entities": [
-    "firstft",
-    "openai",
-    "also"
+    "anthropic",
+    "company"
    ],
    "soft": false,
    "items": [
     {
-     "title": "FirstFT: OpenAI’s credit challenges",
-     "summary": "Also in today’s newsletter: The new age of every nation for itself",
-     "url": "https://www.ft.com/content/eca8131b-dd44-40d0-ab55-0aacf6393432?syn-25a6b1a6=1",
+     "title": "Anthropic expects self-improving AI to arrive by next summer",
+     "summary": "Company believes systems will be able to build and upgrade themselves without human input within the next six months",
+     "url": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1",
      "source": "Financial Times",
-     "published": "2026-12-21T10:40:09.000Z"
+     "published": "2026-12-22T10:29:56.000Z"
     }
    ]
   },
   {
    "rank": 38,
-   "score": 17.11,
+   "score": 17.32,
    "tier": "minor",
    "sources": [
-    "New York Times"
+    "Financial Times"
    ],
    "countries": [
-    "US"
+    "UK"
    ],
    "count": 1,
    "recent12": 1,
-   "newestHoursAgo": 2.2,
+   "newestHoursAgo": 1.9,
    "keywords": [
-    "seiz",
-    "wealth",
-    "machine",
-    "oil",
-    "iran",
-    "fund"
+    "agre",
+    "italy",
+    "meloni",
+    "left",
+    "platform",
+    "challenge"
    ],
    "entities": [
-    "iran",
-    "military has seized",
-    "country",
-    "oil wealth",
-    "fund",
-    "war machine",
-    "ordinary iranians"
+    "italy",
+    "meloni agreement"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
-     "summary": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
-     "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-     "source": "New York Times",
-     "published": "2026-12-21T10:10:48.000Z"
+     "title": "Italy’s left agrees platform to challenge Meloni",
+     "summary": "Agreement to present united front against PM in next year’s election marks breakthrough for fragmented opposition",
+     "url": "https://www.ft.com/content/281cd93e-bdb0-42d0-b5a6-8c69c3cad9ef?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-22T10:21:27.000Z"
     }
    ]
   },
   {
    "rank": 39,
-   "score": 17.11,
+   "score": 17.18,
    "tier": "minor",
    "sources": [
-    "New York Times"
+    "Financial Times"
    ],
    "countries": [
-    "US"
+    "UK"
    ],
    "count": 1,
    "recent12": 1,
-   "newestHoursAgo": 2.2,
+   "newestHoursAgo": 2.1,
    "keywords": [
-    "budget",
-    "know",
-    "iran",
-    "military",
-    "self-sust",
-    "replenish"
+    "model",
+    "sovereign",
+    "alli",
+    "look",
+    "build",
+    "help"
    ],
    "entities": [
-    "know about iran",
-    "military budget the",
-    "israeli"
+    "capital",
+    "britgpt"
    ],
    "soft": false,
    "items": [
     {
-     "title": "What We Know About Iran’s Military Budget",
-     "summary": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
-     "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
-     "source": "New York Times",
-     "published": "2026-12-21T10:11:10.000Z"
+     "title": "UK looks to allies to help build sovereign AI models",
+     "summary": "Capital required to create ‘BritGPT’ represents steep barrier that could be lowered by collaboration",
+     "url": "https://www.ft.com/content/b1b2bd97-792b-4b3d-a47e-8a11ec4811cc?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-22T10:06:49.000Z"
     }
    ]
   },
   {
    "rank": 40,
-   "score": 17.03,
+   "score": 17.18,
    "tier": "minor",
    "sources": [
-    "New York Times"
+    "Financial Times"
    ],
    "countries": [
-    "US"
+    "UK"
    ],
    "count": 1,
    "recent12": 1,
-   "newestHoursAgo": 2.4,
+   "newestHoursAgo": 2.1,
    "keywords": [
-    "irreplace",
-    "eyewitnes",
-    "correspon",
-    "pre-revol",
-    "hallett",
-    "abend"
+    "reckitt",
+    "slide",
+    "advertis",
+    "social",
+    "shar",
+    "media"
    ],
    "entities": [
-    "the irreplaceable eyewitness",
-    "times",
+    "reckitt",
     "china",
-    "hallett abend"
+    "london-listed",
+    "durex",
+    "strepsils"
    ],
    "soft": false,
    "items": [
     {
-     "title": "The Irreplaceable Eyewitness",
-     "summary": "As the Times correspondent in pre-revolutionary China, Hallett Abend filed more than 1,000 stories. He was also beaten, bombed and thrust into coups and revolutions. Not a bad life.",
-     "url": "https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html",
-     "source": "New York Times",
-     "published": "2026-12-21T10:03:09.000Z"
+     "title": "Reckitt shares slide on China social media advertising warning",
+     "summary": "London-listed maker of Durex and Strepsils says tighter restrictions dented revenues in the country",
+     "url": "https://www.ft.com/content/ffdf4ef8-e13f-4deb-9bd4-d649ab12cce2?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-22T10:05:59.000Z"
     }
    ]
   }
