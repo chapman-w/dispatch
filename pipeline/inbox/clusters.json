@@ -1,39 +1,1088 @@
 {
- "fetchedAt": "2026-12-27T11:29:04.644Z",
+ "fetchedAt": "2026-12-28T13:45:04.933Z",
  "clusters": [
   {
    "rank": 1,
-   "score": 268,
+   "score": 255.75,
    "tier": "major",
    "sources": [
     "BBC",
-    "DW",
+    "Sky News",
+    "Financial Times",
     "France 24",
-    "Euronews",
     "Guardian",
+    "RFI",
     "The Hindu",
     "New York Times",
+    "Japan Times"
+   ],
+   "countries": [
+    "UK",
+    "France",
+    "India",
+    "US",
+    "Japan"
+   ],
+   "count": 16,
+   "recent12": 14,
+   "newestHoursAgo": 0.5,
+   "keywords": [
+    "banglades",
+    "hasina",
+    "sheikh",
+    "return",
+    "attempt",
+    "oust"
+   ],
+   "entities": [
+    "sheikh hasina",
+    "bangladesh",
+    "india",
+    "hasina",
+    "monday",
+    "ousted",
+    "bangladesh bangladesh",
+    "bangladeshi"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+     "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+     "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-28T10:58:53.000Z"
+    },
+    {
+     "title": "Bangladesh’s Sheikh Hasina blocked after attempting return from India",
+     "summary": "Former prime minister vows to try again next month despite facing death sentence",
+     "url": "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-28T11:58:30.000Z"
+    },
+    {
+     "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+     "summary": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, arrived at a border town with great fanfare but could not cross into her homeland.",
+     "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
+     "source": "New York Times",
+     "published": "2026-12-28T13:12:47.000Z"
+    },
+    {
+     "title": "Ousted PM Hasina says she was denied entry into Bangladesh",
+     "summary": "Ousted Bangladesh Prime Minister Sheikh Hasina said Monday she was turned back while trying to enter the country from India, where she has been living in exile for more than two years. Hasina had announced she would return to Bangladesh despite facing a death sentence.",
+     "url": "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home",
+     "source": "France 24",
+     "published": "2026-12-28T06:10:21.000Z"
+    },
+    {
+     "title": "Ousted Bangladesh PM Hasina says blocked from returning home",
+     "summary": "Ousted Bangladesh prime minister Sheikh Hasina said Monday she was refused entry into her homeland as she attempted to return from two years of exile in India.",
+     "url": "https://www.rfi.fr/en/international/20261227-ousted-bangladesh-pm-hasina-says-blocked-from-returning-home",
+     "source": "RFI",
+     "published": "2026-12-27T20:20:13.000Z"
+    },
+    {
+     "title": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
+     "summary": "Bangladesh’s ousted prime minister Sheikh Hasina pressed ahead with plans to return from exile in India on Monday, despite facing a death sentence and threats of immediate arrest. Authorities tightened security at the Benapole border crossing as her Awami League party urged supporters to gather, raising fears of renewed unrest.",
+     "url": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
+     "source": "France 24",
+     "published": "2026-12-27T23:43:00.000Z"
+    },
+    {
+     "title": "Bangladesh: Who is Sheikh Hasina, the former PM barred from returning to her own country?",
+     "summary": "Ousted Bangladeshi Prime Minister Sheikh Hasina is unlikely to make another attempt ​to return home until the government changes, her son told Reuters on December 28, after she said she was turned back from a heavily fortified land border crossing by Bangladeshi authorities.",
+     "url": "https://www.france24.com/en/video/20261228-bangladesh-who-is-sheikh-hasina-the-former-pm-barred-from-returning-to-her-own-country",
+     "source": "France 24",
+     "published": "2026-12-28T09:49:20.000Z"
+    },
+    {
+     "title": "Ousted PM vows to try again after failed attempt to return to Bangladesh",
+     "summary": "Bangladesh's ousted prime minister Sheikh Hasina has failed to return home, where she faces the death penalty, after trying to enter from India.",
+     "url": "https://news.sky.com/story/ousted-bangladeshi-leader-threatened-with-death-penalty-blocked-from-crossing-border-to-home-country-13627998",
+     "source": "Sky News",
+     "published": "2026-12-28T06:25:00.000Z"
+    },
+    {
+     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+     "summary": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s ousted prime minister Sheikh Hasina has been turned back at the country’s border with India, thwarting an attempt to return after more than two years in exile. A senior political aide to Bangladesh’s prime minister, Tarique Rahman, told the Guardian on Monday that Hasina had attempted to cross the border after completing departure formalities on the Indian side but had not entered Bangladeshi territory. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+     "source": "Guardian",
+     "published": "2026-12-28T13:06:30.000Z"
+    },
+    {
+     "title": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
+     "summary": "Hasina fled to India in 2024 after a deadly student-led uprising toppled her government and plans to return despite facing a death sentence Bangladesh’s ousted prime minister Sheikh Hasina made her first public appearance since 2024 at the Indian border ⁠on Monday, ahead of a planned return home ⁠from self-imposed exile, as violence flared in ​her nation, leaving at least one dead and 20 injured. The 79-year-old, who fled to India in August 2024 after a deadly student-led uprising toppled her government, plans to return via the Benapole Land Port despite facing a death sentence. Continue readi",
+     "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+     "source": "Guardian",
+     "published": "2026-12-28T06:27:01.000Z"
+    },
+    {
+     "title": "Sheikh Hasina exile timeline: From 2024 ouster to December 28 return to Bangladesh",
+     "summary": "Bangladesh has called the deposed prime minister’s planned entry “illegal”; here’s a timeline detailing Sheikh Hasina’s exile in India and planned return to her home country.",
+     "url": "https://www.thehindu.com/news/international/sheikh-hasina-exile-timeline-from-resignation-and-exile-to-december-28-return-to-bangladesh/article71858442.ece",
+     "source": "The Hindu",
+     "published": "2026-12-28T11:25:31.000Z"
+    },
+    {
+     "title": "Sheikh Hasina’s unsuccessful attempt to return to Bangladesh: Here’s what happened",
+     "summary": "Sheikh Hasina’s ouster from power in 2024 and eventual attempt to return to Bangladesh two years later has been a closely watched international development across the globe",
+     "url": "https://www.thehindu.com/news/international/sheikh-hasina-unsuccessful-attempt-to-return-to-bangladesh-december-28-latest-updates/article71864587.ece",
+     "source": "The Hindu",
+     "published": "2026-12-28T11:20:31.000Z"
+    },
+    {
+     "title": "Denied entry to Bangladesh, Sheikh Hasina says she will attempt again next month | As it happened",
+     "summary": "“They (Bangladesh side) did not tell us anything. They put everything under lock and key and started throwing bombs. We cannot risk lives of so many people,” said Ms. Hasina after an unsuccessful attempt to reach her homeland.",
+     "url": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece",
+     "source": "The Hindu",
+     "published": "2026-12-28T11:14:29.000Z"
+    },
+    {
+     "title": "Sheikh Hasina denied entry into Bangladesh as she attempts to return two years after fleeing to India",
+     "summary": "The former Prime Minister said she would return to New Delhi and announce a new date of return",
+     "url": "https://www.thehindu.com/news/national/sheikh-hasina-returns-to-bangladesh-border-petrapole-december-28-2026/article71864186.ece",
+     "source": "The Hindu",
+     "published": "2026-12-28T07:44:39.000Z"
+    },
+    {
+     "title": "Sheikh Hasina came to India legally at Bangladesh government’s request, says official",
+     "summary": "India responds to Dhaka’s extradition demand, saying the former Bangladesh Prime Minister has expressed her intention to return to her country of her own free will",
+     "url": "https://www.thehindu.com/news/international/sheikh-hasina-came-to-india-legally-at-bangladesh-governments-request-says-official/article71864681.ece",
+     "source": "The Hindu",
+     "published": "2026-12-28T09:51:50.000Z"
+    },
+    {
+     "title": "Sheikh Hasina unlikely to attempt return to Bangladesh until government changes, son says",
+     "summary": "Ousted Bangladeshi Prime Minister Sheikh Hasina said she was turned back from a heavily fortified land border crossing by Bangladeshi authorities.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/28/asia-pacific/society/sheikh-hasina-bangladesh-india/",
+     "source": "Japan Times",
+     "published": "2026-12-28T08:50:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "score": 231.49,
+   "tier": "major",
+   "sources": [
+    "BBC",
+    "France 24",
+    "DW",
+    "Japan Times",
+    "Africanews",
+    "Guardian",
     "PBS NewsHour",
+    "The Hindu",
+    "Euronews"
+   ],
+   "countries": [
+    "UK",
+    "France",
+    "Germany",
+    "Japan",
+    "Africa",
+    "US",
+    "India",
+    "EU"
+   ],
+   "count": 11,
+   "recent12": 6,
+   "newestHoursAgo": 4,
+   "keywords": [
+    "saicic",
+    "serbia",
+    "radomir",
+    "election",
+    "movement",
+    "victory"
+   ],
+   "entities": [
+    "serbia",
+    "radomir saicic",
+    "chemistry",
+    "october",
+    "radomir saičić",
+    "official",
+    "saicic",
+    "student list"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Serbia's student-led movement declares victory in presidential election",
+     "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-28T03:10:33.000Z"
+    },
+    {
+     "title": "Serbia's student movement declares victory in presidential election",
+     "summary": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.",
+     "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "published": "2026-12-27T20:31:00.000Z"
+    },
+    {
+     "title": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
+     "summary": "Official results are yet to be released, but an early official tally of votes counted at fewer than half of the polling stations also gave Saicic an unsurmountable lead of around 82%.",
+     "url": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure",
+     "source": "PBS NewsHour",
+     "published": "2026-12-27T16:10:01.000Z"
+    },
+    {
+     "title": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+     "summary": "",
+     "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+     "source": "France 24",
+     "published": "2026-12-27T20:41:01.000Z"
+    },
+    {
+     "title": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
+     "summary": "Chemistry professor and political newcomer Radomir Saicic declared victory on December 27 in Serbia's presidential election, cementing the student-led movement's historic October triumph over the long-ruling nationalists.",
+     "url": "https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote",
+     "source": "France 24",
+     "published": "2026-12-28T09:47:14.000Z"
+    },
+    {
+     "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+     "summary": "Chemistry professor wins almost 85% of vote with nearly all polling stations counted in race boycotted by main ⁠opposition Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s historic October triumph over the long-ruling nationalists. The state election commission ⁠said Saičić won 84.75% of the vote after nearly 98% of polling stations were counted. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+     "source": "Guardian",
+     "published": "2026-12-27T22:33:48.000Z"
+    },
+    {
+     "title": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election",
+     "summary": "Official results are yet to be released, but an early official tally of votes counted at fewer than half of the polling stations also gave Mr. Saicic an unsurmountable lead of around 82%",
+     "url": "https://www.thehindu.com/news/international/serbia-election-result-radomir-saicic-president-december-28-2026/article71863137.ece",
+     "source": "The Hindu",
+     "published": "2026-12-27T23:02:59.000Z"
+    },
+    {
+     "title": "Radomir Saicic, from chemistry professor to Serbia's President",
+     "summary": "His victory came three months after nationalist leader Aleksandar Vucic, who dominated Serbian politics for 14 years, cut short his second presidential term to run for prime minister, only to suffer a crushing electoral defeat",
+     "url": "https://www.thehindu.com/news/international/radomir-saicic-from-chemistry-professor-to-serbias-president/article71863789.ece",
+     "source": "The Hindu",
+     "published": "2026-12-28T02:08:37.000Z"
+    },
+    {
+     "title": "Student movement-backed Saicic wins Serbian presidency, vows to be president for all",
+     "summary": "Official preliminary results give the chemistry professor almost 85 percent of the vote",
+     "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
+     "source": "Euronews",
+     "published": "2026-12-28T04:51:20.000Z"
+    },
+    {
+     "title": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
+     "summary": "Radomir Saicic's victory cemented the student-led movement's historic October triumph over the long-ruling nationalists.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/28/world/serbia-president-election/",
+     "source": "Japan Times",
+     "published": "2026-12-28T04:25:00.000Z"
+    },
+    {
+     "title": "Serbia's Student List candidate Radomir Saičić wins presidential election",
+     "summary": "Serbia’s Student List candidate declared victory on Sunday in the country’s presidential election. Chemistry professor Radomir Saičić won just under 85 percent of the vote, cementing the movement’s historic October triumph over long-ruling nationalists.",
+     "url": "http://www.africanews.com/2026/12/28/serbias-student-list-candidate-radomir-saicic-wins-presidential-election/",
+     "source": "Africanews",
+     "published": "2026-12-28T09:03:27.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "score": 127.3,
+   "tier": "major",
+   "sources": [
+    "NPR",
+    "Financial Times",
+    "Guardian",
+    "France 24",
+    "Africanews"
+   ],
+   "countries": [
+    "US",
+    "UK",
+    "France",
+    "Africa"
+   ],
+   "count": 7,
+   "recent12": 7,
+   "newestHoursAgo": 0.2,
+   "keywords": [
+    "precision",
+    "cuba",
+    "strike",
+    "launch",
+    "trump",
+    "havana"
+   ],
+   "entities": [
+    "trump",
+    "cuba",
+    "havana",
+    "donald trump",
+    "washington",
+    "continue",
+    "monday",
+    "united states"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Trump says U.S. launched 'precision strike' against Cuba, Cuba calls the attack 'unjustified'",
+     "summary": "Trump said the U.S. struck the military facility in Havana to \"eliminate its offensive drone and missile program.\" Cuba's President says it seeks to avoid military escalation, but vowed to defend it.",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+     "source": "NPR",
+     "published": "2026-12-28T08:20:42.000Z"
+    },
+    {
+     "title": "Trump says US has launched ‘precision strike’ on Cuba",
+     "summary": "Havana denounces ‘limited but completely unjustified attack’",
+     "url": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-28T13:34:47.000Z"
+    },
+    {
+     "title": "US strikes Cuba, warns against retaliation",
+     "summary": "President Donald Trump said Monday the United States launched a strike against Cuba's drone and missile program, hitting a military facility and naval shipyard in Havana, after months of pressure on the island's communist government to leave power.",
+     "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-warns-against-retaliation",
+     "source": "France 24",
+     "published": "2026-12-28T13:33:07.000Z"
+    },
+    {
+     "title": "'Chance to free Cuba': Trump announces US 'precision' strike on the Port of Havana",
+     "summary": "President Donald Trump said Monday the United States launched a \"precision\" strike against Cuba to destroy its offensive weapons, as his administration pushes for the communist government to leave power.",
+     "url": "https://www.france24.com/en/americas/20261228-chance-to-free-cuba-trump-announces-us-precision-strike-on-the-port-of-havana",
+     "source": "France 24",
+     "published": "2026-12-28T08:35:39.000Z"
+    },
+    {
+     "title": "Why has the US attacked Cuba, and what might happen next?",
+     "summary": "US strike on a military facility in Havana follows year-long pressure campaign by Trump administration US attacks Cuba - live updates Donald Trump has said the US military launched a “precision strike” against Cuba , marking the most dramatic escalation between Washington and Havana in many decades. Here is what happened and why, and what could come next. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
+     "source": "Guardian",
+     "published": "2026-12-28T12:15:53.000Z"
+    },
+    {
+     "title": "US launches ‘precision strike’ against Cuba, Trump says",
+     "summary": "Washington previously imposed an oil blockade and sanctions, devastating Cuba’s health systems and public services US attacks Cuba – latest updates Donald Trump has said the ⁠US ​military launched a precision strike on Cuba to “eliminate” the country’s drone and missile programme. The president declared the attack a success and warned the Cuban government that any retaliation would be met with a far greater show of force. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+     "source": "Guardian",
+     "published": "2026-12-28T10:49:45.000Z"
+    },
+    {
+     "title": "Trump announces United State 'precision' strike on Cuba",
+     "summary": "Cuban Foreign Minister Bruno Rodriguez condemned the US aggression, insisting Cuba had the right to defend its sovereignty and independence.",
+     "url": "http://www.africanews.com/2026/12/28/trump-announces-united-state-precision-strike-on-cuba/",
+     "source": "Africanews",
+     "published": "2026-12-28T11:57:30.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "score": 126.09,
+   "tier": "major",
+   "sources": [
+    "BBC",
+    "The Hindu",
+    "Japan Times",
+    "NPR",
     "Financial Times"
    ],
    "countries": [
     "UK",
-    "Germany",
-    "France",
-    "EU",
     "India",
+    "Japan",
     "US"
    ],
-   "count": 9,
-   "recent12": 7,
+   "count": 6,
+   "recent12": 6,
+   "newestHoursAgo": 1.3,
+   "keywords": [
+    "megaspe",
+    "nvidia",
+    "singapore",
+    "chip",
+    "charg",
+    "transfer"
+   ],
+   "entities": [
+    "megaspeed",
+    "singapore",
+    "nvidia"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+     "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+     "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-28T03:37:58.000Z"
+    },
+    {
+     "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+     "summary": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+     "source": "NPR",
+     "published": "2026-12-28T06:31:56.000Z"
+    },
+    {
+     "title": "Singapore charges Megaspeed over Nvidia chip transfers",
+     "summary": "Indictment marks first criminal action against cloud computing group suspected of aiding smuggling to China",
+     "url": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-28T05:54:20.000Z"
+    },
+    {
+     "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+     "summary": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
+     "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+     "source": "NPR",
+     "published": "2026-12-28T12:24:34.000Z"
+    },
+    {
+     "title": "Megaspeed charged by Singapore prosecutors in case linked to Nvidia",
+     "summary": "U.S. authorities have been probing Megaspeed since 2024 over potential violations of export controls",
+     "url": "https://www.thehindu.com/sci-tech/technology/megaspeed-charged-by-singapore-prosecutors-in-case-linked-to-nvidia/article71864125.ece",
+     "source": "The Hindu",
+     "published": "2026-12-28T06:47:17.000Z"
+    },
+    {
+     "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+     "summary": "The ​case has drawn scrutiny in Washington, where Nvidia CEO Jensen Huang has faced questions over Megaspeed's links to ‌the chipmaker.",
+     "url": "https://www.japantimes.co.jp/business/2026/12/28/singapore-megaspeed-financial-crime-charge/",
+     "source": "Japan Times",
+     "published": "2026-12-28T07:54:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "score": 125.5,
+   "tier": "major",
+   "sources": [
+    "BBC",
+    "France 24",
+    "Japan Times",
+    "The Hindu",
+    "Sky News",
+    "Euronews"
+   ],
+   "countries": [
+    "UK",
+    "France",
+    "Japan",
+    "India",
+    "EU"
+   ],
+   "count": 6,
+   "recent12": 4,
+   "newestHoursAgo": 5.2,
+   "keywords": [
+    "sign",
+    "chip",
+    "bill",
+    "export",
+    "china",
+    "become"
+   ],
+   "entities": [
+    "trump",
+    "china",
+    "donald trump"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-28T08:29:23.000Z"
+    },
+    {
+     "title": "Trump says he will not sign bill tightening AI chip export restrictions",
+     "summary": "US President Donald Trump said on Sunday he would allow legislation tightening chip export controls to become law without his signature, citing national security concerns and risks to relations with China. Congress overwhelmingly passed the bill earlier this month, drawing condemnation from Beijing, which threatened countermeasures and warned of deteriorating ties.",
+     "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
+     "source": "France 24",
+     "published": "2026-12-27T22:38:00.000Z"
+    },
+    {
+     "title": "Donald Trump won’t sign China AI chip Bill but will let it become law",
+     "summary": "The U.S. President called the export-control legislation an unnecessary measure that would harm ties with China and reduce Chinese dependence on U.S. technology",
+     "url": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece",
+     "source": "The Hindu",
+     "published": "2026-12-28T06:24:03.000Z"
+    },
+    {
+     "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
+     "summary": "Donald Trump has said he won't sign a \"ridiculous\" law introducing tougher controls on exports of advanced computer chips.",
+     "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980",
+     "source": "Sky News",
+     "published": "2026-12-28T00:24:00.000Z"
+    },
+    {
+     "title": "Trump refuses to sign chip export controls but lets them become law",
+     "summary": "Trump had indicated as recently as Thursday that he would sign it, and has not explained why he changed his mind.",
+     "url": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
+     "source": "Euronews",
+     "published": "2026-12-28T05:39:33.000Z"
+    },
+    {
+     "title": "Trump will not sign China AI chip bill but will let it become law",
+     "summary": "The bill will require companies to track chips to prevent smuggling and tighten restrictions on chipmaking equipment ⁠exports to China by U.S. allies.",
+     "url": "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/",
+     "source": "Japan Times",
+     "published": "2026-12-28T08:32:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "score": 96.68,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "Financial Times",
+    "The Hindu",
+    "France 24"
+   ],
+   "countries": [
+    "UK",
+    "India",
+    "France"
+   ],
+   "count": 4,
+   "recent12": 4,
    "newestHoursAgo": 0.6,
    "keywords": [
+    "havana",
+    "naval",
+    "cuba",
+    "facility",
+    "struck",
+    "destroy"
+   ],
+   "entities": [
+    "cuba",
+    "havana"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Why has the US struck Cuba and what do we know so far?",
+     "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-28T13:10:17.000Z"
+    },
+    {
+     "title": "Cuba says US attack ‘violates’ international law",
+     "summary": "US said overnight strike destroyed military facility and naval shipyard in Havana",
+     "url": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5",
+     "source": "Financial Times",
+     "published": "2026-12-28T08:22:18.000Z"
+    },
+    {
+     "title": "US strikes on Cuba: Will Havana respond militarily?",
+     "summary": "President Donald Trump said on December 28 that the US had struck military facilities and destroyed offensive drones in Cuba's capital, Havana, after long threatening its communist leadership. We discuss this with our guest, Alexandre Vautravers, editor-in-chief of Revue militaire suisse (RMS).",
+     "url": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-will-havana-respond-militarily",
+     "source": "France 24",
+     "published": "2026-12-28T09:44:02.000Z"
+    },
+    {
+     "title": "U.S. hit military targets in Cuba, says Trump",
+     "summary": "Trump ‌said that the strike destroyed ​a ‌military facility and naval shipyard in ‌the capital Havana, ​was completely successful, and ⁠eliminated all offensive weapons",
+     "url": "https://www.thehindu.com/news/international/usa-military-strikes-on-cuba-donald-trump-december-28-2026/article71864336.ece",
+     "source": "The Hindu",
+     "published": "2026-12-28T09:12:15.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "score": 87.25,
+   "tier": "significant",
+   "sources": [
+    "PBS NewsHour",
+    "The Hindu",
+    "France 24",
+    "Guardian"
+   ],
+   "countries": [
+    "US",
+    "India",
+    "France",
+    "UK"
+   ],
+   "count": 5,
+   "recent12": 1,
+   "newestHoursAgo": 1.7,
+   "keywords": [
+    "ukraine",
+    "russian",
+    "incursion",
+    "kyiv",
+    "european",
+    "crash"
+   ],
+   "entities": [
+    "russian",
+    "ukraine",
+    "european",
+    "kyiv"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+     "summary": "Both Russia and Ukraine have increasingly relied on long-range aerial strikes as movement along the front line has stagnated.",
+     "url": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
+     "source": "PBS NewsHour",
+     "published": "2026-12-27T16:42:46.000Z"
+    },
+    {
+     "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+     "summary": "Russian attacks across Ukraine killed at least 12 people, officials said Sunday, while neighbouring Moldova and Poland reported drones crashing on their territory. Both Moscow and Kyiv have increasingly relied on long-range aerial strikes as movement along the front line has stagnated.",
+     "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+     "source": "France 24",
+     "published": "2026-12-27T21:11:34.000Z"
+    },
+    {
+     "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes, incursions",
+     "summary": "Zelenskyy said that a Russian drone attack had partially destroyed a Red Cross warehouse in Ukraine’s Odesa region",
+     "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article71861804.ece",
+     "source": "The Hindu",
+     "published": "2026-12-27T17:51:39.000Z"
+    },
+    {
+     "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+     "summary": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’ Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to billions of pounds in frozen Russian assets, stating the funds could help end the war by next Christmas. The prime minister’s promise came as Russian strikes resumed on Kyiv shortly after a 48-hour Christmas ceasefire ended, killing at least one person on Boxing Day. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+     "source": "Guardian",
+     "published": "2026-12-27T12:44:01.000Z"
+    },
+    {
+     "title": "Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv",
+     "summary": "Russia's Defence Ministry said that air defences downed 198 Ukrainian drones overnight, as Kyiv's forces target military plants and oil refineries",
+     "url": "https://www.thehindu.com/news/international/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-kyiv/article71864909.ece",
+     "source": "The Hindu",
+     "published": "2026-12-28T12:05:28.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "score": 83.32,
+   "tier": "significant",
+   "sources": [
+    "NPR",
+    "PBS NewsHour",
+    "Africanews",
+    "Euronews"
+   ],
+   "countries": [
+    "US",
+    "Africa",
+    "EU"
+   ],
+   "count": 5,
+   "recent12": 1,
+   "newestHoursAgo": 1.7,
+   "keywords": [
+    "congo",
+    "ebola",
+    "cas",
+    "outbreak",
+    "confirm",
+    "number"
+   ],
+   "entities": [
+    "ebola",
+    "congo"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+     "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+     "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+     "source": "NPR",
+     "published": "2026-12-27T19:07:38.000Z"
+    },
+    {
+     "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+     "summary": "The outbreak is caused by the rare Bundibugyo virus, for which there is no approved vaccine or specific treatment, but trials are underway.",
+     "url": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+     "source": "PBS NewsHour",
+     "published": "2026-12-27T19:08:05.000Z"
+    },
+    {
+     "title": "Ebola epidemic claims over 7,000 lives from nearly 14,000 cases in DR Congo",
+     "summary": "The epidemic is the deadliest in the country's history, with fighting and insecurity complicating efforts to contain the virus in the east.",
+     "url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo",
+     "source": "Euronews",
+     "published": "2026-12-27T17:22:03.000Z"
+    },
+    {
+     "title": "Beni clinic faces attempted arson amid DR Congo Ebola outbreak",
+     "summary": "A clinic was attacked in Beni after a man died of Ebola there, the latest of several attacks that have targeted healthcare workers and health facilities in the Democratic Republic of Congo's deadly Ebola outbreak.",
+     "url": "http://www.africanews.com/2026/12/27/beni-clinic-faces-attempted-arson-amid-dr-congo-ebola-outbreak/",
+     "source": "Africanews",
+     "published": "2026-12-27T10:41:57.000Z"
+    },
+    {
+     "title": "Ebola resurfaces on DR Congo island as 30 deaths reported in a month",
+     "summary": "Authorities are urging residents to remain alert, report suspected infections and cooperate with health teams so that cases can be identified and treated quickly.",
+     "url": "http://www.africanews.com/2026/12/28/ebola-resurfaces-on-dr-congo-island-as-30-deaths-reported-in-a-month/",
+     "source": "Africanews",
+     "published": "2026-12-28T12:02:20.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "score": 80.19,
+   "tier": "significant",
+   "sources": [
+    "PBS NewsHour",
+    "Guardian",
+    "France 24",
+    "The Hindu"
+   ],
+   "countries": [
+    "US",
+    "UK",
+    "France",
+    "India"
+   ],
+   "count": 5,
+   "recent12": 2,
+   "newestHoursAgo": 4.7,
+   "keywords": [
+    "eisenkot",
+    "protest",
+    "riot",
+    "arrest",
+    "task",
+    "violent"
+   ],
+   "entities": [
+    "israel",
+    "eisenkot",
+    "tel aviv",
+    "december",
+    "sunday",
+    "netanyahu",
+    "benjamin netanyahu",
+    "saturday"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Israel's Eisenkot vows a 'firm hand' after violent protests, and other Middle East news",
+     "summary": "Here is the latest news from the Middle East on Sunday.",
+     "url": "https://www.pbs.org/newshour/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-middle-east-news",
+     "source": "PBS NewsHour",
+     "published": "2026-12-27T19:29:30.000Z"
+    },
+    {
+     "title": "Eisenkot orders task force to tackle violence after 100 arrested during anti-govt riots",
+     "summary": "Newly elected Israeli Prime Minister Gadi Eisenkot on Sunday ordered the creation of an interministerial task force to tackle violence, a day after riots erupted at an anti-government demonstration in Tel Aviv. The protest on Saturday was the third consecutive weekly demonstration called by Eisenkot's predecessor Benjamin Netanyahu since Israel's new government took office on December 10.",
+     "url": "https://www.france24.com/en/asia-pacific/20261228-eisenkot-orders-task-force-to-tackle-violence-after-100-arrested-during-anti-govt-riots",
+     "source": "France 24",
+     "published": "2026-12-28T09:04:25.000Z"
+    },
+    {
+     "title": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
+     "summary": "Demonstrators clashed with police after ex-leader told them to keep protesting till new Israeli government falls Israel’s new prime minister, Gadi Eisenkot, has pledged “firm action against those who resort to violence, injure people and engage in dangerous incitement” after a new night of violent demonstrations in Tel Aviv by supporters of Benjamin Netanyahu. Netanyahu, who lost power after an inconclusive election in October , has called for a campaign of protests to oust Israel’s new government. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+     "source": "Guardian",
+     "published": "2026-12-27T17:13:32.000Z"
+    },
+    {
+     "title": "Eisenkot creates task force to tackle violence after 100 arrested during riots",
+     "summary": "Saturday's demonstration was the third consecutive weekly protest called by Netanyahu since Eisenkot's government took office on December 10",
+     "url": "https://www.thehindu.com/news/international/eisenkot-creates-task-force-to-tackle-violence-after-100-arrested-during-riots/article71863951.ece",
+     "source": "The Hindu",
+     "published": "2026-12-28T05:08:24.000Z"
+    },
+    {
+     "title": "100 arrested, 31 police injured in Israel’s anti-government riots",
+     "summary": "According to a police statement, 31 officers were wounded during December 26 protest, while a police horse was injured by a sharp object; A police vehicle was also set ablaze, the second such incident in Tel Aviv in a week.",
+     "url": "https://www.thehindu.com/news/international/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/article71860346.ece",
+     "source": "The Hindu",
+     "published": "2026-12-27T16:12:57.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "score": 76.95,
+   "tier": "significant",
+   "sources": [
+    "PBS NewsHour",
+    "Euronews",
+    "Africanews",
+    "The Hindu"
+   ],
+   "countries": [
+    "US",
+    "EU",
+    "Africa",
+    "India"
+   ],
+   "count": 4,
+   "recent12": 1,
+   "newestHoursAgo": 3.3,
+   "keywords": [
+    "somalia",
+    "ban",
+    "somali",
+    "money",
+    "remittanc",
+    "transfer"
+   ],
+   "entities": [
+    "trump",
+    "somali",
+    "somalia"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Trump targets Somali remittances in new national security move",
+     "summary": "Trump's announcement comes a week after his administration moved to deport more than 4,000 Somali refugees, an action temporarily halted by a judge.",
+     "url": "https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move",
+     "source": "PBS NewsHour",
+     "published": "2026-12-27T20:01:16.000Z"
+    },
+    {
+     "title": "Trump plans to ban money transfers from US to Somalia over alleged links to terrorism",
+     "summary": "The US president claimed money sent home by Somali immigrants routinely reaches criminals and terrorist groups, announcing plans to block the transfers on national security grounds.",
+     "url": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism",
+     "source": "Euronews",
+     "published": "2026-12-27T21:17:24.000Z"
+    },
+    {
+     "title": "Trump seeks to ban remittances from U.S. to Somalia",
+     "summary": "Mr. Trump ‌has singled out Somali refugees ​for criticism repeatedly during his second term in the White House",
+     "url": "https://www.thehindu.com/news/international/trump-seeks-to-ban-remittances-from-us-to-somalia/article71862882.ece",
+     "source": "The Hindu",
+     "published": "2026-12-27T19:09:32.000Z"
+    },
+    {
+     "title": "Trump says he will ban money transfers from US to Somalia",
+     "summary": "US President Donald Trumps says he’s planning to ban money transfers to Somalia - his latest move targeting America’s Somali community.",
+     "url": "http://www.africanews.com/2026/12/28/trump-says-he-will-ban-money-transfers-from-us-to-somalia/",
+     "source": "Africanews",
+     "published": "2026-12-28T10:26:14.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "score": 73.03,
+   "tier": "significant",
+   "sources": [
+    "RFI",
+    "Euronews",
+    "Africanews",
+    "New York Times"
+   ],
+   "countries": [
+    "France",
+    "EU",
+    "Africa",
+    "US"
+   ],
+   "count": 4,
+   "recent12": 2,
+   "newestHoursAgo": 6.2,
+   "keywords": [
+    "ethiopia",
+    "sudan",
+    "aggressor",
+    "state",
+    "cross-bor",
+    "declar"
+   ],
+   "entities": [
+    "ethiopia",
+    "sudan"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
+     "summary": "The attack followed weeks of warnings about a military buildup by the Sudanese paramilitaries, known as the Rapid Support Forces, inside Ethiopia’s border.",
+     "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
+     "source": "New York Times",
+     "published": "2026-12-27T19:34:21.000Z"
+    },
+    {
+     "title": "Sudan declares Ethiopia 'aggressor state', calls for emergency UN meeting",
+     "summary": "Sudan declared neighbouring Ethiopia an \"aggressor state\" on Sunday, accusing it of allowing cross-border attacks as thousands flee fighting that has raised fears of a new front in the country's nearly four-year war. It has requested an emergency meeting of the UN Security Council on Monday.",
+     "url": "https://www.rfi.fr/en/africa/20261228-mon-8am-sudan-declares-ethiopia-aggressor-state-calls-for-emergency-un-meetingy",
+     "source": "RFI",
+     "published": "2026-12-28T07:03:34.000Z"
+    },
+    {
+     "title": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
+     "summary": "The accusation follows clashes near the Ethiopian border, raising fears that Sudan's nearly four-year civil war could spill further into the wider region.",
+     "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
+     "source": "Euronews",
+     "published": "2026-12-27T20:38:54.000Z"
+    },
+    {
+     "title": "Sudan declares Ethiopia an aggressor state as thousands flee border clashes",
+     "summary": "UN humanitarian coordinator Denise Brown warned that the fighting threatens more than 55,000 refugees and 150,000 displaced people already living in Gedaref state.",
+     "url": "http://www.africanews.com/2026/12/28/sudan-declares-ethiopia-an-aggressor-state-as-thousands-flee-border-clashes/",
+     "source": "Africanews",
+     "published": "2026-12-28T07:32:35.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "score": 57.14,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "France 24",
+    "RFI"
+   ],
+   "countries": [
+    "UK",
+    "France"
+   ],
+   "count": 3,
+   "recent12": 1,
+   "newestHoursAgo": 3.8,
+   "keywords": [
+    "bhv",
+    "store",
+    "pari",
+    "departmen",
+    "historic",
+    "good"
+   ],
+   "entities": [
+    "bhv",
+    "paris",
+    "sunday"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Historic Paris BHV department store closes after 170 years",
+     "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+     "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-27T16:09:39.000Z"
+    },
+    {
+     "title": "Bazar no more: Historic Paris department store BHV shuts for good",
+     "summary": "The landmark BHV department store in central Paris, long beloved for providing generations of Parisians with everything from high-end pens to unique doorknobs, was shutting its doors for good on Sunday after 170 years of business.",
+     "url": "https://www.france24.com/en/video/20261228-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good",
+     "source": "France 24",
+     "published": "2026-12-28T09:54:09.000Z"
+    },
+    {
+     "title": "End of an era: Paris farewells iconic BHV stores amid financial turmoil",
+     "summary": "The iconic Parisian department store BHV and its sister store, located in the Yvelines department west of Paris, will close their doors for good this Sunday evening, after 170 years in business. This due to the lack of a sufficiently solid takeover offer.",
+     "url": "https://www.rfi.fr/en/france/20261227-end-of-an-era-paris-farewells-iconic-bhv-stores-amid-financial-turmoil",
+     "source": "RFI",
+     "published": "2026-12-27T10:58:01.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "score": 55.59,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "Euronews",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "EU",
+    "India"
+   ],
+   "count": 3,
+   "recent12": 1,
+   "newestHoursAgo": 4.5,
+   "keywords": [
+    "nino-link",
+    "bolivia",
+    "heat",
+    "temperatu",
+    "dead",
+    "heatwave"
+   ],
+   "entities": [
+    "bolivia",
+    "niño-linked"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+     "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+     "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-27T13:34:38.000Z"
+    },
+    {
+     "title": "El Niño-linked heat leaves 13 dead in Bolivia as Paraguay town evacuates amid floods",
+     "summary": "The climate phenomenon has seemingly caused over 200 deaths in Latin America and thousands of displaced people, with uneven impacts ranging from torrential rains to droughts and record temperatures.",
+     "url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
+     "source": "Euronews",
+     "published": "2026-12-27T15:26:28.000Z"
+    },
+    {
+     "title": "13 dead in Bolivia in El Nino-linked heat wave",
+     "summary": "El Nino, a cyclical phenomenon that raises temperatures in the Pacific Ocean and disrupts precipitation patterns across the globe, has led to severe droughts in Central America and heavy rains and flooding in Andean countries",
+     "url": "https://www.thehindu.com/news/international/13-dead-in-bolivia-in-el-nino-linked-heat-wave/article71864318.ece",
+     "source": "The Hindu",
+     "published": "2026-12-28T09:15:53.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "score": 55.31,
+   "tier": "soft",
+   "sources": [
+    "BBC",
+    "NPR",
+    "DW",
+    "RFI",
+    "Guardian",
+    "The Hindu",
+    "Sky News",
+    "France 24"
+   ],
+   "countries": [
+    "UK",
+    "US",
+    "Germany",
+    "France",
+    "India"
+   ],
+   "count": 9,
+   "recent12": 1,
+   "newestHoursAgo": 10.2,
+   "keywords": [
     "hezbollah",
-    "strike",
-    "commander",
     "lebanon",
-    "senior",
-    "israeli"
+    "commander",
+    "israeli",
+    "israel",
+    "kill"
    ],
    "entities": [
     "hezbollah",
@@ -41,18 +1090,30 @@
     "israel",
     "beirut",
     "lebanon",
-    "the israeli",
-    "bilal abu issa",
-    "iran-backed"
+    "gadi eisenkot"
    ],
-   "soft": false,
+   "soft": true,
    "items": [
     {
-     "title": "Hezbollah's top military commander killed in Israeli air strike",
+     "title": "Funeral held for Hezbollah commander killed in Israeli strike",
      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "published": "2026-12-27T06:48:17.000Z"
+     "published": "2026-12-27T17:51:10.000Z"
+    },
+    {
+     "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+     "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
+     "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-27T16:40:24.000Z"
+    },
+    {
+     "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+     "summary": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
+     "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+     "source": "NPR",
+     "published": "2026-12-27T14:56:47.000Z"
     },
     {
      "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
@@ -62,97 +1123,843 @@
      "published": "2026-12-27T10:53:00.000Z"
     },
     {
-     "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
-     "summary": "The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment.",
-     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
-     "source": "New York Times",
-     "published": "2026-12-26T22:26:50.000Z"
+     "title": "Lebanon slams 'dangerous escalation' after Israeli strike kills Hezbollah commander",
+     "summary": "Lebanon's president condemned fresh Israeli strikes as a \"dangerous escalation\" after three people including a Hezbollah commander were killed near Beirut a day earlier and further attacks on Sunday targeted the country's east.",
+     "url": "https://www.rfi.fr/en/international/20261227-lebanon-slams-dangerous-escalation-after-israeli-strike-kills-hezbollah-commander",
+     "source": "RFI",
+     "published": "2026-12-27T10:57:58.000Z"
     },
     {
-     "title": "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months",
-     "summary": "The Israeli strike comes during growing domestic unrest in Lebanon, where Hezbollah has been engaged in an escalating power struggle with the government.",
-     "url": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months",
-     "source": "PBS NewsHour",
-     "published": "2026-12-26T21:09:18.000Z"
-    },
-    {
-     "title": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
-     "summary": "Bilal Abu Issa targeted in air strike near Beirut while more than 120 are injured in clashes in Tel Aviv",
-     "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
-     "source": "Financial Times",
-     "published": "2026-12-27T10:27:15.000Z"
-    },
-    {
-     "title": "Hezbollah confirms death of chief of staff in Israeli strike",
-     "summary": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a hideout in the Mount Lebanon area, describing him as an immediate threat. Hezbollah confirmed the death of its senior commander, condemning what it called a “treacherous Israeli attack”, and said a funeral procession would take place in the Lebanese capital later on Sunday.",
-     "url": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
+     "title": "Explosions in south Beirut caused by factory chemical reaction, Hezbollah says",
+     "summary": "A chemical reaction set off multiple explosions in a shoe factory in Beirut on Monday, Hezbollah said, after the blasts sent residents fleeing and sparked reports of Israeli strikes. Initial media reports citing unnamed sources suggested Israel had conducted new air strikes, which both an Israeli military official and Hezbollah quickly denied. Read our liveblog to see how the day's events unfolded.",
+     "url": "https://www.france24.com/en/middle-east/20261228-live-explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says",
      "source": "France 24",
-     "published": "2026-12-27T09:31:58.000Z"
+     "published": "2026-12-28T03:33:01.000Z"
     },
     {
-     "title": "Senior Hezbollah commander killed in Israeli strike on Lebanon",
-     "summary": "Hezbollah confirmed Abu Issa was killed in an attack on the Doha al-Hoss area south of Beirut and that a funeral would take place at 2:30 pm local time.",
-     "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
-     "source": "Euronews",
-     "published": "2026-12-27T07:00:36.000Z"
-    },
-    {
-     "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
-     "summary": "Abu Issa killed in first such strike on a senior Hezbollah figure under Israel’s new leadership The Israeli military killed Hezbollah’s military ⁠commander south of Beirut, the Iran-backed militant group said on Sunday, the first such strike on a senior Hezbollah figure under Israel’s new leadership. Saturday’s ⁠strike in the Mount ⁠Lebanon area ​was the closest to the capital, Beirut, since Israel and Lebanon agreed to a US-brokered ceasefire in June. Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+     "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+     "summary": "Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commander Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation of Israeli military action in Lebanon since Gadi Eisenkot took over as prime minister earlier this ⁠month. Two airstrikes targeted a building in the village ⁠of Nabi Chit and followed an Israeli military evacuation warning – the first in Lebanon since early September – urging residents to move at least 300 metres away from what it said were Hezbollah facili",
+     "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
      "source": "Guardian",
-     "published": "2026-12-27T05:40:00.000Z"
+     "published": "2026-12-27T18:18:58.000Z"
     },
     {
-     "title": "Hezbollah senior commander killed in Israeli strike, armed group confirms",
-     "summary": "The strike in the ‌Mount Lebanon ​area was the closest ⁠to the capital since Israel ‌and Hezbollah agreed to a U.S.-brokered ceasefire in June",
-     "url": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
+     "title": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah",
+     "summary": "The strikes mark an escalation in Israeli military action ‌in Lebanon ⁠since Prime Minister Gadi Eisenkot took office earlier this month",
+     "url": "https://www.thehindu.com/news/international/israel-launches-wave-of-strikes-on-eastern-lebanon-in-escalating-attacks-on-hezbollah/article71862594.ece",
      "source": "The Hindu",
-     "published": "2026-12-27T07:07:59.000Z"
+     "published": "2026-12-27T15:44:46.000Z"
+    },
+    {
+     "title": "Israel warns it will strike 'without mercy' after killing Hezbollah commander in Lebanon",
+     "summary": "Israel has warned it will strike its enemies \"with an iron fist and without mercy\" after killing Hezbollah's chief of staff in Lebanon.",
+     "url": "https://news.sky.com/story/israel-warns-it-will-strike-without-mercy-after-killing-hezbollah-commander-in-lebanon-13627948",
+     "source": "Sky News",
+     "published": "2026-12-27T21:11:00.000Z"
     }
    ]
   },
   {
-   "rank": 2,
-   "score": 187.19,
-   "tier": "major",
+   "rank": 15,
+   "score": 54.32,
+   "tier": "soft",
+   "sources": [
+    "BBC",
+    "PBS NewsHour",
+    "New York Times",
+    "Africanews",
+    "Guardian",
+    "The Hindu",
+    "Sky News"
+   ],
+   "countries": [
+    "UK",
+    "US",
+    "Africa",
+    "India"
+   ],
+   "count": 8,
+   "recent12": 1,
+   "newestHoursAgo": 4.3,
+   "keywords": [
+    "concert",
+    "cameroon",
+    "rapper",
+    "tiakola",
+    "crush",
+    "stampede"
+   ],
+   "entities": [
+    "tiakola",
+    "cameroon",
+    "french",
+    "saturday",
+    "yaoundé",
+    "cameroon the",
+    "african"
+   ],
+   "soft": true,
+   "items": [
+    {
+     "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+     "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+     "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-28T01:13:42.000Z"
+    },
+    {
+     "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+     "summary": "The stampede happened late Saturday evening as thousands of fans headed for the Ngoa-Ekelle Military Stadium for the concert, part of Tiakola's African tour to promote his latest album.",
+     "url": "https://www.pbs.org/newshour/world/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon",
+     "source": "PBS NewsHour",
+     "published": "2026-12-27T16:22:19.000Z"
+    },
+    {
+     "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+     "summary": "Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out.",
+     "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
+     "source": "New York Times",
+     "published": "2026-12-27T21:06:46.000Z"
+    },
+    {
+     "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+     "summary": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told Reuters the crush happened after thousands of people tried to pass through small entrances at the concert venue, a military stadium in the capital, Yaoundé, on Saturday night. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+     "source": "Guardian",
+     "published": "2026-12-27T16:48:23.000Z"
+    },
+    {
+     "title": "At least 21 dead in crowd crush at rapper's concert in Cameroon",
+     "summary": "The concert had been due to take place on Saturday ‌(December 26, 2026) evening at a military stadium in the capital Yaounde",
+     "url": "https://www.thehindu.com/news/international/several-dead-in-crowd-crush-at-rapper-concert-in-cameroon/article71863133.ece",
+     "source": "The Hindu",
+     "published": "2026-12-27T21:55:12.000Z"
+    },
+    {
+     "title": "At least 21 die in stampede before rapper's concert, say authorities",
+     "summary": "At least 21 people have been killed in a stampede ahead of a concert in Cameroon’s capital, the country's prime minister's office has said.",
+     "url": "https://news.sky.com/story/at-least-21-die-in-stampede-before-rapper-tiakolas-stadium-concert-in-cameroon-authorities-say-13627876",
+     "source": "Sky News",
+     "published": "2026-12-27T15:55:00.000Z"
+    },
+    {
+     "title": "At least 21 killed in stampede before French rapper Tiakola's Cameroon show",
+     "summary": "At least 21 people were crushed to death and 31 injured as crowds entered a stadium in Yaoundé where French rapper Tiakola was set to perform.",
+     "url": "http://www.africanews.com/2026/12/27/at-least-21-killed-in-stampede-before-french-rapper-tiakolas-cameroon-show/",
+     "source": "Africanews",
+     "published": "2026-12-27T16:38:54.000Z"
+    },
+    {
+     "title": "Cameroon blames poor organization for deadly concert stampede",
+     "summary": "In a statement posted on Instagram, Tiakola’s production company, M3lo World, expressed sympathy for the victims and wished those injured a speedy recovery. It also announced the cancellation of the remaining dates on the rapper’s African tour.",
+     "url": "http://www.africanews.com/2026/12/28/cameroon-blames-poor-organization-for-deadly-concert-stampede/",
+     "source": "Africanews",
+     "published": "2026-12-28T09:29:15.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 16,
+   "score": 52.67,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "The Hindu",
+    "Japan Times"
+   ],
+   "countries": [
+    "UK",
+    "India",
+    "Japan"
+   ],
+   "count": 3,
+   "recent12": 3,
+   "newestHoursAgo": 6.5,
+   "keywords": [
+    "execut",
+    "care",
+    "killer",
+    "japan",
+    "mas",
+    "home"
+   ],
+   "entities": [
+    "japan",
+    "satoshi uematsu"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Japan executes man who stabbed 19 people in a care home",
+     "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+     "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-28T07:15:27.000Z"
+    },
+    {
+     "title": "Japan executes two death row inmates including 2016 care home killer",
+     "summary": "One of them was Satoshi Uematsu, who was convicted of killing 19 people and injuring 26 at the Yamayuri-en residential centre near Tokyo",
+     "url": "https://www.thehindu.com/news/international/japan-executes-two-death-row-inmates-including-2016-care-home-killer/article71863844.ece",
+     "source": "The Hindu",
+     "published": "2026-12-28T02:41:40.000Z"
+    },
+    {
+     "title": "Sagamihara mass murderer executed along with killer of two",
+     "summary": "Satoshi Uematsu was convicted of killing 19 people and injuring 26 at a care facility for those with disabilities in Kanagawa Prefecture in 2016.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/crime-legal/sagamihara-execution-mass-murder/",
+     "source": "Japan Times",
+     "published": "2026-12-28T06:52:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "score": 47.19,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "New York Times",
+    "Japan Times"
+   ],
+   "countries": [
+    "UK",
+    "US",
+    "Japan"
+   ],
+   "count": 4,
+   "recent12": 1,
+   "newestHoursAgo": 11.1,
+   "keywords": [
+    "ukraine",
+    "russia",
+    "ballistic",
+    "missil",
+    "us",
+    "two-day"
+   ],
+   "entities": [
+    "russia",
+    "ukraine"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+     "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-27T23:05:52.000Z"
+    },
+    {
+     "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+     "summary": "An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.",
+     "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+     "source": "New York Times",
+     "published": "2026-12-27T18:07:13.000Z"
+    },
+    {
+     "title": "How Ukraine Is Fighting Russia Around the World",
+     "summary": "Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.",
+     "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+     "source": "New York Times",
+     "published": "2026-12-27T10:01:00.000Z"
+    },
+    {
+     "title": "Russia resumes Ukraine attacks after two-day Christmas truce",
+     "summary": "The main target was Ukraine's energy infrastructure, including thermal power plants and high-voltage substations.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/28/world/russia-ukraine-resume-attacks/",
+     "source": "Japan Times",
+     "published": "2026-12-28T02:41:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "score": 42.82,
+   "tier": "minor",
+   "sources": [
+    "PBS NewsHour",
+    "France 24"
+   ],
+   "countries": [
+    "US",
+    "France"
+   ],
+   "count": 3,
+   "recent12": 3,
+   "newestHoursAgo": 1.7,
+   "keywords": [
+    "strik",
+    "strangleh",
+    "dramatica",
+    "dramatic",
+    "ordinary",
+    "condition"
+   ],
+   "entities": [
+    "cuba",
+    "cubans",
+    "trump",
+    "president donald trump",
+    "december"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Trump says U.S. has launched strikes on Cuba after months of rising tensions",
+     "summary": "The U.S. military action is a dramatic escalation after an American economic stranglehold on the island that has turned ordinary Cubans' living conditions dramatically worse.",
+     "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions",
+     "source": "PBS NewsHour",
+     "published": "2026-12-28T08:35:41.000Z"
+    },
+    {
+     "title": "US strikes on Cuba: The situation on the ground",
+     "summary": "President Donald Trump said December 28 that the US launched military strikes on Cuba, a dramatic escalation after threatening its government for months and tightening an economic stranglehold on the island that has dramatically worsened living conditions for ordinary Cubans.",
+     "url": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-the-situation-on-the-ground",
+     "source": "France 24",
+     "published": "2026-12-28T12:05:32.000Z"
+    },
+    {
+     "title": "Havana port strikes: Trump talks of 'freeing Cuba'",
+     "summary": "President Donald Trump said on December 28 that the US had launched military strikes on Cuba, a dramatic escalation after months of threats against its government and an economic stranglehold on the island that has dramatically worsened living conditions for ordinary Cubans. The Guardian's bureau chief, David Smith, tells us more.",
+     "url": "https://www.france24.com/en/video/20261228-havana-port-strikes-trump-talks-of-freeing-cuba",
+     "source": "France 24",
+     "published": "2026-12-28T09:41:04.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 19,
+   "score": 39.47,
+   "tier": "significant",
+   "sources": [
+    "France 24",
+    "Guardian",
+    "Sky News"
+   ],
+   "countries": [
+    "France",
+    "UK"
+   ],
+   "count": 3,
+   "recent12": 1,
+   "newestHoursAgo": 10.6,
+   "keywords": [
+    "grow",
+    "lawmaker",
+    "answer",
+    "fox",
+    "cuba",
+    "warn"
+   ],
+   "entities": [
+    "cuba",
+    "sunday",
+    "president donald trump",
+    "fox news",
+    "trump"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "US lawmakers warn against military action in Cuba as fears of attack grow",
+     "summary": "US lawmakers warned on Sunday against military action in Cuba as a US military buildup in the region fuelled concerns about a possible attack. President Donald Trump told Fox News that Washington had “a chance to free Cuba” and expressed concern over the country's growing arsenal of drones and missiles.",
+     "url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
+     "source": "France 24",
+     "published": "2026-12-28T00:31:23.000Z"
+    },
+    {
+     "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+     "summary": "Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with Fox Donald Trump reportedly cast Cuba ’s drones and missiles as a direct threat to the United States during a phone call with a Fox News correspondent on Sunday, during which the president also said: “We have a chance to free Cuba.” Reporting from Tel Aviv, Trey Yingst, the Fox correspondent, said that the US president alleged, during a 20-minute conversation, that Cuba is building more drones and missiles and said that he is not happy about it. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+     "source": "Guardian",
+     "published": "2026-12-27T21:47:29.000Z"
+    },
+    {
+     "title": "'A war is not the answer': Trump urged not to invade Cuba as opposition grows",
+     "summary": "President Donald Trump has been warned \"a war of aggression is not the answer\" amid growing concerns he could launch military action in Cuba.",
+     "url": "https://news.sky.com/story/trump-urged-not-to-invade-cuba-as-several-republicans-join-opposition-13627988",
+     "source": "Sky News",
+     "published": "2026-12-28T03:07:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "score": 39.45,
+   "tier": "minor",
+   "sources": [
+    "New York Times",
+    "The Hindu"
+   ],
+   "countries": [
+    "US",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 0.7,
+   "keywords": [
+    "democrat",
+    "congres",
+    "swift",
+    "rebuk",
+    "some",
+    "republica"
+   ],
+   "entities": [
+    "trump",
+    "democrats",
+    "congress"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
+     "summary": "The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control of Congress.",
+     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
+     "source": "New York Times",
+     "published": "2026-12-28T13:02:53.000Z"
+    },
+    {
+     "title": "U.S. Democrats, some Republicans warn against Trump attack on Cuba",
+     "summary": "House Minority Leader Hakeem Jeffries, a New York Democrat who will become House speaker when ​his party takes control of Congress on January 3, ‌called any military strike against Cuba a war of aggression",
+     "url": "https://www.thehindu.com/news/international/us-democrats-some-republicans-warn-against-trump-attack-on-cuba/article71863798.ece",
+     "source": "The Hindu",
+     "published": "2026-12-28T01:52:25.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "score": 36.52,
+   "tier": "minor",
+   "sources": [
+    "France 24",
+    "The Hindu"
+   ],
+   "countries": [
+    "France",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 1.6,
+   "keywords": [
+    "revolutio",
+    "key",
+    "strik",
+    "fidel",
+    "castro",
+    "moment"
+   ],
+   "entities": [
+    "cuba",
+    "here"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "From Fidel Castro's revolution to US strikes: Five key moments in Cuba's history",
+     "summary": "From Fidel Castro's 1959 revolution to the latest US strikes on Havana, Cuba's history has been shaped by decades of confrontation with Washington. Here are five defining moments.",
+     "url": "https://www.france24.com/en/americas/20261228-fidel-castro-revolution-us-strikes-five-key-moments-cuba-history",
+     "source": "France 24",
+     "published": "2026-12-28T10:17:17.000Z"
+    },
+    {
+     "title": "U.S.-Cuba tensions escalate: Timeline of key events from 1950s revolution to 2026 strikes",
+     "summary": "Before the December 28 strikes, U.S-Cuba relations were already at their lowest point. Here is a look at U.S.-Cuba relations since the 1950s",
+     "url": "https://www.thehindu.com/news/international/us-cuba-relations-timeline-from-1950s-revolution-to-2026-strikes/article71864685.ece",
+     "source": "The Hindu",
+     "published": "2026-12-28T12:07:19.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 22,
+   "score": 34.82,
+   "tier": "minor",
+   "sources": [
+    "Guardian",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 1.6,
+   "keywords": [
+    "talk",
+    "direct",
+    "iran",
+    "receiv",
+    "message",
+    "tehran"
+   ],
+   "entities": [
+    "iran",
+    "tehran"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Iran dismisses US proposal of direct talks as propaganda to ‘prepare ground for another attack’",
+     "summary": "Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of force US attacks Cuba – live updates The leak to US media of a three-week-old letter from the US vice-president, JD Vance, and the treasury secretary, Scott Bessent, to the Iranian leadership seeking direct talks was a “piece of propaganda designed to prepare the ground for another attack on Iran”, the Iranian leadership said on Monday. The briefing to US media claimed Vance and Bessent had on 5 December written a letter to the Iranian leadership, delivered through what the US described as mult",
+     "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+     "source": "Guardian",
+     "published": "2026-12-28T12:06:48.000Z"
+    },
+    {
+     "title": "Iran says it received ‘message’ from U.S. on direct talks",
+     "summary": "Tehran describes the communication as psychological warfare after reports that U.S. officials sought negotiations to avert further escalation",
+     "url": "https://www.thehindu.com/news/international/iran-says-it-received-message-from-us-on-direct-talks/article71864544.ece",
+     "source": "The Hindu",
+     "published": "2026-12-28T09:21:31.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 23,
+   "score": 34.68,
+   "tier": "minor",
+   "sources": [
+    "New York Times",
+    "The Hindu"
+   ],
+   "countries": [
+    "US",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 4.6,
+   "keywords": [
+    "taiwan",
+    "reject",
+    "china",
+    "claim",
+    "part",
+    "invasion"
+   ],
+   "entities": [
+    "taiwan",
+    "china"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
+     "summary": "President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous.",
+     "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+     "source": "New York Times",
+     "published": "2026-12-28T08:31:13.000Z"
+    },
+    {
+     "title": "Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion",
+     "summary": "U.S. news outlet Axios reported that the U.S. President warned Republican lawmakers about the bill, saying it would spark a feud with Beijing that could lead to an invasion of Taiwan, the self-ruled democracy that China claims as part of its territory",
+     "url": "https://www.thehindu.com/news/international/taiwan-rejects-reported-trump-remarks-on-inevitable-chinese-invasion/article71864302.ece",
+     "source": "The Hindu",
+     "published": "2026-12-28T09:10:28.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 24,
+   "score": 34.22,
+   "tier": "minor",
+   "sources": [
+    "France 24",
+    "Euronews"
+   ],
+   "countries": [
+    "France",
+    "EU"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 2.4,
+   "keywords": [
+    "possible",
+    "diaz-cane",
+    "everyth",
+    "avoid",
+    "military",
+    "escalatio"
+   ],
+   "entities": [
+    "cuba"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "🔴 Live: President Díaz-Canel says Cuba will do everything possible to avoid a military escalation",
+     "summary": "",
+     "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
+     "source": "France 24",
+     "published": "2026-12-28T11:21:20.000Z"
+    },
+    {
+     "title": "Díaz-Canel says Cuba will not surrender to possible US military aggression",
+     "summary": "The Cuban leader has responded to mounting pressure from Washington and reports of possible military intervention. The arrival of 22 tanker aircraft in Florida and recent US manoeuvres are further heightening tensions between the two countries.",
+     "url": "https://www.euronews.com/2026/12/27/diaz-canel-says-cuba-will-not-surrender-to-possible-us-military-aggression",
+     "source": "Euronews",
+     "published": "2026-12-27T15:10:04.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 25,
+   "score": 33.81,
+   "tier": "minor",
+   "sources": [
+    "NPR",
+    "PBS NewsHour"
+   ],
+   "countries": [
+    "US"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 4,
+   "keywords": [
+    "energy",
+    "increas",
+    "blockade",
+    "sanction",
+    "flex",
+    "muscle"
+   ],
+   "entities": [
+    "trump",
+    "cuba"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+     "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports.",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+     "source": "NPR",
+     "published": "2026-12-27T21:12:10.000Z"
+    },
+    {
+     "title": "A timeline of U.S.-Cuba tensions from revolution to Trump's energy blockade",
+     "summary": "Recent years have seen increased sanctions and diplomatic tensions, highlighting the ongoing complexity of the relationship between the two countries.",
+     "url": "https://www.pbs.org/newshour/politics/a-timeline-of-u-s-cuba-tensions-from-revolution-to-trumps-energy-blockade",
+     "source": "PBS NewsHour",
+     "published": "2026-12-28T09:43:40.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 26,
+   "score": 32.11,
+   "tier": "minor",
+   "sources": [
+    "Guardian",
+    "Japan Times"
+   ],
+   "countries": [
+    "UK",
+    "Japan"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 2.6,
+   "keywords": [
+    "airstrike",
+    "sit",
+    "cuba",
+    "aggressiv",
+    "iran",
+    "february"
+   ],
+   "entities": [
+    "trump",
+    "cuba",
+    "iran"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
+     "summary": "Havana has signalled it will defy the US as Trump’s language lays the groundwork for a broader intervention US attacks Cuba – latest updates Donald Trump is ready for a war with Cuba, saying the US is “locked and loaded” after strikes on the port of Havana that marked the most direct attack on the island’s communist government since John F Kennedy backed the failed Bay of Pigs invasion of 1961. And despite US voters’ anger over the war in Iran and ensuing economic fallout, the attack signalled that Trump will double down on his aggressive foreign policy as he enters the lame-duck era of his fi",
+     "url": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
+     "source": "Guardian",
+     "published": "2026-12-28T11:09:04.000Z"
+    },
+    {
+     "title": "Trump says U.S. launched airstrike on military sites in Cuba",
+     "summary": "The U.S. president has repeatedly suggested Cuba would be next in line for attack after Iran, which he bombed along with Israel in late February.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/28/world/trump-cuba-drone-missile/",
+     "source": "Japan Times",
+     "published": "2026-12-28T08:15:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 27,
+   "score": 30.78,
+   "tier": "minor",
+   "sources": [
+    "Guardian",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 5.3,
+   "keywords": [
+    "shoot",
+    "californi",
+    "temple",
+    "sikh",
+    "camp",
+    "gurdwara"
+   ],
+   "entities": [
+    "sikh",
+    "california",
+    "french camp"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Sikh temple shooting in northern California injures at least six",
+     "summary": "Police say one suspect arrested after shooting at busy temple in French Camp on Sunday A shooting at a Sikh temple in northern California has left six people in hospital, authorities said. The shooting was reported at the temple in French Camp shortly after 5pm on Sunday, the San Joaquin county sheriff’s office said. Guardian staff contributed reporting Continue reading...",
+     "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+     "source": "Guardian",
+     "published": "2026-12-28T08:24:49.000Z"
+    },
+    {
+     "title": "Six injured in shooting at gurdwara in California; one arrested",
+     "summary": "The San Joaquin County Sheriff's Office said it was investigating a shooting at the Sikh temple on Manthey Road in French Camp",
+     "url": "https://www.thehindu.com/news/international/shooting-at-gurdwara-in-california-one-arrested/article71864024.ece",
+     "source": "The Hindu",
+     "published": "2026-12-28T06:07:36.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 28,
+   "score": 27,
+   "tier": "minor",
+   "sources": [
+    "The Hindu",
+    "Japan Times"
+   ],
+   "countries": [
+    "India",
+    "Japan"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 7.8,
+   "keywords": [
+    "education",
+    "resign",
+    "fundrais",
+    "seki",
+    "japanese",
+    "embattl"
+   ],
+   "entities": [],
+   "soft": false,
+   "items": [
+    {
+     "title": "Japanese Education Minister resigns over fundraising scandal",
+     "summary": "Grilled in parliament by opposition lawmakers since the issue surfaced in October, Seki had apologised over the incidents",
+     "url": "https://www.thehindu.com/news/international/japanese-education-minister-resigns-over-fundraising-scandal/article71863827.ece",
+     "source": "The Hindu",
+     "published": "2026-12-28T02:25:51.000Z"
+    },
+    {
+     "title": "Embattled education minister Yoshihiro Seki resigns",
+     "summary": "The minister, the second to quit Prime Minister Sanae Takaichi's Cabinet, had faced criticism over controversial political fundraising events.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/politics/education-minister-seki-resigns/",
+     "source": "Japan Times",
+     "published": "2026-12-28T05:57:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 29,
+   "score": 25.92,
+   "tier": "minor",
+   "sources": [
+    "The Hindu",
+    "Africanews"
+   ],
+   "countries": [
+    "India",
+    "Africa"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 7.7,
+   "keywords": [
+    "nuclear",
+    "iran",
+    "activiti",
+    "stronger",
+    "inspectio",
+    "guarante"
+   ],
+   "entities": [
+    "iran"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Iran says it will continue nuclear activities 'stronger than before'",
+     "summary": "Tehran has ‌not ⁠disclosed what happened to its stock ⁠of highly enriched uranium, which included material close to weapons grade that remains unaccounted for",
+     "url": "https://www.thehindu.com/news/international/iran-says-it-will-continue-nuclear-activities-stronger-than-before/article71862352.ece",
+     "source": "The Hindu",
+     "published": "2026-12-27T14:42:35.000Z"
+    },
+    {
+     "title": "Iran suspends nuclear inspections, demands security guarantees",
+     "summary": "Iran maintains that its nuclear programme is peaceful and intended for civilian applications, including energy production, agriculture and healthcare.",
+     "url": "http://www.africanews.com/2026/12/28/iran-suspends-nuclear-inspections-demands-security-guarantees/",
+     "source": "Africanews",
+     "published": "2026-12-28T06:02:10.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 30,
+   "score": 25.22,
+   "tier": "significant",
    "sources": [
     "BBC",
     "DW",
-    "France 24",
-    "Guardian",
-    "Africanews",
-    "The Hindu",
-    "New York Times"
+    "Africanews"
    ],
    "countries": [
     "UK",
     "Germany",
-    "France",
-    "Africa",
-    "India",
-    "US"
+    "Africa"
    ],
-   "count": 8,
-   "recent12": 7,
-   "newestHoursAgo": 1.6,
+   "count": 3,
+   "recent12": 0,
+   "newestHoursAgo": 28.5,
    "keywords": [
-    "netanyahu",
-    "clash",
+    "protester",
     "pro-netan",
-    "benjamin",
+    "clash",
     "israeli",
-    "police"
+    "police",
+    "netanyahu"
    ],
    "entities": [
-    "netanyahu",
     "israeli",
-    "benjamin netanyahu",
-    "tel aviv",
-    "israel",
-    "sunday",
-    "arab",
-    "pro-netanyahu"
+    "netanyahu",
+    "israel"
    ],
    "soft": false,
    "items": [
@@ -171,41 +1978,6 @@
      "published": "2026-12-27T08:44:00.000Z"
     },
     {
-     "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
-     "summary": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government.",
-     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-     "source": "New York Times",
-     "published": "2026-12-27T07:17:21.000Z"
-    },
-    {
-     "title": "Israel: Gadi Eisenkot holds emergency meeting",
-     "summary": "Israeli Prime Minister Gadi Eisenkot is holding a special meeting this Sunday to address what he described as “violence and incitement of hatred in Israeli society”. The meeting comes after supporters of former prime minister Benjamin Netanyahu clashed with police during demonstrations in Tel Aviv, leaving dozens injured, including at least 31 security personnel. Netanyahu has accused his successor of working with supporters of terrorism by cooperating with Arab political parties. France 24 correspondent Noga Tarnopolsky reports from Jerusalem,",
-     "url": "https://www.france24.com/en/israel-gadi-eisenkot-holds-emergency-meeting",
-     "source": "France 24",
-     "published": "2026-12-27T09:52:58.000Z"
-    },
-    {
-     "title": "Pro-Netanyahu supporters clash with police, set fires",
-     "summary": "Israeli Prime Minister Gadi Eisenkot is holding a special meeting this Sunday to address what he described as “violence and incitement of hatred in Israeli society”. The meeting comes after supporters of former prime minister Benjamin Netanyahu clashed with police during demonstrations in Tel Aviv, leaving dozens injured, including at least 31 security personnel. Netanyahu has accused his successor of working with supporters of terrorism by cooperating with Arab political parties. Eliza Herbert reports.",
-     "url": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires",
-     "source": "France 24",
-     "published": "2026-12-27T09:51:51.000Z"
-    },
-    {
-     "title": "Israeli minister to hold emergency meeting with PM after latest night of violent protests",
-     "summary": "Crowds in Tel Aviv lit fireworks and threw metal barricades at mounted police on Saturday night, after speech by former leader Benjamin Netanyahu Israel’s national security minister, Yair Golan, will ​hold an emergency meeting with ‌the country’s new prime minister, Gadi Eisenkot, on Sunday, after a night of violent protests in Tel Aviv by supporters of Benjamin Netanyahu. Netanyahu, who lost power after an inconclusive election in October , has called for a campaign of protests to oust Israel’s new government. Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-     "source": "Guardian",
-     "published": "2026-12-27T09:45:53.000Z"
-    },
-    {
-     "title": "Former Israeli PM Benjamin Netanyahu calls fresh anti-government protest one week after violent clashes",
-     "summary": "Netanyahu has condemned violence at previous anti-government protests, while continuing to allege that the new government is \"controlled by supporters of terrorism who want to bring an end to the Jewish state\"",
-     "url": "https://www.thehindu.com/news/international/former-israeli-pm-benjamin-netanyahu-calls-fresh-anti-government-protest-one-week-after-violent-clashes/article71858965.ece",
-     "source": "The Hindu",
-     "published": "2026-12-26T11:52:26.000Z"
-    },
-    {
      "title": "Netanyahu vows to topple new Israeli government in address to protesters",
      "summary": "Former Israeli Prime Minister Benjamin Netanyahu accused the country's new government of putting Israel's democracy at risk, in a video message to an anti-government rally on Saturday.",
      "url": "http://www.africanews.com/2026/12/27/netanyahu-vows-to-topple-new-israeli-government-in-address-to-protesters/",
@@ -215,1191 +1987,140 @@
    ]
   },
   {
-   "rank": 3,
-   "score": 119.85,
-   "tier": "major",
-   "sources": [
-    "PBS NewsHour",
-    "Africanews",
-    "France 24",
-    "Sky News",
-    "DW"
-   ],
-   "countries": [
-    "US",
-    "Africa",
-    "France",
-    "UK",
-    "Germany"
-   ],
-   "count": 6,
-   "recent12": 1,
-   "newestHoursAgo": 0.8,
-   "keywords": [
-    "ebola",
-    "congo",
-    "outbreak",
-    "data",
-    "top",
-    "death"
-   ],
-   "entities": [
-    "congo",
-    "ebola",
-    "democratic republic",
-    "congo ebola"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Congo's fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
-     "summary": "Efforts to contain the virus have been hampered by violence in mineral-rich eastern Congo, where government forces have been fighting rebel groups and civilians and health workers have come under attack.",
-     "url": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response",
-     "source": "PBS NewsHour",
-     "published": "2026-12-26T16:15:23.000Z"
-    },
-    {
-     "title": "DR Congo: Ebola outbreak death toll tops 7,000",
-     "summary": "Medical experts are concerned about a lack of surveillance and access to care in North Kivu province.",
-     "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-12-26T10:48:00.000Z"
-    },
-    {
-     "title": "Ebola death toll tops 7,000 in record outbreak, government data shows",
-     "summary": "Ebola has killed more than 7,000 people in DR Congo according to government data released on Saturday, despite containment efforts. Congo's 17th outbreak, the worst so far, was declared on May 15 and is caused by a species of Ebola for which there is as yet no approved vaccine or treatment.",
-     "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
-     "source": "France 24",
-     "published": "2026-12-26T10:12:49.000Z"
-    },
-    {
-     "title": "More than 7,000 dead in DR Congo Ebola outbreak, government data shows",
-     "summary": "Congo's Ebola outbreak has killed more than 7,000 people, according to government data.",
-     "url": "https://news.sky.com/story/more-than-7000-dead-in-dr-congo-ebola-outbreak-government-data-shows-13627472",
-     "source": "Sky News",
-     "published": "2026-12-26T10:42:00.000Z"
-    },
-    {
-     "title": "Ebola deaths top 7,000 in DR Congo as violence hinders response",
-     "summary": "The death toll in the Democratic Republic of Congo’s Ebola outbreak has surpassed 7,000 out of nearly 14,000 confirmed cases, according to new government data.",
-     "url": "http://www.africanews.com/2026/12/26/ebola-deaths-top-7000-in-dr-congo-as-violence-hinders-response/",
-     "source": "Africanews",
-     "published": "2026-12-26T14:23:20.000Z"
-    },
-    {
-     "title": "Beni clinic faces attempted arson amid DR Congo Ebola outbreak",
-     "summary": "A clinic was attacked in Beni after a man died of Ebola there, the latest of several attacks that have targeted healthcare workers and health facilities in the Democratic Republic of Congo's deadly Ebola outbreak.",
-     "url": "http://www.africanews.com/2026/12/27/beni-clinic-faces-attempted-arson-amid-dr-congo-ebola-outbreak/",
-     "source": "Africanews",
-     "published": "2026-12-27T10:41:57.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 4,
-   "score": 106.38,
-   "tier": "significant",
-   "sources": [
-    "BBC",
-    "Sky News",
-    "PBS NewsHour",
-    "Africanews",
-    "New York Times"
-   ],
-   "countries": [
-    "UK",
-    "US",
-    "Africa"
-   ],
-   "count": 5,
-   "recent12": 1,
-   "newestHoursAgo": 3.3,
-   "keywords": [
-    "nigeria",
-    "stampede",
-    "food",
-    "christma",
-    "crush",
-    "kill"
-   ],
-   "entities": [
-    "christmas",
-    "nigeria",
-    "nigeria the",
-    "friday",
-    "calabar"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-     "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-     "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-26T20:45:16.000Z"
-    },
-    {
-     "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
-     "summary": "This is the second stampede involving the distribution of Christmas food in Nigeria, after 19 people died on Friday during a stampede at a Christmas charity event in the southern city of Calabar.",
-     "url": "https://www.pbs.org/newshour/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution",
-     "source": "PBS NewsHour",
-     "published": "2026-12-26T17:49:14.000Z"
-    },
-    {
-     "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
-     "summary": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and holiday packages.",
-     "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
-     "source": "New York Times",
-     "published": "2026-12-26T15:45:54.000Z"
-    },
-    {
-     "title": "Almost 40 people killed in crushes in Nigeria",
-     "summary": "Almost 40 people have been killed in two crushes in Nigeria over the Christmas period.",
-     "url": "https://news.sky.com/story/almost-40-people-killed-in-crushes-in-nigeria-13627546",
-     "source": "Sky News",
-     "published": "2026-12-26T16:32:00.000Z"
-    },
-    {
-     "title": "At least 20 women killed in second Nigeria holiday stampede",
-     "summary": "At least 20 women have been killed in a stampede during a Christmas food distribution in the northeastern Nigerian state of Bauchi on Saturday. A similar incident killed 19 people on Friday.",
-     "url": "http://www.africanews.com/2026/12/27/at-least-20-women-killed-in-second-nigeria-holiday-stampede/",
-     "source": "Africanews",
-     "published": "2026-12-27T08:09:30.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 5,
-   "score": 101.17,
-   "tier": "major",
-   "sources": [
-    "NPR",
-    "PBS NewsHour",
-    "Guardian",
-    "France 24",
-    "Financial Times",
-    "Japan Times"
-   ],
-   "countries": [
-    "US",
-    "UK",
-    "France",
-    "Japan"
-   ],
-   "count": 9,
-   "recent12": 0,
-   "newestHoursAgo": 12.3,
-   "keywords": [
-    "kyiv",
-    "end",
-    "ceasefire",
-    "strik",
-    "russia",
-    "christma"
-   ],
-   "entities": [
-    "kyiv",
-    "christmas",
-    "russia",
-    "ukraine",
-    "russian",
-    "ukrainian",
-    "friday",
-    "moscow"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-     "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
-     "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-     "source": "NPR",
-     "published": "2026-12-26T09:09:57.000Z"
-    },
-    {
-     "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-     "summary": "The 48-hour truce, the first of three planned with U.S. backing over the holidays, officially ended at 21:01 GMT on Friday. Mayor Vitali Klitschko reported the attack on Kyiv an hour later.",
-     "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
-     "source": "PBS NewsHour",
-     "published": "2026-12-26T19:14:07.000Z"
-    },
-    {
-     "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
-     "summary": "At least one person killed and 13 injured as parts of Kyiv were left without power and water",
-     "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
-     "source": "Financial Times",
-     "published": "2026-12-26T13:23:33.000Z"
-    },
-    {
-     "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
-     "summary": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truces are planned, although President Volodymyr Zelensky claimed Saturday that Moscow is preparing a \"massive\" new strike.",
-     "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
-     "source": "France 24",
-     "published": "2026-12-26T21:11:33.000Z"
-    },
-    {
-     "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-     "summary": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Jack Pownall reports.",
-     "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
-     "source": "France 24",
-     "published": "2026-12-26T16:58:49.000Z"
-    },
-    {
-     "title": "Ukraine: Several Russian strikes reported after Christmas truce ends",
-     "summary": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Ukraine's former ambassador to France and the US in Belgium, Oleh Shamshur, shares further insights.",
-     "url": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends",
-     "source": "France 24",
-     "published": "2026-12-26T12:55:31.000Z"
-    },
-    {
-     "title": "Russia restarts strikes across Ukraine",
-     "summary": "The brief Christmas ceasefire between Russia and Ukraine has come to an end, with fresh Russian attacks reported on Kyiv. Ukrainian authorities say at least one person has been killed and 13 wounded in overnight strikes on the capital. The 48-hour truce had raised hopes of a temporary pause in the fighting, with President Volodymyr Zelensky calling for it to be extended throughout the festive period. But the latest attacks highlight how far the two sides remain from reaching a lasting agreement. France 24 correspondent Emmanuelle Chaze reports the latest form Kyiv.",
-     "url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
-     "source": "France 24",
-     "published": "2026-12-26T14:18:37.000Z"
-    },
-    {
-     "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-     "summary": "One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least 12 shortly after a 48-hour Christmas ceasefire ended with Moscow ignoring calls to extend a Christmas truce that had led to a lull in fighting. The first ⁠of three ​planned holiday pauses in fighting between Russia and Ukraine ended at 11.01pm local time on Friday, just over an hour ⁠before the mayor of Kyiv reported the strikes. Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-     "source": "Guardian",
-     "published": "2026-12-26T14:39:23.000Z"
-    },
-    {
-     "title": "Zelenskyy warns of Russia strikes before New Year as thousands without heating in Kyiv",
-     "summary": "Kyiv and European countries had called for the Christmas truce — the first of three U.S.-brokered pauses in fighting — to be extended.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/27/world/zelenskyy-warns-russia-strikes/",
-     "source": "Japan Times",
-     "published": "2026-12-26T23:12:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 6,
-   "score": 98.63,
-   "tier": "major",
-   "sources": [
-    "BBC",
-    "Guardian",
-    "RFI",
-    "The Hindu",
-    "NPR",
-    "Euronews",
-    "France 24"
-   ],
-   "countries": [
-    "UK",
-    "France",
-    "India",
-    "US",
-    "EU"
-   ],
-   "count": 7,
-   "recent12": 0,
-   "newestHoursAgo": 18.5,
-   "keywords": [
-    "boko",
-    "haram",
-    "soldier",
-    "chad",
-    "chadian",
-    "attack"
-   ],
-   "entities": [
-    "boko haram",
-    "lake chad",
-    "chadian",
-    "chad",
-    "niger",
-    "friday"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-     "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-     "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-26T15:19:58.000Z"
-    },
-    {
-     "title": "Boko Haram attack kills dozens of Chadian soldiers",
-     "summary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
-     "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-     "source": "NPR",
-     "published": "2026-12-26T11:32:03.000Z"
-    },
-    {
-     "title": "France condemns Boko Haram's deadly attack on soldiers in Chad",
-     "summary": "An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country's army said late on Friday, a day after the clash. French President Emmanuel Macron condemned the attack adding that France \"stands with the Chadian people\".",
-     "url": "https://www.rfi.fr/en/africa/20261226-france-condemns-boko-haram-s-deadly-attack-on-soldiers-in-chad",
-     "source": "RFI",
-     "published": "2026-12-26T10:03:37.000Z"
-    },
-    {
-     "title": "Boko Haram attacks kill 56 in Chad",
-     "summary": "Chad says 56 of its soldiers have been killed and another 145 wounded in an assault blamed on Boko Haram. Hundreds of attackers were also reportedly killed. The latest violence underscores the continued threat posed by jihadist groups operating around the Lake Chad basin, despite years of joint regional military operations aimed at curbing their activities. Maya-Anais Yagathène reports.",
-     "url": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
-     "source": "France 24",
-     "published": "2026-12-26T16:56:53.000Z"
-    },
-    {
-     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-     "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash. The heavy toll comes amid a resurgence of jihadist attacks in the Lake Chad basin, a vast, marshy expanse between Nigeria, Cameroon, Niger and Chad. Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-     "source": "Guardian",
-     "published": "2026-12-26T07:15:27.000Z"
-    },
-    {
-     "title": "Attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members dead",
-     "summary": "The attack happened on December 24th in the Lake Chad region when the armed group stormed a military patrol in one of the deadliest attacks against the military of the central African country",
-     "url": "https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece",
-     "source": "The Hindu",
-     "published": "2026-12-26T11:02:34.000Z"
-    },
-    {
-     "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
-     "summary": "More than 200 Boko Haram fighters were killed in the clash, including four senior officers, and dozens were wounded.",
-     "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
-     "source": "Euronews",
-     "published": "2026-12-26T13:09:31.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 7,
-   "score": 83.89,
-   "tier": "significant",
-   "sources": [
-    "BBC",
-    "The Hindu",
-    "France 24",
-    "Guardian"
-   ],
-   "countries": [
-    "UK",
-    "India",
-    "France"
-   ],
-   "count": 6,
-   "recent12": 3,
-   "newestHoursAgo": 3.8,
-   "keywords": [
-    "banglades",
-    "hasina",
-    "return",
-    "sheikh",
-    "awami",
-    "ahead"
-   ],
-   "entities": [
-    "bangladesh",
-    "sheikh hasina",
-    "awami league",
-    "hasina",
-    "december",
-    "india-bangladesh",
-    "bangladeshi",
-    "india"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-     "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-     "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-26T16:14:23.000Z"
-    },
-    {
-     "title": "Ex PM Hasina to return to Bangladesh on Monday",
-     "summary": "Supporters of former Bangladeshi prime minister Sheikh Hasina have taken to the streets ahead of her planned return to the country, with some demonstrators throwing Molotov cocktails. Hasina, who has spent the past two years in exile in India, is facing a death sentence in Bangladesh over her role in the 2024 crackdown on protesters, which the UN estimates killed up to 1,400 people. Tensions have been mounting at the India-Bangladesh border since she indicated she would return in the coming days. Dhaka has called on New Delhi to extradite Hasina as a convicted criminal rather than allow her to",
-     "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
-     "source": "France 24",
-     "published": "2026-12-26T09:36:30.000Z"
-    },
-    {
-     "title": "Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh",
-     "summary": "Timing of arrival kept secret due to security considerations, Awami League leader Hasan Mahmud said; BSF intensified surveillance along the India-Bangladesh border at Petrapole in West Bengal's North 24 Parganas district",
-     "url": "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece",
-     "source": "The Hindu",
-     "published": "2026-12-27T07:42:23.000Z"
-    },
-    {
-     "title": "Bangladesh witnesses fresh unrest after Hasina’s party announces December 28 return",
-     "summary": "Local media reported attacks on Bangladesh Nationalist Party (BNP) activists, arson targeting vehicles, clashes involving Awami League supporters and security personnel",
-     "url": "https://www.thehindu.com/news/international/bangladesh-witnesses-fresh-unrest-after-hasinas-party-announces-december-28-return/article71858961.ece",
-     "source": "The Hindu",
-     "published": "2026-12-26T11:22:11.000Z"
-    },
-    {
-     "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
-     "summary": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024 Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she returns from exile in India, the country’s chief prosecutor warned on Sunday, a day before her avowed homecoming. Hasina, who faces a death sentence for crimes against humanity, will attempt to enter Bangladesh on Monday through the Benapole crossing on the border with India, her Awami League party said. Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
-     "source": "Guardian",
-     "published": "2026-12-27T07:15:17.000Z"
-    },
-    {
-     "title": "Sheikh Hasina to be ‘arrested immediately’ if she returns: Bangladesh chief prosecutor",
-     "summary": "Officials and Bangladeshi newspapers reported that clashes spread to at least eight districts, disrupting road connectivity between Dhaka and 21 southern and southwestern districts through the crucial Padma Bridge",
-     "url": "https://www.thehindu.com/news/international/bangladesh-tightens-border-security-amid-tensions-over-hasinas-planned-return/article71861318.ece",
-     "source": "The Hindu",
-     "published": "2026-12-27T07:03:22.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 8,
-   "score": 72.36,
-   "tier": "significant",
-   "sources": [
-    "NPR",
-    "PBS NewsHour",
-    "New York Times",
-    "The Hindu"
-   ],
-   "countries": [
-    "US",
-    "India"
-   ],
-   "count": 4,
-   "recent12": 2,
-   "newestHoursAgo": 7.1,
-   "keywords": [
-    "turn",
-    "violent",
-    "anti-gove",
-    "incitemen",
-    "protest",
-    "israel"
-   ],
-   "entities": [
-    "prime minister gadi eisenkot",
-    "arab",
-    "israel",
-    "palestinian"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-     "summary": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
-     "source": "NPR",
-     "published": "2026-12-27T04:25:20.000Z"
-    },
-    {
-     "title": "Israel's latest anti-government protest turns violent as new leader warns against incitement",
-     "summary": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as previous premier Benjamin Netanyahu and his allies have sought to portray Israel's Palestinian citizens as an internal threat.",
-     "url": "https://www.pbs.org/newshour/world/israeli-leader-warns-against-immediate-threat-as-latest-anti-government-protest-begins",
-     "source": "PBS NewsHour",
-     "published": "2026-12-26T20:01:29.000Z"
-    },
-    {
-     "title": "What to Know About the Anti-Government Protests in Israel",
-     "summary": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.",
-     "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
-     "source": "New York Times",
-     "published": "2026-12-26T13:32:54.000Z"
-    },
-    {
-     "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
-     "summary": "A sea of shouting protesters spilt onto Tel Aviv’s main highway after police, who deployed 2,000 officers, had closed it",
-     "url": "https://www.thehindu.com/news/international/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/article71860346.ece",
-     "source": "The Hindu",
-     "published": "2026-12-27T02:04:27.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 9,
-   "score": 62.06,
-   "tier": "significant",
-   "sources": [
-    "BBC",
-    "France 24",
-    "The Hindu"
-   ],
-   "countries": [
-    "UK",
-    "France",
-    "India"
-   ],
-   "count": 3,
-   "recent12": 1,
-   "newestHoursAgo": 2.2,
-   "keywords": [
-    "beirut",
-    "resume",
-    "airport",
-    "protest",
-    "hezbollah",
-    "block"
-   ],
-   "entities": [
-    "beirut",
-    "hezbollah"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Beirut flights to resume after street protests stopped air travel",
-     "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-27T09:18:03.000Z"
-    },
-    {
-     "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
-     "summary": "Hezbollah supporters blocked roads to Beirut's airport Saturday as the group demanded the release of people detained over seized explosives and the reversal of a March ban on its military and security activities. The blockade is the longest demonstration yet in weeks of protests against Lebanese authorities, who are seeking to disarm the Iran-backed group.",
-     "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
-     "source": "France 24",
-     "published": "2026-12-26T19:35:39.000Z"
-    },
-    {
-     "title": "Hezbollah supporters block Beirut airport as anti-government protests resume",
-     "summary": "The Lebanese government is seeking to disarm the group, which opposes the effort and has cast its current stand-off with the authorities in existential terms",
-     "url": "https://www.thehindu.com/news/international/hezbollah-supporters-block-beirut-airport-as-anti-government-protests-resume/article71859167.ece",
-     "source": "The Hindu",
-     "published": "2026-12-26T13:19:54.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 10,
-   "score": 58.35,
-   "tier": "significant",
-   "sources": [
-    "BBC",
-    "New York Times",
-    "Guardian",
-    "The Hindu"
-   ],
-   "countries": [
-    "UK",
-    "US",
-    "India"
-   ],
-   "count": 4,
-   "recent12": 0,
-   "newestHoursAgo": 13,
-   "keywords": [
-    "jazeera",
-    "pakistan",
-    "bureau",
-    "islamabad",
-    "move",
-    "network"
-   ],
-   "entities": [
-    "jazeera",
-    "pakistan",
-    "islamabad"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Al Jazeera network banned from operating in Pakistan",
-     "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
-     "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-26T07:05:51.000Z"
-    },
-    {
-     "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-     "summary": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.",
-     "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-     "source": "New York Times",
-     "published": "2026-12-26T22:27:05.000Z"
-    },
-    {
-     "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
-     "summary": "Islamabad bureau closure comes after government anger over broadcaster’s reporting of separatist attack on mining project that killed eight Al Jazeera has said the Pakistani government has closed down its bureau in Islamabad, after authorities took issue with the Qatari-owned network’s coverage of a recent separatist attack. The government announced the ban on Friday, and Al Jazeera published CCTV footage showing Pakistani security officers entering its office to implement the shutdown. Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
-     "source": "Guardian",
-     "published": "2026-12-26T13:45:26.000Z"
-    },
-    {
-     "title": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
-     "summary": "Al Jazeera condemned the closure of its Islamabad bureau, describing it as ‘a serious escalation that undermines press freedom and the independence of journalism,’ and called for an immediate reversal of the decision",
-     "url": "https://www.thehindu.com/news/international/pakistan-closes-al-jazeeras-islamabad-bureau-over-regulatory-issues/article71857593.ece",
-     "source": "The Hindu",
-     "published": "2026-12-26T11:10:48.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 11,
-   "score": 57.39,
-   "tier": "significant",
-   "sources": [
-    "NPR",
-    "France 24",
-    "The Hindu",
-    "Japan Times"
-   ],
-   "countries": [
-    "US",
-    "France",
-    "India",
-    "Japan"
-   ],
-   "count": 4,
-   "recent12": 0,
-   "newestHoursAgo": 12.4,
-   "keywords": [
-    "gaza",
-    "israeli",
-    "strik",
-    "official",
-    "least",
-    "kill"
-   ],
-   "entities": [
-    "israeli",
-    "gaza",
-    "palestinians",
-    "gadi eisenkot"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-     "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-     "source": "NPR",
-     "published": "2026-12-26T17:13:16.000Z"
-    },
-    {
-     "title": "Israeli strikes on Gaza kill at least 11, including child",
-     "summary": "Israeli strikes in Gaza on Saturday killed at least 11 people, including a child, bringing to at least 78 the number of Palestinians killed since Gadi Eisenkot's new government took office on December 10, according to the territory's health ministry.",
-     "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
-     "source": "France 24",
-     "published": "2026-12-26T18:17:40.000Z"
-    },
-    {
-     "title": "Israeli strikes in Gaza kill eight people, Palestinian officials say",
-     "summary": "At least 57 Palestinians have been killed in attacks since Gadi Eisenkot ​took office, among them ‌at least seven children and four women, according to Palestinian health officials",
-     "url": "https://www.thehindu.com/news/international/israeli-forces-kill-people-in-gaza-civil-defence/article71859466.ece",
-     "source": "The Hindu",
-     "published": "2026-12-26T15:40:25.000Z"
-    },
-    {
-     "title": "Israeli forces kill 11 in Gaza, including top Hamas official",
-     "summary": "The army identified the target as Shakeeb Owewi, head of the West Bank branch of Hamas's military wing.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/27/world/israel-gaza-kill-top-hamas-official/",
-     "source": "Japan Times",
-     "published": "2026-12-26T23:04:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 12,
-   "score": 54.74,
-   "tier": "soft",
-   "sources": [
-    "NPR",
-    "The Hindu",
-    "DW",
-    "France 24",
-    "RFI",
-    "New York Times"
-   ],
-   "countries": [
-    "US",
-    "India",
-    "Germany",
-    "France"
-   ],
-   "count": 8,
-   "recent12": 6,
-   "newestHoursAgo": 1.7,
-   "keywords": [
-    "serbia",
-    "factory",
-    "blast",
-    "election",
-    "president",
-    "deadly"
-   ],
-   "entities": [
-    "serbia",
-    "sunday",
-    "october",
-    "serbians",
-    "polls",
-    "serbian",
-    "december",
-    "baric"
-   ],
-   "soft": true,
-   "items": [
-    {
-     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-     "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
-     "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-     "source": "NPR",
-     "published": "2026-12-27T07:31:29.000Z"
-    },
-    {
-     "title": "Serbia votes for president in shadow of factory blasts",
-     "summary": "Radomir Saicic, a prominent figure in the student protest movement, is widely seen as the frontrunner for the presidency.",
-     "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-12-27T09:46:00.000Z"
-    },
-    {
-     "title": "Will Serbia’s New Government Take On Russia?",
-     "summary": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
-     "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-     "source": "New York Times",
-     "published": "2026-12-27T05:01:22.000Z"
-    },
-    {
-     "title": "Polls open for Serbian presidential vote in wake of deadly factory blast",
-     "summary": "Polls opened on Sunday in Serbia for a presidential election with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. The race has seen little visible campaigning since the December 12 blast in the town of Baric that killed at least 20, injured nearly 1,800 and left hundreds homeless.",
-     "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
-     "source": "France 24",
-     "published": "2026-12-27T07:54:49.000Z"
-    },
-    {
-     "title": "Serbians vote in presidential election overshadowed by a deadly factory blast",
-     "summary": "Polls opened on Sunday in Serbia for a presidential election with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. But the campaigning for the presidential race has been discreet since the deadly blasts on 12 December in the town of Baric.",
-     "url": "https://www.rfi.fr/en/international/20261227-serbians-vote-in-presidential-election-overshadowed-by-a-deadly-factory-blast",
-     "source": "RFI",
-     "published": "2026-12-27T08:53:02.000Z"
-    },
-    {
-     "title": "Serbia to hold presidential election",
-     "summary": "More than six million Serbians are expected to head to the polls this Sunday for a presidential election overshadowed by a deadly explosion at an arms factory just weeks ago, which killed at least 20 people. Front-runner Radomir Saičić, the Students List candidate, is campaigning on closer integration with the European Union. The vote follows the movement's landslide victory in October's parliamentary elections. Laurent Rouy has been speaking to student voters on the ground to hear their views. Here is his special report.",
-     "url": "https://www.france24.com/en/serbia-to-hold-presidential-election",
-     "source": "France 24",
-     "published": "2026-12-26T17:00:48.000Z"
-    },
-    {
-     "title": "Vucic's SNS boycotting presidential vote",
-     "summary": "Around 6.4 million Serbians are heading to the polls this Sunday for a presidential election, just weeks after a deadly explosion at an arms factory. Radomir Saičić, a chemistry professor and candidate for the reformist Students List, is the frontrunner, campaigning on advancing Serbia's integration into the European Union. The vote follows a landslide parliamentary victory for the Students List in October and comes as the country continues to mourn at least 20 victims of the blast. Liza Kaminov and Alice Brogat.",
-     "url": "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote",
-     "source": "France 24",
-     "published": "2026-12-26T09:34:27.000Z"
-    },
-    {
-     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-     "summary": "Voting is underway in Serbia’s presidential election, with a student movement expected to win",
-     "url": "https://www.thehindu.com/news/international/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/article71861466.ece",
-     "source": "The Hindu",
-     "published": "2026-12-27T07:44:54.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 13,
-   "score": 40.43,
-   "tier": "significant",
-   "sources": [
-    "France 24",
-    "Guardian",
-    "Euronews",
-    "Sky News"
-   ],
-   "countries": [
-    "France",
-    "UK",
-    "EU"
-   ],
-   "count": 5,
-   "recent12": 0,
-   "newestHoursAgo": 21.2,
-   "keywords": [
-    "landslid",
-    "peru",
-    "nino",
-    "ecuador",
-    "america",
-    "mudslide"
-   ],
-   "entities": [
-    "peru",
-    "niño",
-    "ecuador",
-    "south america"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "South America is grappling with El Niño weather phenomenon",
-     "summary": "Ecuadorian officials say at least 17 people have been killed in landslides triggered by torrential rain linked to the El Niño weather phenomenon. The disaster comes as a mudslide in neighbouring Peru has claimed more than 70 lives, while the Paraguay River has reached record levels in the capital, Asunción. But what exactly is El Niño, and how does it trigger such extreme weather events? Jack Pownall explains.",
-     "url": "https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon",
-     "source": "France 24",
-     "published": "2026-12-26T14:17:16.000Z"
-    },
-    {
-     "title": "Peru mudslide death toll rises to 73",
-     "summary": "The death toll from a mudslide linked to the El Niño weather phenomenon in southeastern Peru has risen to 73, with dozens still missing. The disaster struck on Monday night, crushing, overturning and burying vehicles along a highway around 1,400 kilometres southeast of Lima. According to official reports, around 60 people remain unaccounted for.",
-     "url": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73",
-     "source": "France 24",
-     "published": "2026-12-26T09:37:55.000Z"
-    },
-    {
-     "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-     "summary": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73. The climate phenomenon – in which the eastern Pacific warms every few years – occurs naturally, but this year El Niño is at its strongest in decades and possibly centuries , causing devastating floods in some areas and severe droughts, record heat and wildfires in others. Continue reading...",
-     "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-     "source": "Guardian",
-     "published": "2026-12-26T07:27:33.000Z"
-    },
-    {
-     "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
-     "summary": "Heavy rains force the suspension of operations at the country's largest refinery, while Peru and Paraguay also suffer severe, widespread flooding.",
-     "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
-     "source": "Euronews",
-     "published": "2026-12-26T11:16:16.000Z"
-    },
-    {
-     "title": "Landslides in South America kill dozens",
-     "summary": "Dozens of people have died following landslides in Peru and Ecuador.",
-     "url": "https://news.sky.com/story/dozens-killed-as-peru-and-ecuador-hit-by-landslides-13627444",
-     "source": "Sky News",
-     "published": "2026-12-26T07:45:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 14,
-   "score": 39.78,
+   "rank": 31,
+   "score": 21.48,
    "tier": "minor",
    "sources": [
-    "BBC",
-    "New York Times"
+    "PBS NewsHour",
+    "The Hindu"
    ],
    "countries": [
-    "UK",
-    "US"
+    "US",
+    "India"
    ],
    "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 3.4,
-   "keywords": [
-    "cuba",
-    "push",
-    "high",
-    "trump",
-    "tension",
-    "castro"
-   ],
-   "entities": [
-    "cuba",
-    "trump"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Why are tensions high between the US and Cuba right now?",
-     "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-     "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-26T17:10:46.000Z"
-    },
-    {
-     "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
-     "summary": "With the Trump administration squeezing Cuba, its deputy prime minister has taken a central role and has been pushed as a potential future leader.",
-     "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
-     "source": "New York Times",
-     "published": "2026-12-27T08:03:35.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 15,
-   "score": 36.58,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "Euronews"
-   ],
-   "countries": [
-    "UK",
-    "EU"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 3.2,
-   "keywords": [
-    "massive",
-    "potential",
-    "ahead",
-    "russian",
-    "warn",
-    "zelenskyy"
-   ],
-   "entities": [
-    "russian"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-     "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-26T13:05:14.000Z"
-    },
-    {
-     "title": "Zelenskyy warns of potential 'massive' Russian attack ahead of New Year",
-     "summary": "The second of three 48-hour ceasefires between Ukrainian and Russian forces is due to take place from 31 December to 2 January.",
-     "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year",
-     "source": "Euronews",
-     "published": "2026-12-27T08:14:37.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 16,
-   "score": 25.4,
-   "tier": "minor",
-   "sources": [
-    "France 24",
-    "Guardian"
-   ],
-   "countries": [
-    "France",
-    "UK"
-   ],
-   "count": 4,
    "recent12": 0,
-   "newestHoursAgo": 12.5,
+   "newestHoursAgo": 16.6,
    "keywords": [
-    "cuban",
-    "cuba",
-    "warship",
-    "spott",
+    "ecuador",
+    "capsiz",
+    "boat",
     "coast",
-    "communist"
+    "link",
+    "flood"
    ],
    "entities": [
-    "cuban",
-    "cuba",
-    "havana",
-    "hershel",
-    "woody",
-    "williams",
-    "washington",
-    "president donald trump"
+    "ecuador",
+    "niño"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Wave of US military aircrafts deploy near Cuba as fears of strike grow",
-     "summary": "The US military has repositioned at least 22 tanker planes from around the country to Florida, a stone's throw from Cuba, over the last day, an AFP review of flight data showed Saturday, amid growing speculation that the United States could launch an operation to oust the communist Cuban government.",
-     "url": "https://www.france24.com/en/americas/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis",
-     "source": "France 24",
-     "published": "2026-12-26T22:57:41.000Z"
+     "title": "At least 6 killed as boat capsizes off Ecuador's coast amid floods linked to El Ni&ntilde;o",
+     "summary": "The El Niño weather pattern has unleashed heavy rains in Ecuador and Peru in December that have led to landslides and floods in several cities.",
+     "url": "https://www.pbs.org/newshour/world/at-least-6-killed-as-boat-capsizes-off-ecuadors-coast-amid-floods-linked-to-el-nino",
+     "source": "PBS NewsHour",
+     "published": "2026-12-27T21:07:27.000Z"
     },
     {
-     "title": "US warship spotted off the coast of Cuba amid mounting tensions",
-     "summary": "The US warship Hershel “Woody” Williams was spotted off the Cuban coast over the Christmas holidays by cruise ship passengers, as tensions between Washington and Havana continue to mount. The sighting comes after US President Donald Trump said on Thursday that he would decide “in the next couple of weeks” whether to launch military operations against the communist-run island.",
-     "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
-     "source": "France 24",
-     "published": "2026-12-26T11:11:43.000Z"
-    },
-    {
-     "title": "US warship spotted off Cuban coast",
-     "summary": "A US warship has been spotted off the coast of Cuba, fuelling speculation about a possible military intervention on the communist-run island. The Navy vessel, the Hershel “Woody” Williams, was seen by passengers aboard a cruise ship around 12 kilometres from the Cuban coast. President Donald Trump's administration has repeatedly hinted at possible military action, but has yet to outline how it would govern Cuba if an intervention succeeded. Meanwhile, the US military has conducted a series of maritime and amphibious exercises in the Caribbean in recent days, prompting Havana to update its defe",
-     "url": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
-     "source": "France 24",
-     "published": "2026-12-26T10:48:12.000Z"
-    },
-    {
-     "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
-     "summary": "Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions Outside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded. Demonstrators directed their grievances not at Havana, but at Washington, protesting against the Trump administration’s immigration restrictions on Cuban nationals. Continue reading...",
-     "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
-     "source": "Guardian",
-     "published": "2026-12-26T11:00:21.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 17,
-   "score": 24.72,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "Japan Times"
-   ],
-   "countries": [
-    "UK",
-    "Japan"
-   ],
-   "count": 2,
-   "recent12": 0,
-   "newestHoursAgo": 12.4,
-   "keywords": [
-    "finland",
-    "airspace",
-    "territory",
-    "poland",
-    "violation",
-    "suspect"
-   ],
-   "entities": [
-    "finland",
-    "russia"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-     "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-     "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-26T16:48:08.000Z"
-    },
-    {
-     "title": "Poland says Russian drone crashed on its territory",
-     "summary": "Airspace incursions from Finland to Romania have stoked fears that Russia's war in Ukraine could spill over onto NATO territory.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/27/world/poland-russian-drone-crash/",
-     "source": "Japan Times",
-     "published": "2026-12-26T23:04:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 18,
-   "score": 24.61,
-   "tier": "minor",
-   "sources": [
-    "The Hindu",
-    "Africanews"
-   ],
-   "countries": [
-    "India",
-    "Africa"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 9.3,
-   "keywords": [
-    "iran",
-    "netanyahu",
-    "probe",
-    "fury",
-    "freeze",
-    "defence"
-   ],
-   "entities": [
-    "israel",
-    "iran",
-    "netanyahu"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "World in 2026: A year of fire, fury, fall and freeze",
-     "summary": "From the U.S.-Israel war on Iran and the continuing conflict in Ukraine to Europe’s protest wave and the rise of the far right, Netanyahu’s fall in Israel and the U.S.-China summits that produced a trade truce, the world saw disruptions deepen even as the great powers maintained a fragile stability",
-     "url": "https://www.thehindu.com/news/international/world-in-2026-a-year-of-fire-fury-fall-and-freeze/article71860111.ece",
+     "title": "At least six killed as boat capsizes off Ecuador’s coast as heavy rains linked to El Niño lash region",
+     "summary": "At least six people have been killed and three reported as missing after a boat capsized off the coast of Ecuador, in an area of the country that has been recently affected by heavy rains and floods linked to the El Niño weather pattern",
+     "url": "https://www.thehindu.com/news/international/at-least-six-killed-as-boat-capsizes-off-ecuadors-coast-as-heavy-rains-linked-to-el-nino-lash-region/article71862960.ece",
      "source": "The Hindu",
-     "published": "2026-12-27T02:12:50.000Z"
-    },
-    {
-     "title": "Israeli Defence Minister urges probe of Netanyahu over Iran strike plans",
-     "summary": "Israel's Defence Minister has reportedly called for a criminal investigation into former Prime Minister Benjamin Netanyahu over an alleged attempt to launch an attack against Iran on the eve of a change of government, according to the Times of Israel.",
-     "url": "http://www.africanews.com/2026/12/26/israeli-defence-minister-urges-probe-of-netanyahu-over-iran-strike-plans/",
-     "source": "Africanews",
-     "published": "2026-12-26T15:13:53.000Z"
+     "published": "2026-12-27T19:22:47.000Z"
     }
    ]
   },
   {
-   "rank": 19,
-   "score": 24.4,
+   "rank": 32,
+   "score": 21.32,
    "tier": "minor",
    "sources": [
-    "Financial Times",
     "New York Times"
    ],
    "countries": [
-    "UK",
     "US"
    ],
    "count": 2,
-   "recent12": 0,
-   "newestHoursAgo": 15.7,
+   "recent12": 2,
+   "newestHoursAgo": 0.2,
    "keywords": [
-    "embassy",
-    "militia",
-    "iraqi",
-    "shia",
-    "business",
-    "kataib"
+    "here",
+    "say",
+    "adversari",
+    "largely",
+    "restraint",
+    "some"
    ],
    "entities": [
-    "iraqi"
+    "here"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Shia militia threatens US embassy in Baghdad and Iraqi PM’s businesses",
-     "summary": "Kataib Hizbollah escalates tensions with Ali al-Zaidi as he tries to bring the country’s armed groups under government control",
-     "url": "https://www.ft.com/content/7112a3c2-2f12-4a49-8ab3-18fa58577363?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-26T19:48:09.000Z"
+     "title": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba",
+     "summary": "Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law.",
+     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
+     "source": "New York Times",
+     "published": "2026-12-28T13:35:42.000Z"
     },
     {
-     "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
-     "summary": "The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.",
-     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+     "title": "Here’s the latest.",
+     "summary": "",
+     "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest",
      "source": "New York Times",
-     "published": "2026-12-26T18:51:15.000Z"
+     "published": "2026-12-28T13:35:38.000Z"
     }
    ]
   },
   {
-   "rank": 20,
-   "score": 24.37,
+   "rank": 33,
+   "score": 20.08,
    "tier": "minor",
    "sources": [
-    "Euronews",
-    "Japan Times"
+    "PBS NewsHour",
+    "The Hindu"
    ],
    "countries": [
-    "EU",
-    "Japan"
+    "US",
+    "India"
    ],
    "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 9.6,
+   "recent12": 0,
+   "newestHoursAgo": 18.6,
    "keywords": [
-    "agre",
-    "hike",
-    "host",
-    "japan",
-    "spend",
-    "principle"
+    "mediate",
+    "escalate",
+    "caribbean",
+    "offer",
+    "nation",
+    "tension"
    ],
    "entities": [
-    "japan",
-    "tokyo"
+    "cuba",
+    "caribbean"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Japan agrees in principle to raise US troop-hosting payments by 57%",
-     "summary": "Tokyo has agreed to contribute up to €9.6 billion towards hosting American forces over five years, as President Donald Trump presses US allies to shoulder more of their defence costs.",
-     "url": "https://www.euronews.com/2026/12/26/japan-agrees-in-principle-to-raise-us-troop-hosting-payments-by-57",
-     "source": "Euronews",
-     "published": "2026-12-26T13:34:44.000Z"
+     "title": "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate",
+     "summary": "In a statement, the trade bloc known as CARICOM said its leadership was willing to act as an \"interlocutor\" to facilitate a \"constructive diplomatic process\" that would seek to de-escalate tensions.",
+     "url": "https://www.pbs.org/newshour/world/as-tensions-between-the-u-s-and-cuba-escalate-group-of-caribbean-nations-offers-to-mediate",
+     "source": "PBS NewsHour",
+     "published": "2026-12-27T17:19:05.000Z"
     },
     {
-     "title": "Japan agrees to 57% spending hike for hosting U.S. troops",
-     "summary": "Facing pressure from the White House, Tokyo has agreed to hike spending to a record ¥1.66 trillion for five years from fiscal 2027.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/politics/us-japan-host-nation-support-troops/",
-     "source": "Japan Times",
-     "published": "2026-12-27T01:55:00.000Z"
+     "title": "A group of Caribbean nations offers to mediate as tensions between U.S., Cuba escalate",
+     "summary": "The bloc said its leaders urged “external forces to refrain from doing anything to destabilize the region.”",
+     "url": "https://www.thehindu.com/news/international/a-group-of-caribbean-nations-offers-to-mediate-as-tensions-between-us-cuba-escalate/article71862885.ece",
+     "source": "The Hindu",
+     "published": "2026-12-27T19:06:06.000Z"
     }
    ]
   },
   {
-   "rank": 21,
-   "score": 22.76,
+   "rank": 34,
+   "score": 19.74,
    "tier": "minor",
    "sources": [
     "Euronews"
@@ -1407,16 +2128,16 @@
    "countries": [
     "EU"
    ],
-   "count": 5,
+   "count": 4,
    "recent12": 2,
-   "newestHoursAgo": 0.5,
+   "newestHoursAgo": 2.7,
    "keywords": [
     "bulletin",
     "december",
+    "catch",
+    "important",
     "stori",
-    "beyond",
-    "entertain",
-    "politic"
+    "entertain"
    ],
    "entities": [
     "december",
@@ -1431,6 +2152,13 @@
    "soft": false,
    "items": [
     {
+     "title": "Latest news bulletin | December 28th, 2026 – Midday",
+     "summary": "Catch up with the most important stories from around Europe and beyond this December 28th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+     "url": "https://www.euronews.com/video/2026/12/28/latest-news-bulletin-december-28th-2026-midday",
+     "source": "Euronews",
+     "published": "2026-12-28T11:00:15.000Z"
+    },
+    {
      "title": "Latest news bulletin | December 27th, 2026 – Midday",
      "summary": "Catch up with the most important stories from around Europe and beyond this December 27th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
      "url": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-midday",
@@ -1438,181 +2166,24 @@
      "published": "2026-12-27T11:00:15.000Z"
     },
     {
-     "title": "Latest news bulletin | December 26th, 2026 – Midday",
-     "summary": "Catch up with the most important stories from around Europe and beyond this December 26th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-midday",
+     "title": "Latest news bulletin | December 28th, 2026 – Morning",
+     "summary": "Catch up with the most important stories from around Europe and beyond this December 28th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+     "url": "https://www.euronews.com/video/2026/12/28/latest-news-bulletin-december-28th-2026-morning",
      "source": "Euronews",
-     "published": "2026-12-26T11:00:15.000Z"
+     "published": "2026-12-28T06:00:33.000Z"
     },
     {
-     "title": "Latest news bulletin | December 27th, 2026 – Morning",
+     "title": "Latest news bulletin | December 27th, 2026 – Evening",
      "summary": "Catch up with the most important stories from around Europe and beyond this December 27th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-morning",
+     "url": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-evening",
      "source": "Euronews",
-     "published": "2026-12-27T06:00:32.000Z"
-    },
-    {
-     "title": "Latest news bulletin | December 26th, 2026 – Morning",
-     "summary": "Catch up with the most important stories from around Europe and beyond this December 26th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-morning",
-     "source": "Euronews",
-     "published": "2026-12-26T06:00:32.000Z"
-    },
-    {
-     "title": "Latest news bulletin | December 26th, 2026 – Evening",
-     "summary": "Catch up with the most important stories from around Europe and beyond this December 26th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-evening",
-     "source": "Euronews",
-     "published": "2026-12-26T17:00:26.000Z"
+     "published": "2026-12-27T17:00:26.000Z"
     }
    ]
   },
   {
-   "rank": 22,
-   "score": 22.74,
-   "tier": "soft",
-   "sources": [
-    "BBC",
-    "France 24",
-    "RFI"
-   ],
-   "countries": [
-    "UK",
-    "France"
-   ],
-   "count": 3,
-   "recent12": 3,
-   "newestHoursAgo": 1.3,
-   "keywords": [
-    "cameroon",
-    "crush",
-    "stadium",
-    "rapper",
-    "concert",
-    "french"
-   ],
-   "entities": [
-    "cameroon",
-    "tiakola",
-    "french",
-    "saturday"
-   ],
-   "soft": true,
-   "items": [
-    {
-     "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-     "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
-     "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-27T07:26:19.000Z"
-    },
-    {
-     "title": "At least nine killed in stadium crush before French rapper's Cameroon concert",
-     "summary": "State broadcasters in Cameroon reported that at least nine women were crushed to death on Saturday as crowds entered a stadium in the country's capital, where 27-year-old French rapper Tiakola was set to perform. The artist, who is on a regional tour to promote his new album, did not perform after the deadly stampede at the Ngoa-Ekelle military stadium, witnesses said.",
-     "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
-     "source": "France 24",
-     "published": "2026-12-27T10:08:35.000Z"
-    },
-    {
-     "title": "Nine women killed in crowd crush before French rapper's show in Cameroon",
-     "summary": "At least nine women were crushed to death as crowds entered a stadium in Cameroon's capital where a French rapper was set to perform on Saturday, according to the country's state broadcaster.",
-     "url": "https://www.rfi.fr/en/africa/20261227-nine-women-killed-in-crowd-crush-before-french-rapper-s-show-in-cameroon",
-     "source": "RFI",
-     "published": "2026-12-27T04:02:05.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 23,
-   "score": 19.83,
-   "tier": "minor",
-   "sources": [
-    "PBS NewsHour",
-    "The Hindu"
-   ],
-   "countries": [
-    "US",
-    "India"
-   ],
-   "count": 2,
-   "recent12": 0,
-   "newestHoursAgo": 19,
-   "keywords": [
-    "fuel",
-    "submarine",
-    "korean",
-    "nuclear",
-    "south",
-    "work"
-   ],
-   "entities": [
-    "south korean",
-    "united states"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "South Korean president says nuclear submarine plan is advancing, but U.S. fuel deal unresolved",
-     "summary": "In a post on X, Lee Jae Myung said the government has established a budget to develop a detailed blueprint for the submarine. Seoul still needs to work out how to obtain enriched uranium from the United States to power the vessel's reactor, however.",
-     "url": "https://www.pbs.org/newshour/world/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-u-s-fuel-deal-unresolved",
-     "source": "PBS NewsHour",
-     "published": "2026-12-26T16:27:07.000Z"
-    },
-    {
-     "title": "South Korean begins work on nuclear submarine, seeks fuel from U.S.",
-     "summary": "South Korea's Defence Ministry in May officially announced plans to build conventionally armed, nuclear-propelled submarines fueled by low-enriched uranium from the United States",
-     "url": "https://www.thehindu.com/news/international/south-korean-begins-work-on-nuclear-submarine-seeks-fuel-from-us/article71859818.ece",
-     "source": "The Hindu",
-     "published": "2026-12-26T15:32:40.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 24,
-   "score": 18.98,
-   "tier": "minor",
-   "sources": [
-    "New York Times"
-   ],
-   "countries": [
-    "US"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 1.5,
-   "keywords": [
-    "russia",
-    "fight",
-    "ukraine",
-    "borne",
-    "human",
-    "putin"
-   ],
-   "entities": [
-    "ukraine",
-    "russia"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "How Ukraine Is Fighting Russia Around the World",
-     "summary": "Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.",
-     "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
-     "source": "New York Times",
-     "published": "2026-12-27T10:00:59.000Z"
-    },
-    {
-     "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
-     "summary": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.",
-     "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
-     "source": "New York Times",
-     "published": "2026-12-26T14:20:05.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 25,
-   "score": 18.05,
+   "rank": 35,
+   "score": 18.85,
    "tier": "minor",
    "sources": [
     "BBC"
@@ -1622,457 +2193,116 @@
    ],
    "count": 1,
    "recent12": 1,
-   "newestHoursAgo": 2.9,
-   "keywords": [
-    "ambassado",
-    "shaky",
-    "activity",
-    "attention",
-    "regime",
-    "draw"
-   ],
-   "entities": [
-    "cuba",
-    "mike waltz",
-    "caribbean"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-     "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-     "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-27T08:33:11.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 26,
-   "score": 18.05,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "The Hindu"
-   ],
-   "countries": [
-    "UK",
-    "India"
-   ],
-   "count": 2,
-   "recent12": 0,
-   "newestHoursAgo": 23.3,
-   "keywords": [
-    "retiremen",
-    "brazil",
-    "fire",
-    "home",
-    "catarina",
-    "elderly"
-   ],
-   "entities": [
-    "brazil"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-     "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-     "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-26T12:10:29.000Z"
-    },
-    {
-     "title": "Retirement home fire kills 14, injures eight in Brazil",
-     "summary": "The Santa Catarina Military Fire Department responded to the fire in southern Brazil, reporting that the fire \"is now under control\"",
-     "url": "https://www.thehindu.com/news/international/brazil-retirement-home-fire-deaths-injury-december-26-2026/article71858440.ece",
-     "source": "The Hindu",
-     "published": "2026-12-26T06:27:19.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 27,
-   "score": 17.87,
-   "tier": "minor",
-   "sources": [
-    "Guardian",
-    "The Hindu"
-   ],
-   "countries": [
-    "UK",
-    "India"
-   ],
-   "count": 2,
-   "recent12": 0,
-   "newestHoursAgo": 19.1,
-   "keywords": [
-    "taiz",
-    "houthi",
-    "school",
-    "drone",
-    "yemeni",
-    "strike"
-   ],
-   "entities": [
-    "houthi",
-    "mount",
-    "arous",
-    "taiz"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-     "summary": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city of Taiz, Yemeni government authorities said. The spokesperson for the Saudi-backed Yemeni government forces, Majed Abdullah al-Nuzaily, said the Houthis were carrying out “crimes against civilians in Taiz,” and that they had shelled residential areas on Saturday. Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-     "source": "Guardian",
-     "published": "2026-12-26T16:23:08.000Z"
-    },
-    {
-     "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
-     "summary": "The Houthis have stepped ‌up their efforts to seize Taiz and said ​this week they had captured Mount al-Arous overlooking the government-controlled city",
-     "url": "https://www.thehindu.com/news/international/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/article71859599.ece",
-     "source": "The Hindu",
-     "published": "2026-12-26T15:12:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 28,
-   "score": 17.56,
-   "tier": "minor",
-   "sources": [
-    "New York Times"
-   ],
-   "countries": [
-    "US"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 1.5,
-   "keywords": [
-    "potato",
-    "harvest",
-    "ration",
-    "warm",
-    "restauran",
-    "disrupt"
-   ],
-   "entities": [
-    "warm weather disrupt peru",
-    "potato harvests",
-    "forcing restaurants",
-    "ration warm",
-    "peru",
-    "christmas",
-    "lima"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
-     "summary": "Warm weather disrupted Peru’s potato harvests before Christmas, forcing Lima’s chicken restaurants to alter or ration their fries.",
-     "url": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
-     "source": "New York Times",
-     "published": "2026-12-27T10:01:57.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 29,
-   "score": 17.55,
-   "tier": "minor",
-   "sources": [
-    "New York Times"
-   ],
-   "countries": [
-    "US"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 1.5,
-   "keywords": [
-    "ancient",
-    "gird",
-    "port",
-    "yemen",
-    "aden",
-    "priz"
-   ],
-   "entities": [
-    "yemen",
-    "ancient port city girds",
-    "war aden",
-    "now",
-    "iranian-allied houthi"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "In Yemen, an Ancient Port City Girds for War",
-     "summary": "Aden has long been prized by empires and traders. Now, as Iranian-allied Houthi fighters draw closer, its residents are on edge.",
-     "url": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
-     "source": "New York Times",
-     "published": "2026-12-27T10:01:02.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 30,
-   "score": 17.41,
-   "tier": "minor",
-   "sources": [
-    "DW",
-    "The Hindu"
-   ],
-   "countries": [
-    "Germany",
-    "India"
-   ],
-   "count": 2,
-   "recent12": 0,
-   "newestHoursAgo": 22.9,
-   "keywords": [
-    "sudan",
-    "ethiopian",
-    "rsf",
-    "support",
-    "reject",
-    "border"
-   ],
-   "entities": [
-    "sudan",
-    "rsf"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
-     "summary": "Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.",
-     "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-12-26T10:10:00.000Z"
-    },
-    {
-     "title": "Ethiopia rejects Sudan's accusations of supporting RSF attacks",
-     "summary": "A day earlier, Ethiopian Prime Minister Abiy Ahmed said his government had instructed RSF fighters \"to stay away from\" the border and pledged to prevent attacks on Sudan from his country",
-     "url": "https://www.thehindu.com/news/international/ethiopia-rejects-sudans-accusations-of-supporting-rsf-attacks/article71859110.ece",
-     "source": "The Hindu",
-     "published": "2026-12-26T12:33:33.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 31,
-   "score": 16.71,
-   "tier": "minor",
-   "sources": [
-    "RFI"
-   ],
-   "countries": [
-    "France"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 0.5,
-   "keywords": [
-    "bhv",
-    "iconic",
-    "era",
-    "farewell",
-    "store",
-    "pari"
-   ],
-   "entities": [
-    "end",
-    "paris",
-    "bhv",
-    "parisian",
-    "yvelines",
-    "sunday"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "End of an era: Paris farewells iconic BHV stores amid financial turmoil",
-     "summary": "The iconic Parisian department store BHV and its sister store, located in the Yvelines department west of Paris, will close their doors for good this Sunday evening, after 170 years in business. This due to the lack of a sufficiently solid takeover offer.",
-     "url": "https://www.rfi.fr/en/france/20261227-end-of-an-era-paris-farewells-iconic-bhv-stores-amid-financial-turmoil",
-     "source": "RFI",
-     "published": "2026-12-27T10:58:01.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 32,
-   "score": 16.41,
-   "tier": "minor",
-   "sources": [
-    "New York Times"
-   ],
-   "countries": [
-    "US"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 3.5,
-   "keywords": [
-    "onetime",
-    "safe",
-    "send",
-    "message",
-    "friend",
-    "serbia"
-   ],
-   "entities": [
-    "blasts",
-    "serbia send message",
-    "russia",
-    "onetime friends",
-    "safe like armenia",
-    "moldova",
-    "serbia"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
-     "summary": "Like Armenia and Moldova, Serbia is facing uncomfortable questions about the threat posed by its longtime partner.",
-     "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
-     "source": "New York Times",
-     "published": "2026-12-27T08:00:30.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 33,
-   "score": 16.14,
-   "tier": "minor",
-   "sources": [
-    "France 24"
-   ],
-   "countries": [
-    "France"
-   ],
-   "count": 1,
-   "recent12": 1,
    "newestHoursAgo": 1.6,
    "keywords": [
-    "prague",
-    "chilly",
-    "river",
-    "race",
-    "swimmer",
-    "brave"
+    "witness",
+    "everyone",
+    "saw",
+    "felt",
+    "woke",
+    "dron"
    ],
    "entities": [
-    "prague",
-    "swimmers",
-    "czech",
-    "hundreds",
-    "vltava river",
-    "saturday",
-    "christmas",
-    "among"
+    "everyone",
+    "witnesses",
+    "havana",
+    "donald trump"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Prague: Swimmers brave chilly Czech river for a traditional race",
-     "summary": "Hundreds of people braved the chilly waters of Prague’s Vltava River on Saturday for an annual post-Christmas swimming race, marking its 80th edition. A total of 311 competitors, including 208 men and 103 women, took part, with some returning year after year. Among them was opera singer Richard Haan, who has been participating for more than four decades. Locksmith Matej Kozubek took first place in the 750-metre race, describing the event as a warm-up for the Ice Swimming World Championships.",
-     "url": "https://www.france24.com/en/prague-swimmers-brave-chilly-czech-river-for-a-traditional-race",
-     "source": "France 24",
-     "published": "2026-12-27T09:55:05.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 34,
-   "score": 15.16,
-   "tier": "minor",
-   "sources": [
-    "Guardian"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 0.9,
-   "keywords": [
-    "burnham",
-    "dog",
-    "cat-astro",
-    "pet",
-    "paw",
-    "thought"
-   ],
-   "entities": [
-    "cat-astrophe",
-    "burnham",
-    "axel",
-    "larry",
-    "downing street",
-    "andy burnham",
-    "britain",
-    "continue"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Cat-astrophe at No 10? Burnham’s pet dog plan gives staff paws for thought",
-     "summary": "PM working on ‘diplomatic implications’ of Axel’s arrival for Larry, Downing Street’s chief mouser and ‘national treasure’ Andy Burnham’s new year resolution to bring his dog, Axel, to live on Downing Street has prompted concern inside government over how the new arrival might affect its most popular resident: Larry the cat. No 10 staff fear the prime minister’s bichon-poo could spook the 19-year-old tabby, who, during his years at Britain’s most famous political address, has caught a mischief of mice and outlasted six prime ministers. Continue reading...",
-     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/larry-cat-andy-burnham-no-10",
-     "source": "Guardian",
-     "published": "2026-12-27T10:34:07.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 35,
-   "score": 14.88,
-   "tier": "minor",
-   "sources": [
-    "Guardian"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 1.5,
-   "keywords": [
-    "dicken",
-    "charl",
-    "bleak",
-    "decod",
-    "exhibitio",
-    "print"
-   ],
-   "entities": [
-    "charles dickens",
-    "bleak house",
-    "display",
-    "when charles dickens",
-    "reviews",
-    "dull",
-    "spectator",
-    "fails"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Charles Dickens’ Bleak House decoded in new exhibition to mark 175th anniversary",
-     "summary": "Display of one of author’s greatest novels examines how it was written against a backdrop of personal tragedy When Charles Dickens published the first monthly instalment of his hefty tome Bleak House, the 25,000 print run sold out on day one and was reprinted twice. With future print runs upped to 40,000, an eager public paid a shilling a copy. Reviews of the book, published later, were mixed. “Dull and wearisome,” said the Spectator. “Fails in the illustration of a plot,” opined the Illustrated London News. Unfazed, Dickens reported to family and friends, it was “merrily blazing away” and “do",
-     "url": "https://www.theguardian.com/artanddesign/2026/dec/27/charles-dickens-bleak-house-exhibition-175th-anniversary",
-     "source": "Guardian",
-     "published": "2026-12-27T10:00:47.000Z"
+     "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+     "summary": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
+     "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-28T12:07:00.000Z"
     }
    ]
   },
   {
    "rank": 36,
-   "score": 14.86,
+   "score": 18.34,
+   "tier": "minor",
+   "sources": [
+    "RFI",
+    "Euronews"
+   ],
+   "countries": [
+    "France",
+    "EU"
+   ],
+   "count": 2,
+   "recent12": 0,
+   "newestHoursAgo": 19.9,
+   "keywords": [
+    "massive",
+    "russian",
+    "zelenskyy",
+    "warn",
+    "potential",
+    "ukrainian"
+   ],
+   "entities": [
+    "russian"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Ukraine warns of 'massive' Russian strikes ahead of New Year truce",
+     "summary": "Ukrainian President Volodymyr Zelensky warned this weekend of possible \"massive\" Russian strikes before the US-brokered New Year's Eve truce, and called for \"de-escalation\". RFI spoke to General Dominique Trinquand – former head of the French military mission to the UN, about the evolution on the frontline in 2026 and what to expect heading into 2027.",
+     "url": "https://www.rfi.fr/en/international/20261227-ukraine-warns-of-massive-russian-strikes-ahead-of-new-year-truce",
+     "source": "RFI",
+     "published": "2026-12-27T17:52:56.000Z"
+    },
+    {
+     "title": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
+     "summary": "The second of three 48-hour ceasefires between Ukrainian and Russian forces is due to take place from 31 December to 2 January.",
+     "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year",
+     "source": "Euronews",
+     "published": "2026-12-27T08:14:37.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 37,
+   "score": 18.31,
+   "tier": "minor",
+   "sources": [
+    "DW"
+   ],
+   "countries": [
+    "Germany"
+   ],
+   "count": 1,
+   "recent12": 1,
+   "newestHoursAgo": 0.2,
+   "keywords": [
+    "korea",
+    "faith",
+    "lost",
+    "student",
+    "south",
+    "another"
+   ],
+   "entities": [
+    "why south korea",
+    "economic",
+    "president lee jae myung"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Why South Korea's students have lost faith in another leader",
+     "summary": "Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?",
+     "url": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "published": "2026-12-28T13:34:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 38,
+   "score": 18.21,
    "tier": "minor",
    "sources": [
     "New York Times"
@@ -2082,173 +2312,106 @@
    ],
    "count": 1,
    "recent12": 1,
-   "newestHoursAgo": 6.5,
+   "newestHoursAgo": 0.4,
    "keywords": [
-    "pope",
-    "leo",
-    "sometim",
-    "bob",
-    "prevost",
-    "still"
+    "know",
+    "covert",
+    "american",
+    "ramp",
+    "military",
+    "plan"
    ],
    "entities": [
-    "pope leo",
-    "still sometimes just bob prevost pope leo"
+    "know about",
+    "military strike",
+    "cuba american"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Pope Leo Is Still Sometimes Just Bob Prevost",
-     "summary": "Pope Leo often refers to himself by his prepapal name, blurring the boundary between spiritual leader and private individual.",
-     "url": "https://www.nytimes.com/2026/12/27/world/europe/pope-leo-bob-prevost.html",
+     "title": "What to Know About the U.S. Military Strike on Cuba",
+     "summary": "American officials had said in recent days that they were ramping up plans for military or covert strikes on the island.",
+     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
      "source": "New York Times",
-     "published": "2026-12-27T05:01:17.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 37,
-   "score": 14.85,
-   "tier": "minor",
-   "sources": [
-    "Financial Times"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 6.5,
-   "keywords": [
-    "manifesto",
-    "labour",
-    "met",
-    "pledg",
-    "promis",
-    "many"
-   ],
-   "entities": [
-    "labour",
-    "governing",
-    "nhs"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "How many manifesto pledges has Labour met?",
-     "summary": "Governing party promised ‘national renewal’ in 2024 but is not on track to meet promises in key areas such as the NHS and housebuilding",
-     "url": "https://www.ft.com/content/7de0540f-86bc-4c0f-adbe-8d46a61273ab?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-27T05:00:21.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 38,
-   "score": 14.85,
-   "tier": "minor",
-   "sources": [
-    "Financial Times"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 6.5,
-   "keywords": [
-    "step",
-    "watchdog",
-    "ambitiou",
-    "ag",
-    "back",
-    "gut"
-   ],
-   "entities": [
-    "trump",
-    "ags"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "As Trump’s watchdogs step back, ambitious AGs step up",
-     "summary": "The president promised to gut business regulation but instead he has decentralised it and empowered a group often referred to as “aspiring governors”",
-     "url": "https://www.ft.com/content/00b66330-cbb2-4f11-a5ca-cb15331353e8?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-27T05:00:21.000Z"
+     "published": "2026-12-28T13:23:40.000Z"
     }
    ]
   },
   {
    "rank": 39,
-   "score": 14.85,
+   "score": 18.05,
    "tier": "minor",
    "sources": [
-    "Financial Times"
+    "New York Times"
    ],
    "countries": [
-    "UK"
+    "US"
    ],
    "count": 1,
    "recent12": 1,
-   "newestHoursAgo": 6.5,
+   "newestHoursAgo": 0.6,
    "keywords": [
-    "stock",
-    "wall",
-    "value",
-    "widest",
-    "margin",
-    "beat"
+    "unclear",
+    "program",
+    "expert",
+    "drone",
+    "threaten",
+    "justify"
    ],
    "entities": [
-    "wall street",
-    "stocks"
+    "unclear",
+    "cuba",
+    "drone program could threaten",
+    "experts say the"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Wall Street’s value stocks beat growth by widest margin in decades",
-     "summary": "Stocks seen as protection against downturns have soared as AI rally has unwound",
-     "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-27T05:00:20.000Z"
+     "title": "Unclear if Cuba’s Drone Program Could Threaten U.S., Experts Say",
+     "summary": "The administration has cited Cuba’s drone and missile program to justify its strike.",
+     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html",
+     "source": "New York Times",
+     "published": "2026-12-28T13:07:35.000Z"
     }
    ]
   },
   {
    "rank": 40,
-   "score": 14.85,
+   "score": 17.91,
    "tier": "minor",
    "sources": [
-    "Financial Times"
+    "The Hindu"
    ],
    "countries": [
-    "UK"
+    "India"
    ],
-   "count": 1,
-   "recent12": 1,
-   "newestHoursAgo": 6.5,
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 1.2,
    "keywords": [
-    "rome",
-    "backfir",
-    "bank",
-    "want",
-    "italy",
-    "did"
+    "respond",
+    "cuban",
+    "any",
+    "aggressio",
+    "fully",
+    "combat-re"
    ],
-   "entities": [
-    "rome",
-    "italy",
-    "the italian"
-   ],
+   "entities": [],
    "soft": false,
    "items": [
     {
-     "title": "‘Rome did not want this’: how Italy’s banking plan backfired",
-     "summary": "The Italian government tried to create a new national banking champion but instead unleashed a dealmaking frenzy",
-     "url": "https://www.ft.com/content/62fbc01d-3731-4501-a279-90d833a1917b?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-27T05:00:11.000Z"
+     "title": "Cuban President rejects U.S. justification for strike, says military ready to respond",
+     "summary": "Cuba's armed forces were ‘fully combat-ready and prepared to repel any aggression,’ he said, adding that the ‌U.S. strike had been limited and left ​one person injured",
+     "url": "https://www.thehindu.com/news/international/cuban-president-rejects-us-justification-for-strike-says-military-ready-to-respond/article71865035.ece",
+     "source": "The Hindu",
+     "published": "2026-12-28T12:34:29.000Z"
+    },
+    {
+     "title": "U.S. strikes Cuba LIVE updates: Will respond forcefully to any aggression, says Cuban President Diaz-Canel",
+     "summary": "Cuba's armed forces \"fully combat-ready and prepared to repel any aggression,\" Cuban President Diaz-Canel said, adding that the ‌U.S. strike had been limited and left ​one person injured",
+     "url": "https://www.thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece",
+     "source": "The Hindu",
+     "published": "2026-12-28T12:26:52.000Z"
     }
    ]
   }
