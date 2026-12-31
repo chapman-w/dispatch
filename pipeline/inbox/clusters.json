@@ -1,112 +1,136 @@
 {
- "fetchedAt": "2026-12-30T12:22:03.233Z",
+ "fetchedAt": "2026-12-31T12:45:47.394Z",
  "clusters": [
   {
    "rank": 1,
-   "score": 195.54,
+   "score": 289.79,
    "tier": "major",
    "sources": [
     "BBC",
     "Africanews",
+    "NPR",
+    "The Hindu",
     "PBS NewsHour",
+    "Sky News",
     "France 24",
-    "Financial Times",
-    "Euronews",
-    "The Hindu"
+    "Japan Times",
+    "RFI",
+    "New York Times"
    ],
    "countries": [
     "UK",
     "Africa",
     "US",
+    "India",
     "France",
-    "EU",
-    "India"
+    "Japan"
    ],
-   "count": 10,
+   "count": 14,
    "recent12": 8,
-   "newestHoursAgo": 0.7,
+   "newestHoursAgo": 0.9,
    "keywords": [
     "ukraine",
     "russia",
-    "hour",
-    "truce",
-    "kyiv",
-    "ceasefire"
+    "ceasefire",
+    "prisoner",
+    "swap",
+    "each"
    ],
    "entities": [
-    "ukraine",
     "russia",
+    "ukraine",
     "new year",
-    "kyiv",
-    "moscow",
     "wednesday",
-    "russian",
-    "december"
+    "moscow",
+    "ukrainian",
+    "january",
+    "kyiv"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-     "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+     "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+     "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "published": "2026-12-30T11:29:11.000Z"
+     "published": "2026-12-31T11:25:36.000Z"
     },
     {
-     "title": "Russia and Ukraine set to swap 700 more POWs this week",
-     "summary": "The exchange is planned for Wednesday. It follows the largest exchange of the nearly 5-year-old war in mid-December when just over 2,000 were exchanged over two days.",
-     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week",
+     "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+     "summary": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
+     "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+     "source": "NPR",
+     "published": "2026-12-31T09:56:52.000Z"
+    },
+    {
+     "title": "Russia and Ukraine swap more prisoners before brief holiday ceasefire begins",
+     "summary": "Russia and Ukraine exchanged 350 prisoners of war from each side Wednesday during an operation in Belarus, officials said, hours after Moscow and Kyiv launched long-range bombardments and ahead of another holiday ceasefire.",
+     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins",
      "source": "PBS NewsHour",
-     "published": "2026-12-29T18:25:21.000Z"
+     "published": "2026-12-30T14:15:59.000Z"
     },
     {
-     "title": "Russia hits Ukraine’s power and water supply hours before two-day ceasefire",
-     "summary": "Missile barrage plunges parts of country into darkness and traps hundreds of miners underground",
-     "url": "https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e",
-     "source": "Financial Times",
-     "published": "2026-12-30T09:39:41.000Z"
+     "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
+     "summary": "In our news wrap Wednesday, Ukraine and Russia swapped an additional 350 prisoners each ahead of a second holiday ceasefire, a federal judge says President Trump likely violated the Constitution by selling a subscription service giving early access to his social media posts and Google says code for its Gemini 4 AI models was stolen in an attack on Christmas Eve and Christmas Day.",
+     "url": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire",
+     "source": "PBS NewsHour",
+     "published": "2026-12-30T23:40:09.000Z"
     },
     {
-     "title": "Russian missile attack pummels Ukraine hours before New Year ceasefire",
-     "summary": "Ukrainian President Volodymyr Zelensky said Wednesday that Russia had launched more than 50 missiles and around 350 drones, battering Ukrainian infrastructure hours before a 48-hour New Year ceasefire was due to begin. An attack in Zelenskyy’s hometown Kryvyi Rih also trapped 223 miners underground. Rescuers were working to bring them to the surface.",
-     "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+     "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+     "summary": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
+     "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+     "source": "New York Times",
+     "published": "2026-12-30T21:07:10.000Z"
+    },
+    {
+     "title": "Russia-Ukraine New Year's truce appears to hold",
+     "summary": "A US-brokered, 48-hour New Year ceasefire between Russia and Ukraine began late Wednesday, after Moscow and Kyiv accused each other of deadly strikes that killed more than 20 people. The ceasefire began at 2101 GMT and will last until the same time on January 1, according to the Russian and Ukrainian militaries. Moscow and Kyiv traded accusations of deadly strikes in the run-up to the ceasefire. FRANCE 24's Emmanuelle Chaze reports from Kharkiv, Ukraine.",
+     "url": "https://www.france24.com/en/video/20261231-russia-ukraine-new-year-s-truce-appears-to-hold",
      "source": "France 24",
-     "published": "2026-12-30T00:59:52.000Z"
+     "published": "2026-12-31T11:51:23.000Z"
     },
     {
-     "title": "Russian barrage hits Ukraine hours before New Year truce",
-     "summary": "A Russian barrage has knocked out electricity supplies across multiple regions of Ukraine this Wednesday, while strikes on the capital, Kyiv, have killed at least one person and injured several others, including a 14-year-old girl. Ukrainian President Volodymyr Zelensky says Moscow launched more than 50 missiles and around 350 drones at the country, just hours before a planned New Year’s truce was due to take effect on Wednesday night.",
-     "url": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce",
+     "title": "Russia, Ukraine swap 350 POWs each in US-brokered exchange",
+     "summary": "Russia and Ukraine on Wednesday swapped 350 prisoners of war each under a US-mediated accord that saw hundreds return home earlier this month and will eventually involve 3,404 people. The swap would be the \"largest\" of its kind, according to the United States, which helped broker it at talks in Abu Dhabi in November.",
+     "url": "https://www.france24.com/en/video/20261231-russia-ukraine-swap-350-pows-each-in-us-brokered-exchange",
      "source": "France 24",
-     "published": "2026-12-30T11:37:23.000Z"
+     "published": "2026-12-31T10:25:08.000Z"
     },
     {
-     "title": "Widespread power cuts as Russia strikes ahead of truce",
-     "summary": "Russian overnight attacks have disrupted water and electricity supplies across Ukraine, including in the capital, Kyiv, just ahead of a planned 48-hour New Year truce. The attacks come as Moscow and Kyiv prepare for a prisoner-of-war exchange. France 24's Emanuelle Chaze reports.",
-     "url": "https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce",
-     "source": "France 24",
-     "published": "2026-12-30T09:31:58.000Z"
+     "title": "Fresh strikes cloud hopes for peace as Russia-Ukraine truce begins",
+     "summary": "Russia launched a fresh barrage against Ukraine's energy infrastructure on Wednesday, while Moscow said a Ukrainian strike had killed 10 people in its Kursk region. The attacks came hours before a US-brokered New Year truce, amid plans for a major prisoner exchange and growing European concern over the war spilling into NATO territory.",
+     "url": "https://www.rfi.fr/en/international/20261230-fresh-strikes-cloud-hopes-for-peace-as-russia-ukraine-truce-begins-tonight",
+     "source": "RFI",
+     "published": "2026-12-30T13:45:42.000Z"
     },
     {
-     "title": "Ukraine: Blasts ring out across Kyiv",
-     "summary": "Russian overnight attacks have disrupted water and electricity supplies across Ukraine, including in the capital, Kyiv, just ahead of a planned 48-hour New Year truce. The attacks come as Moscow and Kyiv prepare for a prisoner-of-war exchange. France 24's Emanuelle Chaze reports.",
-     "url": "https://www.france24.com/en/ukraine-blasts-ring-out-across-kyiv",
-     "source": "France 24",
-     "published": "2026-12-30T09:30:39.000Z"
-    },
-    {
-     "title": "Russia planning massive attack before New Year truce, Zelenskyy warns",
-     "summary": "The US brokered three festive 48-hour ceasefires between Russia and Ukraine covering Christmas, New Year and Orthodox Christmas in early January.",
-     "url": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns",
-     "source": "Euronews",
-     "published": "2026-12-29T15:41:53.000Z"
-    },
-    {
-     "title": "Russia fires missiles on Kyiv, hours before New Year truce",
-     "summary": "A 48-hour pause in the fighting — the second of three Christmas and New Year ceasefires brokered by the United States — is due to come into effect at 2101 GMT on December 30",
-     "url": "https://www.thehindu.com/news/international/russia-fires-missiles-on-kyiv-hours-before-new-year-truce/article71871111.ece",
+     "title": "Russia, Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+     "summary": "Russia and Ukraine accused each other of violating last week’s ceasefire, and the heavy fighting has continued despite compromises on prisoners and short-term holiday truces",
+     "url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece",
      "source": "The Hindu",
-     "published": "2026-12-30T00:50:29.000Z"
+     "published": "2026-12-31T08:29:55.000Z"
+    },
+    {
+     "title": "New Year ceasefire between Russia and Ukraine takes effect",
+     "summary": "A planned New Year ceasefire between Russia and Ukraine has come into effect - after the two warring countries exchanged prisoners of war (POWs) for the second time in two days.",
+     "url": "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815",
+     "source": "Sky News",
+     "published": "2026-12-31T02:02:00.000Z"
+    },
+    {
+     "title": "Russia, Ukraine swap 350 prisoners of war each in U.S.-brokered exchange: Moscow",
+     "summary": "The swap would exchange 3,404 fighters in total and would be the “largest” of its kind, according to the United States, which helped broker it at talks in Abu Dhabi in November",
+     "url": "https://www.thehindu.com/news/international/russia-ukraine-final-stage-prisoner-of-war-swap/article71873195.ece",
+     "source": "The Hindu",
+     "published": "2026-12-30T14:25:11.000Z"
+    },
+    {
+     "title": "Russian governor says Ukrainian attacks killed five in border region",
+     "summary": "Russia and Ukraine are ⁠observing a New Year truce ‌and are set to exchange 700 prisoners of war each between December 30 and ‌31",
+     "url": "https://www.thehindu.com/news/international/russian-governor-says-ukrainian-attacks-killed-five-in-border-region/article71876010.ece",
+     "source": "The Hindu",
+     "published": "2026-12-31T08:50:44.000Z"
     },
     {
      "title": "Russia and Ukraine to swap hundreds more prisoners of war",
@@ -114,184 +138,513 @@
      "url": "http://www.africanews.com/2026/12/30/russia-and-ukraine-to-swap-hundreds-more-prisoners-of-war/",
      "source": "Africanews",
      "published": "2026-12-30T09:30:11.000Z"
+    },
+    {
+     "title": "New Year ceasefire between Russia and Ukraine begins after deadly strikes",
+     "summary": "The ceasefire began at 2101 GMT Wednesday and will last until the same time on Friday.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/31/world/politics/new-year-ceasefire-russia-ukraine/",
+     "source": "Japan Times",
+     "published": "2026-12-31T01:26:00.000Z"
     }
    ]
   },
   {
    "rank": 2,
-   "score": 157.85,
+   "score": 154.3,
    "tier": "major",
    "sources": [
-    "PBS NewsHour",
-    "The Hindu",
-    "Euronews",
+    "BBC",
     "New York Times",
-    "Financial Times",
+    "NPR",
+    "Guardian",
+    "Euronews",
     "Japan Times"
    ],
    "countries": [
-    "US",
-    "India",
-    "EU",
     "UK",
+    "US",
+    "EU",
     "Japan"
    ],
-   "count": 8,
-   "recent12": 7,
-   "newestHoursAgo": 0.6,
+   "count": 6,
+   "recent12": 6,
+   "newestHoursAgo": 0.5,
    "keywords": [
-    "north",
-    "kim",
-    "korea",
-    "nuclear",
-    "vow",
-    "arsenal"
+    "avalanche",
+    "kashmir",
+    "village",
+    "least",
+    "kill",
+    "indian"
    ],
    "entities": [
-    "cuba",
-    "north korea",
-    "trump",
-    "kim",
-    "kim jong",
-    "north korean",
-    "united states",
-    "japan"
+    "kashmir",
+    "indian kashmir",
+    "himalayan",
+    "heavy"
    ],
    "soft": false,
    "items": [
     {
-     "title": "North Korean leader condemns U.S. over Cuba strike and vows to expand nuclear arsenal",
-     "summary": "North Korean leader Kim Jong Un vowed to further expand his nuclear forces and \"permanently cement\" the country as a nuclear weapons state.",
-     "url": "https://www.pbs.org/newshour/world/north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal",
-     "source": "PBS NewsHour",
-     "published": "2026-12-29T23:50:08.000Z"
+     "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+     "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
+     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-31T11:19:18.000Z"
     },
     {
-     "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
-     "summary": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”",
-     "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+     "title": "Deadly Avalanche Smothers Village in Kashmir",
+     "summary": "At least 34 people were killed and dozens more trapped after an avalanche struck a remote Himalayan community.",
+     "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
      "source": "New York Times",
-     "published": "2026-12-30T03:59:06.000Z"
+     "published": "2026-12-31T12:16:10.000Z"
     },
     {
-     "title": "North Korea’s Kim avows ‘good feelings’ for Trump as he condemns Cuba strike",
-     "summary": "Leader points to possible thaw even as he criticises strike on fellow communist country Cuba",
-     "url": "https://www.ft.com/content/423e79a3-53aa-46c4-bd8a-68420f36de39?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "published": "2026-12-30T05:39:33.000Z"
+     "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+     "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+     "source": "NPR",
+     "published": "2026-12-31T11:13:35.000Z"
     },
     {
-     "title": "North Korean leader vows to expand nuclear arsenal and condemns U.S. over Cuba strike",
-     "summary": "The North Korean leader condemned U.S. airstrikes on Cuba as the Trump administration's latest “tyrannical and outrageous” use of force, following military actions in Venezuela and Iran",
-     "url": "https://www.thehindu.com/news/international/north-korean-leader-vows-to-expand-nuclear-arsenal-and-condemns-us-over-cuba-strike/article71871108.ece",
-     "source": "The Hindu",
-     "published": "2026-12-30T00:37:02.000Z"
+     "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village amid worst winter storm in decades",
+     "summary": "Rescue teams working in Indian Kashmiri village of Gund Gul Sheikh have so far recovered 28 bodies At least 60 people are feared to have been killed in a massive avalanche that engulfed a village in Indian Kashmir, amid some of the heaviest snowfall in the area in half a century. Many houses in the village of Gund Gul Sheikh, access ⁠to which has been cut off for a week after heavy snowfall, are likely to have been buried under the avalanche, officials said. Twenty-eight bodies have been recovered so far. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+     "source": "Guardian",
+     "published": "2026-12-31T11:12:01.000Z"
     },
     {
-     "title": "North Korea's Kim Jong Un condemns US strikes on Cuba, vows bigger nuclear arsenal",
-     "summary": "In a speech Tuesday to the Supreme People's Assembly, the country's rubber-stamp parliament, Kim called the United States a \"rogue state\" that has destabilised the international order.",
-     "url": "https://www.euronews.com/2026/12/30/north-korean-leader-condemns-us-attack-on-cuba-pledging-bigger-nuclear-arsenal-to-protect-",
+     "title": "Avalanche in Indian Kashmir kills at least 28, deputy chief minister says",
+     "summary": "Heavy snow and rain have paralysed much of the region, stranding tens of thousands of tourists and residents, cutting electricity supplies and blocking major highways.",
+     "url": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says",
      "source": "Euronews",
-     "published": "2026-12-30T04:58:20.000Z"
+     "published": "2026-12-31T08:37:20.000Z"
     },
     {
-     "title": "North Korea’s Kim says he has ‘good feelings’ towards Trump, state media reports",
-     "summary": "Mr. Kim criticised the United States’ bombing in ‌Cuba",
-     "url": "https://www.thehindu.com/news/international/north-koreas-kim-says-he-has-good-feelings-towards-trump-state-media-reports/article71870432.ece",
-     "source": "The Hindu",
-     "published": "2026-12-30T03:40:54.000Z"
-    },
-    {
-     "title": "China and North Korea criticise US attack on Cuba as US allies hold back condemnation",
-     "summary": "China and North Korea have condemned Washington’s military action against Cuba, while US allies Japan, South Korea and the Philippines have stopped short of directly criticising the strikes.",
-     "url": "https://www.euronews.com/2026/12/30/china-and-north-korea-criticise-us-attack-on-cuba-as-us-allies-hold-back-condemnation",
-     "source": "Euronews",
-     "published": "2026-12-30T11:46:27.000Z"
-    },
-    {
-     "title": "North Korea’s Kim calls Japan ‘most serious’ regional threat, offers Trump olive branch",
-     "summary": "Kim Jong Un used a key year-end policy speech to criticize Japan's military buildup, calling the country a \"cancerous presence\" in Northeast Asia.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/north-korea-kim-speech-japan/",
+     "title": "Around 60 feared killed in avalanche in Indian Kashmir, official says",
+     "summary": "Heavy snowfall has led to multiple avalanches in the Himalayan region, cutting off crucial access routes and leaving thousands stranded.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/india-kashmir-avalanche/",
      "source": "Japan Times",
-     "published": "2026-12-30T05:28:00.000Z"
+     "published": "2026-12-31T08:36:00.000Z"
     }
    ]
   },
   {
    "rank": 3,
-   "score": 123.84,
+   "score": 119.55,
    "tier": "major",
    "sources": [
-    "France 24",
-    "Euronews",
-    "Japan Times",
+    "BBC",
+    "New York Times",
     "Guardian",
+    "Euronews",
     "The Hindu"
    ],
    "countries": [
-    "France",
-    "EU",
-    "Japan",
     "UK",
+    "US",
+    "EU",
     "India"
    ],
-   "count": 10,
-   "recent12": 9,
-   "newestHoursAgo": 0.5,
+   "count": 5,
+   "recent12": 5,
+   "newestHoursAgo": 1.6,
    "keywords": [
-    "extremely",
-    "talk",
-    "good",
-    "hail",
-    "trump",
-    "cuba"
+    "bu",
+    "tour",
+    "turkey",
+    "crash",
+    "kill",
+    "eastern"
    ],
    "entities": [
-    "trump",
-    "cuba",
-    "latin american",
-    "iran",
-    "havana",
-    "cuban",
-    "mar-a-lago",
-    "donald trump"
+    "georgia",
+    "tour",
+    "turkey",
+    "new year",
+    "tbilisi"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Trump hails 'extremely good talks' with Cuba at Mar-a-Lago dinner",
-     "summary": "Trump defended his attack on Cuba from condemnation across the globe at a gathering of supportive Caribbean and Latin American allies on Tuesday evening where he vowed to eliminate communism from the region. The dinner came amid mounting global criticism of US air strikes on a naval shipyard in Havana the day before.",
-     "url": "https://www.france24.com/en/video/20261230-trump-hails-extremely-good-talks-with-cuba-at-mar-a-lago-dinner",
-     "source": "France 24",
-     "published": "2026-12-30T11:46:40.000Z"
+     "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+     "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+     "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-31T11:08:35.000Z"
     },
     {
-     "title": "Trump’s Cuba strike: Growing doubts over weapons claims",
-     "summary": "Donald Trump has defended the US strike on Cuba, saying he ordered the bombing partly to “drive communism out of our hemisphere”. His remarks come amid widespread international condemnation of the military strikes on Havana. The US president has again insisted that Cuba was producing “very powerful” weapons at the site, claiming some could have been destined for Iran. However, those claims are facing growing scrutiny and scepticism. France 24’s Monte Francis takes a closer look.",
-     "url": "https://www.france24.com/en/trump-s-cuba-strike-growing-doubts-over-weapons-claims",
-     "source": "France 24",
-     "published": "2026-12-30T11:38:11.000Z"
+     "title": "Tour Bus Crash in Turkey Kills at Least 23",
+     "summary": "In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank. The vehicle had been traveling to Georgia for New Year’s.",
+     "url": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
+     "source": "New York Times",
+     "published": "2026-12-31T09:13:16.000Z"
     },
     {
-     "title": "Cuba: Trump defends strikes and hails \"extremely good\" talks",
-     "summary": "Donald Trump has defended the US strike on Cuba, saying he ordered the bombing partly to “drive communism out of our hemisphere”. The remarks come after Monday’s attack on a Cuban shipyard sparked widespread international condemnation. The US president nevertheless insisted the site had been producing “very powerful” weapons, some of which he claimed could have been destined for Iran. Trump made the comments at his Mar-a-Lago estate, where he hosted a group of Latin American leaders who voiced broad support for his Cuba policies. France 24 International Affairs Editor Leela Jacinto shares furh",
-     "url": "https://www.france24.com/en/cuba-trump-defends-strikes-and-hails-extremely-good-talks",
-     "source": "France 24",
-     "published": "2026-12-30T11:35:36.000Z"
+     "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
+     "summary": "Crash occurred as coach bound for Georgia to celebrate New Year lost control on icy road and fell about 50 metres, governor says A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy roadside early on Thursday, killing 23 people and injuring 25 others, officials said. “Unfortunately, 23 people have lost their lives and 25 others have been injured,” the interior minister, Mustafa Ciftci, said on X of the accident, which occurred in wintry conditions. Continue reading...",
+     "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
+     "source": "Guardian",
+     "published": "2026-12-31T06:57:46.000Z"
     },
     {
-     "title": "US president hails \"extremely good\" talks, vows \"free Cuba\"",
-     "summary": "Donald Trump has defended the US strike on Cuba, saying he ordered the bombing partly to “drive communism out of our hemisphere”. The remarks come after Monday’s attack on a Cuban shipyard sparked widespread international condemnation. The US president nevertheless insisted the site had been producing “very powerful” weapons, some of which he claimed could have been destined for Iran. Trump made the comments at his Mar-a-Lago estate, where he hosted a group of Latin American leaders who voiced broad support for his Cuba policies. France 24’s Wassim Cornet reports from Florida.",
-     "url": "https://www.france24.com/en/us-president-hails-extremely-good-talks-vows-free-cuba",
-     "source": "France 24",
-     "published": "2026-12-30T11:34:03.000Z"
+     "title": "At least 23 killed as tour bus en route to Tbilisi skids off icy road in eastern Turkey",
+     "summary": "Some 250 rescuers, including police, ambulance and disaster teams, were dispatched to help, with 20 people pronounced dead at the scene and three more dying in hospital.",
+     "url": "https://www.euronews.com/2026/12/31/at-least-23-killed-as-tour-bus-en-route-to-tbilisi-skids-off-icy-road-in-eastern-turkey",
+     "source": "Euronews",
+     "published": "2026-12-31T07:02:15.000Z"
     },
     {
-     "title": "Donald Trump defends Cuba strikes at Summit",
-     "summary": "Donald Trump has defended the US strike on Cuba, saying he ordered the bombing partly to “drive communism out of our hemisphere”. His comments come after Monday’s attack on a Cuban shipyard sparked international condemnation. The US president nevertheless insisted the site had been producing “very powerful” weapons, some of which he claimed could have been destined for Iran. Trump made the remarks at his Mar-a-Lago estate, where he was hosting a group of Latin American leaders. Bryan Quinn reports.",
-     "url": "https://www.france24.com/en/donald-trump-defends-cuba-strikes-at-summit",
+     "title": "23 killed, 25 injured in bus crash in eastern Turkiye",
+     "summary": "The bus, part of a seven-vehicle tour convoy travelling from Diyarbakir to the Georgian cities of Batumi and Tbilisi, lost control due to ice on the road and plunged 164 feet down an embankment",
+     "url": "https://www.thehindu.com/news/international/bus-crash-in-eastern-turkiye-several-killed-scored-injured/article71875591.ece",
+     "source": "The Hindu",
+     "published": "2026-12-31T06:38:25.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "score": 117.62,
+   "tier": "major",
+   "sources": [
+    "BBC",
+    "Guardian",
+    "France 24",
+    "Japan Times",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "France",
+    "Japan",
+    "India"
+   ],
+   "count": 6,
+   "recent12": 4,
+   "newestHoursAgo": 0.8,
+   "keywords": [
+    "kneel",
+    "vow",
+    "never",
+    "airstrike",
+    "wake",
+    "cuba"
+   ],
+   "entities": [
+    "cuba",
+    "havana",
+    "the cuban",
+    "cuban",
+    "americans",
+    "miguel díaz-canel",
+    "trump",
+    "wednesday"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+     "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+     "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-30T16:12:12.000Z"
+    },
+    {
+     "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
+     "summary": "A defiant Cuban President Miguel Diaz-Canel vowed Wednesday that his country will never \"kneel\" before the US \"empire,\" as Washington pressed for an end to the communist government following an airstrike on Havana. Diaz-Canel denied that Cuba's weapons ever posed a threat to the United States and vowed to defend the legacy of the 1959 communist revolution led by the late Fidel Castro. FRANCE 24's International Affairs Commentator Douglas Herbert tells us more.",
+     "url": "https://www.france24.com/en/video/20261231-cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike",
      "source": "France 24",
-     "published": "2026-12-30T09:29:33.000Z"
+     "published": "2026-12-31T10:25:17.000Z"
+    },
+    {
+     "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
+     "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US embassy in Cuba advised its citizens to consider leaving the island nation. The country’s president said on Wednesday that Cuba would never surrender and the bombing of a naval shipyard was “totally ridiculous” because Havana posed no security threat to the US. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+     "source": "Guardian",
+     "published": "2026-12-31T04:49:39.000Z"
+    },
+    {
+     "title": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
+     "summary": "US embassy in Cuba advises Americans to consider leaving amid ongoing tensions after strike on Havana. Plus: The dumb AI moments of 2026 Good morning and happy last day of 2026. The Cuban president, Miguel Díaz-Canel, has accused the US of seeking geopolitical domination and using “lies, slander and manipulation” to justify its bombing of a naval shipyard this week. What does the US say? Trump has doubled down on his claims that Cuba possesses a menacing arsenal, reposting on Truth Social a supportive statement from Palmer Luckey, a US weapons manufacturer who offered a $1m bet that Cuban dron",
+     "url": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire",
+     "source": "Guardian",
+     "published": "2026-12-31T11:56:18.000Z"
+    },
+    {
+     "title": "Cuba vows never to ‘kneel’ before U.S. in wake of airstrike",
+     "summary": "Donald Trump has not publicly detailed his demands but warned that Cuba could face further U.S. attacks and has made clear he expects an end to the seven decades-old communist ruling authority",
+     "url": "https://www.thehindu.com/news/international/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike/article71874007.ece",
+     "source": "The Hindu",
+     "published": "2026-12-30T17:19:51.000Z"
+    },
+    {
+     "title": "Cuba vows never to ‘kneel’ before U.S. in wake of airstrike",
+     "summary": "Washington has pressed for an end to the communist government in the wake of an airstrike on Havana.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/31/world/cuba-us-airstrike/",
+     "source": "Japan Times",
+     "published": "2026-12-31T01:21:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "score": 92.33,
+   "tier": "significant",
+   "sources": [
+    "France 24",
+    "The Hindu",
+    "New York Times",
+    "Guardian"
+   ],
+   "countries": [
+    "France",
+    "India",
+    "US",
+    "UK"
+   ],
+   "count": 4,
+   "recent12": 3,
+   "newestHoursAgo": 0.4,
+   "keywords": [
+    "iran",
+    "iranian",
+    "trump",
+    "ready",
+    "report",
+    "foreign"
+   ],
+   "entities": [
+    "iran",
+    "trump",
+    "tehran",
+    "iranian",
+    "president trump",
+    "washington",
+    "abbas araghchi"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes",
+     "summary": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
+     "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
+     "source": "New York Times",
+     "published": "2026-12-31T12:18:57.000Z"
+    },
+    {
+     "title": "Trump overturns Obama's openings to Iran and Cuba",
+     "summary": "The Trump administration has cited allegations of Tehran delivering drones to Havana as a justification for US strikes on Cuba. FRANCE 24’s Leela Jacinto explains the rationals and links between the conflicts in the Middle East and the Caribbean – and how President Trump has overturned the Obama administration’s openings to Iran and Cuba, sparking two new wars in a year with Washington's old foes.",
+     "url": "https://www.france24.com/en/trump-overturns-obama-s-openings-to-iran-and-cuba",
+     "source": "France 24",
+     "published": "2026-12-30T16:35:02.000Z"
+    },
+    {
+     "title": "Trump mulling new attacks on Iran: reports",
+     "summary": "According to the Times, U.S. administration officials have grown frustrated in recent weeks over Iranian attacks in the Strait of Hormuz and a lack of a response from Tehran over negotiations about ending the simmering 10-month conflict",
+     "url": "https://www.thehindu.com/news/international/trump-mulling-new-attacks-on-iran-reports/article71875075.ece",
+     "source": "The Hindu",
+     "published": "2026-12-31T01:38:18.000Z"
+    },
+    {
+     "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+     "summary": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February Iran has said it is “locked and loaded” and ready to wage war if Donald Trump goes ahead with reported plans for a major attack to force Tehran back to the negotiating table on terms acceptable to Washington. The foreign minister, Abbas Araghchi, said Iranian forces were more prepared for war than at any time since the conflict started, in response to reports in the US media that Trump has been in discussions over a fresh offensive. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+     "source": "Guardian",
+     "published": "2026-12-31T11:43:09.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "score": 85.01,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "Japan Times",
+    "The Hindu",
+    "Guardian"
+   ],
+   "countries": [
+    "UK",
+    "Japan",
+    "India"
+   ],
+   "count": 5,
+   "recent12": 5,
+   "newestHoursAgo": 2.3,
+   "keywords": [
+    "chinese",
+    "car",
+    "sign",
+    "legislati",
+    "ban",
+    "national"
+   ],
+   "entities": [
+    "trump",
+    "chinese",
+    "washington",
+    "lawmakers",
+    "american",
+    "china"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Trump signs legislation to ban Chinese cars from US market",
+     "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-31T07:20:23.000Z"
+    },
+    {
+     "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+     "summary": "Lawmakers argue Chinese automakers could win ⁠a significant share of the U.S. auto market, forcing plant closures and imperiling U.S. national security because the cars collect data from American drivers",
+     "url": "https://www.thehindu.com/news/international/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/article71875274.ece",
+     "source": "The Hindu",
+     "published": "2026-12-31T04:16:21.000Z"
+    },
+    {
+     "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+     "summary": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Business live – latest updates Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap electric vehicles and allay national security concerns. The legislation, signed on Wednesday alongside new tariffs on copper imports, bans the manufacture, sale or import of vehicles and certain automotive parts and software linked to China, Russia, Iran or North Korea . Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+     "source": "Guardian",
+     "published": "2026-12-31T10:27:05.000Z"
+    },
+    {
+     "title": "Trump signs bill banning Chinese car sales in U.S. for 15 years",
+     "summary": "The legislation is Washington's latest move to restrict Chinese technology and products on national security grounds, following the scandal involving chipmaker Nvidia and the diversion of semiconductor chips to China",
+     "url": "https://www.thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece",
+     "source": "The Hindu",
+     "published": "2026-12-31T09:45:03.000Z"
+    },
+    {
+     "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+     "summary": "The measure comes after U.S. lawmakers sounded the alarm on national security and job concerns.",
+     "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/",
+     "source": "Japan Times",
+     "published": "2026-12-31T06:37:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "score": 72.48,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "New York Times",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "US",
+    "India"
+   ],
+   "count": 4,
+   "recent12": 3,
+   "newestHoursAgo": 0.4,
+   "keywords": [
+    "sudan",
+    "cameraman",
+    "ethiopia",
+    "jazeera",
+    "hotel",
+    "drone"
+   ],
+   "entities": [
+    "sudan",
+    "ethiopia",
+    "april"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+     "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+     "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-31T10:52:37.000Z"
+    },
+    {
+     "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
+     "summary": "The cameraman Eltayib Hassan was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.",
+     "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
+     "source": "New York Times",
+     "published": "2026-12-31T12:21:41.000Z"
+    },
+    {
+     "title": "Drone attack on Sudan near Ethiopia border kills cameraman",
+     "summary": "The RSF and Sudan's army have been at war since April 2023",
+     "url": "https://www.thehindu.com/news/international/drone-attack-on-sudan-near-ethiopia-border-kills-cameraman/article71875127.ece",
+     "source": "The Hindu",
+     "published": "2026-12-31T02:28:08.000Z"
+    },
+    {
+     "title": "Ethiopia accuses Sudan’s army of trying to drag it into civil war as thousands flee border fighting",
+     "summary": "Sudan's army has been fighting the paramilitary Rapid Support Forces for control of the country since April 2023",
+     "url": "https://www.thehindu.com/news/international/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/article71873456.ece",
+     "source": "The Hindu",
+     "published": "2026-12-30T15:04:46.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "score": 66.34,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "The Hindu",
+    "NPR",
+    "Euronews"
+   ],
+   "countries": [
+    "UK",
+    "India",
+    "US",
+    "EU"
+   ],
+   "count": 4,
+   "recent12": 1,
+   "newestHoursAgo": 11,
+   "keywords": [
+    "cuba",
+    "relations",
+    "havana",
+    "strik",
+    "trump",
+    "military"
+   ],
+   "entities": [
+    "cuba",
+    "trump",
+    "havana",
+    "united states"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "What reasons are US leaders giving for Cuba strikes?",
+     "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-30T11:43:44.000Z"
+    },
+    {
+     "title": "Five moments that defined the U.S.-Cuba relationship",
+     "summary": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
+     "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+     "source": "NPR",
+     "published": "2026-12-30T10:45:00.000Z"
+    },
+    {
+     "title": "Trump has formally notified Congress of Cuba strikes; calls attack ‘limited, measured, planned’",
+     "summary": "President Donald Trump has formally notified Congress of his military action in Cuba, calling airstrikes on a naval shipyard in Havana “consistent with my responsibility to protect Americans and the United States’ interests both at home and abroad and in furtherance of the United States’ national security.”",
+     "url": "https://www.thehindu.com/news/international/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article71874357.ece",
+     "source": "The Hindu",
+     "published": "2026-12-31T01:48:08.000Z"
     },
     {
      "title": "Trump hails 'extremely good' Cuba talks, suggests Iran could have supplied some weaponry",
@@ -299,282 +652,208 @@
      "url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry",
      "source": "Euronews",
      "published": "2026-12-30T07:55:19.000Z"
-    },
-    {
-     "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
-     "summary": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US Spain’s Air Europe was the latest airline to suspend flights to Cuba, adding to a growing list of international carriers cancelling services to the island. The European ‌Union Aviation Safety Agency issued a warning advising airlines to avoid Cuban airspace, with its current guidance remaining in ",
-     "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-     "source": "Guardian",
-     "published": "2026-12-30T11:49:05.000Z"
-    },
-    {
-     "title": "US and Cuba trade verbal blows in tense UN security council meeting – as it happened",
-     "summary": "This blog is now closed. See our full reports: US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US Experts and officials question what’s next after Trump’s strikes on Cuba Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s President, Miguel Díaz-Canel, said maintainin",
-     "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-     "source": "Guardian",
-     "published": "2026-12-30T00:19:55.000Z"
-    },
-    {
-     "title": "U.S. President Donald Trump says Rubio having ‘extremely good talks’ with Cuba",
-     "summary": "The U.S. President said at a dinner meeting of Latin American leaders who are part of the U.S.-led Shield of the Americas coalition",
-     "url": "https://www.thehindu.com/news/international/us-strikes-on-cuba-donald-trump-marco-rubio/article71871118.ece",
-     "source": "The Hindu",
-     "published": "2026-12-30T01:19:19.000Z"
-    },
-    {
-     "title": "Trump hails ‘extremely good’ Cuba talks as world warns against more strikes",
-     "summary": "Washington says its attack was justified and that Cuba posed a military threat to the U.S. — a claim rejected by Havana and questioned by analysts.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/trump-cuba-talks-strikes/",
-     "source": "Japan Times",
-     "published": "2026-12-30T02:31:00.000Z"
     }
    ]
   },
   {
-   "rank": 4,
-   "score": 103.64,
-   "tier": "significant",
-   "sources": [
-    "BBC",
-    "Sky News",
-    "NPR",
-    "PBS NewsHour",
-    "Euronews"
-   ],
-   "countries": [
-    "UK",
-    "US",
-    "EU"
-   ],
-   "count": 5,
-   "recent12": 2,
-   "newestHoursAgo": 5.2,
-   "keywords": [
-    "mongolia",
-    "boy",
-    "leader",
-    "year-old",
-    "spiritual",
-    "buddhist"
-   ],
-   "entities": [
-    "mongolia",
-    "china",
-    "tibetan buddhism",
-    "dalai lama",
-    "buddhist"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-     "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-     "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-30T02:07:07.000Z"
-    },
-    {
-     "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-     "summary": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
-     "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
-     "source": "NPR",
-     "published": "2026-12-29T17:36:55.000Z"
-    },
-    {
-     "title": "Mongolia enthrones an 11-year-old boy as the country's spiritual leader, drawing China's criticism",
-     "summary": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
-     "url": "https://www.pbs.org/newshour/world/mongolia-enthrones-an-11-year-old-boy-as-the-countrys-spiritual-leader-drawing-chinas-criticism",
-     "source": "PBS NewsHour",
-     "published": "2026-12-29T18:00:44.000Z"
-    },
-    {
-     "title": "11-year-old boy becomes Buddhist leader in Mongolia - as China issues warning",
-     "summary": "An 11-year-old boy has become the highest-ranking Buddhist leader in Mongolia.",
-     "url": "https://news.sky.com/story/boy-11-becomes-mongolias-top-buddhist-leader-13628579",
-     "source": "Sky News",
-     "published": "2026-12-30T07:13:00.000Z"
-    },
-    {
-     "title": "An 11-year-old boy is Mongolia's new spiritual leader",
-     "summary": "The Bogd is the Mongolian leader of Tibetan Buddhism, the country's main religion. The selection process is often fraught with geopolitical tension, with China on one side and the Dalai Lama on the other.",
-     "url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader",
-     "source": "Euronews",
-     "published": "2026-12-29T09:38:05.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 5,
-   "score": 99.9,
-   "tier": "major",
-   "sources": [
-    "NPR",
-    "New York Times",
-    "The Hindu",
-    "France 24",
-    "Guardian"
-   ],
-   "countries": [
-    "US",
-    "India",
-    "France",
-    "UK"
-   ],
-   "count": 7,
-   "recent12": 1,
-   "newestHoursAgo": 6.3,
-   "keywords": [
-    "council",
-    "security",
-    "emergency",
-    "meet",
-    "diplomat",
-    "spar"
-   ],
-   "entities": [
-    "cuba",
-    "security council",
-    "havana",
-    "american",
-    "december",
-    "tuesday",
-    "washington",
-    "trump"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
-     "summary": "The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted \"to protect the American homeland from a growing offensive military threat.\" But even major U.S. allies showed skepticism.",
-     "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-     "source": "NPR",
-     "published": "2026-12-29T11:20:54.000Z"
-    },
-    {
-     "title": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
-     "summary": "",
-     "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council",
-     "source": "New York Times",
-     "published": "2026-12-29T22:45:09.000Z"
-    },
-    {
-     "title": "Cuba warns UN Security Council that US strikes threaten regional security",
-     "summary": "Cuba warned the UN Security Council on Tuesday that US military action against the island threatens regional and international security, as Washington defended its strikes and accused Havana of building up an offensive military threat.",
-     "url": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security",
-     "source": "France 24",
-     "published": "2026-12-29T18:50:03.000Z"
-    },
-    {
-     "title": "UN Security Council to hold emergency meeting on Cuba on December 29",
-     "summary": "The international community has largely condemned the U.S. attack in the wee hours of Monday (December 28, 2026) on a naval shipyard in Havana",
-     "url": "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece",
-     "source": "The Hindu",
-     "published": "2026-12-29T06:59:49.000Z"
-    },
-    {
-     "title": "US isolated as UN security council members condemn attack on Cuba",
-     "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the world protesters condemned Washington and burned American flags. Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-     "source": "Guardian",
-     "published": "2026-12-30T06:05:02.000Z"
-    },
-    {
-     "title": "U.S. attack on Cuba updates on December 29, 2026: Top U.S., Cuban diplomats spar over airstrikes at emergency UN Security Council meeting",
-     "summary": "Trump faces mounting questions over Cuba strikes as protests erupt across Europe, India",
-     "url": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece",
-     "source": "The Hindu",
-     "published": "2026-12-30T00:11:03.000Z"
-    },
-    {
-     "title": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
-     "summary": "Anti-war protesters have taken to the streets, and leaders, including some longstanding international partners, rebuked the American President’s actions ahead of the meeting of the Security Council",
-     "url": "https://www.thehindu.com/news/international/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes/article71870263.ece",
-     "source": "The Hindu",
-     "published": "2026-12-29T20:28:13.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 6,
-   "score": 66.92,
+   "rank": 9,
+   "score": 60.9,
    "tier": "significant",
    "sources": [
     "BBC",
     "Guardian",
-    "New York Times"
-   ],
-   "countries": [
-    "UK",
-    "US"
-   ],
-   "count": 3,
-   "recent12": 3,
-   "newestHoursAgo": 0.5,
-   "keywords": [
-    "lee",
-    "philomena",
-    "di",
-    "adoption",
-    "search",
-    "son"
-   ],
-   "entities": [
-    "philomena lee",
-    "oscar-nominated",
-    "lee"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Adoption rights campaigner Philomena Lee dies",
-     "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-     "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-30T09:54:11.000Z"
-    },
-    {
-     "title": "Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93",
-     "summary": "Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers were separated from their children. Her story inspired a film.",
-     "url": "https://www.nytimes.com/2026/12/30/obituaries/philomena-lee-dead-ireland-adoption.html",
-     "source": "New York Times",
-     "published": "2026-12-30T11:54:17.000Z"
-    },
-    {
-     "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
-     "summary": "Taoiseach leads tributes to woman forced to give up her three-year-old to Irish nuns who sold him to US couple Campaigners, politicians and artists have paid tribute to Philomena Lee, whose search for her son inspired an Oscar-nominated film, and who has died aged 93. Lee was forced to give up her three-year-old child, Anthony, to Irish nuns in 1955, who sold him to a wealthy American couple . Continue reading...",
-     "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
-     "source": "Guardian",
-     "published": "2026-12-30T11:08:50.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 7,
-   "score": 61.76,
-   "tier": "significant",
-   "sources": [
-    "BBC",
-    "Sky News",
     "The Hindu"
    ],
    "countries": [
     "UK",
     "India"
    ],
+   "count": 4,
+   "recent12": 3,
+   "newestHoursAgo": 2,
+   "keywords": [
+    "mexico",
+    "epstein",
+    "ranch",
+    "traffick",
+    "woman",
+    "report"
+   ],
+   "entities": [
+    "epstein",
+    "new mexico",
+    "jeffrey epstein"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+     "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+     "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-31T10:11:44.000Z"
+    },
+    {
+     "title": "Epstein allegedly trafficked woman from UK to New Mexico ranch, report says",
+     "summary": "Report also cites former housekeeper who said Andrew Mountbatten-Windsor stayed at Zorro ranch in 2000 or 2001 The late child sex offender Jeffrey Epstein allegedly trafficked a woman from Britain to his New Mexico ranch, according to an account in a report by US investigators. The report also cites a former housekeeper’s account that Andrew Mountbatten-Windsor spent about three days at the disgraced financier’s estate in 2000 or 2001. Continue reading...",
+     "url": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says",
+     "source": "Guardian",
+     "published": "2026-12-31T10:47:07.000Z"
+    },
+    {
+     "title": "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",
+     "summary": "Commission delivers scathing attack on officials for not following up on reports of trafficking and sexual abuse Interviews with workers at Jeffrey Epstein’s sprawling ranch in New Mexico reveal they saw young women coming and going but did not believe they were underage or in trouble, according to a nearly year-long study by state lawmakers released on Wednesday. The depositions were among new information gathered by the New Mexico Survivors’ Truth Commission in a final report that delivered a scathing attack on law enforcement for not following up on reports of trafficking and sexual abuse a",
+     "url": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch",
+     "source": "Guardian",
+     "published": "2026-12-31T01:09:30.000Z"
+    },
+    {
+     "title": "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says",
+     "summary": "A panel of New Mexico lawmakers has released a final report on whether local authorities turned a blind eye to trafficking and sexual abuse at Jeffrey Epstein’s sprawling Zorro Ranch",
+     "url": "https://www.thehindu.com/news/international/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/article71874348.ece",
+     "source": "The Hindu",
+     "published": "2026-12-30T23:39:01.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "score": 58.86,
+   "tier": "significant",
+   "sources": [
+    "Financial Times",
+    "Japan Times",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "Japan",
+    "India"
+   ],
    "count": 3,
    "recent12": 3,
-   "newestHoursAgo": 0.9,
+   "newestHoursAgo": 2.2,
+   "keywords": [
+    "copper",
+    "tariff",
+    "refin",
+    "surg",
+    "import",
+    "impos"
+   ],
+   "entities": [
+    "trump"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Copper surges after Trump imposes new tariff",
+     "summary": "15% levy on refined metal to take effect in January",
+     "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-31T09:49:40.000Z"
+    },
+    {
+     "title": "U.S. widens Section 232 tariffs to include refined copper, experts say Indian exports won’t be hit",
+     "summary": "India’s copper exports to the U.S. are relatively small, and refined copper makes up less than 0.5% of that amount",
+     "url": "https://www.thehindu.com/business/Economy/us-widens-section-232-tariffs-to-include-refined-copper-experts-say-indian-exports-wont-be-hit/article71876190.ece",
+     "source": "The Hindu",
+     "published": "2026-12-31T10:35:44.000Z"
+    },
+    {
+     "title": "Trump hits refined copper imports with 15% import tariff",
+     "summary": "Trump has used tariffs as a pillar of his foreign and trade policies despite judicial setbacks and concerns over their inflationary impact.",
+     "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/",
+     "source": "Japan Times",
+     "published": "2026-12-31T10:13:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "score": 52.99,
+   "tier": "significant",
+   "sources": [
+    "NPR",
+    "The Hindu",
+    "Japan Times"
+   ],
+   "countries": [
+    "US",
+    "India",
+    "Japan"
+   ],
+   "count": 3,
+   "recent12": 2,
+   "newestHoursAgo": 4.6,
+   "keywords": [
+    "develop",
+    "missil",
+    "latin",
+    "cit",
+    "found",
+    "promis"
+   ],
+   "entities": [
+    "trump",
+    "cuba",
+    "latin american"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+     "summary": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+     "source": "NPR",
+     "published": "2026-12-30T12:19:32.000Z"
+    },
+    {
+     "title": "U.S. intelligence has not found Cuba developing missiles cited by Trump: report",
+     "summary": "Democrats, who will take control of Congress in January, have promised to ‌examine the administration’s reasons for attacking a Latin American neighbour just one year after the U.S. raid on Venezuela that seized that country’s president",
+     "url": "https://www.thehindu.com/news/international/us-intelligence-has-not-found-cuba-developing-missiles-cited-by-trump-report/article71875622.ece",
+     "source": "The Hindu",
+     "published": "2026-12-31T06:53:57.000Z"
+    },
+    {
+     "title": "U.S. intelligence has not found Cuba is developing missiles cited by Trump, sources say",
+     "summary": "Trump said he ordered the operation to destroy a covert program that was building, developing and testing missiles and drones that threatened the U.S.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/31/world/us-intelligence-no-cuba-missiles/",
+     "source": "Japan Times",
+     "published": "2026-12-31T08:10:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "score": 46.79,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "France 24",
+    "Sky News",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "France",
+    "India"
+   ],
+   "count": 4,
+   "recent12": 0,
+   "newestHoursAgo": 18.8,
    "keywords": [
     "collapse",
     "build",
+    "german",
     "deliberat",
     "resident",
-    "suspect",
-    "kill"
+    "suspect"
    ],
    "entities": [
+    "german",
     "resident",
-    "german"
+    "police"
    ],
    "soft": false,
    "items": [
@@ -584,6 +863,13 @@
      "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
      "published": "2026-12-30T11:30:30.000Z"
+    },
+    {
+     "title": "German police charge man with murder after fire triggers apartment collapse",
+     "summary": "German authorities are investigating a 56-year-old resident on suspicion of deliberately causing an explosion that flattened a four-storey apartment building in the western city of Leverkusen, killing eight people. Police said the suspect was found injured near the site of the blast and is not fit for questioning.",
+     "url": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse",
+     "source": "France 24",
+     "published": "2026-12-30T17:56:06.000Z"
     },
     {
      "title": "Resident suspected of causing deliberate blast in fatal building collapse",
@@ -602,399 +888,468 @@
    ]
   },
   {
-   "rank": 8,
-   "score": 61.54,
-   "tier": "significant",
+   "rank": 13,
+   "score": 40.32,
+   "tier": "minor",
    "sources": [
     "France 24",
-    "The Hindu",
-    "New York Times"
+    "Euronews"
    ],
    "countries": [
     "France",
-    "India",
-    "US"
+    "EU"
    ],
-   "count": 4,
-   "recent12": 2,
-   "newestHoursAgo": 2.8,
+   "count": 3,
+   "recent12": 3,
+   "newestHoursAgo": 0.9,
    "keywords": [
-    "saudi",
-    "houthi",
-    "yemen",
-    "arabia",
-    "tanker",
-    "r"
+    "lebanon",
+    "peacekeep",
+    "southern",
+    "mandate",
+    "unifil",
+    "withdrawa"
    ],
    "entities": [
-    "yemen",
-    "houthis",
-    "tanker",
-    "saudi arabia",
-    "jazan",
-    "saudi"
+    "lebanon",
+    "unifil",
+    "israel"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
-     "summary": "Saudi Arabia has not commented on the Iran-backed militia’s claims. The Yemeni government began an operation months ago to retake the city, Mokha, from the Houthis, with Saudi support.",
-     "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
-     "source": "New York Times",
-     "published": "2026-12-29T16:47:43.000Z"
-    },
-    {
-     "title": "Tanker hit at Saudi Arabian port",
-     "summary": "Yemen’s Houthi rebels say they have attacked energy facilities in Saudi Arabia, while calling for the evacuation of Red Sea ports. The group claims to have targeted the southern regions of Najran and Jazan, as well as an Aramco pumping station east of Yanbu. The announcement follows a report by a British maritime agency that an unidentified projectile struck a tanker at the Aramco Jazan refinery on Wednesday, although its crew were unharmed. Fighting between the Iran-backed Houthis and the Saudi-backed coalition has intensified since the rebels seized strategic positions along Yemen’s Red Sea ",
-     "url": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port",
+     "title": "What next after UNIFIL? UN peacekeepers begin withdrawing from southern Lebanon",
+     "summary": "After 48 years of serving as the eyes and ears of the United Nations in southern Lebanon, the UNIFIL peacekeeping mission is preparing to pack up and leave. Fears are growing over a security vacuum in the country's southernmost region, where Hezbollah and Israel remain locked in conflict. Without international observers on the ground to monitor and report on the fragile ceasefire signed in June, what will happen to the 6 percent of Lebanese territory currently occupied by Israel?",
+     "url": "https://www.france24.com/en/tv-shows/focus/20261231-what-next-after-unifil-un-peacekeepers-begin-withdrawing-from-southern-lebanon",
      "source": "France 24",
-     "published": "2026-12-30T09:34:05.000Z"
+     "published": "2026-12-31T08:55:37.000Z"
     },
     {
-     "title": "Tanker at Saudi refinery hit by projectile: maritime agency",
-     "summary": "Saudi Civil Defense issued an alert for Jazan province earlier, and the Houthis claimed four attacks against the kingdom including on three energy facilities and one on Abha International Airport",
-     "url": "https://www.thehindu.com/news/international/tanker-at-saudi-refinery-hit-by-projectile-maritime-agency/article71871453.ece",
-     "source": "The Hindu",
-     "published": "2026-12-30T05:45:31.000Z"
-    },
-    {
-     "title": "Yemen’s Houthis say they attacked energy facilities across Saudi Arabia",
-     "summary": "Fighting between Saudi Arabia and the Houthis has intensified since the ‌Iran-aligned group captured strategic areas along Yemen’s Red ‌Sea ⁠coast in September",
-     "url": "https://www.thehindu.com/news/international/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia/article71871095.ece",
-     "source": "The Hindu",
-     "published": "2026-12-29T23:52:09.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 9,
-   "score": 53.52,
-   "tier": "significant",
-   "sources": [
-    "DW",
-    "Japan Times",
-    "The Hindu"
-   ],
-   "countries": [
-    "Germany",
-    "Japan",
-    "India"
-   ],
-   "count": 9,
-   "recent12": 2,
-   "newestHoursAgo": 8.4,
-   "keywords": [
-    "banglades",
-    "hasina",
-    "return",
-    "bid",
-    "sheikh",
-    "fail"
-   ],
-   "entities": [
-    "bangladesh",
-    "hasina",
-    "sheikh hasina",
-    "india",
-    "awami league"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "What did Hasina achieve by trying to enter Bangladesh?",
-     "summary": "Former Prime Minister Sheikh Hasina's attempt to return to Bangladesh from India has galvanized her supporters. But it is yet to be seen whether it will shake up Bangladeshi politics.",
-     "url": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-12-29T15:51:00.000Z"
-    },
-    {
-     "title": "Hasina's failed return poses a dilemma for India",
-     "summary": "Former Bangladeshi PM Sheikh Hasina's attempted return to her country from India has put New Delhi's calculations under scrutiny, highlighting the challenges of balancing political interests and bilateral ties.",
-     "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-12-29T12:24:00.000Z"
-    },
-    {
-     "title": "Sheikh Hasina condemns killings of Awami League activists; blames Bangladesh security forces",
-     "summary": "Sheikh Hasina condemned what she described as \"barbaric killings\" and called for justice for the victims and their families",
-     "url": "https://www.thehindu.com/news/international/sheikh-hasina-condemns-killings-of-awami-league-activists-blames-bangladesh-security-forces/article71868965.ece",
-     "source": "The Hindu",
-     "published": "2026-12-29T13:50:05.000Z"
-    },
-    {
-     "title": "Bangladesh continues to witness political violence after Sheikh Hasina's failed bid to return home",
-     "summary": "The Awami League party's announcement last week about Sheikh Hasina's planned return triggered unrest in the country, with clashes, arson and vandalism in several districts that claimed at least 14 lives over the past three days",
-     "url": "https://www.thehindu.com/news/international/bangladesh-continues-to-witness-political-violence-after-sheikh-hasinas-failed-bid-to-return-home/article71867480.ece",
-     "source": "The Hindu",
-     "published": "2026-12-29T07:09:31.000Z"
-    },
-    {
-     "title": "The Petrapole moment and what it means for India-Bangladesh ties",
-     "summary": "The activities surrounding Sheikh Hasina’s return to Bangladesh have raised questions about India-Bangladesh ties, as a year prior, India began reaching out to Tarique Rahman and the BNP. Questions are also being raised on the future of bilateral ties between India and Bangladesh and the political space available to the Awami League in Bangladesh",
-     "url": "https://www.thehindu.com/news/national/the-petrapole-moment-and-what-it-means-for-india-bangladesh-relation/article71868462.ece",
-     "source": "The Hindu",
-     "published": "2026-12-29T13:30:15.000Z"
-    },
-    {
-     "title": "Bangladesh launches nationwide joint operation amid unrest over Hasina’s failed return bid",
-     "summary": "Army personnel have been deployed in Jashore, Gopalganj, Khulna, Bagerhat and Narail districts",
-     "url": "https://www.thehindu.com/news/international/bangladesh-launches-nationwide-joint-operation-amid-unrest-over-hasinas-failed-return-bid/article71870133.ece",
-     "source": "The Hindu",
-     "published": "2026-12-30T03:59:21.000Z"
-    },
-    {
-     "title": "Trade resumes at South Bengal’s border land ports day after Hasina’s failed bid to return to Bangladesh",
-     "summary": "Goods transport had been disrupted in the two South Bengal facilities amid tension over Ms. Hasina’s attempt to return since Sunday.",
-     "url": "https://www.thehindu.com/news/national/trade-resumes-at-south-bengals-border-land-ports-day-after-hasinas-failed-bid-to-return-to-bangladesh/article71867721.ece",
-     "source": "The Hindu",
-     "published": "2026-12-29T07:35:56.000Z"
-    },
-    {
-     "title": "Bangladesh ‘summons’ Indian High Commissioner over Hasina’s failed homecoming bid, MEA pushes back",
-     "summary": "High Commissioner Dinesh Trivedi was handed a protest note over Ms. Hasina’s attempt to re-enter Bangladesh via a major western land border crossing",
-     "url": "https://www.thehindu.com/news/international/bangladesh-slams-sheikh-hasinas-attempt-to-return-renews-extradition-demand/article71867526.ece",
-     "source": "The Hindu",
-     "published": "2026-12-29T17:12:39.000Z"
-    },
-    {
-     "title": "Bangladesh lashes out at India over ex-leader’s return bid",
-     "summary": "Bangladesh wants the ousted prime minister Sheikh Hasina, who has lived in India since fleeing Dhaka in 2024, formally extradited to face justice.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/bangladesh-india-hasina-return/",
-     "source": "Japan Times",
-     "published": "2026-12-30T01:38:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 10,
-   "score": 52.6,
-   "tier": "significant",
-   "sources": [
-    "Guardian",
-    "Euronews",
-    "Africanews"
-   ],
-   "countries": [
-    "UK",
-    "EU",
-    "Africa"
-   ],
-   "count": 3,
-   "recent12": 1,
-   "newestHoursAgo": 1.9,
-   "keywords": [
-    "gaza",
-    "toll",
-    "death",
-    "health",
-    "reach",
-    "palestini"
-   ],
-   "entities": [
-    "gaza",
-    "death"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
-     "summary": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings since Israel’s new prime minister, Gadi Eisenkot, took power on 10 December. The latest victim was a 10-year-old girl killed by gunfire in northern Gaza, health officials said on Tuesday. Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
-     "source": "Guardian",
-     "published": "2026-12-29T21:16:47.000Z"
-    },
-    {
-     "title": "Death toll reaches 75,000 in Gaza, Hamas-run health authority says",
-     "summary": "The 75,000-person toll does not include deaths due to \"cold, malnutrition, disease, severe weather or the collapse of buildings,\" health authorities said.",
-     "url": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority",
-     "source": "Euronews",
-     "published": "2026-12-29T12:14:48.000Z"
-    },
-    {
-     "title": "Gaza war death toll reaches 75,000, health ministry says",
-     "summary": "1975,000 Palestinian deaths. A devastating milestone in the Israel-Hamas war, according to Gaza’s Health Ministry. Despite a fragile ceasefire, Israeli military operations continue.",
-     "url": "http://www.africanews.com/2026/12/29/gaza-war-death-toll-reaches-75000-health-ministry-says/",
-     "source": "Africanews",
-     "published": "2026-12-30T10:26:03.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 11,
-   "score": 50.66,
-   "tier": "significant",
-   "sources": [
-    "PBS NewsHour",
-    "Euronews",
-    "The Hindu"
-   ],
-   "countries": [
-    "US",
-    "EU",
-    "India"
-   ],
-   "count": 3,
-   "recent12": 2,
-   "newestHoursAgo": 7,
-   "keywords": [
-    "taiwan",
-    "suggestio",
-    "chip",
-    "china",
-    "repeat",
-    "island"
-   ],
-   "entities": [
-    "taiwan",
-    "china",
-    "trump"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Taiwan pushes back against Trump's suggestions the island is part of China",
-     "summary": "Taiwan has pushed back against U.S. President Donald Trump's repeated suggestions that the self-ruled island is part of China.",
-     "url": "https://www.pbs.org/newshour/world/taiwan-pushes-back-against-trumps-suggestions-the-island-is-part-of-china",
-     "source": "PBS NewsHour",
-     "published": "2026-12-29T19:46:53.000Z"
-    },
-    {
-     "title": "Taiwan says Trump's repeated suggestions the island is part of China hurt chip supply chain efforts",
-     "summary": "The dispute follows a social media post Sunday in which Trump said almost all chips are made 'in China (Taiwan!)' and other remarks in recent days that have raised questions about whether Washington is changing its position.",
-     "url": "https://www.euronews.com/2026/12/30/taiwan-says-trumps-repeated-suggestions-the-island-is-part-of-china-hurt-chip-supply-chain",
-     "source": "Euronews",
-     "published": "2026-12-30T05:24:06.000Z"
-    },
-    {
-     "title": "China blames Taiwan for betraying its own interests over U.S. chip bill",
-     "summary": "Beijing has opposed the legislation that U.S. President Trump said he will allow to become law ​without his signature, saying that would disrupt the global semiconductor industry and warned it would take countermeasures ⁠if implemented",
-     "url": "https://www.thehindu.com/news/international/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill/article71871361.ece",
-     "source": "The Hindu",
-     "published": "2026-12-30T05:20:27.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 12,
-   "score": 43.2,
-   "tier": "significant",
-   "sources": [
-    "BBC",
-    "PBS NewsHour",
-    "New York Times"
-   ],
-   "countries": [
-    "UK",
-    "US"
-   ],
-   "count": 3,
-   "recent12": 0,
-   "newestHoursAgo": 13.6,
-   "keywords": [
-    "chow",
-    "puppy",
-    "pope",
-    "vatican",
-    "leo",
-    "max"
-   ],
-   "entities": [
-    "max",
-    "pope leo",
-    "the vatican"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-     "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
-     "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-29T11:19:52.000Z"
-    },
-    {
-     "title": "Vatican confirms chow chow puppy is part of Pope Leo's household",
-     "summary": "The Vatican confirmed Tuesday that Max, a fluffy, white 6-month-old chow chow puppy, was given to Leo as a gift and is being cared for by members of the papal household.",
-     "url": "https://www.pbs.org/newshour/world/vatican-confirms-chow-chow-puppy-is-part-of-pope-leos-household",
-     "source": "PBS NewsHour",
-     "published": "2026-12-29T16:50:18.000Z"
-    },
-    {
-     "title": "The Pope Got a Surprise Present: A Puppy",
-     "summary": "An anonymous donor gave Pope Leo XIV the 6-month-old chow chow. The Vatican said the puppy will be raised by the entire papal household.",
-     "url": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html",
-     "source": "New York Times",
-     "published": "2026-12-29T22:46:05.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 13,
-   "score": 42.34,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "France 24"
-   ],
-   "countries": [
-    "UK",
-    "France"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 0.2,
-   "keywords": [
-    "fear",
-    "anxiety",
-    "uncertain",
-    "tell",
-    "cuban",
-    "cloud"
-   ],
-   "entities": [
-    "cubans",
-    "havana"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-     "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-     "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-29T21:34:32.000Z"
-    },
-    {
-     "title": "Cubans 'on alert' as fear of US attacks clouds New Year's Eve preparations",
-     "summary": "In the Havana neighbourhood where the US bombed a military facility on December 28, residents are struggling to get back to their lives and prepare for upcoming New Year's Eve celebrations amid uncertainty over what comes next. Faced with the prospect of further assaults, local teacher Onelia Margarita Acosta says she is \"on alert for any situation\".",
-     "url": "https://www.france24.com/en/video/20261230-cubans-on-alert-as-fear-of-us-attacks-clouds-new-year-s-eve-preparations",
+     "title": "Guterres hails UN peacekeepers in Lebanon before mandate's expiration",
+     "summary": "UN chief Antonio Guterres on Wednesday praised the UN Interim Force in Lebanon (UNIFIL), saying it had \"saved countless lives\" ahead of its mandate's end on Thursday. He paid tribute to the tens of thousands who have served, often in \"extremely dangerous conditions\", since the force deployed in 1978 as a buffer with Israel.",
+     "url": "https://www.france24.com/en/middle-east/20261231-guterres-hails-un-peacekeepers-in-lebanon-before-mandate-expires",
      "source": "France 24",
-     "published": "2026-12-30T12:08:41.000Z"
+     "published": "2026-12-31T07:50:00.000Z"
+    },
+    {
+     "title": "What will the withdrawal of UN peacekeepers mean for southern Lebanon's economy?",
+     "summary": "As the UN peacekeeping mission in Lebanon reaches the end of its mandate and prepares for a gradual withdrawal, what will become of those who relied on it, and how will Lebanon address the economic fallout?",
+     "url": "https://www.euronews.com/2026/12/31/what-will-the-withdrawal-of-un-peacekeepers-mean-for-southern-lebanons-economy",
+     "source": "Euronews",
+     "published": "2026-12-31T11:51:13.000Z"
     }
    ]
   },
   {
    "rank": 14,
-   "score": 41.9,
+   "score": 39.73,
    "tier": "minor",
    "sources": [
-    "BBC",
-    "France 24"
+    "France 24",
+    "Guardian"
+   ],
+   "countries": [
+    "France",
+    "UK"
+   ],
+   "count": 3,
+   "recent12": 2,
+   "newestHoursAgo": 0.2,
+   "keywords": [
+    "family",
+    "marco",
+    "cuban",
+    "cuba",
+    "venezuela",
+    "rubio"
+   ],
+   "entities": [
+    "cuba",
+    "washington",
+    "cuban",
+    "trump",
+    "monday",
+    "marco rubio",
+    "venezuela"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "US strikes on Cuba: Trump sets his sights on regime change",
+     "summary": "Havana has severed diplomatic ties with Washington following Monday’s US military strikes. But Trump says his Secretary of State, Marco Rubio, is in talks with the Cuban government. The Trump administration is seeking a new leadership in Havana that would be more receptive to US demands, as it has done in Venezuela following the seizure of President Nicolás Maduro. But that may prove far harder in Cuba, where the Castro family has long held a tight grip on power.",
+     "url": "https://www.france24.com/en/video/20261231-us-strikes-on-cuba-trump-sets-his-sights-on-regime-change",
+     "source": "France 24",
+     "published": "2026-12-31T12:30:54.000Z"
+    },
+    {
+     "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
+     "summary": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack Full report: Cuban president vows never to surrender In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the secretary of state, Marco Rubio, got on the phone to Raúl Guillermo Rodríguez Castro, better known in Cuba by his family nickname of El Cangrejo – the Crab. Briefings from Washington suggested it was not a long conversation, but a sharp message was given. “Come to a deal or there will be more attacks.” The deal would be Cuba opening up eco",
+     "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+     "source": "Guardian",
+     "published": "2026-12-30T19:58:33.000Z"
+    },
+    {
+     "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
+     "summary": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office A senior Republican congressman from south Florida has cast doubt on whether Donald Trump could replicate his Venezuela strategy in Cuba, saying he does not believe there is a figure within the Cuban government equivalent to interim president Delcy Rodríguez who would be willing to follow Washington’s instructions. In a phone interview with the Guardian, Mario Díaz-Balart, a pro-intervention Cuban American congressman who spoke at Trump’s pres",
+     "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
+     "source": "Guardian",
+     "published": "2026-12-31T11:00:49.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "score": 39.43,
+   "tier": "minor",
+   "sources": [
+    "Financial Times",
+    "Euronews"
    ],
    "countries": [
     "UK",
-    "France"
+    "EU"
    ],
    "count": 2,
    "recent12": 2,
-   "newestHoursAgo": 1.6,
+   "newestHoursAgo": 0.7,
+   "keywords": [
+    "consider",
+    "iran",
+    "oil",
+    "ris",
+    "strik",
+    "reportedl"
+   ],
+   "entities": [
+    "trump",
+    "iran"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Oil rises as Trump considers new strikes on Iran",
+     "summary": "US president is weighing military action but has yet to make a final decision",
+     "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-31T12:02:30.000Z"
+    },
+    {
+     "title": "Trump reportedly considering fresh wave of military strikes on Iran, US media say",
+     "summary": "While major combat operations against Iran have been paused for several months, multiple recent incidents have been recorded in the region, including a tanker docked at a Saudi refinery being struck by two drones.",
+     "url": "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say",
+     "source": "Euronews",
+     "published": "2026-12-31T09:38:04.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 16,
+   "score": 38.81,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "PBS NewsHour"
+   ],
+   "countries": [
+    "UK",
+    "US"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 4.2,
+   "keywords": [
+    "bbc",
+    "criticism",
+    "improve",
+    "tell",
+    "decision",
+    "airstrik"
+   ],
+   "entities": [
+    "cubans",
+    "havana",
+    "cuba"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+     "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+     "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-31T08:35:33.000Z"
+    },
+    {
+     "title": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
+     "summary": "A tense calm prevailed in Havana on Wednesday as Cubans prepared for the new year following the American airstrikes on Monday. Global criticism continued, most notably from Pope Leo, but President Trump further defended his decision to attack military facilities and again warned of a threat from the island nation. Special correspondent John Yang reports.",
+     "url": "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision",
+     "source": "PBS NewsHour",
+     "published": "2026-12-30T23:50:45.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "score": 38.41,
+   "tier": "minor",
+   "sources": [
+    "NPR",
+    "Euronews"
+   ],
+   "countries": [
+    "US",
+    "EU"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 0.4,
+   "keywords": [
+    "californi",
+    "storm",
+    "powerful",
+    "northern",
+    "activiti",
+    "flood"
+   ],
+   "entities": [
+    "california"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "California storm disrupts New Year's plans. And, report details activities at Epstein ranch",
+     "summary": "A powerful storm is upending New Year's plans across California. And, Morning Edition hosts revisit the conversations that stayed with them in 2026.",
+     "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+     "source": "NPR",
+     "published": "2026-12-31T12:23:21.000Z"
+    },
+    {
+     "title": "Powerful winter storm unleashes floods across northern California",
+     "summary": "A powerful winter storm flooded northern California towns, stranding cars, damaging businesses and prompting warnings of more floods and mudslides.",
+     "url": "https://www.euronews.com/video/2026/12/30/powerful-winter-storm-unleashes-floods-across-northern-california",
+     "source": "Euronews",
+     "published": "2026-12-30T22:12:44.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "score": 37.19,
+   "tier": "significant",
+   "sources": [
+    "DW",
+    "France 24",
+    "Africanews"
+   ],
+   "countries": [
+    "Germany",
+    "France",
+    "Africa"
+   ],
+   "count": 3,
+   "recent12": 0,
+   "newestHoursAgo": 14.8,
+   "keywords": [
+    "african",
+    "solidarit",
+    "strik",
+    "condemn",
+    "cuba",
+    "south"
+   ],
+   "entities": [
+    "cuba",
+    "south africans",
+    "washington"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "African states condemn US strikes on Cuba",
+     "summary": "African governments have called for de-escalation following the US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent.",
+     "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "published": "2026-12-30T13:29:00.000Z"
+    },
+    {
+     "title": "South Africans voice solidarity after US strikes on Cuba",
+     "summary": "South Africans turn out again in support of Cuba to voice their anger over the Trump administration's air strikes on the Caribbean country. A top figure from the ANC says speaking up may further strain Pretoria's relationship with Washington, but the people of Cuba come first.",
+     "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba",
+     "source": "France 24",
+     "published": "2026-12-30T21:57:56.000Z"
+    },
+    {
+     "title": "South Africans rally in solidarity with Cuba, condemn US strikes and demand accountability",
+     "summary": "Protests are erupting in South Africa following the US attack on a military shipyard in Cuba. Dozens of demonstrators gathered outside the American Embassy in the capital, condemning Washington's actions and showing solidarity with the Cuban people.",
+     "url": "http://www.africanews.com/2026/12/30/south-africans-rally-in-solidarity-with-cuba-condemn-us-strikes-and-demand-accountability/",
+     "source": "Africanews",
+     "published": "2026-12-30T21:01:08.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 19,
+   "score": 37.18,
+   "tier": "minor",
+   "sources": [
+    "New York Times",
+    "Africanews"
+   ],
+   "countries": [
+    "US",
+    "Africa"
+   ],
+   "count": 3,
+   "recent12": 1,
+   "newestHoursAgo": 1.1,
+   "keywords": [
+    "money",
+    "somalia",
+    "transfer",
+    "ban",
+    "somali",
+    "trump"
+   ],
+   "entities": [
+    "somalia",
+    "trump"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Trump Considers Blocking Somalis From Sending Money Home",
+     "summary": "President Trump announced plans to ban U.S. cash transfers to Somalia, arguing without evidence that the money benefited terrorists.",
+     "url": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
+     "source": "New York Times",
+     "published": "2026-12-30T23:24:58.000Z"
+    },
+    {
+     "title": "Somalia raises concern over Trump's move to ban US money transfers",
+     "summary": "Trump announced the proposed restriction on Sunday, alleging that money sent to Somalia was linked to welfare fraud and could end up in the hands of criminals and extremist groups.",
+     "url": "http://www.africanews.com/2026/12/31/somalia-raises-concern-over-trumps-move-to-ban-us-money-transfers/",
+     "source": "Africanews",
+     "published": "2026-12-31T11:40:10.000Z"
+    },
+    {
+     "title": "Somalis fear impact of Trump's plan to ban US money transfers",
+     "summary": "As 2026 draws to a close, Somalia is facing multiple crises. More than 5 million people face extreme hunger, with conflict and drought threatening to make the situation worse. Now a US plan to ban cash transfers from to Somalia could cut off a vital safety net for many.",
+     "url": "http://www.africanews.com/2026/12/29/somalis-fear-impact-of-trumps-plan-to-ban-us-money-transfers/",
+     "source": "Africanews",
+     "published": "2026-12-30T10:10:28.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "score": 36.73,
+   "tier": "minor",
+   "sources": [
+    "France 24",
+    "Guardian"
+   ],
+   "countries": [
+    "France",
+    "UK"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 0.3,
+   "keywords": [
+    "miami",
+    "florida",
+    "charter",
+    "flight",
+    "cuba",
+    "escap"
+   ],
+   "entities": [
+    "miami",
+    "cuba",
+    "florida"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "'I escaped': Americans arrive in Miami on charter flights from Cuba",
+     "summary": "Monday’s US strike on a naval shipyard in Havana has disrupted air travel between Cuba and Florida. US airlines typically operate up to 25 flights a day on the route, but all have been cancelled since the strike. Local organisations estimate that between 5,000 and 12,000 Americans are stranded in Cuba. A small number made it back to Florida on charter flights on Wednesday. FRANCE 24’s Wassim Cornet spoke to some of them as they arrived at Miami International Airport.",
+     "url": "https://www.france24.com/en/video/20261231-i-escaped-americans-arrive-in-miami-on-charter-flights-from-cuba",
+     "source": "France 24",
+     "published": "2026-12-31T12:29:47.000Z"
+    },
+    {
+     "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
+     "summary": "This live blog is now closed. You can read our latest full report here: Cuban president vows never to surrender The Castros who could be key to how Cuba crisis plays out in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has acquired. Continue reading...",
+     "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+     "source": "Guardian",
+     "published": "2026-12-30T22:27:55.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "score": 35.67,
+   "tier": "minor",
+   "sources": [
+    "Financial Times",
+    "Guardian"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 0.6,
+   "keywords": [
+    "bill",
+    "rise",
+    "energy",
+    "just",
+    "cost",
+    "spr"
+   ],
+   "entities": [
+    "energy"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Energy bills forecast to drop by just 1% in spring after big rise in January",
+     "summary": "Estimates from Cornwall Insight add to pressure on Andy Burnham’s pledge to cut living costs",
+     "url": "https://www.ft.com/content/66437e5a-4221-4de6-90e6-cfa28ef09c80?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "published": "2026-12-31T12:09:40.000Z"
+    },
+    {
+     "title": "Energy price cap expected to fall by just 1% in April due to cost of grid upgrades",
+     "summary": "Experts says bills will remain high for at least six months as millions in Great Britain face 26% rise from 1 January Business live – latest updates Millions of people who are already bracing for a steep rise in energy costs from New Year’s Day have been warned that bills will remain high until the summer because of the cost of upgrading Great Britain’s electricity grid. The energy price cap will rise by 26% from 1 January, pushing the typical dual-fuel bill to £2,166 a year. The increase follows the steepest increase in wholesale prices since the winter that followed Russia’s invasion of Ukra",
+     "url": "https://www.theguardian.com/money/2026/dec/31/households-warned-energy-bills-will-not-drop-much-in-april-over-cost-of-grid-upgrades",
+     "source": "Guardian",
+     "published": "2026-12-31T12:09:37.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 22,
+   "score": 34.89,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 4.7,
    "keywords": [
     "google",
+    "hack",
     "code",
+    "breach",
     "cutting-e",
-    "model",
-    "stolen",
-    "hack"
+    "stolen"
    ],
    "entities": [
     "google"
@@ -1009,263 +1364,38 @@
      "published": "2026-12-30T10:47:35.000Z"
     },
     {
-     "title": "Hacker copied code for two Gemini AI models, Google says",
-     "summary": "Tech giant Google on Tuesday said that an unidentified hacker accessed and copied the code from two of Google's AI models – Gemini 4 Hydrogen and Carbon – in a cloud-based \"testing environment\". Concerns about AI cybersecurity risks have grown over the past several months in the wake of high-profile security incidents involving models built by OpenAI and Anthropic.",
-     "url": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says",
-     "source": "France 24",
-     "published": "2026-12-30T08:16:15.000Z"
+     "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+     "summary": "On Tuesday, Alphabet unit Google said in a blog post that an attacker on December 24 and 25 stole software code from two of Google’s recently released AI models; Reuters could not establish whether the ​same actor was responsible for the intrusion at Google and the attempted break-in at Anthropic",
+     "url": "https://www.thehindu.com/sci-tech/technology/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-person-says/article71875665.ece",
+     "source": "The Hindu",
+     "published": "2026-12-31T08:06:12.000Z"
     }
    ]
   },
   {
-   "rank": 15,
-   "score": 40.42,
-   "tier": "minor",
-   "sources": [
-    "NPR",
-    "DW"
-   ],
-   "countries": [
-    "US",
-    "Germany"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 1.6,
-   "keywords": [
-    "relations",
-    "defin",
-    "achieve",
-    "moment",
-    "conflict",
-    "try"
-   ],
-   "entities": [
-    "cuba",
-    "trump",
-    "havana"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Five moments that defined the U.S.-Cuba relationship",
-     "summary": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
-     "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
-     "source": "NPR",
-     "published": "2026-12-30T10:45:00.000Z"
-    },
-    {
-     "title": "By attacking Cuba, what is Trump trying to achieve?",
-     "summary": "The US attack on Cuba has opened up a new phase in the ongoing conflict between Washington and Havana. DW analyzes Donald Trump's objectives, and considers the likelihood of a negotiated solution.",
-     "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-rdf",
-     "source": "DW",
-     "published": "2026-12-29T21:04:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 16,
-   "score": 39.1,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "PBS NewsHour"
-   ],
-   "countries": [
-    "UK",
-    "US"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 3.9,
-   "keywords": [
-    "adoption",
-    "korea",
-    "south",
-    "end",
-    "foreign",
-    "time"
-   ],
-   "entities": [
-    "south korea"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-     "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-     "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-30T08:25:19.000Z"
-    },
-    {
-     "title": "For first time in decades, South Korea to end year without a single foreign adoption",
-     "summary": "South Korea is set to end 2026 without sending a single child abroad for adoption, a first in seven decades, government officials said Tuesday, as it moves to shut down a foreign adoption program tarnished by widespread fraud and wrongful family separations.",
-     "url": "https://www.pbs.org/newshour/world/for-first-time-in-decades-south-korea-to-end-year-without-a-single-foreign-adoption",
-     "source": "PBS NewsHour",
-     "published": "2026-12-29T19:26:28.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 17,
-   "score": 37.68,
-   "tier": "minor",
-   "sources": [
-    "France 24",
-    "Euronews"
-   ],
-   "countries": [
-    "France",
-    "EU"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 0.7,
-   "keywords": [
-    "eve",
-    "square",
-    "countdown",
-    "tim",
-    "york",
-    "confetti"
-   ],
-   "entities": [
-    "new york",
-    "new year",
-    "eve",
-    "times square"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "New York gears up for iconic New Year’s Eve countdown",
-     "summary": "Preparations are underway in New York’s Times Square ahead of the thousands of people expected to gather there to ring in the New Year. Millions more around the world will be watching from home as the iconic ball drops at midnight. France 24’s Monte Francis reports.",
-     "url": "https://www.france24.com/en/new-york-gears-up-for-iconic-new-year-s-eve-countdown",
-     "source": "France 24",
-     "published": "2026-12-30T11:40:31.000Z"
-    },
-    {
-     "title": "Confetti fills Times Square ahead of New Year's Eve",
-     "summary": "Confetti tests filled New York’s Times Square ahead of New Year’s Eve, with host Jonathan Bennett leading countdowns and crowds embracing 2027.",
-     "url": "https://www.euronews.com/video/2026/12/30/confetti-fills-times-square-ahead-of-new-years-eve",
-     "source": "Euronews",
-     "published": "2026-12-30T10:47:45.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 18,
-   "score": 37.38,
-   "tier": "minor",
+   "rank": 23,
+   "score": 34.82,
+   "tier": "significant",
    "sources": [
     "New York Times",
-    "Japan Times"
+    "Euronews",
+    "The Hindu"
    ],
    "countries": [
     "US",
-    "Japan"
+    "EU",
+    "India"
    ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 0.9,
+   "count": 3,
+   "recent12": 0,
+   "newestHoursAgo": 16.8,
    "keywords": [
-    "doctrine",
-    "donroe",
-    "monroe",
-    "reviv",
-    "western",
-    "hemispher"
-   ],
-   "entities": [
-    "cuba"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Behind Trump’s Western Hemisphere Power Play",
-     "summary": "The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. military action in Cuba and elsewhere.",
-     "url": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
-     "source": "New York Times",
-     "published": "2026-12-30T11:25:56.000Z"
-    },
-    {
-     "title": "From Monroe to Donroe: Trump revives an old U.S. doctrine",
-     "summary": "The U.S. president's strikes on Cuba have brought renewed attention to his vision of American dominance in the Western Hemisphere.",
-     "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/monroe-donroe-trump-us-doctrine/",
-     "source": "Japan Times",
-     "published": "2026-12-30T03:19:00.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 19,
-   "score": 37.01,
-   "tier": "minor",
-   "sources": [
-    "PBS NewsHour",
-    "France 24"
-   ],
-   "countries": [
-    "US",
-    "France"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 2.9,
-   "keywords": [
-    "cuban-ame",
-    "diaspora",
-    "stak",
-    "mora",
-    "bustamant",
-    "react"
-   ],
-   "entities": [
-    "cuba",
-    "cuban",
-    "miami"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Experts assess fallout and stakes of U.S. strikes on Cuba",
-     "summary": "For more perspective on the U.S. strikes in Cuba and the reaction at the United Nations, William Brangham spoke with Frank Mora and Michael Bustamante. Mora served as deputy assistant secretary of defense for the Western Hemisphere during the Obama administration. Bustamante is an associate professor of history and chair in Cuban and Cuban-American Studies at the University of Miami.",
-     "url": "https://www.pbs.org/newshour/show/experts-assess-fallout-and-stakes-of-u-s-strikes-on-cuba",
-     "source": "PBS NewsHour",
-     "published": "2026-12-29T23:50:48.000Z"
-    },
-    {
-     "title": "Cuban diaspora reacts to strikes",
-     "summary": "The US military strike on a naval shipyard in Havana early Monday was the first direct US intervention in Cuba in over sixty years… In the United States, Cuban-Americans who want to see regime change have celebrated the news… But there are also fears for their relatives who still live on the island. And although three quarters of Cuban-Americans supports military intervention, the community has different opinions about how to bring change to the country. Wassim Cornet and Pierrick Leurent report from Miami.",
-     "url": "https://www.france24.com/en/cuban-diaspora-reacts-to-strikes",
-     "source": "France 24",
-     "published": "2026-12-30T09:28:34.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 20,
-   "score": 36.8,
-   "tier": "minor",
-   "sources": [
-    "France 24",
-    "Euronews"
-   ],
-   "countries": [
-    "France",
-    "EU"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 1.4,
-   "keywords": [
-    "s-400",
     "turkey",
-    "russian",
-    "step",
     "jet",
-    "offload"
+    "russian",
+    "f-35",
+    "offload",
+    "fighter"
    ],
    "entities": [
     "turkey",
@@ -1274,11 +1404,11 @@
    "soft": false,
    "items": [
     {
-     "title": "Turkey removes Russian S-400s in major step towards ending US dispute",
-     "summary": "In a major step to mend diplomatic relations with the US, Turkey on Wednesday confirmed it had removed the Russian-made S-400 missile defence system from the country. Ankara has long sought to offload the Russian-made weapons, whose 2017 purchase infuriated Washington.",
-     "url": "https://www.france24.com/en/europe/20261230-turkey-removes-russian-s-400s-in-major-step-towards-ending-us-dispute",
-     "source": "France 24",
-     "published": "2026-12-30T10:57:47.000Z"
+     "title": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
+     "summary": "The Turkish government has long coveted the American-made F-35 fighter, but was forbidden to acquire it while the Russian weapons were on its soil.",
+     "url": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
+     "source": "New York Times",
+     "published": "2026-12-30T19:59:42.000Z"
     },
     {
      "title": "Turkey says all Russian S-400s have left the country, clearing key hurdle for F-35 jets",
@@ -1286,12 +1416,583 @@
      "url": "https://www.euronews.com/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets",
      "source": "Euronews",
      "published": "2026-12-30T09:57:02.000Z"
+    },
+    {
+     "title": "Turkey says offloaded Russian air defence systems, easing U.S. tensions",
+     "summary": "The move will also clear the way for Turkey to receive six US F-35 combat aircraft it purchased years ago but never obtained, while also potentially unblocking its readmission to the fighter jet programme",
+     "url": "https://www.thehindu.com/news/international/turkey-says-offloaded-russian-air-defence-systems-easing-us-tensions/article71873539.ece",
+     "source": "The Hindu",
+     "published": "2026-12-30T15:15:29.000Z"
     }
    ]
   },
   {
-   "rank": 21,
-   "score": 36.75,
+   "rank": 24,
+   "score": 33.76,
+   "tier": "significant",
+   "sources": [
+    "BBC",
+    "New York Times",
+    "Sky News"
+   ],
+   "countries": [
+    "UK",
+    "US"
+   ],
+   "count": 3,
+   "recent12": 0,
+   "newestHoursAgo": 18.9,
+   "keywords": [
+    "philomena",
+    "lee",
+    "search",
+    "son",
+    "adoption",
+    "inspir"
+   ],
+   "entities": [
+    "oscar-nominated",
+    "philomena lee"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+     "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+     "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-30T17:50:01.000Z"
+    },
+    {
+     "title": "Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93",
+     "summary": "Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers were separated from their children. Her story inspired a film.",
+     "url": "https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html",
+     "source": "New York Times",
+     "published": "2026-12-30T17:00:40.000Z"
+    },
+    {
+     "title": "Philomena Lee, whose search for son inspired Oscar-nominated film, dies",
+     "summary": "Tributes have been paid to Irish Mother and Baby Homes survivor and campaigner Philomena Lee, who has died at age 93.",
+     "url": "https://news.sky.com/story/philomena-lee-whose-search-for-son-inspired-oscar-nominated-film-dies-aged-93-13628620",
+     "source": "Sky News",
+     "published": "2026-12-30T11:45:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 25,
+   "score": 33.73,
+   "tier": "minor",
+   "sources": [
+    "PBS NewsHour",
+    "RFI"
+   ],
+   "countries": [
+    "US",
+    "France"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 5.7,
+   "keywords": [
+    "guterr",
+    "decade",
+    "challeng",
+    "secretary",
+    "nation",
+    "lead"
+   ],
+   "entities": [
+    "guterres",
+    "thursday"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Ant&oacute;nio Guterres reflects on decade leading UN and global challenges that remain",
+     "summary": "United Nations Secretary-General António Guterres leaves office on Thursday. Over the decade, Guterres has often dealt with a world that seems on fire. For his last interview while in office, the Secretary-General spoke with William Brangham.",
+     "url": "https://www.pbs.org/newshour/show/antonio-guterres-reflects-on-decade-leading-un-and-global-challenges-that-remain",
+     "source": "PBS NewsHour",
+     "published": "2026-12-30T23:35:57.000Z"
+    },
+    {
+     "title": "Guterres bows out after a decade, as United Nations enters 2027 in crisis",
+     "summary": "Antonio Guterres steps down as United Nations secretary-general on Thursday after a decade in the role that has been marked by wars, a global pandemic and mounting climate challenges. His departure ushers in the first woman to lead the organisation – although only in the interim, as the organisation has failed to agree on a permanent successor.",
+     "url": "https://www.rfi.fr/en/international/20261231-guterres-bows-out-after-a-decade-as-un-enters-2027-in-crisis",
+     "source": "RFI",
+     "published": "2026-12-31T07:05:24.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 26,
+   "score": 33.61,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "Financial Times"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 6.8,
+   "keywords": [
+    "australia",
+    "woolworth",
+    "retailer",
+    "giant",
+    "supermark",
+    "cyber-att"
+   ],
+   "entities": [
+    "woolworths"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+     "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+     "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-31T01:52:39.000Z"
+    },
+    {
+     "title": "Australia’s biggest retailer takes $650mn Christmas sales hit after hacks",
+     "summary": "Cyber attacks at Woolworths forced the shutdown of online sales and left many produce sections empty",
+     "url": "https://www.ft.com/content/0ca29f2d-4e5d-4edb-8482-a0557559afbf",
+     "source": "Financial Times",
+     "published": "2026-12-31T06:00:44.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 27,
+   "score": 32.48,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 6.8,
+   "keywords": [
+    "gucci",
+    "milk",
+    "spender",
+    "apologis",
+    "like",
+    "cow"
+   ],
+   "entities": [
+    "gucci",
+    "kering"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+     "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+     "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-30T16:27:31.000Z"
+    },
+    {
+     "title": "Kering CEO apologises for saying Gucci's biggest spenders were milked 'like cows'",
+     "summary": "Gucci and its French parent company, Kering, have been facing a backlash after a leaked video showed de Meo describing high-end luxury consumers who spend as much as 100,000 euros a year (more than $106,000) as “crazy people.”",
+     "url": "https://www.thehindu.com/news/international/kering-ceo-apologises-for-saying-guccis-biggest-spenders-were-milked-like-cows/article71875380.ece",
+     "source": "The Hindu",
+     "published": "2026-12-31T05:57:21.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 28,
+   "score": 31.57,
+   "tier": "minor",
+   "sources": [
+    "BBC",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 8.7,
+   "keywords": [
+    "parade",
+    "rose",
+    "californi",
+    "storm",
+    "postpon",
+    "relentles"
+   ],
+   "entities": [
+    "california"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "California's Rose Parade postponed for first time ever over relentless storm",
+     "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
+     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "published": "2026-12-31T02:19:56.000Z"
+    },
+    {
+     "title": "Flood, avalanche warnings posted as California braces for year-end storms",
+     "summary": "The Rose Parade, a spectacle of flower-bedecked floats, marching bands and equestrian teams, has only been cancelled four other times in its 136-year history, during the Second World War and the COVID-19 pandemic",
+     "url": "https://www.thehindu.com/news/international/flood-avalanche-warnings-posted-as-california-braces-for-year-end-storms/article71875238.ece",
+     "source": "The Hindu",
+     "published": "2026-12-31T04:01:04.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 29,
+   "score": 30.31,
+   "tier": "minor",
+   "sources": [
+    "Guardian",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "India"
+   ],
+   "count": 3,
+   "recent12": 2,
+   "newestHoursAgo": 7,
+   "keywords": [
+    "saudi",
+    "houthi",
+    "projectil",
+    "refinery",
+    "yemen",
+    "alert"
+   ],
+   "entities": [
+    "houthis",
+    "saudi",
+    "yemen"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+     "summary": "British maritime agency reported tanker being struck by projectile at refinery on ⁠Red Sea coast Yemen’s Iran-aligned Houthis have attacked ⁠four sites in ​Saudi Arabia, including two ports, they said on Wednesday, hours after a British maritime agency reported a tanker had been struck by an unidentified projectile at a refinery on the ⁠Red Sea coast. The Houthis said they had also attacked Abha airport and a power station in ​the Saudi capital, Riyadh. There was no immediate Saudi confirmation ‌of the group’s claims. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+     "source": "Guardian",
+     "published": "2026-12-30T22:30:00.000Z"
+    },
+    {
+     "title": "Tanker at Saudi refinery hit by projectile: maritime agency",
+     "summary": "Saudi Civil Defense issued an alert for Jazan province earlier, and the Houthis claimed four attacks against the kingdom including on three energy facilities and one on Abha International Airport",
+     "url": "https://www.thehindu.com/news/international/tanker-at-saudi-refinery-hit-by-projectile-maritime-agency/article71871453.ece",
+     "source": "The Hindu",
+     "published": "2026-12-31T05:45:54.000Z"
+    },
+    {
+     "title": "Explosion heard in Saudi capital after aerial threat alert",
+     "summary": "Yemen’s Houthis had earlier threatened to target the tower with a spokesperson for the Iran-backed group’s armed wing urging residents to evacuate the area",
+     "url": "https://www.thehindu.com/news/international/explosion-heard-in-saudi-capital-after-aerial-threat-alert/article71875114.ece",
+     "source": "The Hindu",
+     "published": "2026-12-31T02:11:06.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 30,
+   "score": 29.56,
+   "tier": "minor",
+   "sources": [
+    "Guardian",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "India"
+   ],
+   "count": 3,
+   "recent12": 2,
+   "newestHoursAgo": 7.8,
+   "keywords": [
+    "putin",
+    "vladimir",
+    "ukraine",
+    "maintain",
+    "russian",
+    "russia"
+   ],
+   "entities": [
+    "ukraine",
+    "russia",
+    "russian",
+    "china",
+    "continue",
+    "moscow",
+    "vladimir putin"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Chinese engines are powering new wave of Russian drones, experts say",
+     "summary": "Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts. Russia’s latest model of attack drone can reach speeds of up to 370mph (600km/h), making it extremely difficult for Ukraine’s air defences to intercept. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+     "source": "Guardian",
+     "published": "2026-12-31T05:00:43.000Z"
+    },
+    {
+     "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+     "summary": "Russian attacks came as Trump said call with Putin had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a huge missile and drone attack on Ukraine, shortly before the second of three short ceasefires marking the Christmas and new year holidays began on Wednesday. The latest deadly Russian strikes were continuing even as the US president, Donald Trump, announced he had spoken to Vladimir Putin earlier on Wednesday and had come away with a “the strong feeling” that Russia’s president would like “peace”. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+     "source": "Guardian",
+     "published": "2026-12-30T23:18:16.000Z"
+    },
+    {
+     "title": "Xi Jinping tells Vladimir Putin will ‘maintain close exchanges’ in 2027: state media",
+     "summary": "China is Russia’s most important foreign partner, with the European Union calling Beijing a “decisive enabler” of Moscow’s war in Ukraine",
+     "url": "https://www.thehindu.com/news/international/xi-jinping-tells-vladimir-putin-will-maintain-close-exchanges-in-2027-state-media/article71875178.ece",
+     "source": "The Hindu",
+     "published": "2026-12-31T03:04:26.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 31,
+   "score": 28.41,
+   "tier": "minor",
+   "sources": [
+    "Sky News",
+    "Euronews"
+   ],
+   "countries": [
+    "UK",
+    "EU"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 6.5,
+   "keywords": [
+    "buddhist",
+    "mongolia",
+    "boy",
+    "year-old",
+    "leader",
+    "enthron"
+   ],
+   "entities": [
+    "buddhist",
+    "mongolia",
+    "china"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "11-year-old boy becomes Buddhist leader in Mongolia - as China issues warning",
+     "summary": "An 11-year-old boy has become the highest-ranking Buddhist leader in Mongolia.",
+     "url": "https://news.sky.com/story/boy-11-becomes-mongolias-top-buddhist-leader-13628579",
+     "source": "Sky News",
+     "published": "2026-12-30T07:13:00.000Z"
+    },
+    {
+     "title": "Mongolia enthrones 11-year-old boy as its highest Buddhist leader",
+     "summary": "An 11-year-old boy has been enthroned as Mongolia’s highest Buddhist leader, the Bogd, in Ulaanbaatar, amid sensitive tensions with China.",
+     "url": "https://www.euronews.com/video/2026/12/31/mongolia-enthrones-11-year-old-boy-as-its-highest-buddhist-leader",
+     "source": "Euronews",
+     "published": "2026-12-31T06:16:29.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 32,
+   "score": 26.94,
+   "tier": "minor",
+   "sources": [
+    "Sky News",
+    "The Hindu"
+   ],
+   "countries": [
+    "UK",
+    "India"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 8.1,
+   "keywords": [
+    "assassina",
+    "media",
+    "broadcast",
+    "depict",
+    "scientist",
+    "iran"
+   ],
+   "entities": [
+    "iran",
+    "iranian"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Iran media broadcasts video that depicts Trump's assassination",
+     "summary": "Iranian state media has broadcast a video that depicts Donald Trump being assassinated.",
+     "url": "https://news.sky.com/story/iran-media-broadcasts-video-that-depicts-trumps-assassination-13628818",
+     "source": "Sky News",
+     "published": "2026-12-31T04:41:00.000Z"
+    },
+    {
+     "title": "Israel behind assassination of scientist near Tehran: Iran state media",
+     "summary": "For the first time, Iranian state media accused Israel of assassinating the two men, including a scientist, and Israel has not confirmed carrying out such an operation",
+     "url": "https://www.thehindu.com/news/international/israel-behind-assassination-of-scientist-near-tehran-iran-state-media/article71872867.ece",
+     "source": "The Hindu",
+     "published": "2026-12-30T13:17:31.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 33,
+   "score": 26.1,
+   "tier": "minor",
+   "sources": [
+    "Euronews",
+    "Africanews"
+   ],
+   "countries": [
+    "EU",
+    "Africa"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 7.5,
+   "keywords": [
+    "beirut",
+    "hezbollah",
+    "supporter",
+    "road",
+    "block",
+    "tyr"
+   ],
+   "entities": [
+    "hezbollah",
+    "beirut"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Hezbollah supporters block Beirut roads with burning tyres",
+     "summary": "Hezbollah supporters block roads in Beirut, burning tyres as they protest government moves to disarm the group and prosecute alleged smugglers.",
+     "url": "https://www.euronews.com/video/2026/12/31/hezbollah-supporters-block-beirut-roads-with-burning-tyres",
+     "source": "Euronews",
+     "published": "2026-12-31T05:15:42.000Z"
+    },
+    {
+     "title": "Hezbollah supporters block Beirut roads as protests erupt over Lebanese government crackdown",
+     "summary": "Tensions are escalating in Lebanon as Hezbollah supporters take to the streets of Beirut, blocking major roads and setting fire to tyres and rubbish containers in protest against the government's latest move to prosecute group members accused of smuggling explosives into the country.",
+     "url": "http://www.africanews.com/2026/12/30/hezbollah-supporters-block-beirut-roads-as-protests-erupt-over-lebanese-government-crackdo/",
+     "source": "Africanews",
+     "published": "2026-12-30T15:57:08.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 34,
+   "score": 25.89,
+   "tier": "minor",
+   "sources": [
+    "Guardian",
+    "Africanews"
+   ],
+   "countries": [
+    "UK",
+    "Africa"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 7.8,
+   "keywords": [
+    "niger",
+    "mahamid",
+    "arab",
+    "flee",
+    "deadline",
+    "thousand"
+   ],
+   "entities": [
+    "niger",
+    "december",
+    "mahamid arabs"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+     "summary": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the country over alleged support for jihadists. The interior minister, Gen Mohamed Toumba, announced the expulsion of the Mahamid Arabs in April, alleging that some of them were supporting armed groups operating in the Lake Chad basin. Continue reading...",
+     "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+     "source": "Guardian",
+     "published": "2026-12-31T05:00:42.000Z"
+    },
+    {
+     "title": "Niger expels Mahamid Arabs as thousands flee ahead of December 31 deadline",
+     "summary": "Forced from Niger, Mahamid Arab families are setting up makeshift camps, fleeing with only what they can carry as an end-of-year deadline leaves their future uncertain.",
+     "url": "http://www.africanews.com/2026/12/29/niger-expels-mahamid-arabs-as-thousands-flee-ahead-of-december-31-deadline/",
+     "source": "Africanews",
+     "published": "2026-12-30T10:14:16.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 35,
+   "score": 24.91,
+   "tier": "minor",
+   "sources": [
+    "RFI",
+    "Japan Times"
+   ],
+   "countries": [
+    "France",
+    "Japan"
+   ],
+   "count": 2,
+   "recent12": 1,
+   "newestHoursAgo": 10.4,
+   "keywords": [
+    "farewell",
+    "devastati",
+    "bid",
+    "climate",
+    "fear",
+    "war"
+   ],
+   "entities": [],
+   "soft": false,
+   "items": [
+    {
+     "title": "World bids farewell to year of war, AI fears and climate devastation",
+     "summary": "Revellers worldwide will bid farewell Thursday to 2026, a year in which war in the Middle East sent energy prices soaring, AI became ubiquitous in our lives and climate-linked disasters from landslides to soaring heat affected millions.",
+     "url": "https://www.rfi.fr/en/international/20261230-world-bids-farewell-to-year-of-war-ai-fears-and-climate-devastation",
+     "source": "RFI",
+     "published": "2026-12-30T20:06:28.000Z"
+    },
+    {
+     "title": "World bids farewell to year of war, AI fears and climate devastation",
+     "summary": "Many will be happy to say goodbye to a year of global conflict and gloomy headlines.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/31/world/world-year-war-ai-climate/",
+     "source": "Japan Times",
+     "published": "2026-12-31T02:20:00.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 36,
+   "score": 21.77,
    "tier": "minor",
    "sources": [
     "NPR",
@@ -1301,15 +2002,15 @@
     "US"
    ],
    "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 2.7,
+   "recent12": 0,
+   "newestHoursAgo": 16,
    "keywords": [
     "historian",
-    "dictator",
-    "castro",
     "cuban",
+    "dictator",
     "future",
-    "want"
+    "long",
+    "castro"
    ],
    "entities": [
     "cubans",
@@ -1329,757 +2030,13 @@
      "summary": "The U.S. strike on Cuba was celebrated by some Cuban Americans who recalled a time before the rise of the Communist government. Historians say those days were not great for many Cubans.",
      "url": "https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html",
      "source": "New York Times",
-     "published": "2026-12-30T03:58:54.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 22,
-   "score": 36.67,
-   "tier": "minor",
-   "sources": [
-    "NPR",
-    "Africanews"
-   ],
-   "countries": [
-    "US",
-    "Africa"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 0.3,
-   "keywords": [
-    "justifica",
-    "expert",
-    "challenge",
-    "drone",
-    "strike",
-    "program"
-   ],
-   "entities": [
-    "cuba"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
-     "summary": "President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt.",
-     "url": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
-     "source": "NPR",
-     "published": "2026-12-30T12:02:58.000Z"
-    },
-    {
-     "title": "Expert questions military justification for US strike on Cuba",
-     "summary": "The latest confrontation follows months of increased US economic pressure on Cuba, adding to an already severe crisis on the island.",
-     "url": "http://www.africanews.com/2026/12/29/expert-questions-military-justification-for-us-strike-on-cuba/",
-     "source": "Africanews",
-     "published": "2026-12-29T09:35:42.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 23,
-   "score": 36.36,
-   "tier": "significant",
-   "sources": [
-    "BBC",
-    "New York Times",
-    "Guardian"
-   ],
-   "countries": [
-    "UK",
-    "US"
-   ],
-   "count": 3,
-   "recent12": 0,
-   "newestHoursAgo": 16.7,
-   "keywords": [
-    "finland",
-    "putin",
-    "missile",
-    "rare",
-    "vladimir",
-    "russian"
-   ],
-   "entities": [
-    "finland",
-    "putin",
-    "russian",
-    "alexander stubb",
-    "vladimir putin"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-     "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
-     "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-29T16:44:33.000Z"
-    },
-    {
-     "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
-     "summary": "A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge.",
-     "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
-     "source": "New York Times",
-     "published": "2026-12-29T19:39:46.000Z"
-    },
-    {
-     "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
-     "summary": "Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations Vladimir Putin did something on Monday that was incredibly rare. He came about as close as he ever does to saying sorry to a leader of a Nato country. The Russian president picked up the phone to his Finnish counterpart, Alexander Stubb, acknowledged that a Russian cruise missile had entered Finnish airspace and expressed regret over the incident, blaming a technical malfunction. Continue reading...",
-     "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
-     "source": "Guardian",
-     "published": "2026-12-29T12:08:45.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 24,
-   "score": 36.35,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "Guardian"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 0.3,
-   "keywords": [
-    "coast",
-    "east",
-    "storm",
-    "west",
-    "brac",
-    "tre"
-   ],
-   "entities": [],
-   "soft": false,
-   "items": [
-    {
-     "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
-     "summary": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
-     "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-30T12:01:59.000Z"
-    },
-    {
-     "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
-     "summary": "Fallen trees cause deaths in storm-hit Virginia and New York, as California braces for ‘significant’ flooding States along both coasts of the US are dealing with more severe weather as a nor’easter hit the east and powerful storms target the west, bringing intense flooding and power outages. On Monday, the nor’easter brought heavy rain, strong winds and snowfall across the Appalachian mountains and parts of New England. In Virginia’s Rockbridge county, two people clearing fallen trees from a roadway were killed when another tree fell on them. A man in a New York suburb died after a tree fell o",
-     "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
-     "source": "Guardian",
-     "published": "2026-12-29T23:41:23.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 25,
-   "score": 36.19,
-   "tier": "minor",
-   "sources": [
-    "France 24",
-    "Euronews"
-   ],
-   "countries": [
-    "France",
-    "EU"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 0.7,
-   "keywords": [
-    "paraguay",
-    "river",
-    "level",
-    "record",
-    "evacuatio",
-    "nino"
-   ],
-   "entities": [
-    "paraguay",
-    "paraguay river"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "El Nino batters Latin America",
-     "summary": "The El Niño weather phenomenon is intensifying extreme weather across South America. In southern Paraguay, authorities have ordered some residents to evacuate as storms and flooding push the Paraguay River to record levels. Meanwhile, a mudslide in Peru earlier this month killed more than 70 people, with dozens still missing. France 24’s Solange Mougin reports.",
-     "url": "https://www.france24.com/en/el-nino-batters-latin-america",
-     "source": "France 24",
-     "published": "2026-12-30T11:39:13.000Z"
-    },
-    {
-     "title": "Paraguay River hits record levels, forcing evacuations",
-     "summary": "Paraguay declares a nationwide climate disaster as record Paraguay River floods hit Asunción and Alberdi, forcing evacuations and military deployment.",
-     "url": "https://www.euronews.com/video/2026/12/29/paraguay-river-hits-record-levels-forcing-evacuations",
-     "source": "Euronews",
-     "published": "2026-12-29T12:12:18.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 26,
-   "score": 34.74,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "Euronews"
-   ],
-   "countries": [
-    "UK",
-    "EU"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 4.8,
-   "keywords": [
-    "guterr",
-    "chief",
-    "internati",
-    "basi",
-    "law",
-    "daily"
-   ],
-   "entities": [
-    "cuba",
-    "guterres"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-     "summary": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-30T07:34:28.000Z"
-    },
-    {
-     "title": "UN chief Guterres says US strikes on Cuba violated international law",
-     "summary": "The attack on Havana sparked widespread condemnation from the international community and led to protests in a number of major European cities, including Paris, Berlin and Madrid.",
-     "url": "https://www.euronews.com/2026/12/29/un-chief-guterres-says-us-strikes-on-cuba-violated-international-law",
-     "source": "Euronews",
-     "published": "2026-12-29T16:07:07.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 27,
-   "score": 32.78,
-   "tier": "minor",
-   "sources": [
-    "France 24",
-    "Africanews"
-   ],
-   "countries": [
-    "France",
-    "Africa"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 2.2,
-   "keywords": [
-    "somalia",
-    "ban",
-    "transfer",
-    "money",
-    "plan",
-    "somali"
-   ],
-   "entities": [
-    "trump",
-    "somalis"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Trump administration plans to ban money transfers from US to Somalia",
-     "summary": "Somalia urges the Trump administration to roll back plans to stop Somalis living in the United States from sending money back home to support their families. Next, the families of the victims of a stampede at the Yaoundé Military Stadium on December 26, which left at least 21 people dead and 30 injured before a planned concert by Franco-Congolese rapper Tiakola, are still in shock. Plus, urban crime typically surges during the end-of-year holiday season in Madagascar. To tackle this seasonal crime wave, police launched a major security operation in the capital two months ago.",
-     "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
-     "source": "France 24",
-     "published": "2026-12-29T21:44:47.000Z"
-    },
-    {
-     "title": "Somalis fear impact of Trump's plan to ban US money transfers",
-     "summary": "As 2026 draws to a close, Somalia is facing multiple crises. More than 5 million people face extreme hunger, with conflict and drought threatening to make the situation worse. Now a US plan to ban cash transfers from to Somalia could cut off a vital safety net for many.",
-     "url": "http://www.africanews.com/2026/12/29/somalis-fear-impact-of-trumps-plan-to-ban-us-money-transfers/",
-     "source": "Africanews",
-     "published": "2026-12-30T10:10:28.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 28,
-   "score": 32.69,
-   "tier": "minor",
-   "sources": [
-    "Euronews",
-    "The Hindu"
-   ],
-   "countries": [
-    "EU",
-    "India"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 3.5,
-   "keywords": [
-    "cryptocur",
-    "seoul",
-    "stole",
-    "billion",
-    "north",
-    "korea"
-   ],
-   "entities": [
-    "north korea"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "North Korea stole a record €6.5 billion in cryptocurrency in 2026, Seoul claims",
-     "summary": "Seoul’s estimate is more than four times last year’s figure. Pyongyang denies responsibility for the biggest theft, an October attack on cryptocurrency exchange Binance.",
-     "url": "https://www.euronews.com/2026/12/30/north-korea-stole-a-record-65-billion-in-cryptocurrency-in-2026-seoul-claims",
-     "source": "Euronews",
-     "published": "2026-12-30T08:50:19.000Z"
-    },
-    {
-     "title": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul",
-     "summary": "The amount, equivalent to 9.3 trillion won, marks North Korea’s “highest-ever cryptocurrency haul,” it said in a statement released",
-     "url": "https://www.thehindu.com/news/international/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul/article71871154.ece",
-     "source": "The Hindu",
-     "published": "2026-12-30T02:21:46.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 29,
-   "score": 31.18,
-   "tier": "minor",
-   "sources": [
-    "France 24",
-    "RFI"
-   ],
-   "countries": [
-    "France"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 4.6,
-   "keywords": [
-    "landmark",
-    "anti-defo",
-    "law",
-    "effect",
-    "tak",
-    "cocoa"
-   ],
-   "entities": [
-    "wednesday"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Landmark EU anti-deforestation law takes effect",
-     "summary": "A landmark EU law banning the sale of several goods cultivated on deforested lands came into force Wednesday after several years of delay. Adopted in 2023, the legislation has been hailed by green groups as a breakthrough in the fight to protect nature and combat climate change.",
-     "url": "https://www.france24.com/en/europe/20261230-landmark-eu-anti-deforestation-law-takes-effect",
-     "source": "France 24",
-     "published": "2026-12-30T07:43:40.000Z"
-    },
-    {
-     "title": "Are West Africa's cocoa producers ready for the EU's deforestation law?",
-     "summary": "After two years of delays and a watering down of its provisions, the European Union's landmark anti-deforestation legislation takes effect on Wednesday. While trading partners Ghana and Côte d'Ivoire have made significant strides in preparing their cocoa industries for the new rules, questions remain over who will foot the bill – and whether small-scale farmers stand to benefit.",
-     "url": "https://www.rfi.fr/en/international/20261230-are-west-africa-s-cocoa-producers-ready-for-the-eu-s-deforestation-law",
-     "source": "RFI",
-     "published": "2026-12-30T07:01:45.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 30,
-   "score": 30.89,
-   "tier": "minor",
-   "sources": [
-    "BBC",
-    "Guardian"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 5.2,
-   "keywords": [
-    "writer",
-    "australia",
-    "kailum",
-    "grav",
-    "award-win",
-    "magazine"
-   ],
-   "entities": [
-    "australian",
-    "kailum graves",
-    "ai-generated"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-     "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
-     "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "published": "2026-12-30T07:09:20.000Z"
-    },
-    {
-     "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-     "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and prose, including one worth $15,000 and another run by relatives of Jane Austen. Kailum Graves, an artist and writer based in Brisbane, had not published a single literary work before 2026, according to his extensive online CV. Continue reading...",
-     "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
-     "source": "Guardian",
-     "published": "2026-12-29T22:09:49.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 31,
-   "score": 30,
-   "tier": "minor",
-   "sources": [
-    "France 24",
-    "Africanews"
-   ],
-   "countries": [
-    "France",
-    "Africa"
-   ],
-   "count": 2,
-   "recent12": 2,
-   "newestHoursAgo": 6.1,
-   "keywords": [
-    "prison",
-    "congo",
-    "releas",
-    "oppositio",
-    "fre",
-    "pardon"
-   ],
-   "entities": [
-    "congo",
-    "republic",
-    "tuesday",
-    "jean-marie michel mokoko",
-    "andré okombi salissa"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Opponents of Congo president released from 20-year prison sentence",
-     "summary": "Two leading opponents of Republic of Congo President Denis Sassou Nguesso were released from prison on Tuesday after serving years behind bars, their lawyer said. Former general Jean-Marie Michel Mokoko and opposition figure André Okombi Salissa were each sentenced to 20 years in prison.",
-     "url": "https://www.france24.com/en/africa/20261230-opponents-of-congo-president-released-from-20-year-prison-sentence",
-     "source": "France 24",
-     "published": "2026-12-30T02:12:03.000Z"
-    },
-    {
-     "title": "Congo-Brazzaville: Two opposition leaders freed after presidential pardon",
-     "summary": "Two opposition figures in the Republic of the Congo have been granted a presidential pardon and released from prison. Gen. Jean-Marie Michel Mokoko and André Okombi Salissa were freed on Tuesday.",
-     "url": "http://www.africanews.com/2026/12/30/congo-brazzaville-two-opposition-leaders-freed-after-presidential-pardon/",
-     "source": "Africanews",
-     "published": "2026-12-30T06:15:35.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 32,
-   "score": 29.88,
-   "tier": "minor",
-   "sources": [
-    "RFI",
-    "Africanews"
-   ],
-   "countries": [
-    "France",
-    "Africa"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 5,
-   "keywords": [
-    "haiti",
-    "gang",
-    "soldier",
-    "ivory",
-    "force",
-    "anti-gang"
-   ],
-   "entities": [
-    "haiti",
-    "un-backed"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Côte d’Ivoire to deploy 750 soldiers to Haiti in fight against armed gangs",
-     "summary": "Côte d’Ivoire is set to begin deploying a contingent of 750 soldiers to Haiti on Tuesday as part of a UN-backed multinational force tasked with tackling gang violence in the Caribbean nation – marking the Ivorian armed forces’ first operational deployment outside Africa.",
-     "url": "https://www.rfi.fr/en/africa/20261229-c%C3%B4te-d-ivoire-to-deploy-750-soldiers-to-haiti-in-fight-against-armed-gangs",
-     "source": "RFI",
-     "published": "2026-12-29T07:07:24.000Z"
-    },
-    {
-     "title": "Ivory Coast sending hundreds of troops to join Haiti anti-gang force",
-     "summary": "Ivory Coast is sending hundreds of soldiers to Haiti as part of a UN-backed multinational force against gang violence, the United Nations has confirmed.",
-     "url": "http://www.africanews.com/2026/12/30/ivory-coast-sending-hundreds-of-troops-to-join-haiti-anti-gang-force/",
-     "source": "Africanews",
-     "published": "2026-12-30T07:23:37.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 33,
-   "score": 28.4,
-   "tier": "minor",
-   "sources": [
-    "PBS NewsHour",
-    "New York Times"
-   ],
-   "countries": [
-    "US"
-   ],
-   "count": 3,
-   "recent12": 1,
-   "newestHoursAgo": 10.4,
-   "keywords": [
-    "criticism",
-    "alli",
-    "nation",
-    "here",
-    "includ",
-    "pain"
-   ],
-   "entities": [
-    "cuba"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "U.S. stands by Cuba strikes as world leaders voice criticism at United Nations",
-     "summary": "The U.S. found itself playing defense at the United Nations, facing withering criticism for its attack on military facilities in Havana. The Cubans led the denunciations, which also came from allies and foes alike. Meanwhile, Cuba's president says he spoke with one of his nation's chief allies, Russian President Vladimir Putin. Special correspondent John Yang reports.",
-     "url": "https://www.pbs.org/newshour/show/u-s-stands-by-cuba-strikes-as-world-leaders-voice-criticism-at-united-nations",
-     "source": "PBS NewsHour",
-     "published": "2026-12-29T23:55:49.000Z"
-    },
-    {
-     "title": "Some nations, including U.S. allies, take pains to soften criticism of the Cuba strikes.",
-     "summary": "",
-     "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/britain-france-australia-cuba-condemn",
-     "source": "New York Times",
-     "published": "2026-12-29T17:57:47.000Z"
-    },
-    {
-     "title": "Here’s the latest.",
-     "summary": "President Trump faces criticism of the U.S. strikes on Cuba both from world leaders — including right-wing allies in Latin America.",
-     "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest",
-     "source": "New York Times",
-     "published": "2026-12-30T01:58:29.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 34,
-   "score": 27.31,
-   "tier": "minor",
-   "sources": [
-    "Guardian",
-    "The Hindu"
-   ],
-   "countries": [
-    "UK",
-    "India"
-   ],
-   "count": 2,
-   "recent12": 1,
-   "newestHoursAgo": 7.7,
-   "keywords": [
-    "judge",
-    "constitut",
-    "truth",
-    "wall",
-    "likely",
-    "violat"
-   ],
-   "entities": [
-    "trump",
-    "truth social",
-    "wall street",
-    "paul oetken"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
-     "summary": "President rebuked over service giving firms access to market-moving information sooner than general public Donald Trump is likely violating the constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform sooner than the general public, a federal judge said Tuesday. In a written ruling, Judge J Paul Oetken cited a federal appeals court decision from 40 years ago that referenced the “evils inherent in allowing government to create a monopoly over the dissemination of public information in any form”. Continue reading...",
-     "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
-     "source": "Guardian",
-     "published": "2026-12-29T21:59:52.000Z"
-    },
-    {
-     "title": "Trump likely violates Constitution with Truth Social posts fed first to Wall Street, says Judge",
-     "summary": "Judge J. Paul Oetken cited a federal appeals court decision from 40 years ago that referenced the \"evils inherent in allowing government to create a monopoly over the dissemination of public information in any form\"",
-     "url": "https://www.thehindu.com/news/international/trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street-says-judge/article71870410.ece",
-     "source": "The Hindu",
-     "published": "2026-12-30T04:41:29.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 35,
-   "score": 25.51,
-   "tier": "significant",
-   "sources": [
-    "Euronews",
-    "The Hindu",
-    "Africanews"
-   ],
-   "countries": [
-    "EU",
-    "India",
-    "Africa"
-   ],
-   "count": 3,
-   "recent12": 0,
-   "newestHoursAgo": 22.8,
-   "keywords": [
-    "sovereign",
-    "rally",
-    "protester",
-    "further",
-    "strik",
-    "citi"
-   ],
-   "entities": [
-    "trump",
-    "cuba",
-    "cuban",
-    "president donald trump"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "Protesters in US cities rally against Trump’s military strikes on Cuba",
-     "summary": "Protesters in New York and Washington rally against US strikes on Cuba, condemning military intervention and backing Cuban sovereignty.",
-     "url": "https://www.euronews.com/video/2026/12/29/protesters-in-us-cities-rally-against-trumps-military-strikes-on-cuba",
-     "source": "Euronews",
-     "published": "2026-12-29T07:17:22.000Z"
-    },
-    {
-     "title": "Trump’s Cuba strikes: A dangerous violation of sovereignty | The Hindu Editorial",
-     "summary": "The US airstrikes on Cuba have triggered serious concerns over national sovereignty, international law and the possibility of further military escalation. The Hindu’s editorial argues that President Donald Trump’s military action reflects a broader strategy of economic pressure and regime change, rather than an immediate security threat from Cuba.",
-     "url": "https://www.thehindu.com/videos/trumps-cuba-strikes-a-dangerous-violation-of-sovereignty-the-hindu-editorial/article71867881.ece",
-     "source": "The Hindu",
-     "published": "2026-12-29T07:33:30.000Z"
-    },
-    {
-     "title": "Trump warns of further action against Cuba as New Yorkers protest US strikes",
-     "summary": "US President Donald Trump has suggested there is no immediate strategic need to topple Cuba's government, despite escalating pressure on the island. The remarks follow a US strike on a Cuban naval shipyard, marking a further escalation in tensions between the two countries.",
-     "url": "http://www.africanews.com/2026/12/29/trump-warns-of-further-action-against-cuba-as-new-yorkers-protest-us-strikes/",
-     "source": "Africanews",
-     "published": "2026-12-29T13:32:14.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 36,
-   "score": 23.43,
-   "tier": "minor",
-   "sources": [
-    "PBS NewsHour",
-    "The Hindu"
-   ],
-   "countries": [
-    "US",
-    "India"
-   ],
-   "count": 2,
-   "recent12": 0,
-   "newestHoursAgo": 14,
-   "keywords": [
-    "truck",
-    "crash",
-    "nigeria",
-    "least",
-    "lost",
-    "kill"
-   ],
-   "entities": [
-    "nigeria"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "An overloaded truck crashes in Nigeria, killing at least 41",
-     "summary": "The accident happened Monday morning when a truck carrying 112 passengers lost control.",
-     "url": "https://www.pbs.org/newshour/world/an-overloaded-truck-crashes-in-nigeria-killing-at-least-41",
-     "source": "PBS NewsHour",
-     "published": "2026-12-29T22:20:31.000Z"
-    },
-    {
-     "title": "Truck crash kills at least 41 in Nigeria",
-     "summary": "‘Preliminary findings indicated ‌that the driver ​was speeding and lost control of ⁠the truck, which was carrying ‌more than 100 people,’ FRSC commander said",
-     "url": "https://www.thehindu.com/news/international/truck-crash-kills-at-least-41-in-nigeria/article71868066.ece",
-     "source": "The Hindu",
-     "published": "2026-12-29T08:27:11.000Z"
+     "published": "2026-12-30T20:43:14.000Z"
     }
    ]
   },
   {
    "rank": 37,
-   "score": 22.16,
-   "tier": "minor",
-   "sources": [
-    "NPR",
-    "Africanews"
-   ],
-   "countries": [
-    "US",
-    "Africa"
-   ],
-   "count": 2,
-   "recent12": 0,
-   "newestHoursAgo": 14.2,
-   "keywords": [
-    "condemn",
-    "while",
-    "cheer",
-    "de-escala",
-    "miami",
-    "strik"
-   ],
-   "entities": [
-    "cuba",
-    "havana",
-    "washington"
-   ],
-   "soft": false,
-   "items": [
-    {
-     "title": "UN Condemns U.S. Strikes while Miami cheers",
-     "summary": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
-     "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
-     "source": "NPR",
-     "published": "2026-12-29T22:11:00.000Z"
-    },
-    {
-     "title": "African Union condemns US military strikes on Cuba, calls for de-escalation",
-     "summary": "US President Donald Trump said the strikes targeted what Washington described as Cuba's offensive military capabilities, while warning of further action if Havana retaliates.",
-     "url": "http://www.africanews.com/2026/12/29/african-union-condemns-us-military-strikes-on-cuba-calls-for-de-escalation/",
-     "source": "Africanews",
-     "published": "2026-12-29T11:52:48.000Z"
-    }
-   ]
-  },
-  {
-   "rank": 38,
-   "score": 20.67,
+   "score": 20.4,
    "tier": "minor",
    "sources": [
     "Euronews"
@@ -2089,14 +2046,14 @@
    ],
    "count": 4,
    "recent12": 2,
-   "newestHoursAgo": 1.4,
+   "newestHoursAgo": 1.8,
    "keywords": [
     "bulletin",
     "december",
-    "important",
-    "entertain",
     "catch",
-    "travel"
+    "culture",
+    "entertain",
+    "midday"
    ],
    "entities": [
     "december",
@@ -2111,6 +2068,13 @@
    "soft": false,
    "items": [
     {
+     "title": "Latest news bulletin | December 31st, 2026 – Midday",
+     "summary": "Catch up with the most important stories from around Europe and beyond this December 31st, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+     "url": "https://www.euronews.com/video/2026/12/31/latest-news-bulletin-december-31st-2026-midday",
+     "source": "Euronews",
+     "published": "2026-12-31T11:00:15.000Z"
+    },
+    {
      "title": "Latest news bulletin | December 30th, 2026 – Midday",
      "summary": "Catch up with the most important stories from around Europe and beyond this December 30th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
      "url": "https://www.euronews.com/video/2026/12/30/latest-news-bulletin-december-30th-2026-midday",
@@ -2118,113 +2082,158 @@
      "published": "2026-12-30T11:00:15.000Z"
     },
     {
-     "title": "Latest news bulletin | December 29th, 2026 – Midday",
-     "summary": "Catch up with the most important stories from around Europe and beyond this December 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/12/29/latest-news-bulletin-december-29th-2026-midday",
+     "title": "Latest news bulletin | December 31st, 2026 – Morning",
+     "summary": "Catch up with the most important stories from around Europe and beyond this December 31st, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+     "url": "https://www.euronews.com/video/2026/12/31/latest-news-bulletin-december-31st-2026-morning",
      "source": "Euronews",
-     "published": "2026-12-29T11:00:15.000Z"
+     "published": "2026-12-31T06:00:32.000Z"
     },
     {
-     "title": "Latest news bulletin | December 30th, 2026 – Morning",
+     "title": "Latest news bulletin | December 30th, 2026 – Evening",
      "summary": "Catch up with the most important stories from around Europe and beyond this December 30th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/12/30/latest-news-bulletin-december-30th-2026-morning",
+     "url": "https://www.euronews.com/video/2026/12/30/latest-news-bulletin-december-30th-2026-evening",
      "source": "Euronews",
-     "published": "2026-12-30T06:00:32.000Z"
+     "published": "2026-12-30T17:00:26.000Z"
+    }
+   ]
+  },
+  {
+   "rank": 38,
+   "score": 19.8,
+   "tier": "minor",
+   "sources": [
+    "France 24"
+   ],
+   "countries": [
+    "France"
+   ],
+   "count": 2,
+   "recent12": 2,
+   "newestHoursAgo": 0.3,
+   "keywords": [
+    "macron",
+    "addres",
+    "final",
+    "emmanuel",
+    "term",
+    "deliver"
+   ],
+   "entities": [
+    "france",
+    "new year",
+    "french president emmanuel macron",
+    "thursday"
+   ],
+   "soft": false,
+   "items": [
+    {
+     "title": "France's Macron prepares for his final New Year’s address after two tumultuous terms",
+     "summary": "French President Emmanuel Macron will deliver his traditional New Year’s Eve address to the nation on Thursday evening. After two tumultuous terms in office, Macron is expected to defend his record. It will be his last such address as president – for now, at least – as he prepares to leave office in May.",
+     "url": "https://www.france24.com/en/video/20261231-france-s-macron-prepares-for-his-final-new-year-s-address-after-two-tumultuous-terms",
+     "source": "France 24",
+     "published": "2026-12-31T12:28:09.000Z"
     },
     {
-     "title": "Latest news bulletin | December 29th, 2026 – Evening",
-     "summary": "Catch up with the most important stories from around Europe and beyond this December 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "url": "https://www.euronews.com/video/2026/12/29/latest-news-bulletin-december-29th-2026-evening",
-     "source": "Euronews",
-     "published": "2026-12-29T17:00:26.000Z"
+     "title": "Emmanuel Macron to deliver final New Years's speech as french president",
+     "summary": "French President Emmanuel Macron on Thursday evening will deliver his final New Year's address before the end of his second and final term. According to a source close to the French president, he is expected to address the \"major challenges\" of the coming years, just months before the presidential election, without specifying the role he intends to play. Watch his speech live at 8pm on FRANCE 24.",
+     "url": "https://www.france24.com/en/france/20261231-macron-expected-to-address-major-challenges-ahead-in-final-new-year-s-speech",
+     "source": "France 24",
+     "published": "2026-12-31T11:07:24.000Z"
     }
    ]
   },
   {
    "rank": 39,
-   "score": 20.63,
+   "score": 19.42,
    "tier": "minor",
    "sources": [
-    "The Hindu",
-    "Africanews"
+    "France 24"
    ],
    "countries": [
-    "India",
-    "Africa"
+    "France"
    ],
    "count": 2,
-   "recent12": 0,
-   "newestHoursAgo": 13.2,
+   "recent12": 2,
+   "newestHoursAgo": 0.9,
    "keywords": [
-    "mount",
-    "fac",
-    "showdown",
-    "consider",
-    "strik",
-    "mov"
+    "crans-mon",
+    "fire",
+    "switzerla",
+    "remember",
+    "victim",
+    "lov"
    ],
    "entities": [
-    "cuba"
+    "crans-montana",
+    "switzerland"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Trump faces mounting questions over Cuba strikes as U.S. considers next moves",
-     "summary": "The U.S. operation has drawn opposition and skepticism around the world",
-     "url": "https://www.thehindu.com/news/international/trump-faces-mounting-questions-over-cuba-strikes-as-us-considers-next-moves/article71870434.ece",
-     "source": "The Hindu",
-     "published": "2026-12-29T23:10:57.000Z"
+     "title": "Crans-Montana fire: One year on, Switzerland remembers the victims",
+     "summary": "A year on from the deadly fire in Crans-Montana, Switzerland, crowds are gathering to remember the 41 people who lost their lives in the blaze. Photos of the victims line the walls as mourners lay flowers and pay their respects. Meanwhile, many of the 115 people injured that night, along with their families, are still picking up the pieces.",
+     "url": "https://www.france24.com/en/video/20261231-crans-montana-fire-one-year-on-switzerland-remembers-the-victims",
+     "source": "France 24",
+     "published": "2026-12-31T11:53:05.000Z"
     },
     {
-     "title": "Cuba strikes spark UN showdown as Russia, China and Iran condemn Washington",
-     "summary": "The United States faces mounting international condemnation following its strikes on Cuba. The United States faces mounting international condemnation following its strikes on Cuba.",
-     "url": "http://www.africanews.com/2026/12/29/cuba-strikes-spark-un-showdown-as-russia-china-and-iran-condemn-washington/",
-     "source": "Africanews",
-     "published": "2026-12-29T20:48:04.000Z"
+     "title": "Crans-Montana survivors, loved ones brace for first anniversary of fire tragedy",
+     "summary": "Survivors and bereaved loved ones of the deadly New Year fire in Switzerland's Crans-Montana, which left 41 people dead and 115 others injured, are bracing themselves for the first anniversary of the tragedy. The fire at Le Constellation bar broke out in the early hours of January 1, 2026 as partygoers, mostly teenagers and young adults, celebrated the New Year.",
+     "url": "https://www.france24.com/en/europe/20261231-crans-montana-survivors-loved-ones-brace-for-first-anniversary-of-fire-tragedy",
+     "source": "France 24",
+     "published": "2026-12-31T07:26:37.000Z"
     }
    ]
   },
   {
    "rank": 40,
-   "score": 20.27,
+   "score": 19.01,
    "tier": "minor",
    "sources": [
-    "Guardian",
-    "Euronews"
+    "NPR",
+    "The Hindu"
    ],
    "countries": [
-    "UK",
-    "EU"
+    "US",
+    "India"
    ],
-   "count": 2,
+   "count": 3,
    "recent12": 0,
-   "newestHoursAgo": 15.3,
+   "newestHoursAgo": 21.5,
    "keywords": [
-    "station",
-    "cool",
-    "space",
-    "astronaut",
-    "pump",
-    "repair"
+    "drone",
+    "threat",
+    "cuba",
+    "trump",
+    "assert",
+    "israeli"
    ],
    "entities": [
-    "international space station"
+    "cuba",
+    "trump"
    ],
    "soft": false,
    "items": [
     {
-     "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
-     "summary": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling Nasa and the Canadian Space Agency (CSA) conducted a third and final spacewalk outside the International Space Station , completing work to restore full functionality to one of the space station’s two external cooling loops, according to a statement from the US space agency. Nasa astronaut Anil Menon and CSA astronaut Joshua Kutryk’s final spacewalk spanned six hours and 27 minutes. During that time, the duo connected four fluid lines to finish installing a spare pump module that ",
-     "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
-     "source": "Guardian",
-     "published": "2026-12-29T21:03:34.000Z"
+     "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+     "summary": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
+     "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+     "source": "NPR",
+     "published": "2026-12-30T12:46:19.000Z"
     },
     {
-     "title": "Two astronauts successfully replace International Space Station cooling pump",
-     "summary": "A pump on one of the International Space Station's two cooling systems failed on 21 December, prompting urgent repairs.",
-     "url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump",
-     "source": "Euronews",
-     "published": "2026-12-29T13:55:30.000Z"
+     "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
+     "summary": "President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt.",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
+     "source": "NPR",
+     "published": "2026-12-30T12:02:58.000Z"
+    },
+    {
+     "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
+     "summary": "U.S. intelligence reporting over the last year has not corroborated the original Israeli report",
+     "url": "https://www.thehindu.com/news/international/trump-was-briefed-on-israeli-intelligence-asserting-a-cuba-drone-threatsources-say/article71870412.ece",
+     "source": "The Hindu",
+     "published": "2026-12-30T15:17:07.000Z"
     }
    ]
   }
